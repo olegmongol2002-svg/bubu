@@ -137,6 +137,24 @@ def market_state(m):
     return p0, bool(m.get("closed"))
 
 
+CLOB = "https://clob.polymarket.com"
+
+
+def book_asks(m, idx, max_price):
+    """Реальные заявки на продажу исхода idx из книги CLOB: [(цена, кол-во)] с ценой <= max_price."""
+    tokens = jl(m.get("clobTokenIds"), [])
+    if len(tokens) <= idx:
+        return None
+    try:
+        req = urllib.request.Request(f"{CLOB}/book?token_id={tokens[idx]}", headers={"User-Agent": UA})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            book = json.loads(r.read())
+    except Exception:  # noqa: BLE001
+        return None
+    asks = [(fnum(x.get("price")), fnum(x.get("size"))) for x in book.get("asks") or []]
+    return sorted((p, q) for p, q in asks if p is not None and q and p <= max_price)
+
+
 def ask_for(m, idx):
     """Лучшая цена покупки исхода idx (0 или 1)."""
     if idx == 0:
@@ -309,6 +327,11 @@ def expected_outcome(m, e, sc, teams):
         return None
 
     a, b = sc["a"], sc["b"]
+
+    # футбол: рынки на 90 минут, а счёт может быть после доп. времени/пенальти
+    period = (e.get("period") or "").upper()
+    if "90 MINUTES" in (m.get("description") or "").upper() and re.search(r"AET|ET|PEN|AP|OT", period):
+        return None
 
     # ---- киберспорт (серия)
     if sc["kind"] == "series":
@@ -496,9 +519,20 @@ def analyze_event(e, a, now):
             ask = ask_for(m, exp)
             if ask is not None and ask <= a.max_ask and m.get("acceptingOrders") is not False \
                     and (hours_since or 0) >= a.min_hours_cheap:
-                out.append(finding("CHEAP_WINNER", e, m,
-                                   f"по счёту {e.get('score')} выигрывает {exp_name}, купить можно по {ask:.3f}",
-                                   edge=round(1 - ask, 3), ask=ask))
+                # снимок Gamma может отставать: проверяем живую книгу и сколько реально можно купить
+                levels = book_asks(m, exp, a.max_ask)
+                if levels:
+                    shares = sum(q for _, q in levels)
+                    cost = sum(p * q for p, q in levels)
+                    profit = shares - cost
+                    if profit >= a.min_profit:
+                        lo, hi = levels[0][0], levels[-1][0]
+                        rng = f"{lo:.3f}" if lo == hi else f"{lo:.3f}–{hi:.3f}"
+                        out.append(finding(
+                            "CHEAP_WINNER", e, m,
+                            f"по счёту {e.get('score')} выигрывает {exp_name}; в книге {shares:,.0f} шт по {rng} "
+                            f"(${cost:,.0f} → прибыль ~${profit:,.0f})",
+                            edge=round(1 - lo, 3), ask=lo, profit=round(profit, 2)))
         if disputes >= 1:
             out.append(finding("DISPUTED", e, m,
                                f"{disputes} диспут(ов), статус {status}, цена {outcomes[0]} {p0:.3f}"
@@ -648,6 +682,8 @@ def main():
     ap.add_argument("--max-ask", type=float, default=0.97, help="CHEAP_WINNER: максимальная цена покупки (0.97)")
     ap.add_argument("--min-hours-cheap", type=float, default=0.25,
                     help="CHEAP_WINNER: сколько часов должно пройти после конца матча (0.25)")
+    ap.add_argument("--min-profit", type=float, default=5,
+                    help="CHEAP_WINNER: минимальная прибыль $, если выкупить всю книгу до --max-ask (5)")
     ap.add_argument("--stale-hours", type=float, default=6, help="CONTESTED: часов после окончания (6)")
     ap.add_argument("--min-liq", type=float, default=500, help="CONTESTED: минимальная ликвидность $ (500)")
     ap.add_argument("--min-vol24", type=float, default=100,
