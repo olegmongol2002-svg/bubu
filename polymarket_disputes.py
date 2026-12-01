@@ -476,11 +476,37 @@ def finding(kind, e, m, msg, edge=None, **extra):
     return d
 
 
+def score_contradicted(e, sc, teams, limit=2):
+    """True, если >= limit рынков события уверенно решены против счёта.
+
+    Пример: футбол, рынки считаются по 90 минутам (0-0), а в score лежит счёт после доп. времени (1-1):
+    тогда 'Exact 0-0' = Yes, 'O/U 0.5' = Under, 'обе забьют' = No — всё против счёта.
+    Резолв 50-50 противоречием не считается (это как раз ошибки, которые мы ищем).
+    """
+    bad = 0
+    for m in e.get("markets") or []:
+        exp = expected_outcome(m, e, sc, teams)
+        if exp not in (0, 1):
+            continue
+        p0, closed = market_state(m)
+        if p0 is None:
+            continue
+        hi, lo = (0.99, 0.01) if closed else (0.97, 0.03)
+        got = 0 if p0 >= hi else 1 if p0 <= lo else None
+        if got is not None and got != exp:
+            bad += 1
+            if bad >= limit:
+                return True
+    return False
+
+
 def analyze_event(e, a, now):
     out = []
     markets = e.get("markets") or []
     sc = parse_score(e)
     teams = team_names(e) if sc else None
+    if sc and score_contradicted(e, sc, teams):
+        sc = teams = None  # счёт не совпадает с рынками (напр. включает доп. время) — не доверяем
     finished = parse_time(e.get("finishedTimestamp"))
     end = parse_time(e.get("endDate"))
     ended_at = finished or (end if (end and end < now) else None)
