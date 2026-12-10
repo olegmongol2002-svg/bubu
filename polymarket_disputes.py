@@ -230,27 +230,39 @@ def team_names(e):
             if mm:
                 return [mm.group(1), mm.group(2)]
     title = re.sub(r"^[^:]*:\s*", "", e.get("title") or "")
+    title = re.sub(r"\s+-\s+[^-]*$", "", title)  # "... - More Markets", "... - Exact Score"
     title = re.sub(r"\s*\(.*?\)\s*$", "", title)
     parts = re.split(r"\s+vs\.?\s+", title)
     return parts if len(parts) == 2 else None
 
 
 def side_of(name, teams):
-    """Индекс команды (0/1) по имени или аббревиатуре."""
+    """Индекс команды (0/1) по имени или аббревиатуре; None, если не однозначно.
+
+    Сравнение по целым словам: короткое имя вроде 'AZ' не должно совпадать с 'Graz'.
+    """
     if not teams or not name:
         return None
     n = norm(name)
-    for i, t in enumerate(teams):
-        if norm(t) == n:
-            return i
-    for i, t in enumerate(teams):
-        if n and (n in norm(t) or norm(t) in n):
-            return i
-    # аббревиатура (LLH, PRE): совпадение по первым буквам
-    for i, t in enumerate(teams):
-        if norm(t).replace(" ", "").startswith(n.replace(" ", "")):
-            return i
-    return None
+    if not n:
+        return None
+    exact = [i for i, t in enumerate(teams) if norm(t) == n]
+    if len(exact) == 1:
+        return exact[0]
+    nw = set(n.split())
+
+    def unique(cands):
+        return cands[0] if len(cands) == 1 else None
+
+    # все слова одного имени входят в другое (целыми словами)
+    by_words = [i for i, t in enumerate(teams)
+                if nw <= set(norm(t).split()) or set(norm(t).split()) <= nw]
+    if by_words:
+        return unique(by_words)
+    # аббревиатура (LLH, PRE): начало склеенного имени
+    compact = n.replace(" ", "")
+    by_prefix = [i for i, t in enumerate(teams) if norm(t).replace(" ", "").startswith(compact)]
+    return unique(by_prefix)
 
 
 LINE_RE = re.compile(r"\(([+-]?\d+(?:\.\d+)?)\)")
