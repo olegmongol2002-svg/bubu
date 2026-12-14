@@ -3,7 +3,7 @@ name: Polymarket disputes
 # Каждые 15 минут ищет спорные и ошибочно резолвящиеся рынки Polymarket и шлёт новые находки в Telegram.
 # Настройка: Settings → Secrets and variables → Actions
 #   Secrets:   TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID (те же, что для пулов)
-#   Variables (необязательно): PM_ALERT_KINDS (по умолч. WRONG_PROPOSAL,CHEAP_WINNER,DISPUTED,LADDER),
+#   Variables (необязательно): PM_ALERT_KINDS (по умолч. WRONG_PROPOSAL,CHEAP_WINNER,SCORE_MISMATCH,DISPUTED,LADDER),
 #                              PM_EXTRA_ARGS (напр. "--max-ask 0.95 --days 5")
 
 on:
@@ -39,7 +39,7 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |
           python3 polymarket_disputes.py --telegram --state disputes-state.json \
-            --alert-kinds "${{ vars.PM_ALERT_KINDS || 'WRONG_PROPOSAL,CHEAP_WINNER,DISPUTED,LADDER' }}" \
+            --alert-kinds "${{ vars.PM_ALERT_KINDS || 'WRONG_PROPOSAL,CHEAP_WINNER,SCORE_MISMATCH,DISPUTED,LADDER' }}" \
             ${{ vars.PM_EXTRA_ARGS }}
 
       - name: Save alert state

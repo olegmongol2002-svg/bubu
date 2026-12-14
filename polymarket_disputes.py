@@ -32,7 +32,7 @@ import urllib.request
 API = "https://gamma-api.polymarket.com"
 UA = "polymarket-disputes-scanner/1.0"
 
-KINDS = ["WRONG_PROPOSAL", "CHEAP_WINNER", "DISPUTED", "LADDER", "CONTESTED", "WRONG_RESOLVED"]
+KINDS = ["WRONG_PROPOSAL", "CHEAP_WINNER", "SCORE_MISMATCH", "DISPUTED", "LADDER", "CONTESTED", "WRONG_RESOLVED"]
 PRIORITY = {k: i for i, k in enumerate(KINDS)}
 
 
@@ -192,6 +192,23 @@ def series_consistent(maps_part, a, b, bo):
     if len(maps) > a + b:
         return False
     return True
+
+
+def score_mismatch(e):
+    """Текст причины, если счёт события противоречит сам себе (сейчас: киберспорт, карты vs серия)."""
+    s = (e.get("score") or "").strip()
+    if not e.get("ended") or "|" not in s:
+        return None
+    parts = s.split("|")
+    m = re.match(r"^(\d+)-(\d+)$", parts[1].strip()) if len(parts) > 1 else None
+    if not m or m.group(1) == m.group(2) == "0":
+        return None
+    bo = re.search(r"(\d+)", parts[2]) if len(parts) > 2 else None
+    a, b = int(m.group(1)), int(m.group(2))
+    if series_consistent(parts[0], a, b, int(bo.group(1)) if bo else None):
+        return None
+    return (f"счёт по картам ({parts[0]}) не сходится со счётом серии {a}-{b}"
+            " — бывает при технической карте (фора из верхней сетки), переигровке или ошибке в данных")
 
 
 def parse_score(e):
@@ -614,6 +631,19 @@ def analyze_event(e, a, now):
                                f"кончилось {hours_since:.0f}ч назад, не закрыт, цена {outcomes[0]} {p0:.3f}, "
                                f"статус {status or '-'}"))
 
+    mismatch = score_mismatch(e)
+    if mismatch:
+        open_ms = [m for m in markets if not m.get("closed") and fnum((jl(m.get("outcomePrices"), []) or [None])[0])
+                   is not None]
+        # интересно, только пока есть открытые рынки с неуверенной ценой
+        unsure = [m for m in open_ms if 0.03 < fnum(jl(m.get("outcomePrices"))[0]) < 0.97]
+        if unsure:
+            m0 = max(unsure, key=lambda m: fnum(m.get("liquidity")) or 0)
+            out.append(finding("SCORE_MISMATCH", e, m0,
+                               f"{mismatch}; открытых рынков с ценой 3–97¢: {len(unsure)} "
+                               f"(напр. «{m0.get('question')}» {fnum(jl(m0.get('outcomePrices'))[0]):.2f}) — "
+                               f"проверь матч и правила, возможен спорный резолв"))
+
     for lo_m, hi_m, lo_line, hi_line in ladder_violations(e):
         is_open = not (lo_m.get("closed") and hi_m.get("closed"))
         if not is_open and not a.closed:
@@ -760,8 +790,8 @@ def main():
     ap.add_argument("--telegram", action="store_true", help="слать новые находки в Telegram")
     ap.add_argument("--dry-run", action="store_true", help="показать, что ушло бы в Telegram, не отправляя")
     ap.add_argument("--alert-kinds", type=lambda s: [x.strip().upper() for x in s.split(",") if x.strip()],
-                    default=["WRONG_PROPOSAL", "CHEAP_WINNER", "DISPUTED", "LADDER"],
-                    help="типы для уведомлений (по умолч. WRONG_PROPOSAL,CHEAP_WINNER,DISPUTED,LADDER)")
+                    default=["WRONG_PROPOSAL", "CHEAP_WINNER", "SCORE_MISMATCH", "DISPUTED", "LADDER"],
+                    help="типы для уведомлений (по умолч. WRONG_PROPOSAL,CHEAP_WINNER,SCORE_MISMATCH,DISPUTED,LADDER)")
     ap.add_argument("--state", default="disputes-state.json", help="файл с уже отправленными уведомлениями")
     a = ap.parse_args()
     for k in (a.kinds or []) + a.alert_kinds:
