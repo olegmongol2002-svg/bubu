@@ -168,6 +168,32 @@ def ask_for(m, idx):
 TENNIS = {"atp", "wta", "itf", "atp-doubles", "wta-doubles", "daviscup", "bjk", "utr", "challenger"}
 
 
+def series_consistent(maps_part, a, b, bo):
+    """Проверка счёта серии по картам: '13-9,10-13,7-13,6-13,NA' против '2-3'.
+
+    Несостыковка, если по картам кто-то набрал победы раньше, чем серия закончилась,
+    или побед по картам больше, чем в счёте серии.
+    """
+    maps = [x.strip() for x in maps_part.split(",") if x.strip()]
+    if not maps or all(re.fullmatch(r"0+-0+", x) for x in maps):
+        return True  # по картам данных нет (бывает '000-000')
+    need = bo // 2 + 1 if bo else max(a, b)
+    wa = wb = 0
+    for i, x in enumerate(maps):
+        mm = re.fullmatch(r"(\d+)-(\d+)", x)
+        if mm:
+            x1, y1 = int(mm.group(1)), int(mm.group(2))
+            wa += x1 > y1
+            wb += y1 > x1
+        if max(wa, wb) >= need and i < len(maps) - 1:
+            return False  # серия уже закончилась, а карты ещё есть
+    if wa > a or wb > b:
+        return False
+    if len(maps) > a + b:
+        return False
+    return True
+
+
 def parse_score(e):
     """Возвращает dict со счётом завершённого события или None.
 
@@ -188,6 +214,9 @@ def parse_score(e):
         bo = re.search(r"(\d+)", parts[2]) if len(parts) > 2 else None
         if m.group(1) == m.group(2) == "0":
             return None  # матч не сыгран / отменён
+        bo_n = int(bo.group(1)) if bo else None
+        if not series_consistent(parts[0], int(m.group(1)), int(m.group(2)), bo_n):
+            return None  # счёт по картам не сходится со счётом серии — не доверяем
         return {"kind": "series", "a": int(m.group(1)), "b": int(m.group(2)),
                 "bo": int(bo.group(1)) if bo else None}
     is_tennis = sport in TENNIS or "," in s or "(" in s
