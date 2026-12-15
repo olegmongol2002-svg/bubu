@@ -194,11 +194,29 @@ def series_consistent(maps_part, a, b, bo):
     return True
 
 
+def unplayed_maps(e):
+    """Номера карт, чьи рынки 'Map N Winner' закрыты 50-50 (= карта не сыграна: техническая, форфейт, фора)."""
+    out = []
+    for m in e.get("markets") or []:
+        if m.get("sportsMarketType") != "child_moneyline" or not m.get("closed"):
+            continue
+        p = jl(m.get("outcomePrices"), [])
+        mm = re.search(r"(?:Map|Game)\s*(\d+)", m.get("question") or "")
+        if mm and p and 0.4 < (fnum(p[0]) or 0) < 0.6:
+            out.append(int(mm.group(1)))
+    return sorted(out)
+
+
 def score_mismatch(e):
-    """Текст причины, если счёт события противоречит сам себе (сейчас: киберспорт, карты vs серия)."""
+    """Текст причины, если счёт события противоречит сам себе (киберспорт: карты vs серия, несыгранные карты)."""
     s = (e.get("score") or "").strip()
     if not e.get("ended") or "|" not in s:
         return None
+    ms = re.search(r"\|(\d+)-(\d+)\|", s)
+    skipped = unplayed_maps(e) if ms and ms.group(1) + ms.group(2) != "00" else []  # 0-0 = матч отменён
+    if skipped:
+        return (f"рынок(и) на карту {', '.join(map(str, skipped))} закрыты 50-50 (карта не сыграна: техническое, "
+                f"форфейт или фора), а счёт {s} её учитывает — спор «сыграно» vs «засчитано» для тоталов/фор")
     parts = s.split("|")
     m = re.match(r"^(\d+)-(\d+)$", parts[1].strip()) if len(parts) > 1 else None
     if not m or m.group(1) == m.group(2) == "0":
@@ -234,6 +252,8 @@ def parse_score(e):
         bo_n = int(bo.group(1)) if bo else None
         if not series_consistent(parts[0], int(m.group(1)), int(m.group(2)), bo_n):
             return None  # счёт по картам не сходится со счётом серии — не доверяем
+        if unplayed_maps(e):
+            return None  # есть несыгранная (засчитанная) карта — тоталы/форы спорные
         return {"kind": "series", "a": int(m.group(1)), "b": int(m.group(2)),
                 "bo": int(bo.group(1)) if bo else None}
     is_tennis = sport in TENNIS or "," in s or "(" in s
