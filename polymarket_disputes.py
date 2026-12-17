@@ -32,7 +32,7 @@ import urllib.request
 API = "https://gamma-api.polymarket.com"
 UA = "polymarket-disputes-scanner/1.0"
 
-KINDS = ["WRONG_PROPOSAL", "CHEAP_WINNER", "DISPUTED", "LADDER", "CONTESTED", "WRONG_RESOLVED"]
+KINDS = ["WRONG_PROPOSAL", "CHEAP_WINNER", "SCORE_MISMATCH", "DISPUTED", "LADDER", "CONTESTED", "WRONG_RESOLVED"]
 PRIORITY = {k: i for i, k in enumerate(KINDS)}
 
 
@@ -168,6 +168,67 @@ def ask_for(m, idx):
 TENNIS = {"atp", "wta", "itf", "atp-doubles", "wta-doubles", "daviscup", "bjk", "utr", "challenger"}
 
 
+def series_consistent(maps_part, a, b, bo):
+    """Проверка счёта серии по картам: '13-9,10-13,7-13,6-13,NA' против '2-3'.
+
+    Несостыковка, если по картам кто-то набрал победы раньше, чем серия закончилась,
+    или побед по картам больше, чем в счёте серии.
+    """
+    maps = [x.strip() for x in maps_part.split(",") if x.strip()]
+    if not maps or all(re.fullmatch(r"0+-0+", x) for x in maps):
+        return True  # по картам данных нет (бывает '000-000')
+    need = bo // 2 + 1 if bo else max(a, b)
+    wa = wb = 0
+    for i, x in enumerate(maps):
+        mm = re.fullmatch(r"(\d+)-(\d+)", x)
+        if mm:
+            x1, y1 = int(mm.group(1)), int(mm.group(2))
+            wa += x1 > y1
+            wb += y1 > x1
+        if max(wa, wb) >= need and i < len(maps) - 1:
+            return False  # серия уже закончилась, а карты ещё есть
+    if wa > a or wb > b:
+        return False
+    if len(maps) > a + b:
+        return False
+    return True
+
+
+def unplayed_maps(e):
+    """Номера карт, чьи рынки 'Map N Winner' закрыты 50-50 (= карта не сыграна: техническая, форфейт, фора)."""
+    out = []
+    for m in e.get("markets") or []:
+        if m.get("sportsMarketType") != "child_moneyline" or not m.get("closed"):
+            continue
+        p = jl(m.get("outcomePrices"), [])
+        mm = re.search(r"(?:Map|Game)\s*(\d+)", m.get("question") or "")
+        if mm and p and 0.4 < (fnum(p[0]) or 0) < 0.6:
+            out.append(int(mm.group(1)))
+    return sorted(out)
+
+
+def score_mismatch(e):
+    """Текст причины, если счёт события противоречит сам себе (киберспорт: карты vs серия, несыгранные карты)."""
+    s = (e.get("score") or "").strip()
+    if not e.get("ended") or "|" not in s:
+        return None
+    ms = re.search(r"\|(\d+)-(\d+)\|", s)
+    skipped = unplayed_maps(e) if ms and ms.group(1) + ms.group(2) != "00" else []  # 0-0 = матч отменён
+    if skipped:
+        return (f"рынок(и) на карту {', '.join(map(str, skipped))} закрыты 50-50 (карта не сыграна: техническое, "
+                f"форфейт или фора), а счёт {s} её учитывает — спор «сыграно» vs «засчитано» для тоталов/фор")
+    parts = s.split("|")
+    m = re.match(r"^(\d+)-(\d+)$", parts[1].strip()) if len(parts) > 1 else None
+    if not m or m.group(1) == m.group(2) == "0":
+        return None
+    bo = re.search(r"(\d+)", parts[2]) if len(parts) > 2 else None
+    a, b = int(m.group(1)), int(m.group(2))
+    if series_consistent(parts[0], a, b, int(bo.group(1)) if bo else None):
+        return None
+    return (f"счёт по картам ({parts[0]}) не сходится со счётом серии {a}-{b}"
+            " — бывает при технической карте (фора из верхней сетки), переигровке или ошибке в данных")
+
+
 def parse_score(e):
     """Возвращает dict со счётом завершённого события или None.
 
@@ -188,6 +249,11 @@ def parse_score(e):
         bo = re.search(r"(\d+)", parts[2]) if len(parts) > 2 else None
         if m.group(1) == m.group(2) == "0":
             return None  # матч не сыгран / отменён
+        bo_n = int(bo.group(1)) if bo else None
+        if not series_consistent(parts[0], int(m.group(1)), int(m.group(2)), bo_n):
+            return None  # счёт по картам не сходится со счётом серии — не доверяем
+        if unplayed_maps(e):
+            return None  # есть несыгранная (засчитанная) карта — тоталы/форы спорные
         return {"kind": "series", "a": int(m.group(1)), "b": int(m.group(2)),
                 "bo": int(bo.group(1)) if bo else None}
     is_tennis = sport in TENNIS or "," in s or "(" in s
@@ -550,10 +616,19 @@ def analyze_event(e, a, now):
         # ---- открытые рынки
         if exp in (0, 1):
             want = p0 if exp == 0 else 1 - p0
+            vol24 = fnum(m.get("volume24hr")) or 0
+            # Рынок уже в споре, и деньги уверенно стоят против нашего счёта: скорее всего, официальный
+            # счёт исправили, а event.score у Polymarket устарел (Southern–Oregon: 85-100 → 84-100).
+            # Такие сигналы всё равно шлём (их полезно разбирать), но с предупреждением.
+            correction = (status in ("proposed", "disputed") or disputes >= 1) \
+                and want <= a.correction_price and vol24 >= a.correction_vol24
+            warn = (f"⚠️ возможна поправка счёта: рынок в споре и уверенно против "
+                    f"(объём ${vol24:,.0f} за 24ч) — сверь официальный протокол. ") if correction else ""
             if status in ("proposed", "disputed") and want < 0.5:
                 out.append(finding("WRONG_PROPOSAL", e, m,
-                                   f"статус {status}, цена против счёта: по {e.get('score')} должно быть {exp_name}, "
-                                   f"рынок даёт {exp_name} {want:.2f}", edge=round(1 - want, 3)))
+                                   f"{warn}статус {status}, цена против счёта: по {e.get('score')} должно быть "
+                                   f"{exp_name}, рынок даёт {exp_name} {want:.3f}", edge=round(1 - want, 3),
+                                   suspect_correction=correction))
             ask = ask_for(m, exp)
             if ask is not None and ask <= a.max_ask and m.get("acceptingOrders") is not False \
                     and (hours_since or 0) >= a.min_hours_cheap:
@@ -568,9 +643,10 @@ def analyze_event(e, a, now):
                         rng = f"{lo:.3f}" if lo == hi else f"{lo:.3f}–{hi:.3f}"
                         out.append(finding(
                             "CHEAP_WINNER", e, m,
-                            f"по счёту {e.get('score')} выигрывает {exp_name}; в книге {shares:,.0f} шт по {rng} "
+                            f"{warn}по счёту {e.get('score')} выигрывает {exp_name}; в книге {shares:,.0f} шт по {rng} "
                             f"(${cost:,.0f} → прибыль ~${profit:,.0f})",
-                            edge=round(1 - lo, 3), ask=lo, profit=round(profit, 2)))
+                            edge=round(1 - lo, 3), ask=lo, profit=round(profit, 2),
+                            suspect_correction=correction))
         if disputes >= 1:
             out.append(finding("DISPUTED", e, m,
                                f"{disputes} диспут(ов), статус {status}, цена {outcomes[0]} {p0:.3f}"
@@ -584,6 +660,19 @@ def analyze_event(e, a, now):
             out.append(finding("CONTESTED", e, m,
                                f"кончилось {hours_since:.0f}ч назад, не закрыт, цена {outcomes[0]} {p0:.3f}, "
                                f"статус {status or '-'}"))
+
+    mismatch = score_mismatch(e)
+    if mismatch:
+        open_ms = [m for m in markets if not m.get("closed") and fnum((jl(m.get("outcomePrices"), []) or [None])[0])
+                   is not None]
+        # интересно, только пока есть открытые рынки с неуверенной ценой
+        unsure = [m for m in open_ms if 0.03 < fnum(jl(m.get("outcomePrices"))[0]) < 0.97]
+        if unsure:
+            m0 = max(unsure, key=lambda m: fnum(m.get("liquidity")) or 0)
+            out.append(finding("SCORE_MISMATCH", e, m0,
+                               f"{mismatch}; открытых рынков с ценой 3–97¢: {len(unsure)} "
+                               f"(напр. «{m0.get('question')}» {fnum(jl(m0.get('outcomePrices'))[0]):.2f}) — "
+                               f"проверь матч и правила, возможен спорный резолв"))
 
     for lo_m, hi_m, lo_line, hi_line in ladder_violations(e):
         is_open = not (lo_m.get("closed") and hi_m.get("closed"))
@@ -717,6 +806,10 @@ def main():
     ap.add_argument("--no-closed", dest="closed", action="store_false", help="не проверять закрытые рынки")
     ap.add_argument("--kinds", type=lambda s: [x.strip().upper() for x in s.split(",") if x.strip()],
                     help="какие типы показывать, через запятую: " + ",".join(KINDS))
+    ap.add_argument("--correction-price", type=float, default=0.05,
+                    help="рынок в споре и цена нашего исхода <= этой — пометить сигнал «возможна поправка счёта» (0.05)")
+    ap.add_argument("--correction-vol24", type=float, default=1000,
+                    help="...и объём за 24ч не меньше этого, $ (1000)")
     ap.add_argument("--max-ask", type=float, default=0.97, help="CHEAP_WINNER: максимальная цена покупки (0.97)")
     ap.add_argument("--min-hours-cheap", type=float, default=0.25,
                     help="CHEAP_WINNER: сколько часов должно пройти после конца матча (0.25)")
@@ -731,8 +824,8 @@ def main():
     ap.add_argument("--telegram", action="store_true", help="слать новые находки в Telegram")
     ap.add_argument("--dry-run", action="store_true", help="показать, что ушло бы в Telegram, не отправляя")
     ap.add_argument("--alert-kinds", type=lambda s: [x.strip().upper() for x in s.split(",") if x.strip()],
-                    default=["WRONG_PROPOSAL", "CHEAP_WINNER", "DISPUTED", "LADDER"],
-                    help="типы для уведомлений (по умолч. WRONG_PROPOSAL,CHEAP_WINNER,DISPUTED,LADDER)")
+                    default=["WRONG_PROPOSAL", "CHEAP_WINNER", "SCORE_MISMATCH", "DISPUTED", "LADDER"],
+                    help="типы для уведомлений (по умолч. WRONG_PROPOSAL,CHEAP_WINNER,SCORE_MISMATCH,DISPUTED,LADDER)")
     ap.add_argument("--state", default="disputes-state.json", help="файл с уже отправленными уведомлениями")
     a = ap.parse_args()
     for k in (a.kinds or []) + a.alert_kinds:
