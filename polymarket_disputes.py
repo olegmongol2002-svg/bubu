@@ -616,12 +616,21 @@ def analyze_event(e, a, now):
         # ---- открытые рынки
         if exp in (0, 1):
             want = p0 if exp == 0 else 1 - p0
+            vol24 = fnum(m.get("volume24hr")) or 0
+            # Рынок уже в споре, и деньги уверенно стоят против нашего счёта: скорее всего, официальный
+            # счёт исправили, а event.score у Polymarket устарел (Southern–Oregon: 85-100 → 84-100).
+            # CHEAP_WINNER в таком случае не шлём, а WRONG_PROPOSAL помечаем предупреждением.
+            correction = (status in ("proposed", "disputed") or disputes >= 1) \
+                and want <= a.correction_price and vol24 >= a.correction_vol24
             if status in ("proposed", "disputed") and want < 0.5:
+                warn = (f"⚠️ возможна поправка счёта: рынок в споре и уверенно против "
+                        f"(объём ${vol24:,.0f} за 24ч) — сверь официальный протокол. ") if correction else ""
                 out.append(finding("WRONG_PROPOSAL", e, m,
-                                   f"статус {status}, цена против счёта: по {e.get('score')} должно быть {exp_name}, "
-                                   f"рынок даёт {exp_name} {want:.2f}", edge=round(1 - want, 3)))
+                                   f"{warn}статус {status}, цена против счёта: по {e.get('score')} должно быть "
+                                   f"{exp_name}, рынок даёт {exp_name} {want:.3f}", edge=round(1 - want, 3),
+                                   suspect_correction=correction))
             ask = ask_for(m, exp)
-            if ask is not None and ask <= a.max_ask and m.get("acceptingOrders") is not False \
+            if not correction and ask is not None and ask <= a.max_ask and m.get("acceptingOrders") is not False \
                     and (hours_since or 0) >= a.min_hours_cheap:
                 # снимок Gamma может отставать: проверяем живую книгу и сколько реально можно купить
                 levels = book_asks(m, exp, a.max_ask)
@@ -796,6 +805,10 @@ def main():
     ap.add_argument("--no-closed", dest="closed", action="store_false", help="не проверять закрытые рынки")
     ap.add_argument("--kinds", type=lambda s: [x.strip().upper() for x in s.split(",") if x.strip()],
                     help="какие типы показывать, через запятую: " + ",".join(KINDS))
+    ap.add_argument("--correction-price", type=float, default=0.05,
+                    help="рынок в споре и цена нашего исхода <= этой — считаем, что счёт могли исправить (0.05)")
+    ap.add_argument("--correction-vol24", type=float, default=1000,
+                    help="...и объём за 24ч не меньше этого, $ (1000)")
     ap.add_argument("--max-ask", type=float, default=0.97, help="CHEAP_WINNER: максимальная цена покупки (0.97)")
     ap.add_argument("--min-hours-cheap", type=float, default=0.25,
                     help="CHEAP_WINNER: сколько часов должно пройти после конца матча (0.25)")
