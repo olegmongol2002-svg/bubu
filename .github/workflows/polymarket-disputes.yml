@@ -50,6 +50,10 @@ jobs:
           INTERVAL: ${{ vars.PM_INTERVAL || '180' }}
           LOOP_MINUTES: ${{ vars.PM_LOOP_MINUTES || '340' }}
         run: |
+          # спорные киберспортивные серии (regain–Marsborne, yngods–1wing) шлём всегда,
+          # даже если в PM_ALERT_KINDS их нет
+          case ",$KINDS," in *,SCORE_MISMATCH,*) ;; *) KINDS="$KINDS,SCORE_MISMATCH" ;; esac
+          echo "типы уведомлений: $KINDS"
           end=$(( $(date +%s) + LOOP_MINUTES * 60 ))
           while :; do
             echo "::group::scan $(date -u +%H:%M:%S)"
