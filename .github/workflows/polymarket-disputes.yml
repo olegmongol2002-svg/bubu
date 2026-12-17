@@ -1,14 +1,23 @@
 name: Polymarket disputes
 
-# Каждые 15 минут ищет спорные и ошибочно резолвящиеся рынки Polymarket и шлёт новые находки в Telegram.
+# Ищет спорные и ошибочно резолвящиеся рынки Polymarket и шлёт новые находки в Telegram.
+#
+# GitHub запускает cron неточно (на деле раз в 30–60 минут), поэтому одна задача работает
+# почти 6 часов и сама сканирует каждые PM_INTERVAL секунд. Cron раз в час нужен, чтобы
+# поднять новую задачу, когда старая закончится (одновременно идёт только одна: concurrency).
+# Для публичного репозитория минуты Actions бесплатные.
+#
 # Настройка: Settings → Secrets and variables → Actions
-#   Secrets:   TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID (те же, что для пулов)
-#   Variables (необязательно): PM_ALERT_KINDS (по умолч. WRONG_PROPOSAL,CHEAP_WINNER,SCORE_MISMATCH,DISPUTED,LADDER),
-#                              PM_EXTRA_ARGS (напр. "--max-ask 0.95 --days 5")
+#   Secrets:   TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID
+#   Variables (необязательно):
+#     PM_ALERT_KINDS  по умолч. WRONG_PROPOSAL,CHEAP_WINNER,SCORE_MISMATCH,DISPUTED,LADDER
+#     PM_EXTRA_ARGS   напр. "--max-ask 0.95 --days 5"
+#     PM_INTERVAL     пауза между проходами, секунд (по умолч. 180)
+#     PM_LOOP_MINUTES сколько минут работает одна задача (по умолч. 340)
 
 on:
   schedule:
-    - cron: "*/15 * * * *"
+    - cron: "7 * * * *"
   workflow_dispatch:
 
 concurrency:
@@ -18,7 +27,7 @@ concurrency:
 jobs:
   scan:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
 
@@ -33,17 +42,26 @@ jobs:
           key: disputes-state-${{ github.run_id }}
           restore-keys: disputes-state-
 
-      - name: Scan and notify
+      - name: Scan and notify (loop)
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          KINDS: ${{ vars.PM_ALERT_KINDS || 'WRONG_PROPOSAL,CHEAP_WINNER,SCORE_MISMATCH,DISPUTED,LADDER' }}
+          INTERVAL: ${{ vars.PM_INTERVAL || '180' }}
+          LOOP_MINUTES: ${{ vars.PM_LOOP_MINUTES || '340' }}
         run: |
-          python3 polymarket_disputes.py --telegram --state disputes-state.json \
-            --alert-kinds "${{ vars.PM_ALERT_KINDS || 'WRONG_PROPOSAL,CHEAP_WINNER,SCORE_MISMATCH,DISPUTED,LADDER' }}" \
-            ${{ vars.PM_EXTRA_ARGS }}
+          end=$(( $(date +%s) + LOOP_MINUTES * 60 ))
+          while :; do
+            echo "::group::scan $(date -u +%H:%M:%S)"
+            python3 polymarket_disputes.py --telegram --state disputes-state.json \
+              --alert-kinds "$KINDS" ${{ vars.PM_EXTRA_ARGS }} || echo "проход упал, пробую дальше"
+            echo "::endgroup::"
+            [ $(( $(date +%s) + INTERVAL )) -lt "$end" ] || break
+            sleep "$INTERVAL"
+          done
 
       - name: Save alert state
-        if: success()
+        if: always()
         uses: actions/cache/save@v4
         with:
           path: disputes-state.json
