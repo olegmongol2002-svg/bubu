@@ -8,6 +8,7 @@
   LADDER          лестница линий противоречит сама себе (O/U 2.5 = No, а O/U 3.5 = Yes)
   CONTESTED       событие давно кончилось, рынок не закрыт, цена в середине и книга живая
   WRONG_RESOLVED  рынок уже закрыт, но не так, как следует из счёта (денег тут нет, это статистика)
+  WALLET          отслеживаемый кошелёк (--watch) купил исход в рынке, где матч уже кончился или идёт спор
 
 Данные: публичный Gamma API Polymarket, счёт берётся из поля event.score.
 Нужен только Python 3.8+, без зависимостей.
@@ -30,16 +31,18 @@ import urllib.parse
 import urllib.request
 
 API = "https://gamma-api.polymarket.com"
+DATA_API = "https://data-api.polymarket.com"
 UA = "polymarket-disputes-scanner/1.0"
 
-KINDS = ["WRONG_PROPOSAL", "CHEAP_WINNER", "SCORE_MISMATCH", "DISPUTED", "LADDER", "CONTESTED", "WRONG_RESOLVED"]
+KINDS = ["WALLET", "WRONG_PROPOSAL", "CHEAP_WINNER", "SCORE_MISMATCH", "DISPUTED", "LADDER", "CONTESTED",
+         "WRONG_RESOLVED"]
 PRIORITY = {k: i for i, k in enumerate(KINDS)}
 
 
 # ---------------------------------------------------------------- API
 
-def get(path, params=None, retries=4):
-    url = API + path + ("?" + urllib.parse.urlencode(params) if params else "")
+def get(path, params=None, retries=4, base=API):
+    url = base + path + ("?" + urllib.parse.urlencode(params) if params else "")
     err = None
     for i in range(retries):
         try:
@@ -686,6 +689,110 @@ def analyze_event(e, a, now):
     return out
 
 
+# ---------------------------------------------------------------- wallet watch
+
+def parse_watch(spec):
+    """'0xabc' или 'имя=0xabc' -> (имя, адрес)."""
+    name, _, addr = spec.rpartition("=")
+    addr = addr.strip().lower()
+    if not re.fullmatch(r"0x[0-9a-f]{40}", addr):
+        raise argparse.ArgumentTypeError(f"--watch: нужен адрес 0x… (или имя=0x…), получено {spec!r}")
+    return (name.strip() or addr[:8]), addr
+
+
+def wallet_buys(addr, since_ts, pages=3):
+    """Покупки кошелька новее since_ts (unix), новые первыми."""
+    out, cursor = [], None
+    for _ in range(pages):
+        params = {"user": addr, "limit": 100}
+        if cursor:
+            params["cursor"] = cursor
+        d = get("/v2/activity", params, base=DATA_API)
+        rows = d.get("data") if isinstance(d, dict) else d
+        rows = rows or []
+        done = False
+        for r in rows:
+            ts = int(r.get("timestamp") or 0)
+            if ts < since_ts:
+                done = True
+                break
+            if r.get("type") == "TRADE" and r.get("side") == "BUY":
+                out.append(r)
+        pg = d.get("pagination") if isinstance(d, dict) else None
+        if done or not pg or not pg.get("has_more"):
+            break
+        cursor = pg.get("next_cursor")
+    return out
+
+
+def watch_wallets(a, now):
+    """WALLET: отслеживаемый кошелёк покупает в рынке, где матч уже кончился или идёт резолв/спор.
+
+    Обычные ставки до матча и докупку почти решённых исходов (цена > --watch-max-price) пропускаем,
+    если не задан --watch-all.
+    """
+    out, events = [], {}
+    since = int(now.timestamp() - a.watch_hours * 3600)
+    for name, addr in a.watch or []:
+        try:
+            buys = wallet_buys(addr, since)
+        except RuntimeError as ex:
+            print(f"кошелёк {name}: {ex}", file=sys.stderr)
+            continue
+        groups = {}
+        for r in buys:
+            price = fnum(r.get("price"))
+            if price is None or price > a.watch_max_price:
+                continue
+            g = groups.setdefault((r.get("condition_id"), r.get("outcome")), {
+                "rows": [], "slug": r.get("event_slug"), "title": r.get("title")})
+            g["rows"].append(r)
+        for (cid, outcome), g in groups.items():
+            slug = g["slug"]
+            if slug not in events:
+                try:
+                    events[slug] = fetch_event_by_slug(slug) if slug else None
+                except RuntimeError:
+                    events[slug] = None
+            e = events[slug]
+            m = next((x for x in (e or {}).get("markets") or [] if x.get("conditionId") == cid), None)
+            if not e or not m:
+                continue
+            status = m.get("umaResolutionStatus")
+            finished = parse_time(e.get("finishedTimestamp"))
+            ended = bool(e.get("ended")) or (finished is not None and finished <= now)
+            hot = ended or status in ("proposed", "disputed") or dispute_count(m) >= 1
+            if not hot and not a.watch_all:
+                continue
+            shares = sum(fnum(r.get("size")) or 0 for r in g["rows"])
+            cost = sum(fnum(r.get("usdc_size")) or 0 for r in g["rows"])
+            first = min(int(r["timestamp"]) for r in g["rows"])
+            last = max(int(r["timestamp"]) for r in g["rows"])
+            outcomes = jl(m.get("outcomes"), [])
+            prices = jl(m.get("outcomePrices"), [])
+            cur = fnum(prices[outcomes.index(outcome)]) if outcome in outcomes and len(prices) == len(outcomes) else None
+            avg = cost / shares if shares else 0
+            hhmm = lambda t: dt.datetime.fromtimestamp(t, dt.timezone.utc).strftime("%d.%m %H:%M")
+            when = hhmm(first) if first == last else f"{hhmm(first)}–{hhmm(last)[-5:]}"
+            ctx = []
+            if ended:
+                ctx.append("матч закончился")
+            if status:
+                ctx.append(f"статус {status}")
+            if dispute_count(m):
+                ctx.append(f"диспутов {dispute_count(m)}")
+            if e.get("score"):
+                ctx.append(f"счёт {e.get('score')}")
+            msg = (f"{name} купил {outcome}: {shares:,.0f} шт по ср. {avg:.3f} (${cost:,.0f}), {when} UTC; "
+                   f"сейчас {cur:.3f}" if cur is not None else
+                   f"{name} купил {outcome}: {shares:,.0f} шт по ср. {avg:.3f} (${cost:,.0f}), {when} UTC")
+            if ctx:
+                msg += "; " + ", ".join(ctx)
+            out.append(finding("WALLET", e, m, msg, pair=[name, outcome], wallet=addr,
+                               shares=round(shares, 2), cost=round(cost, 2)))
+    return out
+
+
 def dedupe(findings):
     seen, out = set(), []
     for f in findings:
@@ -714,6 +821,8 @@ def scan(a):
     findings = []
     for e in events:
         findings += analyze_event(e, a, now)
+    if a.watch:
+        findings += watch_wallets(a, now)
     findings = dedupe(findings)
     if a.kinds:
         findings = [f for f in findings if f["kind"] in a.kinds]
@@ -819,13 +928,21 @@ def main():
     ap.add_argument("--min-liq", type=float, default=500, help="CONTESTED: минимальная ликвидность $ (500)")
     ap.add_argument("--min-vol24", type=float, default=100,
                     help="CONTESTED: минимальный объём торгов за 24ч $ (100); отсекает мёртвые рынки по 0.50")
+    ap.add_argument("--watch", action="append", type=parse_watch, metavar="[ИМЯ=]0xАДРЕС",
+                    help="следить за кошельком (proxy wallet профиля), можно несколько раз")
+    ap.add_argument("--watch-hours", type=float, default=6, help="WALLET: покупки за последние N часов (6)")
+    ap.add_argument("--watch-max-price", type=float, default=0.9,
+                    help="WALLET: игнорировать покупки дороже (0.9): докупку почти решённых исходов")
+    ap.add_argument("--watch-all", action="store_true",
+                    help="WALLET: слать все покупки, а не только по закончившимся/спорным рынкам")
     ap.add_argument("--slug", action="append", help="проверить только это событие (можно несколько раз)")
     ap.add_argument("--json", action="store_true", help="вывод в JSON")
     ap.add_argument("--telegram", action="store_true", help="слать новые находки в Telegram")
     ap.add_argument("--dry-run", action="store_true", help="показать, что ушло бы в Telegram, не отправляя")
     ap.add_argument("--alert-kinds", type=lambda s: [x.strip().upper() for x in s.split(",") if x.strip()],
-                    default=["WRONG_PROPOSAL", "CHEAP_WINNER", "SCORE_MISMATCH", "DISPUTED", "LADDER"],
-                    help="типы для уведомлений (по умолч. WRONG_PROPOSAL,CHEAP_WINNER,SCORE_MISMATCH,DISPUTED,LADDER)")
+                    default=["WALLET", "WRONG_PROPOSAL", "CHEAP_WINNER", "SCORE_MISMATCH", "DISPUTED", "LADDER"],
+                    help="типы для уведомлений (по умолч. WALLET,WRONG_PROPOSAL,CHEAP_WINNER,SCORE_MISMATCH,"
+                         "DISPUTED,LADDER)")
     ap.add_argument("--state", default="disputes-state.json", help="файл с уже отправленными уведомлениями")
     a = ap.parse_args()
     for k in (a.kinds or []) + a.alert_kinds:
