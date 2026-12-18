@@ -9,6 +9,8 @@
   CONTESTED       событие давно кончилось, рынок не закрыт, цена в середине и книга живая
   WRONG_RESOLVED  рынок уже закрыт, но не так, как следует из счёта (денег тут нет, это статистика)
   WALLET          отслеживаемый кошелёк (--watch) купил исход в рынке, где матч уже кончился или идёт спор
+  HUNTER          автопоиск (--discover): кошелёк уже несколько раз дёшево покупал исход, который потом выиграл,
+                  в рынках со спором или после конца матча — кандидат в --watch
 
 Данные: публичный Gamma API Polymarket, счёт берётся из поля event.score.
 Нужен только Python 3.8+, без зависимостей.
@@ -29,12 +31,13 @@ import sys
 import time
 import urllib.parse
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 
 API = "https://gamma-api.polymarket.com"
 DATA_API = "https://data-api.polymarket.com"
 UA = "polymarket-disputes-scanner/1.0"
 
-KINDS = ["WALLET", "WRONG_PROPOSAL", "CHEAP_WINNER", "SCORE_MISMATCH", "DISPUTED", "LADDER", "CONTESTED",
+KINDS = ["WALLET", "HUNTER", "WRONG_PROPOSAL", "CHEAP_WINNER", "SCORE_MISMATCH", "DISPUTED", "LADDER", "CONTESTED",
          "WRONG_RESOLVED"]
 PRIORITY = {k: i for i, k in enumerate(KINDS)}
 
@@ -793,6 +796,149 @@ def watch_wallets(a, now):
     return out
 
 
+# ---------------------------------------------------------------- discovery
+
+def market_trades(cid, since_ts, pages=3):
+    """Сделки рынка новее since_ts, новые первыми."""
+    out, cursor = [], None
+    for _ in range(pages):
+        params = {"conditionId": cid, "limit": 100}
+        if cursor:
+            params["cursor"] = cursor
+        d = get("/v2/trades", params, base=DATA_API)
+        rows = (d.get("data") if isinstance(d, dict) else d) or []
+        stop = False
+        for r in rows:
+            if int(r.get("timestamp") or 0) <= since_ts:
+                stop = True
+                break
+            out.append(r)
+        pg = d.get("pagination") if isinstance(d, dict) else None
+        if stop or not pg or not pg.get("has_more"):
+            break
+        cursor = pg.get("next_cursor")
+    return out
+
+
+def discover(a, state, events, now):
+    """HUNTER: ищем кошельки, которые охотятся за резолвами.
+
+    1. Для «горячих» открытых рынков (резолв предложен/в споре, был диспут, либо событие кончилось
+       больше --discover-after-hours назад, а рынок не закрыт) записываем, кто после конца события
+       покупает исход по цене <= --discover-max-price.
+    2. Когда такой рынок закрывается, засчитываем попадание тем, кто покупал победивший исход.
+    3. Кошелёк с >= --discover-min-hits попаданий в разных рынках — находка HUNTER.
+    """
+    disc = state.setdefault("discover", {"obs": {}, "wallets": {}})
+    obs, wallets = disc.setdefault("obs", {}), disc.setdefault("wallets", {})
+    now_ts = int(now.timestamp())
+    watched = {addr for _, addr in (a.watch or [])}
+    if now_ts - disc.get("ran", 0) < a.discover_every * 60:
+        return []
+    disc["ran"] = now_ts
+
+    # 1. наблюдаем горячие рынки
+    todo = []
+    for e in events:
+        finished = parse_time(e.get("finishedTimestamp"))
+        for m in e.get("markets") or []:
+            if m.get("closed") or len(jl(m.get("outcomes"), [])) != 2:
+                continue
+            status = m.get("umaResolutionStatus")
+            end = finished or parse_time(m.get("endDate")) or parse_time(e.get("endDate"))
+            if not end or end > now:
+                continue
+            hot = status in ("proposed", "disputed") or dispute_count(m) >= 1 \
+                or (now - end).total_seconds() >= a.discover_after_hours * 3600
+            if not hot or (fnum(m.get("volume")) or 0) < a.discover_min_volume:
+                continue
+            cid = m.get("conditionId")
+            o = obs.setdefault(cid, {"id": m.get("id"), "q": m.get("question"), "slug": e.get("slug"),
+                                     "end": int(end.timestamp()), "last": int(end.timestamp()),
+                                     "seen": now_ts, "buys": {}})
+            o["seen"] = now_ts
+            todo.append(dict(o, cid=cid))
+
+    def fetch(o):
+        try:
+            return o["cid"], market_trades(o["cid"], o["last"])
+        except RuntimeError:
+            return o["cid"], []
+
+    with ThreadPoolExecutor(8) as ex:
+        results = list(ex.map(fetch, todo))
+    for cid, trades in results:
+        o = obs[cid]
+        for t in trades:
+            o["last"] = max(o["last"], int(t.get("timestamp") or 0))
+            price, size = fnum(t.get("price")), fnum(t.get("size")) or 0
+            if t.get("side") != "BUY" or price is None or price > a.discover_max_price:
+                continue
+            if size * (1 - price) < a.discover_min_profit:
+                continue
+            w = (t.get("proxy_wallet") or t.get("proxyWallet") or "").lower()
+            if not w:
+                continue
+            b = o["buys"].setdefault(f"{w}|{t.get('outcome')}", {
+                "name": t.get("name") or t.get("pseudonym") or w[:8], "shares": 0, "cost": 0})
+            b["shares"] += size
+            b["cost"] += size * price
+
+    # 2. закрытые рынки -> попадания
+    for cid in list(obs):
+        o = obs[cid]
+        if not o["buys"]:
+            if now_ts - o["seen"] > 2 * 86400:
+                del obs[cid]
+            continue
+        if now_ts - o["seen"] < 600:  # ещё в списке открытых — не закрыт
+            continue
+        try:
+            m = get(f"/markets/{o['id']}")
+        except RuntimeError:
+            continue
+        if not m.get("closed"):
+            if now_ts - o["seen"] > 14 * 86400:
+                del obs[cid]
+            continue
+        prices, outcomes = jl(m.get("outcomePrices"), []), jl(m.get("outcomes"), [])
+        p0 = fnum(prices[0]) if prices else None
+        if p0 is not None and (p0 >= 0.99 or p0 <= 0.01) and len(outcomes) == 2:
+            winner = outcomes[0] if p0 >= 0.99 else outcomes[1]
+            for key, b in o["buys"].items():
+                w, outcome = key.split("|", 1)
+                if outcome != winner:
+                    continue
+                rec = wallets.setdefault(w, {"name": b["name"], "hits": []})
+                rec["name"] = b["name"]
+                if all(h["cid"] != cid for h in rec["hits"]):
+                    rec["hits"].append({"cid": cid, "q": o["q"], "slug": o["slug"], "outcome": outcome,
+                                        "avg": round(b["cost"] / b["shares"], 4) if b["shares"] else None,
+                                        "cost": round(b["cost"], 2), "profit": round(b["shares"] - b["cost"], 2),
+                                        "ts": now_ts})
+        del obs[cid]
+
+    # 3. находки
+    out = []
+    for w, rec in wallets.items():
+        rec["hits"] = [h for h in rec["hits"] if now_ts - h["ts"] < 60 * 86400]
+        n = len(rec["hits"])
+        if n < a.discover_min_hits or w in watched:
+            continue
+        profit = sum(h["profit"] for h in rec["hits"])
+        last = rec["hits"][-3:]
+        lines = "; ".join(f"{h['q']} → {h['outcome']} по {h['avg']} (+${h['profit']:,.0f})" for h in last)
+        out.append({"kind": "HUNTER", "event": f"{rec['name']} · {w}", "market": f"новый охотник за резолвами: {rec['name']}",
+                    "market_id": w, "url": f"https://polymarket.com/profile/{w}", "price": None,
+                    "liquidity": None, "disputes": 0, "status": None, "score": None, "edge": None,
+                    "pair": [n], "wallet": w,
+                    "msg": f"{n} попаданий, прибыль ~${profit:,.0f}. Последние: {lines}. "
+                           f"В слежку: --watch {rec['name']}={w}"})
+    wallets_keep = {w: r for w, r in wallets.items() if r["hits"]}
+    disc["wallets"] = wallets_keep
+    return out
+
+
 def dedupe(findings):
     seen, out = set(), []
     for f in findings:
@@ -887,8 +1033,8 @@ def alert_key(f):
     return f"{f['kind']}:{f['market_id']}:{','.join(map(str, f.get('pair') or []))}{extra}"
 
 
-def run_alerts(findings, a):
-    state = load_state(a.state)
+def run_alerts(findings, a, state=None):
+    state = state if state is not None else load_state(a.state)
     alerted = state.setdefault("alerted", {})
     now = int(time.time())
     new = [f for f in findings if f["kind"] in a.alert_kinds and alert_key(f) not in alerted]
@@ -935,13 +1081,27 @@ def main():
                     help="WALLET: игнорировать покупки дороже (0.9): докупку почти решённых исходов")
     ap.add_argument("--watch-all", action="store_true",
                     help="WALLET: слать все покупки, а не только по закончившимся/спорным рынкам")
+    ap.add_argument("--discover", action="store_true",
+                    help="HUNTER: автопоиск охотников за резолвами (копит данные в --state)")
+    ap.add_argument("--discover-max-price", type=float, default=0.2,
+                    help="HUNTER: учитывать покупки не дороже (0.2)")
+    ap.add_argument("--discover-min-profit", type=float, default=20,
+                    help="HUNTER: и с потенциальной прибылью не меньше, $ (20)")
+    ap.add_argument("--discover-min-hits", type=int, default=2,
+                    help="HUNTER: сколько попаданий в разных рынках нужно для сигнала (2)")
+    ap.add_argument("--discover-every", type=float, default=30,
+                    help="HUNTER: запускать автопоиск не чаще раза в N минут (30)")
+    ap.add_argument("--discover-min-volume", type=float, default=200,
+                    help="HUNTER: пропускать рынки с объёмом меньше, $ (200)")
+    ap.add_argument("--discover-after-hours", type=float, default=1,
+                    help="HUNTER: следить за рынком, если он не закрыт через N часов после конца события (1)")
     ap.add_argument("--slug", action="append", help="проверить только это событие (можно несколько раз)")
     ap.add_argument("--json", action="store_true", help="вывод в JSON")
     ap.add_argument("--telegram", action="store_true", help="слать новые находки в Telegram")
     ap.add_argument("--dry-run", action="store_true", help="показать, что ушло бы в Telegram, не отправляя")
     ap.add_argument("--alert-kinds", type=lambda s: [x.strip().upper() for x in s.split(",") if x.strip()],
-                    default=["WALLET", "WRONG_PROPOSAL", "CHEAP_WINNER", "SCORE_MISMATCH", "DISPUTED", "LADDER"],
-                    help="типы для уведомлений (по умолч. WALLET,WRONG_PROPOSAL,CHEAP_WINNER,SCORE_MISMATCH,"
+                    default=["WALLET", "HUNTER", "WRONG_PROPOSAL", "CHEAP_WINNER", "SCORE_MISMATCH", "DISPUTED", "LADDER"],
+                    help="типы для уведомлений (по умолч. WALLET,HUNTER,WRONG_PROPOSAL,CHEAP_WINNER,SCORE_MISMATCH,"
                          "DISPUTED,LADDER)")
     ap.add_argument("--state", default="disputes-state.json", help="файл с уже отправленными уведомлениями")
     a = ap.parse_args()
@@ -952,8 +1112,15 @@ def main():
         ap.error("для --telegram задай TELEGRAM_BOT_TOKEN и TELEGRAM_CHAT_ID")
 
     events, findings = scan(a)
+    state = None
+    if a.discover:
+        state = load_state(a.state)
+        hunters = discover(a, state, events, dt.datetime.now(dt.timezone.utc))
+        findings += [f for f in hunters if not a.kinds or f["kind"] in a.kinds]
+        if not (a.telegram or a.dry_run):
+            save_state(a.state, state)
     if a.telegram or a.dry_run:
-        run_alerts(findings, a)
+        run_alerts(findings, a, state)
         return
     if a.json:
         json.dump(findings, sys.stdout, ensure_ascii=False, indent=1)
