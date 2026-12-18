@@ -827,7 +827,7 @@ def discover(a, state, events, now):
        больше --discover-after-hours назад, а рынок не закрыт) записываем, кто после конца события
        покупает исход по цене <= --discover-max-price.
     2. Когда такой рынок закрывается, засчитываем попадание тем, кто покупал победивший исход.
-    3. Кошелёк с >= --discover-min-hits попаданий в разных рынках — находка HUNTER.
+    3. Кошелёк с >= --discover-min-hits попаданий от --discover-min-hit-profit ($) в разных рынках — находка HUNTER.
     """
     disc = state.setdefault("discover", {"obs": {}, "wallets": {}})
     obs, wallets = disc.setdefault("obs", {}), disc.setdefault("wallets", {})
@@ -922,17 +922,21 @@ def discover(a, state, events, now):
     out = []
     for w, rec in wallets.items():
         rec["hits"] = [h for h in rec["hits"] if now_ts - h["ts"] < 60 * 86400]
-        n = len(rec["hits"])
+        # засчитываем только крупные попадания (прибыль со сделки >= --discover-min-hit-profit),
+        # мелкие храним для статистики
+        big = [h for h in rec["hits"] if h["profit"] >= a.discover_min_hit_profit]
+        n = len(big)
         if n < a.discover_min_hits or w in watched:
             continue
-        profit = sum(h["profit"] for h in rec["hits"])
-        last = rec["hits"][-3:]
+        profit = sum(h["profit"] for h in big)
+        last = big[-3:]
         lines = "; ".join(f"{h['q']} → {h['outcome']} по {h['avg']} (+${h['profit']:,.0f})" for h in last)
         out.append({"kind": "HUNTER", "event": f"{rec['name']} · {w}", "market": f"новый охотник за резолвами: {rec['name']}",
                     "market_id": w, "url": f"https://polymarket.com/profile/{w}", "price": None,
                     "liquidity": None, "disputes": 0, "status": None, "score": None, "edge": None,
                     "pair": [n], "wallet": w,
-                    "msg": f"{n} попаданий, прибыль ~${profit:,.0f}. Последние: {lines}. "
+                    "msg": f"{n} попаданий от ${a.discover_min_hit_profit:,.0f}, прибыль ~${profit:,.0f} "
+                           f"(всего попаданий {len(rec['hits'])}). Последние: {lines}. "
                            f"В слежку: --watch {rec['name']}={w}"})
     wallets_keep = {w: r for w, r in wallets.items() if r["hits"]}
     disc["wallets"] = wallets_keep
@@ -1087,6 +1091,8 @@ def main():
                     help="HUNTER: учитывать покупки не дороже (0.2)")
     ap.add_argument("--discover-min-profit", type=float, default=20,
                     help="HUNTER: и с потенциальной прибылью не меньше, $ (20)")
+    ap.add_argument("--discover-min-hit-profit", type=float, default=1000,
+                    help="попадание засчитывается в HUNTER, только если прибыль со сделки >= $N (по умолч. 1000)")
     ap.add_argument("--discover-min-hits", type=int, default=2,
                     help="HUNTER: сколько попаданий в разных рынках нужно для сигнала (2)")
     ap.add_argument("--discover-every", type=float, default=30,
