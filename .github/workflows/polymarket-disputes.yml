@@ -75,6 +75,16 @@ jobs:
             sleep "$INTERVAL"
           done
 
+      # копия состояния (в т.ч. статистика HUNTER) для разбора: Actions → запуск → Artifacts
+      - name: Upload state for stats
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: disputes-state
+          path: disputes-state.json
+          retention-days: 7
+          if-no-files-found: ignore
+
       - name: Save alert state
         if: always()
         uses: actions/cache/save@v4
