@@ -1,0 +1,53 @@
+{
+ "id": "7848897",
+ "condition_id": "0x20fa8cccfaf1473f06c106b93a31c6d189fd5d40058ff1c2e01d94973b3f2a84",
+ "question": "Spread: Oregon Ducks (-15.5)",
+ "event": "Southern Jaguars vs. Oregon Ducks",
+ "slug": "cbb-south-ore-2026-12-16",
+ "url": "https://polymarket.com/event/cbb-south-ore-2026-12-16",
+ "category": "sports",
+ "event_tags": [
+  "sports",
+  "basketball",
+  "ncaa",
+  "games",
+  "ncaa-basketball"
+ ],
+ "market_type": "spread",
+ "outcomes": [
+  "Oregon Ducks",
+  "Southern Jaguars"
+ ],
+ "rules": "In the upcoming CBB game between Southern Jaguars and Oregon Ducks, originally scheduled for Wednesday, December 16, 2026 at 10:30 PM ET (as of creation of the first market related to the event):\n\nThis market will resolve to \"Oregon Ducks\" if the Oregon Ducks win the game by 16 or more points.\n\nOtherwise, this market will resolve to \"Southern Jaguars\". \n\nThe result will be determined based on the final score including any overtime periods.\n\nIf this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand. Otherwise, the following no-result provisions apply. If the game is canceled, does not start by Friday, December 18, 2026, 11:59 PM ET, or is abandoned with no official result by that time, this market will resolve 50-50.",
+ "resolution_source": "https://www.ncaa.com/",
+ "event_start": "2026-12-17T03:30:00Z",
+ "event_end": "2026-12-17T05:43:27.494052Z",
+ "score": "85-100",
+ "first_seen": 1797682688,
+ "timeline": [],
+ "comments": [
+  {
+   "ts": 1797682688,
+   "reason": "seed",
+   "items": []
+  }
+ ],
+ "scanner_flags": [],
+ "max_disputes": 4,
+ "price_at_first_dispute": [
+  0.02,
+  0.98
+ ],
+ "final": {
+  "winner": "Oregon Ducks"
+ },
+ "seed": true,
+ "notes": "Polymarket и ESPN показали 100-85 (Oregon -15.5 не покрыт ровно на 0.5), NCAA исправила счёт на 100-84: штрафной на 1:27 засчитан ошибочно. После 4 диспутов рынок ушёл к Oregon (0.9995). Первые дешёвые покупки Oregon: coby по 0.001 в 05:53 UTC 17.12, cumuluscloud по 0.0018 около 07:40, 2ndSeconds; дальше подтянулись остальные по 0.02-0.04. Урок: в NCAA официальный протокол может поменяться после матча, серверный HTML ncaa.com показывает старый счёт.",
+ "uma_vote": null,
+ "manual_tags": [
+  "score_correction"
+ ],
+ "tags": [
+  "score_correction"
+ ]
+}

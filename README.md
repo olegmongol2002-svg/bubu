@@ -34,3 +34,22 @@ python3 polymarket_disputes.py --json > findings.json
 python3 polymarket_disputes.py --dry-run              # что ушло бы в Telegram
 python3 polymarket_disputes.py --telegram             # отправить
 ```
+
+### База прецедентов
+После закрытия рынка Polymarket стирает историю предложений и диспутов, поэтому сканер записывает её, пока рынок открыт (`--precedents DIR`, в workflow — ветка `data` репозитория, пуш примерно раз в час). Карточка заводится на каждый рынок с диспутом (включая фильмы и политику с далёкой датой) и на каждую находку сканера. В неё пишутся:
+
+- правила, вопрос, категория, тип рынка;
+- хронология: смена статуса, число диспутов, цены, счёт;
+- снимки комментариев: при каждом новом диспуте и при закрытии;
+- итог: победитель, сколько часов от конца события до закрытия, было ли голосование UMA.
+
+Метки типа кейса (`forfeit`, `series_score_mismatch`, `score_correction`, `death`, `timing`, `appearance`, `player_prop`, `by_date`, …) ставятся по вопросу и обсуждению. Ручные разборы с итогом голосования UMA и заметками лежат в `precedents/seed/`. В алерты `DISPUTED`, `SCORE_MISMATCH`, `WRONG_PROPOSAL`, `CHEAP_WINNER` дописываются похожие закрытые кейсы.
+
+```bash
+git fetch origin data && git worktree add data origin/data   # забрать базу локально
+python3 precedents.py search --tag forfeit                    # прецеденты по форфейтам
+python3 precedents.py search "Avengers" --open                # по тексту, включая открытые
+python3 precedents.py show 7738288                            # карточка целиком
+python3 precedents.py stats                                   # как решаются споры по типам
+python3 precedents.py seed <slug> --market-id ID --uma-vote "Under 89%" --note "..."  # ручной разбор
+```

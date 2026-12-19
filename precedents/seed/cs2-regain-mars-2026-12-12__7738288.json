@@ -1,0 +1,62 @@
+{
+ "id": "7738288",
+ "condition_id": "0x01e1fd876937a0a6710762b5cf5072e67a000000000000000000000000000000",
+ "question": "Games Total: O/U 4.5",
+ "event": "Counter-Strike: regain vs Marsborne (BO5) - CROSSFIRE Playoffs",
+ "slug": "cs2-regain-mars-2026-12-12",
+ "url": "https://polymarket.com/event/cs2-regain-mars-2026-12-12",
+ "category": "esports",
+ "event_tags": [
+  "esports",
+  "counter-strike-2",
+  "games",
+  "sports"
+ ],
+ "market_type": "games_total",
+ "outcomes": [
+  "Over",
+  "Under"
+ ],
+ "rules": "This market refers to the Counter-Strike Grand Final match between regain and Marsborne in the CROSSFIRE Playoffs, initially scheduled for December 12, 2026 at 8:00 PM ET.\n\nThis market will resolve to \"Over\" if regain and Marsborne play 5 or more maps in this match.\n\nIf fewer than 5 maps are played, this market will resolve to \"Under\".\n\nIf the match ends in a tie, or is canceled or forfeited before it begins (including by disqualification), this market will resolve to 50-50.\n\nIf the match is postponed, it must be rescheduled to a start time on or before December 26, 2026 at 11:59 PM ET (14 calendar days after the originally scheduled start of December 12, 2026 at 8:00 PM ET). If, by that deadline, the most recently announced rescheduled start time is on or before the deadline, this market resolves based on the result of the match as played. Otherwise, this market resolves 50-50, regardless of whether the match is subsequently played.\n\nIf the match is suspended after it begins and is not completed by that deadline, this market will resolve 50-50.\n\nThe match is considered to have begun once live play begins in its first map or game. A round forced live because a team did not ready up within the allotted time counts as live play.\n\nIf the match begins but is not completed, and one team wins due to the opponent’s forfeiture, disqualification, or walkover, all remaining maps needed to decide the match, including a map in progress, will count as won by that team, unless the forfeiture or disqualification is because of an integrity violation or an ineligible player or roster, in which case this market will resolve 50-50.\n\nThe primary resolution source for this market will be final results published by the tournament administrator. Server or match platforms do not qualify as tournament administrators. If the tournament administrator has not published final results within 2 hours after the conclusion of the match, this market will resolve based on official information from https://hltv.org, or, if https://hltv.org has not published final results, a consensus of credible sources, including video evidence.\n\nResults are considered final when the tournament administrator publishes final results or, if it has not done so within 2 hours after the conclusion of the match, the publication of results through qualifying sources as described above. Any result, disqualification, void, or other ruling announced by the tournament administrator after the result is finalized will not be considered.\n\nIn cases where a team’s listed name includes minor discrepancies from the resolution source, this market will resolve based on the underlying real-world match rather than exact name matching. Recognizable abbreviations, alternate or erroneous spellings, sponsor tags, affiliate or academy designations, regional identifiers, and minor formatting differences will be treated as referring to the same team, provided the intended team can be clearly and uniquely identified within the relevant competition. If a listed team name has no reasonable connection to any participating team, or if it matches or could reasonably refer to another team in the same competition such that the intended team cannot be unambiguously determined, this market will resolve 50-50.",
+ "resolution_source": "https://hltv.org",
+ "event_start": "2026-12-14T01:00:00Z",
+ "event_end": "2026-12-14T07:00:00Z",
+ "score": "13-9,10-13,7-13,6-13,NA|2-3|Bo5",
+ "first_seen": 1797682686,
+ "timeline": [],
+ "comments": [
+  {
+   "ts": 1797682686,
+   "reason": "seed",
+   "items": []
+  }
+ ],
+ "scanner_flags": [],
+ "max_disputes": 2,
+ "price_at_first_dispute": null,
+ "final": {
+  "winner": "Under",
+  "prices": [
+   0.0,
+   1.0
+  ],
+  "closed_time": "2026-12-17 00:35:57.658876+00",
+  "resolved_by": "0x0A0a0A0A8B00C51b7D810501b03F230028C04a87",
+  "auto": true,
+  "disputes": 2,
+  "dvm": true,
+  "hours_end_to_close": 65.6,
+  "last_open_prices": null
+ },
+ "seed": true,
+ "notes": "Bo5, серия 2-3, но сыграно только 4 карты (13-9,10-13,7-13,6-13), пятая присуждена без игры. Правило: Over, если сыграно 5+ карт. После двух диспутов DVM (голосование #6584) решил Under 89.37% против 10.63%: присуждённая карта не считается сыгранной. Главный прецедент для споров «сыграно vs засчитано».",
+ "uma_vote": "Under 89.37% (330 адресов)",
+ "manual_tags": [
+  "forfeit",
+  "series_score_mismatch"
+ ],
+ "tags": [
+  "forfeit",
+  "series_score_mismatch"
+ ]
+}
