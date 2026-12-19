@@ -1,0 +1,66 @@
+{
+ "id": "7910163",
+ "condition_id": "0x019afe68044693c9b705d932231c7fe22b000000000000000000000000000000",
+ "question": "Spread: Penn Quakers (-8.5)",
+ "event": "Monmouth Hawks vs. Penn Quakers",
+ "slug": "cbb-monm-penn-2026-12-19",
+ "url": "https://polymarket.com/event/cbb-monm-penn-2026-12-19",
+ "category": "sports",
+ "event_tags": [
+  "sports",
+  "basketball",
+  "ncaa",
+  "games",
+  "ncaa-basketball"
+ ],
+ "market_type": "spread",
+ "outcomes": [
+  "Penn Quakers",
+  "Monmouth Hawks"
+ ],
+ "rules": "In the upcoming CBB game between Monmouth Hawks and Penn Quakers, originally scheduled for Saturday, December 19, 2026 at 12:00 AM ET (as of creation of the first market related to the event):\n\nThis market will resolve to \"Penn Quakers\" if the Penn Quakers win the game by 9 or more points.\n\nOtherwise, this market will resolve to \"Monmouth Hawks\". \n\nThe result will be determined based on the final score including any overtime periods.\n\nIf this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand. Otherwise, the following no-result provisions apply. If the game is canceled, does not start by Monday, December 21, 2026, 11:59 PM ET, or is abandoned with no official result by that time, this market will resolve 50-50.",
+ "resolution_source": "https://www.ncaa.com/",
+ "event_start": "2026-12-19T18:00:00Z",
+ "event_end": "2026-12-19T05:00:00Z",
+ "first_seen": 1797709022,
+ "timeline": [
+  {
+   "ts": 1797709022,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.61,
+    0.39
+   ],
+   "score": "44-53"
+  },
+  {
+   "ts": 1797709224,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.575,
+    0.425
+   ],
+   "score": "46-54"
+  },
+  {
+   "ts": 1797709426,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.52,
+    0.48
+   ],
+   "score": "50-57"
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "CONTESTED"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": []
+}

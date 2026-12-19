@@ -1333,5 +1333,65 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "7877465": {
+  "path": "data/precedents/cases/2026-12/7877465.json",
+  "q": "Will the highest temperature in Chicago be between 40°F and 41°F on December 19?",
+  "event": "Highest temperature in Chicago on December 19?",
+  "slug": "highest-temperature-in-chicago-on-december-19-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1797707388,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7908841": {
+  "path": "data/precedents/cases/2026-12/7908841.json",
+  "q": "Spread: Penn Quakers (-7.5)",
+  "event": "Monmouth Hawks vs. Penn Quakers",
+  "slug": "cbb-monm-penn-2026-12-19",
+  "category": "sports",
+  "mtype": "spread",
+  "tags": [],
+  "first_seen": 1797707589,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Penn Quakers",
+   "Monmouth Hawks"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7910163": {
+  "path": "data/precedents/cases/2026-12/7910163.json",
+  "q": "Spread: Penn Quakers (-8.5)",
+  "event": "Monmouth Hawks vs. Penn Quakers",
+  "slug": "cbb-monm-penn-2026-12-19",
+  "category": "sports",
+  "mtype": "spread",
+  "tags": [],
+  "first_seen": 1797709022,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Penn Quakers",
+   "Monmouth Hawks"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }
