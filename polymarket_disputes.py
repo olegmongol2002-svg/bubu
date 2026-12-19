@@ -1057,6 +1057,40 @@ def run_alerts(findings, a, state=None):
     print(f"новых уведомлений: {len(new)}", file=sys.stderr)
 
 
+PRECEDENT_KINDS = ("DISPUTED", "SCORE_MISMATCH", "WRONG_PROPOSAL", "CHEAP_WINNER", "CONTESTED", "WRONG_RESOLVED")
+
+
+def attach_precedents(a, events, findings):
+    """Записать проход в базу прецедентов и дописать в находки похожие прошлые кейсы."""
+    try:
+        import precedents as PR
+    except ImportError:
+        return
+    flagged = {}
+    for f in findings:
+        if f["kind"] in PRECEDENT_KINDS and f.get("market_id"):
+            flagged.setdefault(str(f["market_id"]), []).append(f["kind"])
+    try:
+        known = {str(m.get("id")) for e in events for m in e.get("markets") or []}
+        n = PR.record(events + PR.disputed_events(get, known, a.precedents), get, a.precedents, flagged)
+        print(f"прецеденты: обновлено карточек {n}", file=sys.stderr)
+    except Exception as ex:  # база — не повод ронять алерты
+        print(f"прецеденты: ошибка записи: {ex}", file=sys.stderr)
+    by_id = {str(m.get("id")): (e, m) for e in events for m in e.get("markets") or []}
+    for f in findings:
+        if f["kind"] not in PRECEDENT_KINDS or str(f.get("market_id")) not in by_id:
+            continue
+        e, m = by_id[str(f["market_id"])]
+        extra = ["series_score_mismatch"] if f["kind"] == "SCORE_MISMATCH" else []
+        try:
+            sim = PR.similar(m.get("question"), PR.category_of(e)[0], a.precedents,
+                             exclude=m.get("id"), extra_tags=extra)
+        except Exception:
+            sim = []
+        if sim:
+            f["msg"] = f["msg"].rstrip(" .") + ". Прецеденты: " + "; ".join(PR.short(x) for x in sim) + "."
+
+
 def main():
     ap = argparse.ArgumentParser(description="Сканер спорных рынков Polymarket")
     ap.add_argument("--days", type=float, default=7, help="открытые события с датой окончания за N дней (7)")
@@ -1109,6 +1143,9 @@ def main():
                     default=["WALLET", "HUNTER", "WRONG_PROPOSAL", "CHEAP_WINNER", "SCORE_MISMATCH", "DISPUTED", "LADDER"],
                     help="типы для уведомлений (по умолч. WALLET,HUNTER,WRONG_PROPOSAL,CHEAP_WINNER,SCORE_MISMATCH,"
                          "DISPUTED,LADDER)")
+    ap.add_argument("--precedents", metavar="DIR",
+                    help="вести базу прецедентов спорных резолвов в DIR (см. precedents.py) и "
+                         "дописывать в алерты похожие прошлые кейсы")
     ap.add_argument("--state", default="disputes-state.json", help="файл с уже отправленными уведомлениями")
     a = ap.parse_args()
     for k in (a.kinds or []) + a.alert_kinds:
@@ -1118,6 +1155,8 @@ def main():
         ap.error("для --telegram задай TELEGRAM_BOT_TOKEN и TELEGRAM_CHAT_ID")
 
     events, findings = scan(a)
+    if a.precedents:
+        attach_precedents(a, events, findings)
     state = None
     if a.discover:
         state = load_state(a.state)
