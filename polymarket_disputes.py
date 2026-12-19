@@ -1042,6 +1042,16 @@ def run_alerts(findings, a, state=None):
     alerted = state.setdefault("alerted", {})
     now = int(time.time())
     new = [f for f in findings if f["kind"] in a.alert_kinds and alert_key(f) not in alerted]
+    # типы из --log-kinds не шлём, а молча дописываем в --log-file (JSONL) для разбора
+    logged = [f for f in findings if f["kind"] in (a.log_kinds or []) and f["kind"] not in a.alert_kinds
+              and alert_key(f) not in alerted]
+    if logged and a.log_file and not a.dry_run:
+        os.makedirs(os.path.dirname(a.log_file) or ".", exist_ok=True)
+        with open(a.log_file, "a") as fh:
+            for f in logged:
+                fh.write(json.dumps(dict(f, logged_at=now), ensure_ascii=False) + "\n")
+    for f in logged:
+        alerted[alert_key(f)] = now
     for f in new:
         msg = format_alert(f)
         if a.dry_run or not a.telegram:
@@ -1054,7 +1064,7 @@ def run_alerts(findings, a, state=None):
     state["alerted"] = {k: v for k, v in alerted.items() if now - v < 30 * 86400}
     if not a.dry_run:
         save_state(a.state, state)
-    print(f"новых уведомлений: {len(new)}", file=sys.stderr)
+    print(f"новых уведомлений: {len(new)}, в лог: {len(logged)}", file=sys.stderr)
 
 
 PRECEDENT_KINDS = ("DISPUTED", "SCORE_MISMATCH", "WRONG_PROPOSAL", "CHEAP_WINNER", "CONTESTED", "WRONG_RESOLVED")
@@ -1146,9 +1156,12 @@ def main():
     ap.add_argument("--precedents", metavar="DIR",
                     help="вести базу прецедентов спорных резолвов в DIR (см. precedents.py) и "
                          "дописывать в алерты похожие прошлые кейсы")
+    ap.add_argument("--log-kinds", type=lambda s: [x.strip().upper() for x in s.split(",") if x.strip()],
+                    default=[], help="типы, которые не слать, а писать в --log-file, напр. WALLET,HUNTER")
+    ap.add_argument("--log-file", help="JSONL-файл для --log-kinds")
     ap.add_argument("--state", default="disputes-state.json", help="файл с уже отправленными уведомлениями")
     a = ap.parse_args()
-    for k in (a.kinds or []) + a.alert_kinds:
+    for k in (a.kinds or []) + a.alert_kinds + a.log_kinds:
         if k not in KINDS:
             ap.error(f"неизвестный тип {k}; доступны: {', '.join(KINDS)}")
     if a.telegram and not a.dry_run and not (os.environ.get("TELEGRAM_BOT_TOKEN") and os.environ.get("TELEGRAM_CHAT_ID")):
