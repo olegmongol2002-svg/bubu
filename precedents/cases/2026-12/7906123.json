@@ -40,6 +40,22 @@
  ],
  "max_disputes": 0,
  "price_at_first_dispute": null,
- "final": null,
+ "final": {
+  "winner": null,
+  "prices": [
+   0.19,
+   0.81
+  ],
+  "closed_time": "2026-12-19 22:03:38.239578+00",
+  "resolved_by": "0x0A0a0A0A8B00C51b7D810501b03F230028C04a87",
+  "auto": true,
+  "disputes": 0,
+  "dvm": false,
+  "hours_end_to_close": 8.1,
+  "last_open_prices": [
+   0.185,
+   0.815
+  ]
+ },
  "tags": []
 }
