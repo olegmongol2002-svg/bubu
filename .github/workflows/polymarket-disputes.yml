@@ -74,9 +74,8 @@ jobs:
           # спорные киберспортивные серии (regain–Marsborne, yngods–1wing) шлём всегда,
           # даже если в PM_ALERT_KINDS их нет
           case ",$KINDS," in *,SCORE_MISMATCH,*) ;; *) KINDS="$KINDS,SCORE_MISMATCH" ;; esac
-          # слежка за кошельками (WALLET) тоже всегда
-          case ",$KINDS," in *,WALLET,*) ;; *) KINDS="$KINDS,WALLET" ;; esac
-          case ",$KINDS," in *,HUNTER,*) ;; *) KINDS="$KINDS,HUNTER" ;; esac
+          # кошельки (WALLET, HUNTER) не шлём в Telegram, а молча пишем в data/wallets/ГГГГ-ММ.jsonl;
+          # чтобы снова слать, добавь их в PM_ALERT_KINDS
           watch_args=()
           [ "$WATCH" = "none" ] || for w in $WATCH; do watch_args+=(--watch "$w"); done
           [ "$DISCOVER" = "false" ] || watch_args+=(--discover)
@@ -91,7 +90,8 @@ jobs:
           while :; do
             echo "::group::scan $(date -u +%H:%M:%S)"
             python3 polymarket_disputes.py --telegram --state disputes-state.json \
-              --alert-kinds "$KINDS" --precedents data/precedents "${watch_args[@]}" ${{ vars.PM_EXTRA_ARGS }} \
+              --alert-kinds "$KINDS" --log-kinds WALLET,HUNTER --log-file "data/wallets/$(date -u +%Y-%m).jsonl" \
+              --precedents data/precedents "${watch_args[@]}" ${{ vars.PM_EXTRA_ARGS }} \
               || echo "проход упал, пробую дальше"
             echo "::endgroup::"
             pass=$((pass + 1))
