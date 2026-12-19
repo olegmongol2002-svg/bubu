@@ -1,0 +1,45 @@
+{
+ "id": "7865142",
+ "condition_id": "0x02002fcc1528deeffeb548ad9397e309ed000300000000000000000000000100",
+ "question": "Will Farnham Town vs. Dagenham and Redbridge FC end in a draw?",
+ "event": "Farnham Town vs. Dagenham and Redbridge FC",
+ "slug": "nls-ft-dag-2026-12-19",
+ "url": "https://polymarket.com/event/nls-ft-dag-2026-12-19",
+ "category": "sports",
+ "event_tags": [
+  "sports",
+  "games",
+  "soccer",
+  "nls"
+ ],
+ "market_type": "moneyline",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "In the upcoming National League South match between Farnham Town and Dagenham and Redbridge FC, originally scheduled for Saturday, December 19, 2026 at 10:00 AM ET (as of creation of the first market related to the event):\nIf the match ends in a draw, this market will resolve to \"Yes\".\nOtherwise, this market will resolve to \"No\".\nThis market refers only to the outcome within 90 minutes plus stoppage time. Extra time and penalty shootouts are excluded if played.\nIf the match is canceled, delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, or is abandoned and not resumed within 48 hours of the originally scheduled date and time, this market will resolve to the last fair market price.\n\nRecognizable abbreviations, alternate or erroneous spellings, sponsor names, regional identifiers, and minor formatting differences in a team's or player's name will not affect resolution, provided the intended team or player can be clearly and uniquely identified as a participant in the listed fixture or competition. If a listed name has no reasonable connection to any participant, or could reasonably refer to more than one participant such that the intended team or player cannot be determined, this market will resolve as it would if the listed fixture had been canceled entirely; a listed participant who cannot be identified does not count as inactive or absent. The primary resolution source for this market will be official match information from National League South (https://www.thenationalleague.org.uk/). If the governing body or event organizers have not published final statistics within two hours of the event's conclusion, data from Flashscore may be used; if Flashscore data is unavailable, data from Sofascore may be used; if neither is available, a consensus of credible reporting may be used. Revisions to official final scores or statistics made after market resolution will not be accounted for in determining the outcome. If no acceptable data is available within 24 hours of the event's conclusion, this market will resolve to the last fair market price.",
+ "resolution_source": "https://www.thenationalleague.org.uk/",
+ "event_start": "2026-12-19T15:00:00Z",
+ "event_end": "2026-12-19T15:00:00Z",
+ "first_seen": 1797714129,
+ "timeline": [
+  {
+   "ts": 1797714129,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.275,
+    0.725
+   ],
+   "score": null
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "CONTESTED"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": []
+}

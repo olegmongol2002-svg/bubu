@@ -1475,5 +1475,25 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "7865142": {
+  "path": "data/precedents/cases/2026-12/7865142.json",
+  "q": "Will Farnham Town vs. Dagenham and Redbridge FC end in a draw?",
+  "event": "Farnham Town vs. Dagenham and Redbridge FC",
+  "slug": "nls-ft-dag-2026-12-19",
+  "category": "sports",
+  "mtype": "moneyline",
+  "tags": [],
+  "first_seen": 1797714129,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }
