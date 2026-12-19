@@ -1393,5 +1393,87 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "7909740": {
+  "path": "data/precedents/cases/2026-12/7909740.json",
+  "q": "Monmouth Hawks vs. Penn Quakers: O/U 138.5",
+  "event": "Monmouth Hawks vs. Penn Quakers",
+  "slug": "cbb-monm-penn-2026-12-19",
+  "category": "sports",
+  "mtype": "total",
+  "tags": [],
+  "first_seen": 1797709628,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Over",
+   "Under"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7752860": {
+  "path": "data/precedents/cases/2026-12/7752860.json",
+  "q": "Will Professor X die in Avengers: Doomsday?",
+  "event": "Who will die in Avengers: Doomsday?",
+  "slug": "who-will-die-in-avengers-doomsday-20260701214257877",
+  "category": "movies",
+  "mtype": "other",
+  "tags": [
+   "death"
+  ],
+  "first_seen": 1797710462,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7906123": {
+  "path": "data/precedents/cases/2026-12/7906123.json",
+  "q": "Dota 2: Level UP vs Legends Gaming (BO3) - CIS Battle Group Stage",
+  "event": "Dota 2: Level UP vs Legends Gaming (BO3) - CIS Battle Group Stage",
+  "slug": "dota2-lvlup1-legend1-2026-12-19",
+  "category": "esports",
+  "mtype": "moneyline",
+  "tags": [],
+  "first_seen": 1797710462,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Level UP",
+   "Legends Gaming"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7877476": {
+  "path": "data/precedents/cases/2026-12/7877476.json",
+  "q": "Will the highest temperature in Austin be between 64°F and 65°F on December 19?",
+  "event": "Highest temperature in Austin on December 19?",
+  "slug": "highest-temperature-in-austin-on-december-19-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1797712292,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }

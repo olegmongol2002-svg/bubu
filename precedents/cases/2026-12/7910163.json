@@ -53,6 +53,56 @@
     0.48
    ],
    "score": "50-57"
+  },
+  {
+   "ts": 1797709628,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.4,
+    0.6
+   ],
+   "score": "52-58"
+  },
+  {
+   "ts": 1797709829,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.4,
+    0.6
+   ],
+   "score": "52-59"
+  },
+  {
+   "ts": 1797710032,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.49,
+    0.51
+   ],
+   "score": "54-62"
+  },
+  {
+   "ts": 1797710261,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.9,
+    0.1
+   ],
+   "score": "56-68"
+  },
+  {
+   "ts": 1797710462,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.98,
+    0.02
+   ],
+   "score": "59-73"
   }
  ],
  "comments": [],
