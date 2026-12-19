@@ -1,0 +1,210 @@
+{
+ "id": "678783",
+ "condition_id": "0xa9433e26ddb6e037fd5c7c7451f77829740822fa12e2bdf82406624661434ba0",
+ "question": "Will the US strike 14 countries in 2026?",
+ "event": "How many different countries will the US conduct military action against in 2026?",
+ "slug": "how-many-different-countries-will-the-us-strike-in-2026",
+ "url": "https://polymarket.com/event/how-many-different-countries-will-the-us-strike-in-2026",
+ "category": "strike",
+ "event_tags": [
+  "strike",
+  "foreign-policy",
+  "world",
+  "geopolitics"
+ ],
+ "market_type": "other",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "This market will resolve according to the total number of different countries' soil that the United States initiates a drone, missile, or air strike on between January 1, 2026, 12:00 AM ET and December 31, 2026, 11:59 PM ET.\n\nStrikes on embassies or consulates will count towards the country the embassy or consulate is located in, not towards the country they represent.\n\nStrikes within the territory controlled by the United States as of December 31, 2025, 11:59 PM ET will not be counted towards this market's resolution.\n\nFor the purposes of this market, a qualifying \"strike\" is defined as the use of aerial bombs, drones, or missiles (including cruise or ballistic missiles) launched by US military forces that impact another country's ground territory that is officially acknowledged by the US government or a consensus of credible reporting.\n\nMissiles or drones that are intercepted and surface-to-air missile strikes will not count towards the resolution of this market, regardless of whether they land on another country's territory or cause damage.\n\nActions such as artillery fire, small arms fire, FPV or ATGM strikes directly, ground incursions, naval shelling, cyberattacks, or other operations conducted by US ground operatives will not qualify.\n\nThe resolution source will be a consensus of credible reporting.",
+ "resolution_source": "",
+ "event_start": null,
+ "event_end": "2027-01-01T04:59:00Z",
+ "first_seen": 1797701491,
+ "timeline": [
+  {
+   "ts": 1797701491,
+   "status": "disputed",
+   "disputes": 1,
+   "prices": [
+    0.005,
+    0.995
+   ],
+   "score": null
+  }
+ ],
+ "comments": [
+  {
+   "ts": 1797701491,
+   "reason": "disputes=1",
+   "items": [
+    {
+     "at": "2026-08-12T21:21",
+     "name": "Thedevilwearsprada",
+     "body": "If Colombia gets a strrike will it be 9?"
+    },
+    {
+     "at": "2026-07-30T21:06",
+     "name": "0x77Fa7e303F7a8017016A8388EF7e",
+     "body": "1 more strike at Cuba and it will be 9"
+    },
+    {
+     "at": "2026-05-16T08:32",
+     "name": "1walrus",
+     "body": "They just struck Nigeria yesterday"
+    },
+    {
+     "at": "2026-05-05T12:49",
+     "name": "Relaccsed",
+     "body": "6-7"
+    },
+    {
+     "at": "2026-05-03T12:57",
+     "name": "95074f700f93bdf6e62fc965e08320",
+     "body": "Rex help"
+    },
+    {
+     "at": "2026-05-03T06:09",
+     "name": "Rex416",
+     "body": "Iran \nIraq\nSyria \nSomalia\nVenezuela\nYemen\nEcuador"
+    },
+    {
+     "at": "2026-05-03T05:57",
+     "name": "chickendinner69",
+     "body": "actually nvm, I should've done my research better!"
+    },
+    {
+     "at": "2026-05-08T14:18",
+     "name": "johnnath1222",
+     "body": "What you found brother?"
+    },
+    {
+     "at": "2026-05-03T05:21",
+     "name": "chickendinner69",
+     "body": "why the fuck is this resolving?"
+    },
+    {
+     "at": "2026-04-26T23:36",
+     "name": "chickendinner69",
+     "body": "This is basically a bet on whether the USA will bomb Nigeria or change from providing only ISR support to direct support in Mexico, Colombia, or Ecuador (which seems unlikely) or accidentally drop ordnance on some other country. The US has very little to gain from hitting Cuba (it will not cause regime change, and Maduro was a special case) or Lebanon (it's Israel's theatre, not the US's). I think this market deserves to be at 50%.\nYemen, Iran, Iraq, Syria, Somalia, and Venezuela have already ha"
+    },
+    {
+     "at": "2026-04-07T13:28",
+     "name": "Winifrad",
+     "body": "I expect we'll see double digits by summer if the 'Epic Fury' ripple effects continue in the Sahel"
+    },
+    {
+     "at": "2026-03-21T11:26",
+     "name": "nufonehudis67",
+     "body": "5 countries resolved no, so at least 6 countries have been hit, apparently I'm not online enough but 5 are Somalia, Iraq, Iran, Venezuela, Syria and... at least one more. Maybe Yemen?"
+    },
+    {
+     "at": "2026-03-22T17:01",
+     "name": "Ralphi",
+     "body": "lebanon to be confirmed"
+    },
+    {
+     "at": "2026-03-22T17:03",
+     "name": "Ralphi",
+     "body": "also siria to be confirmed, also equador have been bombed and shoud be added"
+    },
+    {
+     "at": "2026-03-15T22:26",
+     "name": "Jon-Snow.",
+     "body": "The US has hit 5 countries so far. High probability on Mexico and Lebanon. Low probability on the Philippines and Colombia. I don't think it can be more than 9 or 10 countries."
+    },
+    {
+     "at": "2026-03-08T03:54",
+     "name": "johnnath1222",
+     "body": "Am I counting it correctly?Somalia, Iraq, Iran,Venezuela, Ecuador verified and Yemen, Nigeria, Syria not verified."
+    },
+    {
+     "at": "2026-03-08T13:56",
+     "name": "nufonehudis67",
+     "body": "Ecuador misleading"
+    },
+    {
+     "at": "2026-03-08T14:41",
+     "name": "johnnath1222",
+     "body": "That's debatable. Major outlets like Foxnews have said US stikes. [link removed]"
+    },
+    {
+     "at": "2026-03-08T15:23",
+     "name": "nufonehudis67",
+     "body": "it's debatable :) my understanding is while Ecuador did strikes, US are only confirmed to have provided intel and operational support; perhaps US did more but it was only implied and not confirmed. If only Ecuador did strikes, doesn't count. You need a source saying US did air/drone/bomb strikes. There are lots of nice sounding lines from articles out there, but I couldn't find a smoking gun. I would love it if Ecuador counted, it's very good for me, but I don't think the evidence is there, I ma"
+    },
+    {
+     "at": "2026-03-08T15:48",
+     "name": "johnnath1222",
+     "body": "I agree with you. At first read, I found it unlikely that US would be striking cartel target in a friendly country. That kind of direct military action is mostly reserved for terrorist or ai. to weaken adversaries in the disguise of anti narcotic operations."
+    },
+    {
+     "at": "2026-03-01T22:00",
+     "name": "Ralphi",
+     "body": "iran proxy in iraq got hit, why \"4\" didnt close?"
+    },
+    {
+     "at": "2026-02-05T00:45",
+     "name": "BlockchainBiggie",
+     "body": "Syria got hit today. Doesn't that count as one?"
+    },
+    {
+     "at": "2026-02-04T19:23",
+     "name": "Chococremeux",
+     "body": "list goes up to 15... what % of muricans can name 15 countries?"
+    },
+    {
+     "at": "2026-02-24T06:37",
+     "name": "siick",
+     "body": "We have the best universities in the entire world"
+    },
+    {
+     "at": "2026-02-26T08:46",
+     "name": "Ralphi",
+     "body": "according to you"
+    },
+    {
+     "at": "2026-02-26T09:48",
+     "name": "siick",
+     "body": "It’s not even close buddy. We have 8 of the top 10 universities lol"
+    },
+    {
+     "at": "2026-02-28T12:46",
+     "name": "0xd6878d76d24B797c6900E872aE7a",
+     "body": "Yeah, full of foreigners"
+    },
+    {
+     "at": "2026-01-10T22:00",
+     "name": "valmier",
+     "body": "Syria makes 3"
+    },
+    {
+     "at": "2026-01-07T07:46",
+     "name": "nufonehudis67",
+     "body": "7 days in, Somalia and Venezuela done"
+    },
+    {
+     "at": "2026-01-06T19:00",
+     "name": "Deboroh",
+     "body": "Attack one country each month, then attack 12 countries in the last month, and 24 countries in a year."
+    },
+    {
+     "at": "2026-03-08T08:53",
+     "name": "dravey",
+     "body": "you're a cunt"
+    }
+   ]
+  }
+ ],
+ "scanner_flags": [],
+ "max_disputes": 1,
+ "price_at_first_dispute": [
+  0.005,
+  0.995
+ ],
+ "final": null,
+ "tags": [
+  "by_date"
+ ]
+}

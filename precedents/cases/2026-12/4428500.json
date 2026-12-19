@@ -1,0 +1,41 @@
+{
+ "id": "4428500",
+ "condition_id": "0x38f3ce4d33cccd06aed66bffc2c585ecf521f4227849e6b1692f6694405bf47a",
+ "question": "PPA - Women's Singles: Nicole Conard vs Julia Ronney",
+ "event": "PPA - Women's Singles: Nicole Conard vs Julia Ronney",
+ "slug": "pb-womens-singles-nicole-conard-vs-julia-ronney-2026-09-15-e9ad5b45",
+ "url": "https://polymarket.com/event/pb-womens-singles-nicole-conard-vs-julia-ronney-2026-09-15-e9ad5b45",
+ "category": "other",
+ "event_tags": [],
+ "market_type": "moneyline",
+ "outcomes": [
+  "Conard",
+  "Ronney"
+ ],
+ "rules": "This market refers to the pickleball match between Nicole Conard and Julia Ronney in Veolia Arizona Open, scheduled for September 15 at 10:00AM ET.\n\nThis market will resolve to 'Conard' if Nicole Conard wins against Julia Ronney.\n\nThis market will resolve to 'Ronney' if Julia Ronney wins against Nicole Conard.\n\nIf the match is canceled (not played at all), ends in a tie, or is delayed beyond 7 days from the scheduled date without a winner determined, this market will resolve to 50-50.\n\nIf the match begins but is not completed, and one side advances due to the opponent's retirement, default, or disqualification, this market will resolve to the side that advances.\n\nIf the match ends in a walkover (a side withdraws before the start and the other advances automatically), this market will resolve to 50-50.\n\nThe primary resolution source for this market is the official results published by the Professional Pickleball Association (https://ppatour.com/).",
+ "resolution_source": "https://ppatour.com/",
+ "event_start": "2026-09-15T14:00:00Z",
+ "event_end": "2026-09-22T14:00:00Z",
+ "first_seen": 1797701491,
+ "timeline": [
+  {
+   "ts": 1797701491,
+   "status": "disputed",
+   "disputes": 2,
+   "prices": [
+    0.5,
+    0.5
+   ],
+   "score": null
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [],
+ "max_disputes": 2,
+ "price_at_first_dispute": [
+  0.5,
+  0.5
+ ],
+ "final": null,
+ "tags": []
+}

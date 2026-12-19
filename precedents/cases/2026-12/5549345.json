@@ -1,0 +1,45 @@
+{
+ "id": "5549345",
+ "condition_id": "0x1c6932b87e841160c3e5f929fdd93b9ce085ebcf205186dcd9c251e8ab5e30a8",
+ "question": "Will Barrow AFC vs. Forest Green Rovers FC end in a draw?",
+ "event": "Barrow AFC vs. Forest Green Rovers FC",
+ "slug": "enl-bar-fgr-2026-10-24",
+ "url": "https://polymarket.com/event/enl-bar-fgr-2026-10-24",
+ "category": "sports",
+ "event_tags": [
+  "sports",
+  "games",
+  "soccer",
+  "national-league"
+ ],
+ "market_type": "moneyline",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "In the upcoming game, scheduled for October 24, 2026\nIf the game ends in a draw, this market will resolve to \"Yes\".\nOtherwise, this market will resolve to \"No\".\nIf the game is postponed, this market will remain open until the game has been completed.\nIf the game is canceled entirely, with no make-up game, this market will resolve to \"Yes\".\nThis market refers only to the outcome within the first 90 minutes of regular play plus stoppage time.\n\nThe primary resolution source for this market is the official statistics of the event as recognized by the governing body or event organizers. However, if the governing body or event organizers have not published final match statistics within 2 hours after the event's conclusion, data from Flashscore may be used; if Flashscore data is unavailable, data from Sofascore may be used; if neither is available, a consensus of credible reporting may be used instead. All markets will settle based on the official final result as recognized by the governing body or event organizers. Revisions to officially declared final scores made after market resolution will not be accounted for in determining the outcome. If no acceptable data is available within 24 hours of the event's conclusion, this market will resolve 50-50, or to \"Draw\" where applicable.",
+ "resolution_source": "https://www.thenationalleague.org.uk/",
+ "event_start": "2026-12-15T19:45:00Z",
+ "event_end": "2026-12-15T19:45:00Z",
+ "first_seen": 1797704323,
+ "timeline": [
+  {
+   "ts": 1797704323,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.275,
+    0.725
+   ],
+   "score": ""
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "CONTESTED"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": []
+}

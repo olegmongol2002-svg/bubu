@@ -1,0 +1,47 @@
+{
+ "id": "7790632",
+ "condition_id": "0x012b5181a52e42c7a9503f06482a61afd5000000000000000000000000000000",
+ "question": "Games Total: O/U 2.5",
+ "event": "Counter-Strike: yngods vs 1wing Lab (BO3) - CCT Europe Contenders #12 Playoffs",
+ "slug": "cs2-yng-1wingl-2026-12-14",
+ "url": "https://polymarket.com/event/cs2-yng-1wingl-2026-12-14",
+ "category": "esports",
+ "event_tags": [
+  "esports",
+  "counter-strike-2",
+  "games",
+  "sports"
+ ],
+ "market_type": "games_total",
+ "outcomes": [
+  "Over",
+  "Under"
+ ],
+ "rules": "This market refers to the Counter-Strike Upper Bracket Round 1 match between yngods and 1wing Lab in the CCT Europe Contenders #12 Playoffs, initially scheduled for December 14, 2026 at 4:45 PM ET.\n\nThis market will resolve to \"Over\" if yngods and 1wing Lab play 3 or more maps in this match.\n\nIf fewer than 3 maps are played, this market will resolve to \"Under\".\n\nIf the match ends in a tie, or is canceled or forfeited before it begins (including by disqualification), this market will resolve to 50-50.\n\nIf the match is postponed, it must be rescheduled to a start time on or before December 28, 2026 at 11:59 PM ET (14 calendar days after the originally scheduled start of December 14, 2026 at 4:45 PM ET). If, by that deadline, the most recently announced rescheduled start time is on or before the deadline, this market resolves based on the result of the match as played. Otherwise, this market resolves 50-50, regardless of whether the match is subsequently played.\n\nIf the match is suspended after it begins and is not completed by that deadline, this market will resolve 50-50.\n\nThe match is considered to have begun once live play begins in its first map or game. A round forced live because a team did not ready up within the allotted time counts as live play.\n\nIf the match begins but is not completed, and one team wins due to the opponent’s forfeiture, disqualification, or walkover, all remaining maps needed to decide the match, including a map in progress, will count as won by that team, unless the forfeiture or disqualification is because of an integrity violation or an ineligible player or roster, in which case this market will resolve 50-50.\n\nThe primary resolution source for this market will be final results published by the tournament administrator. Server or match platforms do not qualify as tournament administrators. If the tournament administrator has not published final results within 2 hours after the conclusion of the match, this market will resolve based on official information from https://hltv.org, or, if https://hltv.org has not published final results, a consensus of credible sources, including video evidence.\n\nResults are considered final when the tournament administrator publishes final results or, if it has not done so within 2 hours after the conclusion of the match, the publication of results through qualifying sources as described above. Any result, disqualification, void, or other ruling announced by the tournament administrator after the result is finalized will not be considered.\n\nIn cases where a team’s listed name includes minor discrepancies from the resolution source, this market will resolve based on the underlying real-world match rather than exact name matching. Recognizable abbreviations, alternate or erroneous spellings, sponsor tags, affiliate or academy designations, regional identifiers, and minor formatting differences will be treated as referring to the same team, provided the intended team can be clearly and uniquely identified within the relevant competition. If a listed team name has no reasonable connection to any participating team, or if it matches or could reasonably refer to another team in the same competition such that the intended team cannot be unambiguously determined, this market will resolve 50-50.",
+ "resolution_source": "https://hltv.org",
+ "event_start": "2026-12-14T22:00:00Z",
+ "event_end": "2026-12-15T04:00:00Z",
+ "first_seen": 1797701491,
+ "timeline": [
+  {
+   "ts": 1797701491,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.415,
+    0.585
+   ],
+   "score": "13-2,0-13,13-7|2-1|Bo3"
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "SCORE_MISMATCH"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": [
+  "series_score_mismatch"
+ ]
+}

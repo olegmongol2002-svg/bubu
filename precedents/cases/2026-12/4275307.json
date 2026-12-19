@@ -1,0 +1,41 @@
+{
+ "id": "4275307",
+ "condition_id": "0x42539b4990a6699948d060df153ec8d0ecaf03813903681d91799b5f705c6e01",
+ "question": "Queens Park Rangers FC vs. Preston North End FC: Total Corners Odd or Even?",
+ "event": "Queens Park Rangers FC vs. Preston North End FC - Total Corners",
+ "slug": "elc-qpr-pne-2026-09-19-total-corners",
+ "url": "https://polymarket.com/event/elc-qpr-pne-2026-09-19-total-corners",
+ "category": "other",
+ "event_tags": [],
+ "market_type": "moneyline",
+ "outcomes": [
+  "Odd",
+  "Even"
+ ],
+ "rules": "In the upcoming EFL Championship game between Queens Park Rangers FC and Preston North End FC, scheduled for September 19, 2026 at 10:00 AM ET: This market will resolve to \"Odd\" if the total number of corners taken by both teams within the first 90 minutes of regular play plus stoppage time is odd. This market will resolve to \"Even\" if the total number of corners taken is even. Zero corners is considered even. Markets on number of corners refer to corners taken, not corners awarded. Corners awarded but not taken will not count. Corners awarded during extra time or penalty shootouts do not count. If the game is postponed, this market will remain open until the game has been completed. If the game is canceled entirely, with no make-up game, this market will resolve 50-50. The primary resolution source for this market is the official statistics published by the governing body or event organizers. If the governing body or event organizers have not published final statistics within 2 hours of the event's conclusion, data from Flashscore may be used; if Flashscore data is unavailable, data from Sofascore may be used; if neither is available, a consensus of credible reporting may be used. Revisions to officially published final statistics made after market resolution will not be considered in determining the outcome. If no acceptable data is available within 24 hours of the event's conclusion, this market will resolve 50-50, or to \"Draw\" where applicable.",
+ "resolution_source": "https://www.efl.com/",
+ "event_start": "2026-09-19T14:00:00Z",
+ "event_end": "2026-09-19T14:00:00Z",
+ "first_seen": 1797701491,
+ "timeline": [
+  {
+   "ts": 1797701491,
+   "status": "disputed",
+   "disputes": 2,
+   "prices": [
+    0.5,
+    0.5
+   ],
+   "score": null
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [],
+ "max_disputes": 2,
+ "price_at_first_dispute": [
+  0.5,
+  0.5
+ ],
+ "final": null,
+ "tags": []
+}

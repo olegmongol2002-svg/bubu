@@ -1,0 +1,136 @@
+{
+ "id": "7596446",
+ "condition_id": "0x017ce44cd4e51f5c5f1a43a17ede980691000000000000000000000000000000",
+ "question": "Monmouth Hawks vs. Penn Quakers",
+ "event": "Monmouth Hawks vs. Penn Quakers",
+ "slug": "cbb-monm-penn-2026-12-19",
+ "url": "https://polymarket.com/event/cbb-monm-penn-2026-12-19",
+ "category": "sports",
+ "event_tags": [
+  "sports",
+  "basketball",
+  "ncaa",
+  "games",
+  "ncaa-basketball"
+ ],
+ "market_type": "moneyline",
+ "outcomes": [
+  "Monmouth Hawks",
+  "Penn Quakers"
+ ],
+ "rules": "In the upcoming CBB game between Monmouth Hawks and Penn Quakers, originally scheduled for Saturday, December 19, 2026 at 12:00 AM ET (as of creation of the first market related to the event):\nIf the Monmouth Hawks win, the market will resolve to \"Monmouth Hawks\".\nIf the Penn Quakers win, the market will resolve to \"Penn Quakers\".\nIf this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand. Otherwise, the following no-result provisions apply. If the game is canceled, does not start by Monday, December 21, 2026, 11:59 PM ET, or is abandoned with no official result by that time, this market will resolve 50-50.\nThe result will be determined based on the final score including any overtime periods.",
+ "resolution_source": "https://www.ncaa.com/",
+ "event_start": "2026-12-19T18:00:00Z",
+ "event_end": "2026-12-19T05:00:00Z",
+ "first_seen": 1797701491,
+ "timeline": [
+  {
+   "ts": 1797701491,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.235,
+    0.765
+   ],
+   "score": null
+  },
+  {
+   "ts": 1797703521,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.34,
+    0.66
+   ],
+   "score": "4-2"
+  },
+  {
+   "ts": 1797703721,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.26,
+    0.74
+   ],
+   "score": "7-8"
+  },
+  {
+   "ts": 1797703922,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.375,
+    0.625
+   ],
+   "score": "14-10"
+  },
+  {
+   "ts": 1797704122,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.36,
+    0.64
+   ],
+   "score": "14-11"
+  },
+  {
+   "ts": 1797704323,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.36,
+    0.64
+   ],
+   "score": "14-12"
+  },
+  {
+   "ts": 1797704523,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.395,
+    0.605
+   ],
+   "score": "16-11"
+  },
+  {
+   "ts": 1797704746,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.35,
+    0.65
+   ],
+   "score": "18-16"
+  },
+  {
+   "ts": 1797704947,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.345,
+    0.655
+   ],
+   "score": "23-18"
+  },
+  {
+   "ts": 1797705349,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.295,
+    0.705
+   ],
+   "score": "23-23"
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "CONTESTED"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": []
+}

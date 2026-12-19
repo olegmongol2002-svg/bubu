@@ -1,0 +1,1337 @@
+{
+ "2772252": {
+  "path": "data/precedents/cases/2026-12/2772252.json",
+  "q": "Will Loki die in Avengers: Doomsday?",
+  "event": "Who will die in Avengers: Doomsday?",
+  "slug": "who-will-die-in-avengers-doomsday-20260701214257877",
+  "category": "movies",
+  "mtype": "other",
+  "tags": [
+   "death"
+  ],
+  "first_seen": 1797701491,
+  "disputes": 8,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.9995,
+   0.0005
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "2772258": {
+  "path": "data/precedents/cases/2026-12/2772258.json",
+  "q": "Will Spider-Man die in Avengers: Doomsday?",
+  "event": "Who will die in Avengers: Doomsday?",
+  "slug": "who-will-die-in-avengers-doomsday-20260701214257877",
+  "category": "movies",
+  "mtype": "other",
+  "tags": [
+   "death"
+  ],
+  "first_seen": 1797701491,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7596446": {
+  "path": "data/precedents/cases/2026-12/7596446.json",
+  "q": "Monmouth Hawks vs. Penn Quakers",
+  "event": "Monmouth Hawks vs. Penn Quakers",
+  "slug": "cbb-monm-penn-2026-12-19",
+  "category": "sports",
+  "mtype": "moneyline",
+  "tags": [],
+  "first_seen": 1797701491,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Monmouth Hawks",
+   "Penn Quakers"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7790632": {
+  "path": "data/precedents/cases/2026-12/7790632.json",
+  "q": "Games Total: O/U 2.5",
+  "event": "Counter-Strike: yngods vs 1wing Lab (BO3) - CCT Europe Contenders #12 Playoffs",
+  "slug": "cs2-yng-1wingl-2026-12-14",
+  "category": "esports",
+  "mtype": "games_total",
+  "tags": [
+   "series_score_mismatch"
+  ],
+  "first_seen": 1797701491,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Over",
+   "Under"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "678783": {
+  "path": "data/precedents/cases/2026-12/678783.json",
+  "q": "Will the US strike 14 countries in 2026?",
+  "event": "How many different countries will the US conduct military action against in 2026?",
+  "slug": "how-many-different-countries-will-the-us-strike-in-2026",
+  "category": "strike",
+  "mtype": "other",
+  "tags": [
+   "by_date"
+  ],
+  "first_seen": 1797701491,
+  "disputes": 1,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.005,
+   0.995
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "941765": {
+  "path": "data/precedents/cases/2026-12/941765.json",
+  "q": "Will Max Martin attend Taylor Swift's wedding?",
+  "event": "Who will attend Taylor Swift and Travis Kelce's wedding?",
+  "slug": "who-will-attend-taylor-swift-and-travis-kelces-wedding",
+  "category": "nfl-culture",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1797701491,
+  "disputes": 2,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.0535,
+   0.9465
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "948639": {
+  "path": "data/precedents/cases/2026-12/948639.json",
+  "q": "Will David Sacks leave the Trump administration before 2027?",
+  "event": "Who will leave Trump Administration before 2027?",
+  "slug": "who-will-leave-trump-administration-before-2027",
+  "category": "politics",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1797701491,
+  "disputes": 4,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.0365,
+   0.9635
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "1068702": {
+  "path": "data/precedents/cases/2026-12/1068702.json",
+  "q": "Trump eliminates capital gains tax on crypto before 2027?",
+  "event": "Trump eliminates capital gains tax on crypto by ___?",
+  "slug": "trump-eliminates-capital-gains-tax-on-crypto-in-2025",
+  "category": "politics",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1797701491,
+  "disputes": 1,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.0045,
+   0.9955
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "1144471": {
+  "path": "data/precedents/cases/2026-12/1144471.json",
+  "q": "Will Satoshi move any Bitcoin in 2026?",
+  "event": "Will Satoshi move any Bitcoin by...?",
+  "slug": "will-satoshi-move-any-bitcoin-in-2026",
+  "category": "crypto",
+  "mtype": "other",
+  "tags": [
+   "by_date"
+  ],
+  "first_seen": 1797701491,
+  "disputes": 15,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.0135,
+   0.9865
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7559110": {
+  "path": "data/precedents/cases/2026-12/7559110.json",
+  "q": "Will Satoshi move any Bitcoin by December 31, 2027?",
+  "event": "Will Satoshi move any Bitcoin by...?",
+  "slug": "will-satoshi-move-any-bitcoin-in-2026",
+  "category": "crypto",
+  "mtype": "other",
+  "tags": [
+   "by_date"
+  ],
+  "first_seen": 1797701491,
+  "disputes": 7,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.165,
+   0.835
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "1176221": {
+  "path": "data/precedents/cases/2026-12/1176221.json",
+  "q": "U.S. agrees to a new trade deal with \"Taiwan\" before 2027?",
+  "event": "Which countries will Trump make new trade deals with before 2027?",
+  "slug": "which-countries-will-trump-make-new-trade-deals-with-before-2027-921",
+  "category": "politics",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1797701491,
+  "disputes": 1,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.011,
+   0.989
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "1192824": {
+  "path": "data/precedents/cases/2026-12/1192824.json",
+  "q": "Will China’s 2026 annual GDP growth (Y/Y) be between 8.0% and 9.0%?",
+  "event": "China Annual GDP Growth 2026",
+  "slug": "china-annual-gdp-growth-2026",
+  "category": "economy",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1797701491,
+  "disputes": 1,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.0005,
+   0.9995
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "1192826": {
+  "path": "data/precedents/cases/2026-12/1192826.json",
+  "q": "Will China’s 2026 annual GDP growth (Y/Y) be 9% or higher?",
+  "event": "China Annual GDP Growth 2026",
+  "slug": "china-annual-gdp-growth-2026",
+  "category": "economy",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1797701491,
+  "disputes": 1,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.0005,
+   0.9995
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "1796138": {
+  "path": "data/precedents/cases/2026-12/1796138.json",
+  "q": " Iran agrees to end enrichment of uranium by December 31?",
+  "event": " Iran agrees to end enrichment of uranium by December 31?",
+  "slug": "iran-agrees-to-end-enrichment-of-uranium-by-december-31",
+  "category": "politics",
+  "mtype": "other",
+  "tags": [
+   "by_date"
+  ],
+  "first_seen": 1797701491,
+  "disputes": 1,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.0065,
+   0.9935
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "1818695": {
+  "path": "data/precedents/cases/2026-12/1818695.json",
+  "q": "Teyonah Parris as Monica Rambeau?",
+  "event": "Which characters will appear in Avengers: Doomsday?",
+  "slug": "which-characters-will-appear-in-avengers-doomsday",
+  "category": "movies",
+  "mtype": "other",
+  "tags": [
+   "appearance"
+  ],
+  "first_seen": 1797701491,
+  "disputes": 8,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.305,
+   0.695
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "1818699": {
+  "path": "data/precedents/cases/2026-12/1818699.json",
+  "q": "Brie Larson as Captain Marvel?",
+  "event": "Which characters will appear in Avengers: Doomsday?",
+  "slug": "which-characters-will-appear-in-avengers-doomsday",
+  "category": "movies",
+  "mtype": "other",
+  "tags": [
+   "appearance"
+  ],
+  "first_seen": 1797701491,
+  "disputes": 7,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.885,
+   0.115
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "1818700": {
+  "path": "data/precedents/cases/2026-12/1818700.json",
+  "q": "Mark Ruffalo as Hulk?",
+  "event": "Which characters will appear in Avengers: Doomsday?",
+  "slug": "which-characters-will-appear-in-avengers-doomsday",
+  "category": "movies",
+  "mtype": "other",
+  "tags": [
+   "appearance"
+  ],
+  "first_seen": 1797701491,
+  "disputes": 4,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.9995,
+   0.0005
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7730636": {
+  "path": "data/precedents/cases/2026-12/7730636.json",
+  "q": "Robert Downey Jr. as Iron Man?",
+  "event": "Which characters will appear in Avengers: Doomsday?",
+  "slug": "which-characters-will-appear-in-avengers-doomsday",
+  "category": "movies",
+  "mtype": "other",
+  "tags": [
+   "appearance"
+  ],
+  "first_seen": 1797701491,
+  "disputes": 8,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.9995,
+   0.0005
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "2412362": {
+  "path": "data/precedents/cases/2026-12/2412362.json",
+  "q": "Will Lebanon recognize Israel by December 31?",
+  "event": "Which countries will recognize Israel by December 31?",
+  "slug": "which-countries-will-recognize-israel-by-december-31",
+  "category": "syria",
+  "mtype": "other",
+  "tags": [
+   "by_date"
+  ],
+  "first_seen": 1797701491,
+  "disputes": 2,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.0085,
+   0.9915
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "2412367": {
+  "path": "data/precedents/cases/2026-12/2412367.json",
+  "q": "Will Venezuela recognize Israel by December 31?",
+  "event": "Which countries will recognize Israel by December 31?",
+  "slug": "which-countries-will-recognize-israel-by-december-31",
+  "category": "syria",
+  "mtype": "other",
+  "tags": [
+   "by_date"
+  ],
+  "first_seen": 1797701491,
+  "disputes": 2,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.015,
+   0.985
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "2747434": {
+  "path": "data/precedents/cases/2026-12/2747434.json",
+  "q": "Will Hamas agree to disarm by December 31?",
+  "event": "Will Hamas agree to disarm by...?",
+  "slug": "will-hamaz-disarm-by-december-31",
+  "category": "politics",
+  "mtype": "other",
+  "tags": [
+   "by_date"
+  ],
+  "first_seen": 1797701491,
+  "disputes": 2,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.037,
+   0.963
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "3061123": {
+  "path": "data/precedents/cases/2026-12/3061123.json",
+  "q": "Helsingborgs IF vs. Nordic United FC: Nordic United FC O/U 4.5 Corners",
+  "event": "Helsingborgs IF vs. Nordic United FC - Total Corners",
+  "slug": "swe2-hel-nou-2026-07-28-total-corners",
+  "category": "sports",
+  "mtype": "total",
+  "tags": [],
+  "first_seen": 1797701491,
+  "disputes": 1,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.485,
+   0.515
+  ],
+  "outcomes": [
+   "Over",
+   "Under"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "3303356": {
+  "path": "data/precedents/cases/2026-12/3303356.json",
+  "q": "Will the U.S. 30-year Fixed-Rate Mortgage hit 7.50% (HIGH) by December 31, 2026?",
+  "event": "Will the 30-year Mortgage Rate hit __ in 2026?",
+  "slug": "will-the-30-year-mortgage-rate-hit-in-2026",
+  "category": "economy",
+  "mtype": "other",
+  "tags": [
+   "by_date"
+  ],
+  "first_seen": 1797701491,
+  "disputes": 5,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.018,
+   0.982
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "6324659": {
+  "path": "data/precedents/cases/2026-12/6324659.json",
+  "q": "Will the U.S. 30-year Fixed-Rate Mortgage hit 7.75% (HIGH) by December 31, 2026?",
+  "event": "Will the 30-year Mortgage Rate hit __ in 2026?",
+  "slug": "will-the-30-year-mortgage-rate-hit-in-2026",
+  "category": "economy",
+  "mtype": "other",
+  "tags": [
+   "by_date"
+  ],
+  "first_seen": 1797701491,
+  "disputes": 5,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.0145,
+   0.9855
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "3499485": {
+  "path": "data/precedents/cases/2026-12/3499485.json",
+  "q": "Will Sara Nylund be the next Regional Board Chair of Region Västernorrland?",
+  "event": "Next Regional Board Chair of Västernorrland?",
+  "slug": "next-regional-board-chair-of-vasternorrland-20260810084644138",
+  "category": "politics",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1797701491,
+  "disputes": 2,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.9695,
+   0.0305
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "3502786": {
+  "path": "data/precedents/cases/2026-12/3502786.json",
+  "q": "Will Mark Andrews have 124.5+ receiving yards in the 2026-27 NFL regular season?",
+  "event": "Pro Football: Mark Andrews 2026-27 Regular Season Receiving Yards",
+  "slug": "mark-andrews-receiving-yards-2026-27",
+  "category": "sports",
+  "mtype": "other",
+  "tags": [
+   "player_prop"
+  ],
+  "first_seen": 1797701491,
+  "disputes": 2,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.975,
+   0.025
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "3502876": {
+  "path": "data/precedents/cases/2026-12/3502876.json",
+  "q": "Will Kyle Monangai have 249.5+ rushing yards in the 2026-27 NFL regular season?",
+  "event": "Pro Football: Kyle Monangai 2026-27 Regular Season Rushing Yards",
+  "slug": "kyle-monangai-rushing-yards-2026-27",
+  "category": "sports",
+  "mtype": "other",
+  "tags": [
+   "player_prop"
+  ],
+  "first_seen": 1797701491,
+  "disputes": 2,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.97,
+   0.03
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "3503172": {
+  "path": "data/precedents/cases/2026-12/3503172.json",
+  "q": "Will Denzel Boston have 274.5+ receiving yards in the 2026-27 NFL regular season?",
+  "event": "Pro Football: Denzel Boston 2026-27 Regular Season Receiving Yards",
+  "slug": "denzel-boston-receiving-yards-2026-27",
+  "category": "sports",
+  "mtype": "other",
+  "tags": [
+   "player_prop"
+  ],
+  "first_seen": 1797701491,
+  "disputes": 2,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.9935,
+   0.0065
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "3503325": {
+  "path": "data/precedents/cases/2026-12/3503325.json",
+  "q": "Will Davante Adams have 374.5+ receiving yards in the 2026-27 NFL regular season?",
+  "event": "Pro Football: Davante Adams 2026-27 Regular Season Receiving Yards",
+  "slug": "davante-adams-receiving-yards-2026-27",
+  "category": "sports",
+  "mtype": "other",
+  "tags": [
+   "player_prop"
+  ],
+  "first_seen": 1797701491,
+  "disputes": 2,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.9725,
+   0.0275
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "3503617": {
+  "path": "data/precedents/cases/2026-12/3503617.json",
+  "q": "Will Aaron Jones have 224.5+ rushing yards in the 2026-27 NFL regular season?",
+  "event": "Pro Football: Aaron Jones 2026-27 Regular Season Rushing Yards",
+  "slug": "aaron-jones-rushing-yards-2026-27",
+  "category": "sports",
+  "mtype": "other",
+  "tags": [
+   "player_prop"
+  ],
+  "first_seen": 1797701491,
+  "disputes": 2,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.9865,
+   0.0135
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "3503677": {
+  "path": "data/precedents/cases/2026-12/3503677.json",
+  "q": "Will Kenneth Walker III have 524.5+ rushing yards in the 2026-27 NFL regular season?",
+  "event": "Pro Football: Kenneth Walker III 2026-27 Regular Season Rushing Yards",
+  "slug": "kenneth-walker-iii-rushing-yards-2026-27",
+  "category": "sports",
+  "mtype": "other",
+  "tags": [
+   "player_prop"
+  ],
+  "first_seen": 1797701491,
+  "disputes": 2,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.9895,
+   0.0105
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "3709859": {
+  "path": "data/precedents/cases/2026-12/3709859.json",
+  "q": "FK Austria Wien vs. SK Brann Kvinner: 2nd Half O/U 4.5 Total Corners",
+  "event": "FK Austria Wien vs. SK Brann Kvinner - Total Corners",
+  "slug": "uwcl-faw-sbk-2026-09-01-total-corners",
+  "category": "other",
+  "mtype": "total",
+  "tags": [],
+  "first_seen": 1797701491,
+  "disputes": 2,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.5,
+   0.5
+  ],
+  "outcomes": [
+   "Over",
+   "Under"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "3860600": {
+  "path": "data/precedents/cases/2026-12/3860600.json",
+  "q": "Will Russia announce a new forced mobilization by December 31, 2026?",
+  "event": "Will Russia announce a new forced mobilization by...?",
+  "slug": "will-russia-announce-a-new-forced-mobilization-byptptpt",
+  "category": "other",
+  "mtype": "other",
+  "tags": [
+   "by_date"
+  ],
+  "first_seen": 1797701491,
+  "disputes": 2,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.1805,
+   0.8195
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "4275291": {
+  "path": "data/precedents/cases/2026-12/4275291.json",
+  "q": "Queens Park Rangers FC vs. Preston North End FC: O/U 12.5 Total Corners",
+  "event": "Queens Park Rangers FC vs. Preston North End FC - Total Corners",
+  "slug": "elc-qpr-pne-2026-09-19-total-corners",
+  "category": "other",
+  "mtype": "total",
+  "tags": [],
+  "first_seen": 1797701491,
+  "disputes": 2,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.5,
+   0.5
+  ],
+  "outcomes": [
+   "Over",
+   "Under"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "4275307": {
+  "path": "data/precedents/cases/2026-12/4275307.json",
+  "q": "Queens Park Rangers FC vs. Preston North End FC: Total Corners Odd or Even?",
+  "event": "Queens Park Rangers FC vs. Preston North End FC - Total Corners",
+  "slug": "elc-qpr-pne-2026-09-19-total-corners",
+  "category": "other",
+  "mtype": "moneyline",
+  "tags": [],
+  "first_seen": 1797701491,
+  "disputes": 2,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.5,
+   0.5
+  ],
+  "outcomes": [
+   "Odd",
+   "Even"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "4428500": {
+  "path": "data/precedents/cases/2026-12/4428500.json",
+  "q": "PPA - Women's Singles: Nicole Conard vs Julia Ronney",
+  "event": "PPA - Women's Singles: Nicole Conard vs Julia Ronney",
+  "slug": "pb-womens-singles-nicole-conard-vs-julia-ronney-2026-09-15-e9ad5b45",
+  "category": "other",
+  "mtype": "moneyline",
+  "tags": [],
+  "first_seen": 1797701491,
+  "disputes": 2,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.5,
+   0.5
+  ],
+  "outcomes": [
+   "Conard",
+   "Ronney"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "4487265": {
+  "path": "data/precedents/cases/2026-12/4487265.json",
+  "q": "Will the Houthis enter Saudi Arabia by December 31?",
+  "event": "Houthis enter Saudi Arabia by...?",
+  "slug": "houthis-enter-saudi-arabia-byptptpt",
+  "category": "other",
+  "mtype": "other",
+  "tags": [
+   "by_date"
+  ],
+  "first_seen": 1797701491,
+  "disputes": 4,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.048,
+   0.952
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "4713962": {
+  "path": "data/precedents/cases/2026-12/4713962.json",
+  "q": "Russia military action against an EU country by December 31, 2026?",
+  "event": "Russia military action against EU country by...?",
+  "slug": "russia-military-action-against-eu-country-byptptpt",
+  "category": "other",
+  "mtype": "other",
+  "tags": [
+   "by_date"
+  ],
+  "first_seen": 1797701491,
+  "disputes": 13,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.062,
+   0.938
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "5426105": {
+  "path": "data/precedents/cases/2026-12/5426105.json",
+  "q": "Syrian troops enter Yemen by December 31, 2026?",
+  "event": "Syrian troops enter Yemen by...?",
+  "slug": "syrian-troops-enter-yemen-by",
+  "category": "other",
+  "mtype": "other",
+  "tags": [
+   "by_date"
+  ],
+  "first_seen": 1797701491,
+  "disputes": 8,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.095,
+   0.905
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "5560598": {
+  "path": "data/precedents/cases/2026-12/5560598.json",
+  "q": "Sander Granheim: 1+ assists",
+  "event": "IK Start vs. Hamarkameratene - Player Props",
+  "slug": "nor-ik-ham-2026-10-11-player-props",
+  "category": "other",
+  "mtype": "other",
+  "tags": [
+   "player_prop"
+  ],
+  "first_seen": 1797701491,
+  "disputes": 2,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.5,
+   0.5
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "5738330": {
+  "path": "data/precedents/cases/2026-12/5738330.json",
+  "q": "Besfort Zeneli: 1+ assists",
+  "event": "RU Saint-Gilloise vs. Real Sociedad de Fútbol - Player Props",
+  "slug": "uel-usg-rso-2026-10-15-player-props",
+  "category": "sports",
+  "mtype": "other",
+  "tags": [
+   "player_prop"
+  ],
+  "first_seen": 1797701692,
+  "disputes": 5,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.5,
+   0.5
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "5847548": {
+  "path": "data/precedents/cases/2026-12/5847548.json",
+  "q": "Érick Gutiérrez: 1+ shots on target",
+  "event": "Deportivo Toluca FC vs. Atlético San Luis - Player Props",
+  "slug": "mex-tol-asl-2026-10-17-player-props",
+  "category": "sports",
+  "mtype": "other",
+  "tags": [
+   "player_prop"
+  ],
+  "first_seen": 1797701692,
+  "disputes": 2,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.5,
+   0.5
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "5847564": {
+  "path": "data/precedents/cases/2026-12/5847564.json",
+  "q": "Paulinho: 1+ shots on target",
+  "event": "Deportivo Toluca FC vs. Atlético San Luis - Player Props",
+  "slug": "mex-tol-asl-2026-10-17-player-props",
+  "category": "sports",
+  "mtype": "other",
+  "tags": [
+   "player_prop"
+  ],
+  "first_seen": 1797701692,
+  "disputes": 2,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.5,
+   0.5
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "5847592": {
+  "path": "data/precedents/cases/2026-12/5847592.json",
+  "q": "Helinho: 3+ shots on target",
+  "event": "Deportivo Toluca FC vs. Atlético San Luis - Player Props",
+  "slug": "mex-tol-asl-2026-10-17-player-props",
+  "category": "sports",
+  "mtype": "other",
+  "tags": [
+   "player_prop"
+  ],
+  "first_seen": 1797701692,
+  "disputes": 2,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.5,
+   0.5
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "6058947": {
+  "path": "data/precedents/cases/2026-12/6058947.json",
+  "q": "Marco Carnesecchi: 6+ saves",
+  "event": "AFC Ajax vs. Atalanta BC - Player Props",
+  "slug": "col-aja-ata-2026-10-22-player-props",
+  "category": "sports",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1797701692,
+  "disputes": 2,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.5,
+   0.5
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "6185808": {
+  "path": "data/precedents/cases/2026-12/6185808.json",
+  "q": "Jason Kerr: 2+ shots",
+  "event": "Hibernian FC vs. Celtic FC - Player Props",
+  "slug": "scop-hib-cel-2026-10-25-player-props",
+  "category": "sports",
+  "mtype": "other",
+  "tags": [
+   "player_prop"
+  ],
+  "first_seen": 1797701692,
+  "disputes": 2,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.5,
+   0.5
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "6200465": {
+  "path": "data/precedents/cases/2026-12/6200465.json",
+  "q": "Kiko: 1+ shots",
+  "event": "Estoril Praia vs. Moreirense FC - Player Props",
+  "slug": "por-est-mor-2026-10-25-player-props",
+  "category": "sports",
+  "mtype": "other",
+  "tags": [
+   "player_prop"
+  ],
+  "first_seen": 1797701692,
+  "disputes": 2,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.5,
+   0.5
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "6274632": {
+  "path": "data/precedents/cases/2026-12/6274632.json",
+  "q": "Gabriel Delfim: 6+ saves",
+  "event": "CR Flamengo vs. CA Mineiro - Player Props",
+  "slug": "bra-fla-cam-2026-10-26-player-props",
+  "category": "sports",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1797701692,
+  "disputes": 2,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.5,
+   0.5
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "6355892": {
+  "path": "data/precedents/cases/2026-12/6355892.json",
+  "q": "Owen Elding: 1+ assists",
+  "event": "St Mirren FC vs. Hibernian FC - Player Props",
+  "slug": "scop-stm-hib-2026-10-28-player-props",
+  "category": "sports",
+  "mtype": "other",
+  "tags": [
+   "player_prop"
+  ],
+  "first_seen": 1797701692,
+  "disputes": 2,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.5,
+   0.5
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "6765347": {
+  "path": "data/precedents/cases/2026-12/6765347.json",
+  "q": "Will Yossi Cohen receive the second mandate to form a government after the 2026 Israeli election?",
+  "event": "Who will get the second mandate to form a government in Israel by December 31, 2027?",
+  "slug": "who-will-receive-the-second-mandate-to-form-israels-next-government-20261105190000000",
+  "category": "politics",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1797701692,
+  "disputes": 2,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.0005,
+   0.9995
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "6765358": {
+  "path": "data/precedents/cases/2026-12/6765358.json",
+  "q": "Will Gilad Erdan receive the second mandate to form a government after the 2026 Israeli election?",
+  "event": "Who will get the second mandate to form a government in Israel by December 31, 2027?",
+  "slug": "who-will-receive-the-second-mandate-to-form-israels-next-government-20261105190000000",
+  "category": "politics",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1797701692,
+  "disputes": 2,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.0005,
+   0.9995
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7848897": {
+  "path": "data/precedents/cases/2026-12/7848897.json",
+  "q": "Spread: Oregon Ducks (-15.5)",
+  "event": "Southern Jaguars vs. Oregon Ducks",
+  "slug": "cbb-south-ore-2026-12-16",
+  "category": "sports",
+  "mtype": "spread",
+  "tags": [],
+  "first_seen": 1797701692,
+  "disputes": 4,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.9995,
+   0.0005
+  ],
+  "outcomes": [
+   "Oregon Ducks",
+   "Southern Jaguars"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7878324": {
+  "path": "data/precedents/cases/2026-12/7878324.json",
+  "q": "Will the highest temperature in Denver be between 64°F and 65°F on December 19?",
+  "event": "Highest temperature in Denver on December 19?",
+  "slug": "highest-temperature-in-denver-on-december-19-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1797703321,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7877466": {
+  "path": "data/precedents/cases/2026-12/7877466.json",
+  "q": "Will the highest temperature in Chicago be between 42°F and 43°F on December 19?",
+  "event": "Highest temperature in Chicago on December 19?",
+  "slug": "highest-temperature-in-chicago-on-december-19-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1797703521,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7878334": {
+  "path": "data/precedents/cases/2026-12/7878334.json",
+  "q": "Will the highest temperature in Los Angeles be between 78°F and 79°F on December 19?",
+  "event": "Highest temperature in Los Angeles on December 19?",
+  "slug": "highest-temperature-in-los-angeles-on-december-19-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1797703521,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "5549345": {
+  "path": "data/precedents/cases/2026-12/5549345.json",
+  "q": "Will Barrow AFC vs. Forest Green Rovers FC end in a draw?",
+  "event": "Barrow AFC vs. Forest Green Rovers FC",
+  "slug": "enl-bar-fgr-2026-10-24",
+  "category": "sports",
+  "mtype": "moneyline",
+  "tags": [],
+  "first_seen": 1797704323,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ }
+}

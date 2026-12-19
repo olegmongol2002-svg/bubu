@@ -1,0 +1,480 @@
+{
+ "id": "3860600",
+ "condition_id": "0x661991ef5df3c91ae71ffca59d2e4b2fc8a4676402d4a21dfd5d4c179d6519c8",
+ "question": "Will Russia announce a new forced mobilization by December 31, 2026?",
+ "event": "Will Russia announce a new forced mobilization by...?",
+ "slug": "will-russia-announce-a-new-forced-mobilization-byptptpt",
+ "url": "https://polymarket.com/event/will-russia-announce-a-new-forced-mobilization-byptptpt",
+ "category": "other",
+ "event_tags": [],
+ "market_type": "other",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "This market will resolve to \"Yes\" if, by the specified date, 11:59 PM ET, Russia formally announces either:\n\n(i) a new compulsory military mobilization under the existing September 2022 mobilization framework, or an expansion of the categories of citizen to which that framework applies; or\n\n(ii) the establishment or authorization of a new compulsory military mobilization outside the September 2022 mobilization framework.\nOtherwise, this market will resolve to \"No.\"\n\nA qualifying announcement must communicate such a mobilization as a new policy of the Russian State. A formal legal act (e.g., an executive decree) that establishes or authorizes a qualifying mobilization, or expands the categories of citizens subject to one, will qualify as an announcement. Routine military operations not framed as a new policy, or actions not evidenced by any formal act or announcement, will not qualify.\n\nQualifying actions include, but are not limited to:\nannouncing a new wave or phase of mobilization;\nannouncing the expansion of the categories or ages of citizens subject to compulsory mobilization;\nannouncing the authorization of compulsory mobilization call-ups of citizens not subject to compulsory mobilization prior to the authorization; or\nMandating a specific number of new call-ups.\n\nThe following will not qualify: ordinary conscription decrees; electronic summons or draft-register measures; increases to the authorized size of the Armed Forces; routine draft administration; contract-recruitment measures; or new financial recruitment incentives.\n\nReserve training assemblies conducted within the statutory duration limits of Federal Law No. 53-FZ \"On Military Duty and Military Service\" (Article 54), and special assemblies limited to citizens who have voluntarily contracted into the mobilization human reserve will not qualify. However, a reserve-related measure, whether established through a new legal act or under an existing legal framework, will qualify if it is formally announced by the Russian State or established by a formal legal act and satisfies any of the following criteria: \nauthorizes or requires the deployment of compulsorily called-up reserve citizens to the zone of the \"special military operation\" or their assignment to combat formations;\npermits compulsory retention of called-up citizens beyond the statutory duration limits that would otherwise apply to those citizens;\nextends special-assembly-type compulsory service, or any comparable compulsory service obligation, to citizens of the inactive reserve (zapas) who have not voluntarily contracted into the mobilization human reserve; \nestablishes any further new category of compulsory military service for reserve citizens \n\nThe primary resolution sources will be official legal acts and official announcements published or issued by the Russian State.",
+ "resolution_source": "",
+ "event_start": null,
+ "event_end": "2027-01-01T04:59:00Z",
+ "first_seen": 1797701491,
+ "timeline": [
+  {
+   "ts": 1797701491,
+   "status": "disputed",
+   "disputes": 2,
+   "prices": [
+    0.1805,
+    0.8195
+   ],
+   "score": null
+  }
+ ],
+ "comments": [
+  {
+   "ts": 1797701491,
+   "reason": "disputes=2",
+   "items": [
+    {
+     "at": "2026-12-19T17:19",
+     "name": "JaneStreetCorp",
+     "body": "People who point to laws and decrees - and who buy Yes - have not actually read the text of any of these laws or decrees. Federal Law No. 399 contains no element of compulsion whatsoever; likewise, women do not fall into a category subject to mobilization, according to an official statement by the Russian government."
+    },
+    {
+     "at": "2026-12-19T17:08",
+     "name": "Analista.",
+     "body": "The rules list \"announcing the expansion of the categories or ages of citizens subject to compulsory mobilization\" as a qualifying action, and say a formal legal act expanding those categories \"will qualify as an announcement\". Law 399-FZ, published December 16, does that"
+    },
+    {
+     "at": "2026-12-19T17:16",
+     "name": "JaneStreetCorp",
+     "body": "You have not read the text of the law and are misleading people. FZ - 399 stipulates that the law is not retroactive; for women already serving in the military who signed a contract before January 1, 2027, the terms for discharge from the reserve remain unchanged. Any extension of their service period is possible only upon their voluntary request, which in itself rules out any \"compulsion.\" Furthermore, women are generally not subject to mandatory mobilization under the decree on compulsory mobi"
+    },
+    {
+     "at": "2026-12-19T17:07",
+     "name": "Analista.",
+     "body": "Resolving this to No would be a gigascam"
+    },
+    {
+     "at": "2026-12-19T17:20",
+     "name": "rabbyusersuper",
+     "body": "What kind of nonsense are you spouting? The bet on the Yes is 13–16 cents."
+    },
+    {
+     "at": "2026-12-19T17:00",
+     "name": "JaneStreetCorp",
+     "body": "Thus, beyond the fact that the mobilization decree already established that individuals up to the age of 55 could be conscripted, the decree extending the period of service for women has no bearing on compulsory conscription. Women who have signed a contract retain the right to be discharged from the reserve at age 50, and any extension of this period can only occur on a voluntary basis. Furthermore, women do not fall under the category of individuals subject to mobilization under the 2022 decre"
+    },
+    {
+     "at": "2026-12-19T17:00",
+     "name": "JaneStreetCorp",
+     "body": "The decree by the President of the Russian Federation extending the maximum age for women to remain in the reserve - from 50 to 55 years - violates the rules of this market three times over.\n\n1. The decree clarifies that the law is not retroactive; for women already in service, the previous terms for discharge remain in effect, and any transition to the new terms is strictly voluntary (which rules out the element of \"compulsion\").\n2. The 2022 mobilization decree tasks the Ministry of Defense wit"
+    },
+    {
+     "at": "2026-12-19T16:53",
+     "name": "interfaxonline",
+     "body": "\"A formal legal act (e.g., an executive decree) that establishes or authorizes a qualifying mobilization, or expands the categories of citizens subject to one, will qualify as an announcement.\""
+    },
+    {
+     "at": "2026-12-19T16:52",
+     "name": "interfaxonline",
+     "body": "Read the rules carefully. The rules do NOT make statements override legal acts. they say a legal act that expands who's subject to mobilization \"WILL QUALIFY AS AN ANNOUNCEMENT\", on its OWN. none of those official statements is a legal act, and none of them changes 31-FZ art 17. they describe what the government plans to do, not who the law covers"
+    },
+    {
+     "at": "2026-12-19T16:41",
+     "name": "ourdemocracy",
+     "body": "The statement that women are not subject to conscription as part of forced mobilization was made by: Defense Minister Shoigu, the Ministry of Defense, Deputy Prime Minister Dmitry Chernyshenko, Deputy Defense Minister (now retired) Andrei Kartapolov, and Press Secretary to the President of the Russian Federation Dmitry Peskov.\n\nMedia consensus confirms this"
+    },
+    {
+     "at": "2026-12-19T16:51",
+     "name": "interfaxonline",
+     "body": "Do you even read the rules? Even if all five said it, none of them changed the law. statements by officials aren't legal acts. 31-FZ art 17 still says every reservist without a deferment is subject to mobilization, and nobody has passed anything that excludes women\n\nand think about why they kept saying it. you only need to promise \"we won't call women up\" if the law lets you. nobody promises not to call up 80 year olds because the law already rules that out\n\nmedia consensus is about what the gov"
+    },
+    {
+     "at": "2026-12-19T17:04",
+     "name": "JaneStreetCorp",
+     "body": "The Ministry of Defence of the Russian Federation is part of the Russian government, and official statements made by the Ministry of Defence as an institution are classified as statements of the Russian government. The Ministry of Defence issued this in a separate announcement - it was not merely a statement by the Minister himself."
+    },
+    {
+     "at": "2026-12-19T16:30",
+     "name": "UZZ242",
+     "body": "The market’s name sounds very loud. If one were to judge solely by the name, but let’s base our approach on the rules, rather than on a high-sounding name.\n\nUnder Russian law Federal Law No. 31-FZ \"On Mobilization Preparation and Mobilization in the Russian Federation\"—Russian citizens who are in the reserve of the Armed Forces of the Russian Federation are subject to mobilization. Putin’s 2022 decree on mobilization cites this law.\n\nDecember 16th Putin signed law “For female citizens who hold o"
+    },
+    {
+     "at": "2026-12-19T16:37",
+     "name": "rabbyusersuper",
+     "body": "Women in Russia are not subject to mobilization."
+    },
+    {
+     "at": "2026-12-19T16:39",
+     "name": "rabbyusersuper",
+     "body": "\"В рамках проведения частичной мобилизации граждан, пребывающих в запасе, в Вооруженные Силы Российской Федерации, призыв женщин не осуществляется и не планируется в будущем.\n\nЭто касается всех без исключения граждан женского пола, вне зависимости от их семейного положения, наличия детей, и других личных обстоятельств"
+    },
+    {
+     "at": "2026-12-19T16:54",
+     "name": "JaneStreetCorp",
+     "body": "The presidential decree on extending the period of time spent in the military reserve includes a provision stating that the law is not retroactive; for women who signed a contract with the Ministry of Defense before the law came into effect, the existing terms for discharge based on age remain in place.\n\n\"For women who entered into a contract before the amendments took effect, the specific terms for discharge based on age are preserved.\"\n\nThus, beyond the fact that the mobilization decree alread"
+    },
+    {
+     "at": "2026-12-19T16:58",
+     "name": "UZZ242",
+     "body": "Read laws 31-FZ paragraph 17. \n5. Female military personnel who have one or more children under the age of 16, or who are at least 22 weeks pregnant, are entitled to early discharge from military service.\n\nIf no children - Women in Russia are subject to mobilization if they are in military reserve\n\nI should also clarify that it makes no difference what any particular general in Russia might have said regarding the mobilization of women. Russian laws—as well as any mobilization decree signed by P"
+    },
+    {
+     "at": "2026-12-19T17:29",
+     "name": "rabbyusersuper",
+     "body": "Federal Law No. 399 contains no element of compulsion, and women do not fall into a category subject to mobilization"
+    },
+    {
+     "at": "2026-12-19T16:15",
+     "name": "interfaxonline",
+     "body": "Women in Russia are exempt from reserve training (53-FZ art 55 p.1), so for them being in the reserve mainly means one thing: they can be mobilized. That's why keeping women in the reserve 5 years longer isn't \"just a reserve status change\", it's 5 more years liable to compulsory mobilization. (its the law, its not just my argument)"
+    },
+    {
+     "at": "2026-12-19T16:33",
+     "name": "ourdemocracy",
+     "body": "Your argument contradicts (i) of the rules: any expansion of the conscription of citizens subject to mobilization must take place within the framework of the 2022 mobilization decree; otherwise, a new decree or announcement must be issued, in accordance with point (ii) of the rules."
+    },
+    {
+     "at": "2026-12-19T16:35",
+     "name": "ourdemocracy",
+     "body": "(i) a new compulsory military mobilization under the existing September 2022 mobilization framework, or an expansion of the categories of citizen to which that framework applies; \n{According to an official statement from the Ministry of Defence - and from the Minister of Defence personally - the decree does not apply to women.}\n\n(ii) the establishment or authorization of a new compulsory military mobilization outside the September 2022 mobilization framework.\n{No new mobilization has been announ"
+    },
+    {
+     "at": "2026-12-19T16:09",
+     "name": "interfaxonline",
+     "body": "the MoD saying women \"won't be called up\" is a statement about what they will or will not do in the future, not a a law, and the rules ask who is legally subject to compulsory mobilization (31-FZ art 17 still covers every reservist without a deferment, women included), not who the government says it intends to call. The law does not exclude women"
+    },
+    {
+     "at": "2026-12-19T16:18",
+     "name": "Jeanorochka",
+     "body": "how does it matter"
+    },
+    {
+     "at": "2026-12-19T16:20",
+     "name": "ourdemocracy",
+     "body": "No, that’s misleading. The Ministry of Defense is a government body, and its statements meet the standards required for this market. The Ministry spoke not only about the future but also about the present - ask Claude how verb tenses work in the Russian language. full text of the Russian Defense Ministry's statement\n\n\"Under the partial mobilization of reservists into the Armed Forces of the Russian Federation, women are not being called up, and there are no plans to call them up in the future.\"\n"
+    },
+    {
+     "at": "2026-12-19T16:27",
+     "name": "ourdemocracy",
+     "body": "The primary resolution sources will be official legal acts and OFFICIAL ANNOUNCEMENTS published or issued by the Russian State. \"women are not being called up, and there are no plans to call them up in the future.\" the mere administrative management of reservists - such as raising the upper age limit for military service in line with the increase in the retirement age, ensuring that female service members can transition directly from military service into retirement - has nothing to do with mobi"
+    },
+    {
+     "at": "2026-12-19T16:44",
+     "name": "daok",
+     "body": "Proofs that woman can be mobilized are clearly stated jn the law. Below are the proofs that woman did got mobilized:\n- September 24, 2022 — Regional government confirms the mobilization of a female cardiologist.\n\n- September 26, 2022 — Photographic evidence of a mobilization summons issued to a female doctor.\n\n- October 1–7, 2022 — Female nurse mobilized and assigned to a military medical station \n- October 7–17, 2022 — Women in Saint Petersburg receive summonses and file official complaints\nfon"
+    },
+    {
+     "at": "2026-12-19T15:36",
+     "name": "tsybka",
+     "body": "Y-holders"
+    },
+    {
+     "at": "2026-12-19T14:27",
+     "name": "PavelSvimbov",
+     "body": "stop scam!"
+    },
+    {
+     "at": "2026-12-19T14:26",
+     "name": "yetiyetiyeti",
+     "body": "I guess, it's harder than it may seem:\nFederal Law No. 399-FZ of December 16, 2026 raised the maximum reserve age for women from 50 to 55 for officers and from 45 to 50 for all other ranks (Article 53(2) of Federal Law No. 53-FZ).\nThe market rules count an expansion of the ages of citizens \"subject to compulsory mobilization\", but they do not define \"subject to\". If it means \"legally liable to be called up\", the law supports YES: under Article 17(2) of Federal Law No. 31-FZ, all reservists witho"
+    },
+    {
+     "at": "2026-12-19T16:13",
+     "name": "interfaxonline",
+     "body": "for women, being in the reserve really only means one thing: they can be mobilized. they're exempt from reserve training (53-FZ art 55 p.1), so mobilization is the main legal effect left. 5 more years in the reserve = 5 more years liable to mobilization"
+    },
+    {
+     "at": "2026-12-19T16:24",
+     "name": "yetiyetiyeti",
+     "body": "Rule and document wording rarely leaves room for a single, exclusive interpretation - there is always significant ambiguity, which I highlighted earlier. Considering Polymarket’s latest clarifications, the recent updates don't appear sufficient for a YES resolution. Therefore, I believe 85%/15% reflects a fair price."
+    },
+    {
+     "at": "2026-12-19T14:05",
+     "name": "Venedictov",
+     "body": "Stop the scam! Нет никакой новой мобки в России."
+    },
+    {
+     "at": "2026-12-19T13:29",
+     "name": "kilmelt",
+     "body": "лудиков дергает"
+    },
+    {
+     "at": "2026-12-19T12:18",
+     "name": "Jeanorochka",
+     "body": "holy mother of god what kind of freaks are you? listening to random news and going with yesses, then finding more reasons to delude yourself even more and excuse your \"bet\""
+    },
+    {
+     "at": "2026-12-19T12:25",
+     "name": "uohh",
+     "body": "thats exactly what gambling is"
+    },
+    {
+     "at": "2026-12-19T12:10",
+     "name": "uohh",
+     "body": "In Polevskoy case 2А-511/2023, a 43-year-old man challenged his mobilization citing official MoD guidance suggesting a cutoff of 35. The court applied Article 53’s statutory limit of 50 precisely because Decree 647 specified no age limit.\n\nIn Kurgan case 2А-11972/2022, a 48-year-old private made a similar argument. The court explicitly dismissed the MoD guidance he cited as advisory and legally non-binding.\n\nNeither case concerned women, but both illustrate how Russian courts resolve this ambigu"
+    },
+    {
+     "at": "2026-12-19T12:26",
+     "name": "1constant1",
+     "body": "2022 court rulings during an active call-up don't override the rules. The contract requires announcing mobilization \"as a new policy of the Russian State\" and excludes \"routine draft administration.\" Amending peacetime reserve ages in Law 53-FZ isn't a mobilization policy."
+    },
+    {
+     "at": "2026-12-19T12:29",
+     "name": "ourdemocracy",
+     "body": "We searched the Russian court case databases for the cases you cited and could not find them. Please provide case numbers and links. Otherwise these appear to be fabricated or AI-hallucinated citations.\nRulings of Russian city courts are not announcements of the Russian State. City courts are first-instance courts of general jurisdiction in the judicial branch. A ruling in an individual case applies existing law. It neither establishes a new policy nor constitutes a \"formal legal act that establ"
+    },
+    {
+     "at": "2026-12-19T14:59",
+     "name": "OkieDokiePeon",
+     "body": "u must be grifting or banned in google/lmm, both cases are legit and easy to verify (but links are not allowed in comments and u should know that)"
+    },
+    {
+     "at": "2026-12-19T12:08",
+     "name": "CosmicCedar",
+     "body": "time to load up. mobilize!"
+    },
+    {
+     "at": "2026-12-19T11:52",
+     "name": "Raskell",
+     "body": "Russia ofcourse not mobilize."
+    },
+    {
+     "at": "2026-12-19T15:31",
+     "name": "Car",
+     "body": "Lol"
+    },
+    {
+     "at": "2026-12-19T11:48",
+     "name": "bastet9",
+     "body": "Here they go, the usual suspects: AENews, GollumGekko..."
+    },
+    {
+     "at": "2026-12-19T11:30",
+     "name": "insanegoose",
+     "body": "Car, just submit the second proposal already and let’s get this over with."
+    },
+    {
+     "at": "2026-12-19T11:02",
+     "name": "dfupagain",
+     "body": "The connection to the September 2022 framework is substantiated by Russian court decision 2А-576/2023, which explicitly applies Article 53’s reserve age limits to that specific partial mobilization decree. The Defence Ministry stated that calling up women was not planned, which is legally distinct from women being exempt from mobilization. The four reserve criteria are additional qualifying provisions, with no language making them exhaustive or overriding the explicit age-expansion clause. Wheth"
+    },
+    {
+     "at": "2026-12-19T11:13",
+     "name": "ourdemocracy",
+     "body": "You are misrepresenting the facts; the Ministry of Defense stated the following in an official announcement: /TASS/ Women are not subject to the partial mobilization call-up"
+    },
+    {
+     "at": "2026-12-19T11:18",
+     "name": "ourdemocracy",
+     "body": "This is an official statement from the Ministry of Defense regarding forced mobilization in 2022, dated October 13, 2022. According to this official statement from the Russian Federation, women are not being conscripted under the 2022 mobilization decree. There has been no new mobilization decree since that time. \n\n\"В рамках проведения частичной мобилизации граждан, пребывающих в запасе, в Вооруженные силы Российской Федерации, призыв женщин не осуществляется и не планируется в будущем. Это каса"
+    },
+    {
+     "at": "2026-12-19T11:40",
+     "name": "uohh",
+     "body": "good point actually"
+    },
+    {
+     "at": "2026-12-19T11:47",
+     "name": "dfupagain",
+     "body": "The official Russian statement says women were not being called up and there were no plans to call them up in the future. It does not state that women were legally exempt from compulsory mobilization. Article 17 continues to establish mobilization liability for eligible reservists, and Russian courts have explicitly applied Article 53’s age limits to the September 2022 decree. The distinction between having the legal authority to mobilize someone and intending to exercise that authority is preci"
+    },
+    {
+     "at": "2026-12-19T11:51",
+     "name": "ourdemocracy",
+     "body": "You are conflating the definition of mobilization under the Russian Federation’s mobilization law with the 2022 mobilization decree. According to point (i) and the established criteria, an expansion of the categories of citizens subject to mobilization only qualifies as such if it pertains to the categories of individuals called up under the 2022 mobilization framework, or if a new mobilization law is enacted. Expanding the scope of mobilization outside the parameters of the 2022 mobilization do"
+    },
+    {
+     "at": "2026-12-19T13:20",
+     "name": "dfupagain",
+     "body": "Okay. That makes sense. thanks"
+    },
+    {
+     "at": "2026-12-19T09:53",
+     "name": "ShamilLegenda",
+     "body": "The rules require an act that \"communicates such a mobilization as a new policy\" and set 4 strict criteria for 53-FZ reserve measures - Law 399-FZ meets none of them and doesn't even mention mobilization. Russia passed the exact same +5-year reserve age hike for men in 2023, and nobody called that a \"new forced mobilization\"."
+    },
+    {
+     "at": "2026-12-19T08:49",
+     "name": "SvetlanaRus",
+     "body": "Nothing new has happened. Just another supid manipulation."
+    },
+    {
+     "at": "2026-12-19T09:30",
+     "name": "daok",
+     "body": "Svetlana! Is that you? \n\nConsider Svetlana, a 44-year-old nurse from Novosibirsk. She's never served a day in the Russian military, never signed a military contract and has absolutely no intention of fighting in a war.\n\nNevertheless, because of her nursing qualification, she is legally required to be registered in the military reserve. She holds a non-officer rank, is medically fit and has no applicable exemption or deferment.\n\nSvetlana turns 45 in February 2027. Under the previous law, she was "
+    },
+    {
+     "at": "2026-12-19T09:42",
+     "name": "1constant1",
+     "body": "Svetlana is required to remain in the reserve for five additional years. She is NOT required to undergo compulsory military service for five additional years. These are two different legal obligations.\n\nOn October 14, 2022, the Russian Ministry of Defence explicitly stated that women were not being called up under partial mobilization and that no such call-ups were planned.\n\nCan you show where Federal Law 399-FZ changes that mobilization policy or expands the scope of the September 2022 mobiliza"
+    },
+    {
+     "at": "2026-12-19T09:44",
+     "name": "SvetlanaRus",
+     "body": "You idiot, there is no forced mobilization in Russia."
+    },
+    {
+     "at": "2026-12-19T08:18",
+     "name": "TerreMoto",
+     "body": "You guys need to accept that on Polymarket you're not betting on the event. You're betting on what the imbecile rule writer meant and he has no idea either."
+    },
+    {
+     "at": "2026-12-19T07:09",
+     "name": "LevantLeverage",
+     "body": "There can be no future for the depraved"
+    },
+    {
+     "at": "2026-12-19T06:47",
+     "name": "ourdemocracy",
+     "body": "According to the official position of the Russian Ministry of Defense, women have never been part of the mobilization decree and are not subject to it; therefore, raising the age limit for women in the military reserve does not expand the criteria for mobilization, as women do not constitute a category of individuals subject to mobilization."
+    },
+    {
+     "at": "2026-12-19T07:32",
+     "name": "daok",
+     "body": "Thats not true. Law explicitly says that woman can be mobilized + Russian General Staff spokesperson explicitly acknowledged that women could fill certain positions under partial mobilization:\n- Presidential Decree No. 647. The published text contains no blanket exemption for women. It refers to citizens of the Russian Federation regardless of gender. \n- Federal legislation. Article 52 of 53-FZ explicitly includes women with military occupational specialties in the reserve. Article 17(2) of 31-F"
+    },
+    {
+     "at": "2026-12-19T07:32",
+     "name": "daok",
+     "body": "Who are you trying to mislead. Anyone can ask claude: \"can woman be mobilized?\""
+    },
+    {
+     "at": "2026-12-19T07:37",
+     "name": "ourdemocracy",
+     "body": "The article you cite, along with the quotations from Tsimlyansky, suggests only a \"potential possibility\" of conscripting women; however, in terms of the timeline, this same article was subsequently refuted by the official position of the Ministry of Defence and a statement from the Minister of Defence. Thus, even this \"theoretical\" conscription of women has been dismissed by the official stance of the Russian Federation."
+    },
+    {
+     "at": "2026-12-19T07:38",
+     "name": "ourdemocracy",
+     "body": "A formal act counts as such if it \"expands the categories of citizens subject to\" mobilization. Law No. 399-FZ extends the time spent in the reserve for a category that the state has officially exempted from mobilization. In effect, this expands the category of those who are *not* subject to mobilization - rather than those who *are*.\n\ntry harder"
+    },
+    {
+     "at": "2026-12-19T07:40",
+     "name": "ourdemocracy",
+     "body": "Claude is not an official statement from the Russian Federation."
+    },
+    {
+     "at": "2026-12-19T06:45",
+     "name": "ourdemocracy",
+     "body": "The Ministry of Defence (official announcements by the Russian State), stated on October 14, 2022: \"No women are being called up as part of the mobilization process, nor are any such call-ups planned for the future.\" It added: \"This applies to all women, regardless of their marital status, whether they have children, or any other personal circumstances.\"\n\nShoigu, Minister of Defense, October 1, 2022.\nShoigu stated that women liable for military service would not be called up as part of the mobil"
+    },
+    {
+     "at": "2026-12-19T06:40",
+     "name": "hopedieslast",
+     "body": "If Russia did actually announce a new forced mobilization, it would be well understood and reported in all the major headlines. The serial scammers trying to resolve to YES are finding quirks, special readings and long-winded interpretations of the rules that have nothing to with the intent of Putin’s decrees or Russia’s mobilization needs. Instead of betting on clear outcomes, they are trying to do 20x on a long shot bet by massaging the rules and manufacturing narratives. This isn’t price disc"
+    },
+    {
+     "at": "2026-12-19T05:48",
+     "name": "Serega-pro",
+     "body": "I believe it’s NO. This new law concerns reserve status and contract service, not compulsory mobilization."
+    },
+    {
+     "at": "2026-12-19T05:56",
+     "name": "Car",
+     "body": "reserve status is what decides who can be mobilized though. 31-FZ art 17 says everyone in the reserve without a deferment is subject to mobilization. so keeping women in the reserve 5 years longer means 5 more years they can be called up. the contract service part (art 49) is voluntary and i agree it doesn't count, but the reserve part (art 53) is automatic"
+    },
+    {
+     "at": "2026-12-19T05:38",
+     "name": "Car",
+     "body": "If you are using a 4 year old quote as your best argument good luck"
+    },
+    {
+     "at": "2026-12-19T05:42",
+     "name": "1constant1",
+     "body": "Have you already bought a \"NO\" position on your hedge account?"
+    },
+    {
+     "at": "2026-12-19T05:37",
+     "name": "Car",
+     "body": "There is NO exception for women in the 2022 law"
+    },
+    {
+     "at": "2026-12-19T05:35",
+     "name": "Car",
+     "body": "gives me confidence the second top holder has no clue what he is talking about"
+    },
+    {
+     "at": "2026-12-19T05:37",
+     "name": "1constant1",
+     "body": "Let’s put up a 100k$. Show some confidence instead of just running your mouth"
+    },
+    {
+     "at": "2026-12-19T05:34",
+     "name": "ourdemocracy",
+     "body": "In 2022, the Ministry of Defense stated that mobilization does not apply to women and that they will not be conscripted in the future. The primary resolution sources will be official legal acts and official announcements published or issued by the Russian State.\n\n@Car try harder"
+    },
+    {
+     "at": "2026-12-19T05:37",
+     "name": "Car",
+     "body": "Thats 4 years old dude. a ministry comment from 2022 isn't a legal act, and it came 4 years before this law. what they said was that calling up women \"isn't happening and isn't planned\", that's about their plans, not about who the law covers. the law (31-FZ art 17) still makes everyone in the reserve without a deferment subject to mobilization, no exception for women\n\nthe rules list legal acts first for a reason. 399-FZ is the most recent official legal act, and it keeps women in the reserve 5 y"
+    },
+    {
+     "at": "2026-12-19T05:34",
+     "name": "Car",
+     "body": "im going to leave this here. you are wrong and you will find out soon. good luck"
+    },
+    {
+     "at": "2026-12-19T05:31",
+     "name": "Car",
+     "body": "Is this guy just copy pasting stuff from his hallucinating AI?"
+    },
+    {
+     "at": "2026-12-19T05:30",
+     "name": "ourdemocracy",
+     "body": "The text of the new Russian law allows women who have reached the age of 45 to voluntarily submit an application to extend their service contract - up to age 50, and, for officers, from age 50 to 55. The law explicitly states that this is not forced; an extension occurs only upon the submission of an application by an individual who expresses a desire to continue their service after reaching the specified age."
+    },
+    {
+     "at": "2026-12-19T05:33",
+     "name": "Car",
+     "body": "the law doesn't say that. it's 4 pages, anyone can read it on the official portal\n\nart 1 has two changes and neither needs an application:\n- art 49: max age for military SERVICE for women goes from 45 to 50\n- art 53: max age for staying in the RESERVE goes from 50 to 55 for officers, 45 to 50 for others\n\nthere's no \"application to extend\" anywhere in art 1. the numbers just change. also 50 to 55 for officers is the reserve limit, not a service contract limit\n\nthe only application in the whole la"
+    },
+    {
+     "at": "2026-12-19T05:27",
+     "name": "ourdemocracy",
+     "body": "The extension of the age limit for women from 45 to 50 is \"voluntary\" and takes effect upon the individual's submission of a formal request. This is explicitly stated in the text of the decree: Svetlana, from the city of Novosibirsk, is not required to remain in service until the age of 50; rather, she has the right—based on her own desire and a submitted application - to remain in the reserve until age 50, instead of 45. This is stated verbatim in the text of the law.\n\n@Car is a fraud."
+    },
+    {
+     "at": "2026-12-19T05:30",
+     "name": "Car",
+     "body": "You are mixing up the laws. that's not what the law says. the application part is art 2 p.4 and it only covers women who already aged out BEFORE jan 1 2027. it says women aged 50-54 with officer ranks and women aged 45-49 with other ranks, who were retired before jan 1 2027 because they hit the old age limit, \"have the right to submit an application\" to go back on the register and into the reserve\n\nso women who ALREADY left the reserve can apply to come back. that part is voluntary, agreed\n\nsvet"
+    },
+    {
+     "at": "2026-12-19T05:35",
+     "name": "1constant1",
+     "body": "Even if that's how Art. 2 p. 4 works, it still doesn't trigger a YES. The rules explicitly require announcing compulsory mobilization \"as a new policy of the Russian State\" and exclude \"routine draft administration.\" Adjusting peacetime reserve age limits in Law 53-FZ without an actual mobilization decree is purely administrative it doesn't establish or expand any compulsory mobilization. Nice pump on the 10-share badge though."
+    },
+    {
+     "at": "2026-12-19T05:43",
+     "name": "Car",
+     "body": "\"routine draft administration\" is about the draft, meaning conscription: call-up campaigns, deferments, paperwork for 18-30 year olds. this is the reserve age limit, a different thing. changing who can be mobilized isn't routine, the rules list it as a yes by name: \"the expansion of the categories or ages of citizens subject to compulsory mobilization\"\n\nand there is a mobilization decree, 647 from sept 2022, never cancelled. part (i) is literally about the existing 2022 framework: a new mobiliza"
+    },
+    {
+     "at": "2026-12-19T05:22",
+     "name": "Car",
+     "body": "Consider Svetlana, a 44-year-old nurse from Novosibirsk. She's never served a day in the Russian military, never signed a military contract and has absolutely no intention of fighting in a war.\n\nNevertheless, because of her nursing qualification, she is legally required to be registered in the military reserve. She holds a non-officer rank, is medically fit and has no applicable exemption or deferment.\n\nSvetlana turns 45 in February 2027. Under the previous law, she was just two months away from"
+    },
+    {
+     "at": "2026-12-19T05:24",
+     "name": "ourdemocracy",
+     "body": "The primary resolution sources will be official legal acts and official announcements published or issued by the Russian State."
+    },
+    {
+     "at": "2026-12-19T05:28",
+     "name": "Car",
+     "body": "Exactly. The legal acts im quoting"
+    }
+   ]
+  }
+ ],
+ "scanner_flags": [],
+ "max_disputes": 2,
+ "price_at_first_dispute": [
+  0.1805,
+  0.8195
+ ],
+ "final": null,
+ "tags": [
+  "by_date"
+ ]
+}

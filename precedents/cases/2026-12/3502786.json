@@ -1,0 +1,49 @@
+{
+ "id": "3502786",
+ "condition_id": "0x466f479f1c90eeee9f27431388cd37eaed71ad53a913d7e67ebfc83d1c811374",
+ "question": "Will Mark Andrews have 124.5+ receiving yards in the 2026-27 NFL regular season?",
+ "event": "Pro Football: Mark Andrews 2026-27 Regular Season Receiving Yards",
+ "slug": "mark-andrews-receiving-yards-2026-27",
+ "url": "https://polymarket.com/event/mark-andrews-receiving-yards-2026-27",
+ "category": "sports",
+ "event_tags": [
+  "nfl",
+  "sports",
+  "football",
+  "mark-andrews",
+  "season-stats"
+ ],
+ "market_type": "other",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "This market will resolve to \"Yes\" if the number of receiving yards Mark Andrews records during the 2026-27 NFL regular season equals or exceeds 124.5. Otherwise, this market will resolve to \"No\".\n\nIf Mark Andrews does not play in the 2026-27 NFL regular season for any reason, this market will resolve to \"No\".\n\nIf the 2026-27 NFL regular season is shortened, truncated, or ends early for any reason, the outcome shall be determined using available official data for completed games.\n\nIf the 2026-27 NFL regular season is cancelled, postponed after January 26, 2027, 11:59 PM ET, or it cannot be determined how many receiving yards Mark Andrews recorded within that timeframe, this market will resolve to \"50-50\".\n\nThe resolution source for this market will be official information from the NFL; however, a consensus of credible reporting may also be used.",
+ "resolution_source": "",
+ "event_start": null,
+ "event_end": "2027-01-27T04:59:00Z",
+ "first_seen": 1797701491,
+ "timeline": [
+  {
+   "ts": 1797701491,
+   "status": "disputed",
+   "disputes": 2,
+   "prices": [
+    0.975,
+    0.025
+   ],
+   "score": null
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [],
+ "max_disputes": 2,
+ "price_at_first_dispute": [
+  0.975,
+  0.025
+ ],
+ "final": null,
+ "tags": [
+  "player_prop"
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "id": "3061123",
+ "condition_id": "0x42ac182e68cabf9f636c4dff1992bfd050cdf951d6fb9504659a6b04c0a749e2",
+ "question": "Helsingborgs IF vs. Nordic United FC: Nordic United FC O/U 4.5 Corners",
+ "event": "Helsingborgs IF vs. Nordic United FC - Total Corners",
+ "slug": "swe2-hel-nou-2026-07-28-total-corners",
+ "url": "https://polymarket.com/event/swe2-hel-nou-2026-07-28-total-corners",
+ "category": "sports",
+ "event_tags": [
+  "sports",
+  "games",
+  "soccer",
+  "swe2"
+ ],
+ "market_type": "total",
+ "outcomes": [
+  "Over",
+  "Under"
+ ],
+ "rules": "In the upcoming Superettan game between Helsingborgs IF and Nordic United FC, scheduled for July 28, 2026 at 1:00 PM ET: This market will resolve to \"Over\" if Nordic United FC takes 5 or more corners within the first 90 minutes of regular play plus stoppage time. If Nordic United FC takes fewer than 5 corners within the first 90 minutes of regular play plus stoppage time, this market will resolve to \"Under\". This market is based solely on corners taken by Nordic United FC, not the combined number of corners taken by both teams. Markets on number of corners refer to corners taken, not corners awarded. Corners awarded but not taken will not count. Corners awarded during extra time or penalty shootouts do not count. If the game is postponed, this market will remain open until the game has been completed. If the game is canceled entirely, with no make-up game, this market will resolve 50-50. The primary resolution source for this market is the official statistics of the event as recognized by the governing body or event organizers. However, if the governing body or event organizers have not published final match statistics within 24 hours after the event's conclusion, a consensus of credible reporting may be used instead. All markets will settle based on the official final result as recognized by the governing body or event organizers. Revisions to officially declared final scores made after market resolution will not be accounted for in determining the outcome.",
+ "resolution_source": "https://www.superettan.se/",
+ "event_start": "2026-07-28T17:00:00Z",
+ "event_end": "2026-07-28T17:00:00Z",
+ "first_seen": 1797701491,
+ "timeline": [
+  {
+   "ts": 1797701491,
+   "status": "disputed",
+   "disputes": 1,
+   "prices": [
+    0.485,
+    0.515
+   ],
+   "score": null
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [],
+ "max_disputes": 1,
+ "price_at_first_dispute": [
+  0.485,
+  0.515
+ ],
+ "final": null,
+ "tags": []
+}

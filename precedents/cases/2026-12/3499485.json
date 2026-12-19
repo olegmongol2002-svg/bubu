@@ -1,0 +1,49 @@
+{
+ "id": "3499485",
+ "condition_id": "0x5af9c4babd202943313ce3d450cde80070b44ba20f7465eec72abd8d4551f535",
+ "question": "Will Sara Nylund be the next Regional Board Chair of Region Västernorrland?",
+ "event": "Next Regional Board Chair of Västernorrland?",
+ "slug": "next-regional-board-chair-of-vasternorrland-20260810084644138",
+ "url": "https://polymarket.com/event/next-regional-board-chair-of-vasternorrland-20260810084644138",
+ "category": "politics",
+ "event_tags": [
+  "sweden",
+  "politics",
+  "elections",
+  "global-elections",
+  "international-election-props",
+  "sweden-regional-elections",
+  "sweden-elections"
+ ],
+ "market_type": "other",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "Regional elections to elect the Regional Council of Västernorrland, Sweden are scheduled to take place on September 13, 2026.\n\nThis market will resolve to the next individual who officially assumes the office of Chair of the Regional Board of Region Västernorrland following the 2026 Swedish regional elections.\n\nTo count for resolution, the individual must be formally elected by the relevant regional council as Chair of the Regional Board. Any interim or caretaker Chair will not count toward the resolution of this market.\n\nIf no such Chair takes office by March 31, 2027, 11:59 PM ET, this market will resolve to “Other”.\n\nThe primary resolution source for this market will be official information from the government of Sweden and Region Västernorrland; however, a consensus of credible reporting may also be used.",
+ "resolution_source": "",
+ "event_start": null,
+ "event_end": "2026-09-14T03:59:00Z",
+ "first_seen": 1797701491,
+ "timeline": [
+  {
+   "ts": 1797701491,
+   "status": "disputed",
+   "disputes": 2,
+   "prices": [
+    0.9695,
+    0.0305
+   ],
+   "score": null
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [],
+ "max_disputes": 2,
+ "price_at_first_dispute": [
+  0.9695,
+  0.0305
+ ],
+ "final": null,
+ "tags": []
+}

@@ -1,0 +1,41 @@
+{
+ "id": "3709859",
+ "condition_id": "0xee8310d2b7de0dcea72d136a6121e94080283a74bb64a4ec82017aeda56b7edd",
+ "question": "FK Austria Wien vs. SK Brann Kvinner: 2nd Half O/U 4.5 Total Corners",
+ "event": "FK Austria Wien vs. SK Brann Kvinner - Total Corners",
+ "slug": "uwcl-faw-sbk-2026-09-01-total-corners",
+ "url": "https://polymarket.com/event/uwcl-faw-sbk-2026-09-01-total-corners",
+ "category": "other",
+ "event_tags": [],
+ "market_type": "total",
+ "outcomes": [
+  "Over",
+  "Under"
+ ],
+ "rules": "In the upcoming UEFA Women's Champions League game between FK Austria Wien and SK Brann Kvinner, scheduled for September 1, 2026 at 12:00 PM ET: This market will resolve to \"Over\" if there are 5 or more total corners taken by both teams in the second half. If the total number of second-half corners is fewer than 5, this market will resolve to \"Under\". This market refers only to corners taken after the second half begins and before the end of the first 90 minutes of regular play plus second-half stoppage time. First-half corners, extra time, and penalty shootouts do not count. Markets on number of corners refer to corners taken, not corners awarded. Corners awarded but not taken will not count. If the game is postponed, this market will remain open until the game has been completed. If the game is canceled entirely, with no make-up game, this market will resolve 50-50. The primary resolution source for this market is the official statistics published by the governing body or event organizers. If the governing body or event organizers have not published final statistics within 24 hours of the event's conclusion, data from Flashscore may be used; if Flashscore data is unavailable, data from Sofascore may be used; if neither is available, a consensus of credible reporting may be used. Revisions to officially published final statistics made after market resolution will not be considered in determining the outcome. If no acceptable data is available within 48 hours of the event's conclusion, this market will resolve 50-50.",
+ "resolution_source": "https://www.uefa.com/womenschampionsleague/",
+ "event_start": "2026-09-01T16:00:00Z",
+ "event_end": "2026-09-01T16:00:00Z",
+ "first_seen": 1797701491,
+ "timeline": [
+  {
+   "ts": 1797701491,
+   "status": "disputed",
+   "disputes": 2,
+   "prices": [
+    0.5,
+    0.5
+   ],
+   "score": null
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [],
+ "max_disputes": 2,
+ "price_at_first_dispute": [
+  0.5,
+  0.5
+ ],
+ "final": null,
+ "tags": []
+}

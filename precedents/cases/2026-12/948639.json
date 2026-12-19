@@ -1,0 +1,45 @@
+{
+ "id": "948639",
+ "condition_id": "0x41e7c27975bd53fe08a5ab30960934bfea92b60b88f56ee9d9b42b8b0c97d98d",
+ "question": "Will David Sacks leave the Trump administration before 2027?",
+ "event": "Who will leave Trump Administration before 2027?",
+ "slug": "who-will-leave-trump-administration-before-2027",
+ "url": "https://polymarket.com/event/who-will-leave-trump-administration-before-2027",
+ "category": "politics",
+ "event_tags": [
+  "politics",
+  "trump",
+  "cabinet-shakeup"
+ ],
+ "market_type": "other",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "This market will resolve to “Yes” if it is announced that that the listed individual will leave the Trump Administration, or otherwise ceases to be a member of administration by December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to “No”.\n\nAn announcement of the listed individual's resignation/removal before this market's end date will immediately resolve this market to \"Yes\", regardless of when the announced resignation/removal goes into effect.\n\nThe Trump administration includes individuals formally appointed by Donald Trump to roles within the U.S. federal government, such as Cabinet members, Executive Office staff, senior policy advisors, ambassadors, or White House staff whose appointments are publicly announced by official government channels.\n\nThe primary resolution source will be official information from the Trump administration, however a consensus of credible reopening may also be used.",
+ "resolution_source": "",
+ "event_start": null,
+ "event_end": "2027-01-01T04:59:00Z",
+ "first_seen": 1797701491,
+ "timeline": [
+  {
+   "ts": 1797701491,
+   "status": "disputed",
+   "disputes": 4,
+   "prices": [
+    0.0365,
+    0.9635
+   ],
+   "score": null
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [],
+ "max_disputes": 4,
+ "price_at_first_dispute": [
+  0.0365,
+  0.9635
+ ],
+ "final": null,
+ "tags": []
+}
