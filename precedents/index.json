@@ -1535,5 +1535,25 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "7919317": {
+  "path": "data/precedents/cases/2026-12/7919317.json",
+  "q": "Games Total: O/U 2.5",
+  "event": "Counter-Strike: ENCELADE vs POOHANK (BO3) - CCT Europe Contenders #12 Playoffs",
+  "slug": "cs2-encela-poo-2026-12-19",
+  "category": "esports",
+  "mtype": "games_total",
+  "tags": [],
+  "first_seen": 1797743245,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Over",
+   "Under"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }
