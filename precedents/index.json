@@ -1515,5 +1515,25 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "7803313": {
+  "path": "data/precedents/cases/2026-12/7803313.json",
+  "q": "Spread: FC Basel 1893 (-1.5)",
+  "event": "FC Basel 1893 vs. FC Zurich - More Markets",
+  "slug": "sui-fcb-fcz-2026-12-19-more-markets",
+  "category": "sports",
+  "mtype": "spread",
+  "tags": [],
+  "first_seen": 1797730411,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "FC Basel 1893",
+   "FC Zurich"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }
