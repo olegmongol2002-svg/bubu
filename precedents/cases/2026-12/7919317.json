@@ -34,7 +34,19 @@
    "score": "11-13,13-0,13-5|2-1|Bo3"
   }
  ],
- "comments": [],
+ "comments": [
+  {
+   "ts": 1797746748,
+   "reason": "disputes=0",
+   "items": [
+    {
+     "at": "2026-12-20T06:02",
+     "name": "MoNasy",
+     "body": "ENCELADE – POOHANK what is going on for this game, why the game 2 has no winner, and why over/under sessions is so low on sell"
+    }
+   ]
+  }
+ ],
  "scanner_flags": [
   "CHEAP_WINNER"
  ],

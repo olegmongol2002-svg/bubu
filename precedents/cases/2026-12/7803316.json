@@ -1,0 +1,45 @@
+{
+ "id": "7803316",
+ "condition_id": "0x01afda592273867fc112c788d2be4ccc34000000000000000000000000000000",
+ "question": "Spread: FC Zurich (-2.5)",
+ "event": "FC Basel 1893 vs. FC Zurich - More Markets",
+ "slug": "sui-fcb-fcz-2026-12-19-more-markets",
+ "url": "https://polymarket.com/event/sui-fcb-fcz-2026-12-19-more-markets",
+ "category": "sports",
+ "event_tags": [
+  "sports",
+  "games",
+  "soccer",
+  "switzerland-super-league"
+ ],
+ "market_type": "spread",
+ "outcomes": [
+  "FC Zurich",
+  "FC Basel 1893"
+ ],
+ "rules": "In the upcoming Switzerland Super League game between FC Basel 1893 and FC Zurich, originally scheduled for Saturday, December 19, 2026 at 2:30 PM ET (as of creation of the first market related to the event):\n\nThis market will resolve to \"FC Zurich\" if FC Zurich win the game by 3 or more goals.\n\nOtherwise, this market will resolve to \"FC Basel 1893\".\n\nIf this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand. Otherwise, the following no-result provisions apply. If the game is canceled, does not start by Monday, December 21, 2026, 11:59 PM ET, or is abandoned with no official result by that time, this market will resolve 50-50.\n\nThe following abandonment rules apply only when this market's outcome was not already definitively determined under its rules before abandonment. If the game is abandoned, this market will resolve according to the official ruling of the governing body or event organizers on the abandoned game. If a result is awarded by Monday, December 21, 2026, 11:59 PM ET that determines this market's outcome, this market will resolve based on the awarded result, regardless of the score as played. If no such result is awarded and the result as played at the time of abandonment is declared to stand by Monday, December 21, 2026, 11:59 PM ET, this market will resolve based on the game as played. If the game is replayed or resumed from the point of abandonment and has an official result by Monday, December 21, 2026, 11:59 PM ET, this market will resolve based on the completed result. In any other case, this market will resolve 50-50.\n\nThis market refers only to the outcome within the first 90 minutes of regular play plus stoppage time.\n\nRecognizable abbreviations, alternate or erroneous spellings, sponsor names, regional identifiers, and minor formatting differences in a team's or player's name will not affect resolution, provided the intended team or player can be clearly and uniquely identified as a participant in the listed fixture or competition. If a listed name has no reasonable connection to any participant, or could reasonably refer to more than one participant such that the intended team or player cannot be determined, this market will resolve as it would if the listed fixture had been canceled entirely; a listed participant who cannot be identified does not count as inactive or absent. The primary resolution source for this market will be official match information from Switzerland Super League (https://www.football.ch/super-league/). If the governing body or event organizers have not published final statistics within 2 hours of the event's conclusion, data from Flashscore may be used; if Flashscore data is unavailable, data from Sofascore may be used; if neither is available, a consensus of credible reporting may be used. Revisions to officially declared final scores made after market resolution will not be accounted for in determining the outcome. If no acceptable data is available within 24 hours of the event's conclusion, this market will resolve 50-50, or to \"Draw\" where applicable.",
+ "resolution_source": "https://www.football.ch/super-league/",
+ "event_start": "2026-12-19T19:30:00Z",
+ "event_end": "2026-12-19T19:30:00Z",
+ "first_seen": 1797748798,
+ "timeline": [
+  {
+   "ts": 1797748798,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.4795,
+    0.5205
+   ],
+   "score": null
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "CONTESTED"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": []
+}

@@ -1555,5 +1555,45 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "7803316": {
+  "path": "data/precedents/cases/2026-12/7803316.json",
+  "q": "Spread: FC Zurich (-2.5)",
+  "event": "FC Basel 1893 vs. FC Zurich - More Markets",
+  "slug": "sui-fcb-fcz-2026-12-19-more-markets",
+  "category": "sports",
+  "mtype": "spread",
+  "tags": [],
+  "first_seen": 1797748798,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "FC Zurich",
+   "FC Basel 1893"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7906135": {
+  "path": "data/precedents/cases/2026-12/7906135.json",
+  "q": "Dota 2: Zero Tenacity vs Team Synapse (BO3) - CIS Battle Group Stage",
+  "event": "Dota 2: Zero Tenacity vs Team Synapse (BO3) - CIS Battle Group Stage",
+  "slug": "dota2-z10-synaps-2026-12-19",
+  "category": "esports",
+  "mtype": "moneyline",
+  "tags": [],
+  "first_seen": 1797749625,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Zero Tenacity",
+   "Team Synapse"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }
