@@ -1595,5 +1595,25 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "7803345": {
+  "path": "data/precedents/cases/2026-12/7803345.json",
+  "q": "FC Basel 1893 vs. FC Zurich: FC Zurich O/U 1.5",
+  "event": "FC Basel 1893 vs. FC Zurich - More Markets",
+  "slug": "sui-fcb-fcz-2026-12-19-more-markets",
+  "category": "sports",
+  "mtype": "total",
+  "tags": [],
+  "first_seen": 1797767955,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Over",
+   "Under"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }
