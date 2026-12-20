@@ -1756,5 +1756,25 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "7898373": {
+  "path": "data/precedents/cases/2026-12/7898373.json",
+  "q": "Will the highest temperature in Los Angeles be between 70°F and 71°F on December 20?",
+  "event": "Highest temperature in Los Angeles on December 20?",
+  "slug": "highest-temperature-in-los-angeles-on-december-20-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1797801647,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }
