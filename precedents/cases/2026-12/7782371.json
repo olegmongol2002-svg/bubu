@@ -1,0 +1,60 @@
+{
+ "id": "7782371",
+ "condition_id": "0x011ba3a8291c15b502dc219efe3b82c553000000000000000000000000000000",
+ "question": "M25 Punta Cana: Tomas Luna vs Johan David Hernandez Vargas",
+ "event": "M25 Punta Cana: Tomas Luna vs Johan David Hernandez Vargas",
+ "slug": "itf-luna1-vargas3-2026-12-13",
+ "url": "https://polymarket.com/event/itf-luna1-vargas3-2026-12-13",
+ "category": "sports",
+ "event_tags": [
+  "tennis",
+  "sports",
+  "games"
+ ],
+ "market_type": "moneyline",
+ "outcomes": [
+  "Tomas Luna",
+  "Johan David Hernandez Vargas"
+ ],
+ "rules": "This market refers to the tennis match between Tomas Luna and Johan David Hernandez Vargas in the M25 Punta Cana, Qualifying, originally scheduled for December 13, 2026 at 1:00PM ET.\n\nThis market will resolve to 'Tomas Luna' if Tomas Luna advances against Johan David Hernandez Vargas.\n\nThis market will resolve to 'Johan David Hernandez Vargas' if Johan David Hernandez Vargas advances against Tomas Luna.\n\nIf the match is canceled (not played at all), ends in a tie, or a winner has not been determined by December 27, 2026, 11:59 PM ET (14 days after the scheduled start), this market will resolve to 50-50.\n\nIf the match begins but is not completed, and one player advances due to the opponent's retirement, default, or disqualification, this market will resolve to the player who advances.\n\nIf the match ends in a walkover (player withdraws before the start and the other advances automatically), this market will resolve to 50-50.\n\nThe primary resolution source will be official information from the International Tennis Federation (ITF). A consensus of credible reporting may also be used.\n\nIn cases where a player's listed name differs slightly from the name used by the resolution source, this market will resolve based on the underlying real-world player rather than exact name matching. Recognizable nicknames, shortened or full forms of a name, alternate or erroneous spellings, transliterations, added or omitted diacritics, middle names, initials, or generational suffixes (e.g., \"Jr.\"), reversed name order, and official name changes will be treated as referring to the same player, provided the intended player can be clearly and uniquely identified within the relevant team or competition. If a listed player name has no reasonable connection to any player registered for the relevant team or competition, or if it matches or could reasonably refer to more than one player in the relevant team or competition such that the intended player cannot be unambiguously determined, this market will resolve 50-50. This clause addresses name discrepancies only; whether the identified player participates is governed by the remaining rules of this market.",
+ "resolution_source": "https://www.itftennis.com/en/tournament-calendar/",
+ "event_start": "2026-12-13T21:28:31.156Z",
+ "event_end": "2026-12-13T22:02:30.361517Z",
+ "first_seen": 1797789838,
+ "timeline": [
+  {
+   "ts": 1797789838,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    1.0,
+    0.0
+   ],
+   "score": "3-6, 5-7"
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "WRONG_RESOLVED"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": {
+  "winner": "Tomas Luna",
+  "prices": [
+   1.0,
+   0.0
+  ],
+  "closed_time": "2026-12-13 22:09:46.812078+00",
+  "resolved_by": "0x0A0a0A0A8B00C51b7D810501b03F230028C04a87",
+  "auto": true,
+  "disputes": 0,
+  "dvm": false,
+  "hours_end_to_close": 0.1,
+  "last_open_prices": [
+   1.0,
+   0.0
+  ]
+ },
+ "tags": []
+}

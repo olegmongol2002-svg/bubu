@@ -778,10 +778,11 @@
   "category": "other",
   "mtype": "other",
   "tags": [
-   "by_date"
+   "by_date",
+   "postponed"
   ],
   "first_seen": 1797701491,
-  "disputes": 2,
+  "disputes": 10,
   "closed": false,
   "winner": null,
   "price_at_first_dispute": [
@@ -1632,6 +1633,86 @@
   "outcomes": [
    "Over",
    "Under"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7862618": {
+  "path": "data/precedents/cases/2026-12/7862618.json",
+  "q": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 355m and 365m?",
+  "event": "\"Avengers: Doomsday\" Opening Weekend Box Office (Tighter Brackets)",
+  "slug": "avengers-doomsday-opening-weekend-box-office-tighter-brackets",
+  "category": "movies",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1797789838,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7897395": {
+  "path": "data/precedents/cases/2026-12/7897395.json",
+  "q": "Will the highest temperature in Miami be between 70°F and 71°F on December 20?",
+  "event": "Highest temperature in Miami on December 20?",
+  "slug": "highest-temperature-in-miami-on-december-20-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1797789838,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7898374": {
+  "path": "data/precedents/cases/2026-12/7898374.json",
+  "q": "Will the highest temperature in Los Angeles be between 72°F and 73°F on December 20?",
+  "event": "Highest temperature in Los Angeles on December 20?",
+  "slug": "highest-temperature-in-los-angeles-on-december-20-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1797789838,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7782371": {
+  "path": "data/precedents/cases/2026-12/7782371.json",
+  "q": "M25 Punta Cana: Tomas Luna vs Johan David Hernandez Vargas",
+  "event": "M25 Punta Cana: Tomas Luna vs Johan David Hernandez Vargas",
+  "slug": "itf-luna1-vargas3-2026-12-13",
+  "category": "sports",
+  "mtype": "moneyline",
+  "tags": [],
+  "first_seen": 1797789838,
+  "disputes": 0,
+  "closed": true,
+  "winner": "Tomas Luna",
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Tomas Luna",
+   "Johan David Hernandez Vargas"
   ],
   "uma_vote": null,
   "seed": false

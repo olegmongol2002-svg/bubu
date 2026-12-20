@@ -1,0 +1,77 @@
+{
+ "id": "7862618",
+ "condition_id": "0x02a0d61cf7f3e10515b0def565e1e97eaa008000000000000000000000000100",
+ "question": "Will \"Avengers: Doomsday\" Opening Weekend Box Office be between 355m and 365m?",
+ "event": "\"Avengers: Doomsday\" Opening Weekend Box Office (Tighter Brackets)",
+ "slug": "avengers-doomsday-opening-weekend-box-office-tighter-brackets",
+ "url": "https://polymarket.com/event/avengers-doomsday-opening-weekend-box-office-tighter-brackets",
+ "category": "movies",
+ "event_tags": [
+  "movies",
+  "pop-culture",
+  "box-office",
+  "avengers-doomsday"
+ ],
+ "market_type": "other",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "This market will resolve according to how much \"Avengers: Doomsday\" will gross domestically on its 3-day opening weekend (December 18 - 20).\n\nThis market will resolve as soon as a final (i.e., not studio estimates) opening weekend figure is available, and no later than January 20, 2027, 11:59 PM ET. The primary resolution source is the opening weekend figure in the \"Weekend Box Office Performance\" table on the \"Box Office\" tab of this movie's The Numbers (https://www.the-numbers.com/) page. If The Numbers does not have a final figure by January 20, 2027, 11:59 PM ET, this market will resolve according to the \"Weekend\" figure for the movie's first weekend on the \"Domestic Weekend\" tab of this movie's Box Office Mojo (https://www.boxofficemojo.com/) release page.\n\nIf neither source has a final figure by January 20, 2027, 11:59 PM ET, this market will resolve according to the figure The Numbers reports at that time, or, if The Numbers reports none, the figure Box Office Mojo reports at that time. If neither source reports any figure by January 20, 2027, 11:59 PM ET, this market will resolve to the lowest bracket. If \"Avengers: Doomsday\" is not released by January 20, 2027, 11:59 PM ET, this market will resolve to the lowest bracket.\n\nIf the reported value falls exactly between two brackets, then this market will resolve to the higher range bracket.\n\nThis market will resolve according to the figure for the 3-day weekend (which typically includes Thursday's previews), regardless of whether domestic refers to only the USA, or to USA and Canada, etc.",
+ "resolution_source": "",
+ "event_start": null,
+ "event_end": "2026-12-20T12:00:00Z",
+ "first_seen": 1797789838,
+ "timeline": [
+  {
+   "ts": 1797789838,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.675,
+    0.325
+   ],
+   "score": null
+  }
+ ],
+ "comments": [
+  {
+   "ts": 1797789838,
+   "reason": "disputes=0",
+   "items": [
+    {
+     "at": "2026-12-20T17:35",
+     "name": "uohh",
+     "body": "The Numbers: Avengers: Doomsday $365,000,000"
+    },
+    {
+     "at": "2026-12-20T18:00",
+     "name": "Jagerist",
+     "body": "it’s either they’re waiting for numbers from box office, or we’re cooked"
+    },
+    {
+     "at": "2026-12-20T07:04",
+     "name": "Underdogkid",
+     "body": "Tell me why? Look at earlier films released the same weekend. It is possible."
+    },
+    {
+     "at": "2026-12-20T15:12",
+     "name": "ithinkthisisgod",
+     "body": "is that whyyou are down 2k. you clearly dont know how box office work do you"
+    },
+    {
+     "at": "2026-12-20T17:14",
+     "name": "PINKLODA13",
+     "body": "i just saw you making profit ... you betted on above 400 , 400-415 , 415-430 ... avengers being the highest grossing film ... you have lost way more than you have made from this market ... its not even enough to cover your half loss you made on these markets . stop larping"
+    }
+   ]
+  }
+ ],
+ "scanner_flags": [
+  "CONTESTED"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": []
+}
