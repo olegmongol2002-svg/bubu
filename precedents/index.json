@@ -1264,8 +1264,8 @@
   "tags": [],
   "first_seen": 1797703321,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -1506,8 +1506,8 @@
   "tags": [],
   "first_seen": 1797717825,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
