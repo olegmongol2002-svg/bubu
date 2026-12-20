@@ -1716,5 +1716,45 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "7897411": {
+  "path": "data/precedents/cases/2026-12/7897411.json",
+  "q": "Will the highest temperature in Chicago be between 50°F and 51°F on December 20?",
+  "event": "Highest temperature in Chicago on December 20?",
+  "slug": "highest-temperature-in-chicago-on-december-20-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1797791582,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7898385": {
+  "path": "data/precedents/cases/2026-12/7898385.json",
+  "q": "Will the highest temperature in San Francisco be between 58°F and 59°F on December 20?",
+  "event": "Highest temperature in San Francisco on December 20?",
+  "slug": "highest-temperature-in-san-francisco-on-december-20-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1797791795,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }
