@@ -1776,5 +1776,25 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "7897431": {
+  "path": "data/precedents/cases/2026-12/7897431.json",
+  "q": "Will the highest temperature in Houston be between 62°F and 63°F on December 20?",
+  "event": "Highest temperature in Houston on December 20?",
+  "slug": "highest-temperature-in-houston-on-december-20-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1797805681,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }
