@@ -213,6 +213,28 @@ def unplayed_maps(e):
     return sorted(out)
 
 
+def suspicious_maps(e):
+    """Карты, которые могли быть не сыграны, хотя их рынок ещё не закрыт 50-50:
+    счёт всухую 13-0/16-0 (так пишут техническое поражение) или рынок 'Map N Winner' всё ещё открыт,
+    хотя рынок на серию уже закрыт (сыгранную карту закрывают автоматически сразу)."""
+    s = (e.get("score") or "").strip()
+    if "|" not in s:
+        return []
+    out = set()
+    for i, x in enumerate(s.split("|")[0].split(","), 1):
+        mm = re.fullmatch(r"\s*(\d+)-(\d+)\s*", x)
+        if mm and min(int(mm.group(1)), int(mm.group(2))) == 0 and max(int(mm.group(1)), int(mm.group(2))) >= 10:
+            out.add(i)
+    ms = e.get("markets") or []
+    series_closed = any(m.get("sportsMarketType") == "moneyline" and m.get("closed") for m in ms)
+    if series_closed:
+        for m in ms:
+            mm = re.search(r"(?:Map|Game)\s*(\d+)\s+Winner", m.get("question") or "")
+            if mm and m.get("sportsMarketType") == "child_moneyline" and not m.get("closed"):
+                out.add(int(mm.group(1)))
+    return sorted(out)
+
+
 def score_mismatch(e):
     """Текст причины, если счёт события противоречит сам себе (киберспорт: карты vs серия, несыгранные карты)."""
     s = (e.get("score") or "").strip()
@@ -223,6 +245,10 @@ def score_mismatch(e):
     if skipped:
         return (f"рынок(и) на карту {', '.join(map(str, skipped))} закрыты 50-50 (карта не сыграна: техническое, "
                 f"форфейт или фора), а счёт {s} её учитывает — спор «сыграно» vs «засчитано» для тоталов/фор")
+    sus = suspicious_maps(e) if ms and ms.group(1) + ms.group(2) != "00" else []
+    if sus:
+        return (f"карта {', '.join(map(str, sus))}: счёт всухую или её рынок не закрыт вместе с серией — похоже на "
+                f"техническое поражение/форфейт (счёт {s}); спор «сыграно» vs «засчитано» для тоталов/фор")
     parts = s.split("|")
     m = re.match(r"^(\d+)-(\d+)$", parts[1].strip()) if len(parts) > 1 else None
     if not m or m.group(1) == m.group(2) == "0":
@@ -258,8 +284,8 @@ def parse_score(e):
         bo_n = int(bo.group(1)) if bo else None
         if not series_consistent(parts[0], int(m.group(1)), int(m.group(2)), bo_n):
             return None  # счёт по картам не сходится со счётом серии — не доверяем
-        if unplayed_maps(e):
-            return None  # есть несыгранная (засчитанная) карта — тоталы/форы спорные
+        if unplayed_maps(e) or suspicious_maps(e):
+            return None  # есть несыгранная (засчитанная) или подозрительная карта — тоталы/форы спорные
         return {"kind": "series", "a": int(m.group(1)), "b": int(m.group(2)),
                 "bo": int(bo.group(1)) if bo else None}
     is_tennis = sport in TENNIS or "," in s or "(" in s
