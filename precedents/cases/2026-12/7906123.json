@@ -34,7 +34,19 @@
    "score": "000-000|0-0|Bo3"
   }
  ],
- "comments": [],
+ "comments": [
+  {
+   "ts": 1797774054,
+   "reason": "disputes=0",
+   "items": [
+    {
+     "at": "2026-12-20T13:40",
+     "name": "0xba8EfaE10DC67Fb3FAE25B1Bf100",
+     "body": "So what happens to Zero Tenacity – Team Synapse CIS Battle 5 19th Dec 2026? Recalc at Fair Value?"
+    }
+   ]
+  }
+ ],
  "scanner_flags": [
   "CONTESTED"
  ],
