@@ -1,0 +1,45 @@
+{
+ "id": "7726397",
+ "condition_id": "0x02f6323a765711e57864e23775f1ad9034008000000000000000000000000200",
+ "question": "Will MrBeast's next video get between 70 and 80 million views on week 1?",
+ "event": "# of views of next MrBeast video on week 1?",
+ "slug": "of-views-of-next-mrbeast-video-on-week-1-20261210",
+ "url": "https://polymarket.com/event/of-views-of-next-mrbeast-video-on-week-1-20261210",
+ "category": "pop-culture",
+ "event_tags": [
+  "pop-culture",
+  "mrbeast",
+  "youtube",
+  "recurring"
+ ],
+ "market_type": "other",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "This market will resolve according to the number of views the next YouTube video posted by MrBeast after this market's creation gets in the first 7 days after being posted.\n\nIf MrBeast does not post a YouTube video by December 31, 2026, 11:59 PM ET, this market will resolve to the lowest range bracket.\n\nIf the reported value falls exactly between two brackets, this market will resolve to the higher range bracket.\n\nIf the resolution source is not available at the end of the specified duration, this market will resolve according to most recent number of views available before the end of the specified duration.\n\nThe resolution source for this is MrBeast's YouTube channel (https://www.youtube.com/@MrBeast), specifically the 'views' counter for the described video.\n\nNote: This market refers to MrBeast's next video posted. Shorts, previews, or other videos released other than the referenced video will not be considered.",
+ "resolution_source": "",
+ "event_start": null,
+ "event_end": "2026-12-21T04:59:00Z",
+ "first_seen": 1797850849,
+ "timeline": [
+  {
+   "ts": 1797850849,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.15,
+    0.85
+   ],
+   "score": null
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "CONTESTED"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": []
+}

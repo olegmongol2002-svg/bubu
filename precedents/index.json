@@ -1821,5 +1821,88 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "7330434": {
+  "path": "data/precedents/cases/2026-12/7330434.json",
+  "q": "Will the Fear & Greed Index be between 35 and 44 on December 18?",
+  "event": "Fear & Greed Index on December 18?",
+  "slug": "fear-greed-index-on-december-18-2026",
+  "category": "economy",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1797849770,
+  "disputes": 6,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.969,
+   0.031
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7726397": {
+  "path": "data/precedents/cases/2026-12/7726397.json",
+  "q": "Will MrBeast's next video get between 70 and 80 million views on week 1?",
+  "event": "# of views of next MrBeast video on week 1?",
+  "slug": "of-views-of-next-mrbeast-video-on-week-1-20261210",
+  "category": "pop-culture",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1797850849,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7741648": {
+  "path": "data/precedents/cases/2026-12/7741648.json",
+  "q": "Will 18+ ships transit the Strait of Hormuz week of December 14?",
+  "event": "Ship traffic through the Strait of Hormuz week of December 14?",
+  "slug": "ship-traffic-through-the-strait-of-hormuz-week-of-december-14",
+  "category": "economy",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1797850849,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7741701": {
+  "path": "data/precedents/cases/2026-12/7741701.json",
+  "q": "Will 6+ ships transit the Strait of Hormuz on any day week of December 14?",
+  "event": "Peak daily ship traffic through the Strait of Hormuz week of December 14?",
+  "slug": "peak-daily-ship-traffic-through-the-strait-of-hormuz-week-of-december-14",
+  "category": "economy",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1797850849,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }
