@@ -587,8 +587,8 @@
   "tags": [],
   "first_seen": 1797701491,
   "disputes": 2,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Yes",
   "price_at_first_dispute": [
    0.9695,
    0.0305
