@@ -42,6 +42,23 @@
   0.9995,
   0.0005
  ],
- "final": null,
- "tags": []
+ "final": {
+  "winner": "Oregon Ducks",
+  "prices": [
+   1.0,
+   0.0
+  ],
+  "closed_time": "2026-12-21 00:31:04.127921+00",
+  "resolved_by": "0x65070BE91477460D8A7AeEb94ef92fe056C2f2A7",
+  "auto": true,
+  "disputes": 4,
+  "dvm": true,
+  "hours_end_to_close": 90.8,
+  "last_open_prices": [
+   0.9995,
+   0.0005
+  ]
+ },
+ "tags": [],
+ "checked": 1797813219
 }
