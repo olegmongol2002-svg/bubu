@@ -1944,5 +1944,85 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "7803335": {
+  "path": "data/precedents/cases/2026-12/7803335.json",
+  "q": "FC Basel 1893 vs. FC Zurich: 1st Half O/U 2.5",
+  "event": "FC Basel 1893 vs. FC Zurich - More Markets",
+  "slug": "sui-fcb-fcz-2026-12-19-more-markets",
+  "category": "sports",
+  "mtype": "total",
+  "tags": [],
+  "first_seen": 1797873652,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Over",
+   "Under"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7919007": {
+  "path": "data/precedents/cases/2026-12/7919007.json",
+  "q": "Will the highest temperature in Austin be between 72°F and 73°F on December 21?",
+  "event": "Highest temperature in Austin on December 21?",
+  "slug": "highest-temperature-in-austin-on-december-21-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1797876033,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7920051": {
+  "path": "data/precedents/cases/2026-12/7920051.json",
+  "q": "Will the highest temperature in Seattle be between 36°F and 37°F on December 21?",
+  "event": "Highest temperature in Seattle on December 21?",
+  "slug": "highest-temperature-in-seattle-on-december-21-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1797876033,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7919017": {
+  "path": "data/precedents/cases/2026-12/7919017.json",
+  "q": "Will the highest temperature in Houston be between 70°F and 71°F on December 21?",
+  "event": "Highest temperature in Houston on December 21?",
+  "slug": "highest-temperature-in-houston-on-december-21-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1797876675,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }
