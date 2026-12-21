@@ -33,14 +33,15 @@ import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
+import pandascore as PS
 from precedents import count_runs
 
 API = "https://gamma-api.polymarket.com"
 DATA_API = "https://data-api.polymarket.com"
 UA = "polymarket-disputes-scanner/1.0"
 
-KINDS = ["CLOSED", "WALLET", "HUNTER", "WRONG_PROPOSAL", "CHEAP_WINNER", "SCORE_MISMATCH", "LAST_OPEN", "DISPUTED", "LADDER",
-         "CONTESTED", "WRONG_RESOLVED"]
+KINDS = ["CLOSED", "WALLET", "HUNTER", "WRONG_PROPOSAL", "CHEAP_WINNER", "FORFEIT", "SCORE_MISMATCH", "LAST_OPEN", "DISPUTED",
+         "LADDER", "CONTESTED", "WRONG_RESOLVED"]
 PRIORITY = {k: i for i, k in enumerate(KINDS)}
 
 
@@ -784,6 +785,45 @@ def analyze_event(e, a, now):
     return out
 
 
+def add_pandascore(events, findings, now):
+    """FORFEIT: PandaScore отметил форфейт карты, а рынки, которые от него зависят, ещё открыты.
+    К остальным находкам по матчу дописываем, какие карты сыграны."""
+    def started(e):
+        s = parse_time(e.get("startTime"))
+        return s and now - dt.timedelta(days=14) < s < now
+    evs = {str(e["gameId"]): e for e in events if e.get("gameId") and not e.get("closed") and PS.is_esports(e)
+           and started(e) and any(not m.get("closed") for m in e.get("markets") or [])}
+    data = PS.fetch(evs) if evs else {}
+    by_title = {}
+    for gid, match in data.items():
+        e = evs[gid]
+        text = PS.describe(match)
+        if text:
+            by_title[e.get("title")] = text
+        hits = []
+        for m in e.get("markets") or []:
+            p0 = market_state(m)[0]
+            # цену не фильтруем: сразу после матча Under по yngods стоил 0.01, по ENCELADE 0.10, оба выиграли
+            hint = None if m.get("closed") or p0 is None else PS.market_hint(m, match)
+            if hint:
+                hits.append((m, p0, hint))
+        # карта, которая уже стоит около 50-50, ничего не даёт
+        hits = [h for h in hits if not (re.search(r"(Map|Game) \d+ Winner", h[0].get("question") or "")
+                                        and abs(h[1] - 0.5) <= 0.03)]
+        if not hits:
+            continue
+        m, p0, hint = max(hits, key=lambda h: fnum(h[0].get("volumeNum") or h[0].get("volume")) or 0)
+        outs = jl(m.get("outcomes"), [])
+        buy = [f"{outs[i]} {x:.3f}" for i in (0, 1) if (x := ask_for(m, i)) is not None and 0 < x < 1]
+        findings[:] = [f for f in findings if not (f["kind"] == "SCORE_MISMATCH" and f["event"] == e.get("title"))]
+        findings.append(finding("FORFEIT", e, m, f"{hint}. Цена {outs[0]} {p0:.3f}"
+                                + (f"; купить: {', '.join(buy)}" if buy else "")
+                                + (f"; ещё рынков под вопросом: {len(hits) - 1}" if len(hits) > 1 else "")))
+    for f in findings:
+        if f["event"] in by_title and f["kind"] in ("FORFEIT", "SCORE_MISMATCH", "LAST_OPEN", "DISPUTED"):
+            f["msg"] = f["msg"].rstrip(" .") + f". Карты (PandaScore): {by_title[f['event']]}"
+
+
 # ---------------------------------------------------------------- wallet watch
 
 def parse_watch(spec):
@@ -1063,6 +1103,7 @@ def scan(a):
     findings = []
     for e in events:
         findings += analyze_event(e, a, now)
+    add_pandascore(events, findings, now)
     if a.watch:
         findings += watch_wallets(a, now)
     findings = dedupe(findings)
@@ -1129,7 +1170,8 @@ def alert_key(f):
     return f"{f['kind']}:{f['market_id']}:{','.join(map(str, f.get('pair') or []))}{extra}"
 
 
-KIND_TAGS = {"SCORE_MISMATCH": ["series_score_mismatch"], "LAST_OPEN": ["last_open_market"]}
+KIND_TAGS = {"SCORE_MISMATCH": ["series_score_mismatch"], "FORFEIT": ["forfeit"],
+             "LAST_OPEN": ["last_open_market"]}
 
 
 def send_dossier(f, a, ctx):
@@ -1192,7 +1234,7 @@ def run_alerts(findings, a, state=None, ctx=None):
             time.sleep(0.5)
         alerted[alert_key(f)] = now
         # досье по этому рынку уже присылали (SCORE_MISMATCH → LAST_OPEN) — второй раз не надо
-        dup = f["kind"] in ("LAST_OPEN", "SCORE_MISMATCH") and any(
+        dup = f["kind"] in ("LAST_OPEN", "SCORE_MISMATCH", "FORFEIT") and any(
             k.startswith(f"{kd}:{f['market_id']}:") for k in alerted for kd in a.dossier_kinds if kd != f["kind"])
         if a.dossier and ctx and not dup and f["kind"] in a.dossier_kinds and dossiers < a.dossier_max:
             dossiers += 1
@@ -1204,7 +1246,7 @@ def run_alerts(findings, a, state=None, ctx=None):
     print(f"новых уведомлений: {len(new)}, в лог: {len(logged)}", file=sys.stderr)
 
 
-PRECEDENT_KINDS = ("DISPUTED", "SCORE_MISMATCH", "LAST_OPEN", "WRONG_PROPOSAL", "CHEAP_WINNER", "CONTESTED", "WRONG_RESOLVED")
+PRECEDENT_KINDS = ("DISPUTED", "FORFEIT", "SCORE_MISMATCH", "LAST_OPEN", "WRONG_PROPOSAL", "CHEAP_WINNER", "CONTESTED", "WRONG_RESOLVED")
 
 
 def attach_precedents(a, events, findings):
@@ -1297,8 +1339,8 @@ def main():
     ap.add_argument("--telegram", action="store_true", help="слать новые находки в Telegram")
     ap.add_argument("--dry-run", action="store_true", help="показать, что ушло бы в Telegram, не отправляя")
     ap.add_argument("--alert-kinds", type=lambda s: [x.strip().upper() for x in s.split(",") if x.strip()],
-                    default=["CLOSED", "WALLET", "HUNTER", "WRONG_PROPOSAL", "CHEAP_WINNER", "SCORE_MISMATCH",
-                             "LAST_OPEN", "DISPUTED", "LADDER"],
+                    default=["CLOSED", "WALLET", "HUNTER", "WRONG_PROPOSAL", "CHEAP_WINNER", "FORFEIT",
+                             "SCORE_MISMATCH", "LAST_OPEN", "DISPUTED", "LADDER"],
                     help="типы для уведомлений (по умолч. WALLET,HUNTER,WRONG_PROPOSAL,CHEAP_WINNER,SCORE_MISMATCH,"
                          "DISPUTED,LADDER)")
     ap.add_argument("--precedents", metavar="DIR",
@@ -1308,8 +1350,8 @@ def main():
                     help="к новым алертам --dossier-kinds слать досье (dossier.py): правила, соседние рынки, "
                          "крупные покупатели и их позиции, диспуты UMA и кто финансирует спорщика, прецеденты")
     ap.add_argument("--dossier-kinds", type=lambda s: [x.strip().upper() for x in s.split(",") if x.strip()],
-                    default=["DISPUTED", "WRONG_PROPOSAL", "SCORE_MISMATCH", "LAST_OPEN"],
-                    help="для каких типов собирать досье (DISPUTED,WRONG_PROPOSAL,SCORE_MISMATCH,LAST_OPEN)")
+                    default=["DISPUTED", "WRONG_PROPOSAL", "FORFEIT", "SCORE_MISMATCH", "LAST_OPEN"],
+                    help="для каких типов собирать досье (DISPUTED,WRONG_PROPOSAL,FORFEIT,SCORE_MISMATCH,LAST_OPEN)")
     ap.add_argument("--dossier-max", type=int, default=5, help="не больше N досье за проход (5)")
     ap.add_argument("--log-kinds", type=lambda s: [x.strip().upper() for x in s.split(",") if x.strip()],
                     default=[], help="типы, которые не слать, а писать в --log-file, напр. WALLET,HUNTER")

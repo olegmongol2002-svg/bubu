@@ -42,7 +42,7 @@
  "price_at_first_dispute": null,
  "final": null,
  "seed": true,
- "notes": "Bo3, на Polymarket счёт 11-13, 13-0, 13-5, серия 2-1. Liquipedia: POOHANK forfeit map 2 due to technical issues; Dust II не играли, сыграны Anubis и Mirage. Рынок Map 2 Winner не закрылся вместе с серией (торговался ~0.6), книга тотала развалилась: over ask 0.88, bid 0.05. Тот же турнир и та же формулировка правил, что yngods–1wing Lab; форфейт не из-за состава, поэтому пункт о 50-50 не применяется.",
+ "notes": "Bo3, на Polymarket счёт 11-13, 13-0, 13-5, серия 2-1. Liquipedia: POOHANK forfeit map 2 due to technical issues; Dust II не играли, сыграны Anubis и Mirage. Рынок Map 2 Winner не закрылся вместе с серией (торговался ~0.6), книга тотала развалилась: over ask 0.88, bid 0.05. Тот же турнир и та же формулировка правил, что yngods–1wing Lab; форфейт не из-за состава, поэтому пункт о 50-50 не применяется. Из правил тоталов и фор CS2, Dota 2 и Valorant 30.11.2026 убрали пункт «карты за форфейт засчитываются». Со старым пунктом тоталы CS2, где форфейт решал исход, закрывали Over (11 из 13, ещё 2 — 50-50), без него: Bebop–Tulpar и BoysBand–Young27 Over без диспутов, затем regain (UMA), yngods и ENCELADE Under. Закрыт 21.12.2026 20:18 UTC: Under. PandaScore: карта 2 — форфейт (9 мин). Kalshi тот же тотал закрыл Over 21.12 16:21 UTC — противоположно Polymarket. Under на Polymarket в первый час после матча стоил в среднем 0.10.",
  "uma_vote": null,
  "manual_tags": [
   "forfeit",

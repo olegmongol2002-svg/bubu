@@ -1,0 +1,117 @@
+"""Данные PandaScore о картах киберспортивных матчей: что сыграно, а что отдано форфейтом.
+
+Polymarket берёт id матча оттуда же (event.gameId == id матча в PandaScore), искать по названиям не нужно.
+Токен — в переменной PANDASCORE_TOKEN; без него модуль молча ничего не делает.
+"""
+import json
+import os
+import re
+import sys
+import urllib.request
+
+API = "https://api.pandascore.co"
+UA = "polymarket-disputes-scanner/1.0"
+# пункт правил вида «Maps won by forfeit, ... are counted towards the total»
+COUNTED = re.compile(r"won by forfeit[^.]*\bcount", re.I)
+
+
+def fetch(ids):
+    """{id: матч} одним запросом на каждые 100 id (лимит бесплатного тарифа — 1000 запросов в час)."""
+    token = os.environ.get("PANDASCORE_TOKEN")
+    ids = sorted({int(i) for i in ids if str(i or "").isdigit()})
+    out = {}
+    if not token:
+        return out
+    for i in range(0, len(ids), 100):
+        url = f"{API}/matches?per_page=100&filter[id]=" + ",".join(map(str, ids[i:i + 100]))
+        req = urllib.request.Request(url, headers={"Authorization": f"Bearer {token}", "User-Agent": UA})
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                out.update({str(m["id"]): m for m in json.load(r)})
+        except Exception as ex:  # noqa: BLE001 — без этих данных сканер работает дальше
+            print(f"PandaScore: {str(ex)[:100]}", file=sys.stderr)
+            break
+    return out
+
+
+def is_esports(e):
+    return "|Bo" in (e.get("score") or "") or any(t.get("slug") == "esports" for t in e.get("tags") or [])
+
+
+def forfeits(match):
+    """Номера карт, отданных форфейтом."""
+    return [g["position"] for g in (match or {}).get("games") or [] if g.get("forfeit")]
+
+
+def played(match):
+    return [g["position"] for g in (match or {}).get("games") or []
+            if g.get("status") == "finished" and not g.get("forfeit")]
+
+
+def awarded(match):
+    """Сколько карт есть в счёте серии, но среди сыгранных их нет (фора из верхней сетки, regain–Marsborne)."""
+    games = [g for g in (match or {}).get("games") or [] if g.get("status") == "finished"]
+    if not games or (match or {}).get("status") != "finished":
+        return 0
+    return max(0, sum(x.get("score") or 0 for x in match.get("results") or []) - len(games))
+
+
+def _t(sec):
+    return "" if sec is None else f", {sec} сек" if sec < 60 else f", {sec // 60} мин"
+
+
+def describe(match):
+    """'карта 1 yngods (55 мин), карта 2 ФОРФЕЙТ → 1wing Lab (6 сек), …'"""
+    if not match:
+        return ""
+    names = {(o.get("opponent") or {}).get("id"): (o.get("opponent") or {}).get("name")
+             for o in match.get("opponents") or []}
+    if match.get("forfeit"):
+        return "весь матч — форфейт, карты не играли" if not played(match) else "матч завершён форфейтом"
+    bits = []
+    for g in match.get("games") or []:
+        if g.get("status") != "finished":
+            continue
+        win = names.get((g.get("winner") or {}).get("id")) or "?"
+        bits.append(f"карта {g['position']} " + ("ФОРФЕЙТ → " if g.get("forfeit") else "") + win
+                    + _t(g.get("length")))
+    if awarded(match):
+        bits.append(f"ещё {awarded(match)} в счёте серии без игры")
+    return "; ".join(bits)
+
+
+def rules_count_forfeits(text):
+    """Есть ли в правилах пункт, что карты за форфейт засчитываются."""
+    return bool(COUNTED.search(text or ""))
+
+
+def market_hint(m, match):
+    """Что форфейт значит для рынка (None — рынка не касается). Опирается на историю сен-дек 2026."""
+    ff, extra, q = forfeits(match), awarded(match), m.get("question") or ""
+    if not ff and not extra:
+        return None
+    a = re.search(r"(?:Map|Game) (\d+) Winner", q)
+    if a:
+        if int(a[1]) not in ff:
+            return None
+        return f"победитель карты {a[1]}, отданной форфейтом: в CS2 такие почти всегда закрывали 50-50 (51 из 53)"
+    line = re.search(r"^(?:Games|Maps) Total.*?(\d+\.5)", q)
+    handicap = re.match(r"(?:Map|Game) Handicap", q)
+    if line:
+        # карта, которая идёт прямо сейчас, войдёт в счёт при любом прочтении
+        live = any(g.get("status") == "running" for g in match.get("games") or [])
+        n_play, x = len(played(match)) + live, float(line[1])
+        n_all = n_play + len(ff) + extra
+        if (n_play > x) == (n_all > x):
+            return None  # итог одинаковый в обоих прочтениях
+        how = f"в счёте карт {n_all} (Over), сыграно {n_play} (Under)" + (", матч ещё идёт" if live else "")
+    elif handicap:
+        how = "в счёте серии есть несыгранные карты"
+    else:
+        return None
+    if rules_count_forfeits(m.get("description")):
+        return how + "; в правилах ЕСТЬ пункт «карты за форфейт засчитываются»" + (
+            " — с ним закрывали Over" if line else "")
+    return how + "; пункта о зачёте форфейтов в правилах НЕТ" + (
+        " — после голосования UMA по regain (17.12) такие закрыли Under (yngods, ENCELADE), "
+        "до него бывал и Over (BoysBand); Kalshi такие закрывал Over" if line else "")
