@@ -1831,7 +1831,7 @@
   "mtype": "other",
   "tags": [],
   "first_seen": 1797849770,
-  "disputes": 6,
+  "disputes": 7,
   "closed": false,
   "winner": null,
   "price_at_first_dispute": [
@@ -1894,6 +1894,26 @@
   "mtype": "other",
   "tags": [],
   "first_seen": 1797850849,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7741702": {
+  "path": "data/precedents/cases/2026-12/7741702.json",
+  "q": "Will 7+ ships transit the Strait of Hormuz on any day week of December 14?",
+  "event": "Peak daily ship traffic through the Strait of Hormuz week of December 14?",
+  "slug": "peak-daily-ship-traffic-through-the-strait-of-hormuz-week-of-december-14",
+  "category": "economy",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1797855128,
   "disputes": 0,
   "closed": false,
   "winner": null,
