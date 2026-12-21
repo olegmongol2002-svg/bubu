@@ -1,0 +1,44 @@
+{
+ "id": "4487265",
+ "condition_id": "0x2395fcf739d050877cb6fe38878aaac89bc5bf0a13d03e1c358becdbc38a65c3",
+ "question": "Will the Houthis enter Saudi Arabia by December 31?",
+ "event": "Houthis enter Saudi Arabia by...?",
+ "slug": "houthis-enter-saudi-arabia-byptptpt",
+ "url": "https://polymarket.com/event/houthis-enter-saudi-arabia-byptptpt",
+ "category": "other",
+ "event_tags": [],
+ "market_type": "other",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "This market will resolve to \"Yes\" if Houthi military forces enter any part of the Kingdom of Saudi Arabia by the specified date, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\n\"Houthi military forces\" refers to the military forces of the Houthi movement (Ansar Allah), including any armed force operating under its direction or on its behalf.\n\n\"Enter\" means that the Houthi military forces, even temporarily, deliberately operate within any part of Saudi Arabia, other than as prisoners of war or as emissaries as described below. Bombardment, sabotage, naval presence offshore, or temporary disruption of activity will not qualify on their own. An announcement, threat, or claim of Houthi entry will not qualify without actual entry being established.\n\nThe entrance of Houthi emissaries for the purpose of negotiating an agreement or other diplomatic or commercial endeavors will not alone qualify.\n\nIn the event of genuine ambiguity, this market may remain open for three days after the specified date. If Houthi entry into Saudi Arabia is not established by the end of the third calendar day, 11:59 PM ET, this market will resolve to \"No\".\n\nThe resolution source for this market will be a consensus of credible reporting.",
+ "resolution_source": "",
+ "event_start": null,
+ "event_end": "2027-01-01T04:59:00Z",
+ "first_seen": 1797884835,
+ "timeline": [
+  {
+   "ts": 1797884835,
+   "status": "disputed",
+   "disputes": 2,
+   "prices": [
+    0.0395,
+    0.9605
+   ],
+   "score": null
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [],
+ "max_disputes": 2,
+ "price_at_first_dispute": [
+  0.0395,
+  0.9605
+ ],
+ "final": null,
+ "tags": [
+  "by_date"
+ ],
+ "count_v": 2
+}

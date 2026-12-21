@@ -39,8 +39,8 @@ API = "https://gamma-api.polymarket.com"
 DATA_API = "https://data-api.polymarket.com"
 UA = "polymarket-disputes-scanner/1.0"
 
-KINDS = ["CLOSED", "WALLET", "HUNTER", "WRONG_PROPOSAL", "CHEAP_WINNER", "SCORE_MISMATCH", "DISPUTED", "LADDER", "CONTESTED",
-         "WRONG_RESOLVED"]
+KINDS = ["CLOSED", "WALLET", "HUNTER", "WRONG_PROPOSAL", "CHEAP_WINNER", "SCORE_MISMATCH", "LAST_OPEN", "DISPUTED", "LADDER",
+         "CONTESTED", "WRONG_RESOLVED"]
 PRIORITY = {k: i for i, k in enumerate(KINDS)}
 
 
@@ -612,6 +612,64 @@ def score_contradicted(e, sc, teams, limit=2):
     return False
 
 
+def result_name(m):
+    p0, outs = market_state(m)[0], jl(m.get("outcomes"), [])
+    if p0 is None or len(outs) != 2:
+        return "?"
+    return outs[0] if p0 >= 0.99 else outs[1] if p0 <= 0.01 else "50-50" if 0.49 < p0 < 0.51 else f"{p0:g}/{1 - p0:g}"
+
+
+def last_open(e, now, min_hours=1.0, min_vol=500, share=0.7):
+    """Матч кончился, почти все его рынки закрыты, а 1-3 висят с живой ценой.
+
+    По истории сен-дек 2026 так выглядели все крупные спорные случаи в киберспорте (regain, yngods,
+    KaBuM, EXODIA, LDP, Mena, potn9ki). Возвращает (рынки, часов с закрытия соседей, итоги соседей)."""
+    start = parse_time(e.get("startTime"))
+    ms = e.get("markets") or []
+    if not start or start > now or len(ms) < 2 or e.get("negRisk") or "-winner-" in (e.get("slug") or ""):
+        return None  # negRisk и «победитель турнира» — не матч, там исходы закрываются по одному
+    done = sorted(((parse_time(m.get("closedTime")), m) for m in ms if m.get("closed") and m.get("closedTime")),
+                  key=lambda x: x[0])
+    hang = []
+    for m in ms:
+        p0 = market_state(m)[0]
+        if m.get("closed") or p0 is None or len(jl(m.get("outcomes"), [])) != 2:
+            continue
+        if 0.03 < p0 < 0.97 and abs(p0 - 0.5) > 0.015 and (fnum(m.get("volumeNum") or m.get("volume")) or 0) >= min_vol:
+            hang.append(m)
+    if not done or not hang or len(hang) > 3 or len(done) < share * len(ms) and len(ms) - len(done) > 2:
+        return None
+    since = max(done[min(int(len(done) * share), len(done) - 1)][0], start)
+    hours = (now - since).total_seconds() / 3600
+    over = e.get("ended") or e.get("finishedTimestamp") or any(m.get("sportsMarketType") == "moneyline" for _, m in done)
+    if hours < (min_hours if over else 3):  # конец матча неизвестен (ITF) — ждём дольше, вдруг ещё играют
+        return None
+    # сначала главное: победитель, тоталы, форы, карты; пропсы без торгов не интересны
+    order = {"moneyline": 0, "totals": 1, "map_handicap": 1, "child_moneyline": 2}
+    top = sorted((m for _, m in done if (fnum(m.get("volumeNum") or m.get("volume")) or 0) > 0),
+                 key=lambda m: (order.get(m.get("sportsMarketType"), 3), -(fnum(m.get("volumeNum")) or 0)))
+    return hang, hours, top
+
+
+def last_open_msg(e, m, hang, hours, top):
+    outs = jl(m.get("outcomes"), [])
+    seen, brief = {}, []
+    for m2 in top:  # не больше двух рынков одного типа, иначе баскетбол — сплошные тоталы
+        t = m2.get("sportsMarketType")
+        seen[t] = seen.get(t, 0) + 1
+        if seen[t] <= (3 if t == "child_moneyline" else 2):
+            brief.append(m2)
+    buy = [f"{outs[i]} {x:.3f}" for i in (0, 1) if (x := ask_for(m, i)) is not None and 0 < x < 1]
+    sib = "; ".join(f"{re.sub(r'^.* - (?=(Map|Game) )', '', m2.get('question') or '')[:60]} → {result_name(m2)}"
+                    for m2 in brief[:7])
+    halves = sum(result_name(m2) == "50-50" for m2 in top)
+    return (f"соседние рынки закрыты {hours:.0f}ч назад, этот висит, цена {outs[0]} {market_state(m)[0]:.3f}"
+            + (f"; купить: {', '.join(buy)}" if buy else "")
+            + (f"; счёт {e.get('score')}" if e.get("score") else "")
+            + (f"; ещё висят: {len(hang) - 1}" if len(hang) > 1 else "")
+            + (f". Соседи: {sib}" if sib else "") + (f" (50-50: {halves} из {len(top)})" if halves else ""))
+
+
 def analyze_event(e, a, now):
     out = []
     markets = e.get("markets") or []
@@ -707,6 +765,12 @@ def analyze_event(e, a, now):
                                f"{mismatch}; открытых рынков с ценой 3–97¢: {len(unsure)} "
                                f"(напр. «{m0.get('question')}» {fnum(jl(m0.get('outcomePrices'))[0]):.2f}) — "
                                f"проверь матч и правила, возможен спорный резолв"))
+
+    hanging = last_open(e, now)
+    if hanging:
+        hang, hours, top = hanging
+        m0 = max(hang, key=lambda m: fnum(m.get("volumeNum") or m.get("volume")) or 0)
+        out.append(finding("LAST_OPEN", e, m0, last_open_msg(e, m0, hang, hours, top)))
 
     for lo_m, hi_m, lo_line, hi_line in ladder_violations(e):
         is_open = not (lo_m.get("closed") and hi_m.get("closed"))
@@ -1065,6 +1129,9 @@ def alert_key(f):
     return f"{f['kind']}:{f['market_id']}:{','.join(map(str, f.get('pair') or []))}{extra}"
 
 
+KIND_TAGS = {"SCORE_MISMATCH": ["series_score_mismatch"], "LAST_OPEN": ["last_open_market"]}
+
+
 def send_dossier(f, a, ctx):
     """Досье на рынок находки — отдельным сообщением; копия в карточку прецедента."""
     e_m = ctx.get(str(f.get("market_id")))
@@ -1073,7 +1140,7 @@ def send_dossier(f, a, ctx):
     try:
         import dossier as DS
         e, m = e_m
-        parts = DS.build(e, m, extra_tags=["series_score_mismatch"] if f["kind"] == "SCORE_MISMATCH" else ())
+        parts = DS.build(e, m, extra_tags=KIND_TAGS.get(f["kind"], ()))
         text = DS.render(e, m, parts, html=True)
     except Exception as ex:
         print(f"досье не собралось: {ex}", file=sys.stderr)
@@ -1124,7 +1191,10 @@ def run_alerts(findings, a, state=None, ctx=None):
             telegram_send(msg)
             time.sleep(0.5)
         alerted[alert_key(f)] = now
-        if a.dossier and ctx and f["kind"] in a.dossier_kinds and dossiers < a.dossier_max:
+        # досье по этому рынку уже присылали (SCORE_MISMATCH → LAST_OPEN) — второй раз не надо
+        dup = f["kind"] in ("LAST_OPEN", "SCORE_MISMATCH") and any(
+            k.startswith(f"{kd}:{f['market_id']}:") for k in alerted for kd in a.dossier_kinds if kd != f["kind"])
+        if a.dossier and ctx and not dup and f["kind"] in a.dossier_kinds and dossiers < a.dossier_max:
             dossiers += 1
             send_dossier(f, a, ctx)
     # чистим старое (30 дней)
@@ -1134,7 +1204,7 @@ def run_alerts(findings, a, state=None, ctx=None):
     print(f"новых уведомлений: {len(new)}, в лог: {len(logged)}", file=sys.stderr)
 
 
-PRECEDENT_KINDS = ("DISPUTED", "SCORE_MISMATCH", "WRONG_PROPOSAL", "CHEAP_WINNER", "CONTESTED", "WRONG_RESOLVED")
+PRECEDENT_KINDS = ("DISPUTED", "SCORE_MISMATCH", "LAST_OPEN", "WRONG_PROPOSAL", "CHEAP_WINNER", "CONTESTED", "WRONG_RESOLVED")
 
 
 def attach_precedents(a, events, findings):
@@ -1168,7 +1238,7 @@ def attach_precedents(a, events, findings):
         if f["kind"] not in PRECEDENT_KINDS or str(f.get("market_id")) not in by_id:
             continue
         e, m = by_id[str(f["market_id"])]
-        extra = ["series_score_mismatch"] if f["kind"] == "SCORE_MISMATCH" else []
+        extra = KIND_TAGS.get(f["kind"], [])
         try:
             sim = PR.similar(m.get("question"), PR.category_of(e)[0], a.precedents,
                              exclude=m.get("id"), extra_tags=extra)
@@ -1227,7 +1297,8 @@ def main():
     ap.add_argument("--telegram", action="store_true", help="слать новые находки в Telegram")
     ap.add_argument("--dry-run", action="store_true", help="показать, что ушло бы в Telegram, не отправляя")
     ap.add_argument("--alert-kinds", type=lambda s: [x.strip().upper() for x in s.split(",") if x.strip()],
-                    default=["CLOSED", "WALLET", "HUNTER", "WRONG_PROPOSAL", "CHEAP_WINNER", "SCORE_MISMATCH", "DISPUTED", "LADDER"],
+                    default=["CLOSED", "WALLET", "HUNTER", "WRONG_PROPOSAL", "CHEAP_WINNER", "SCORE_MISMATCH",
+                             "LAST_OPEN", "DISPUTED", "LADDER"],
                     help="типы для уведомлений (по умолч. WALLET,HUNTER,WRONG_PROPOSAL,CHEAP_WINNER,SCORE_MISMATCH,"
                          "DISPUTED,LADDER)")
     ap.add_argument("--precedents", metavar="DIR",
@@ -1237,8 +1308,8 @@ def main():
                     help="к новым алертам --dossier-kinds слать досье (dossier.py): правила, соседние рынки, "
                          "крупные покупатели и их позиции, диспуты UMA и кто финансирует спорщика, прецеденты")
     ap.add_argument("--dossier-kinds", type=lambda s: [x.strip().upper() for x in s.split(",") if x.strip()],
-                    default=["DISPUTED", "WRONG_PROPOSAL", "SCORE_MISMATCH"],
-                    help="для каких типов собирать досье (DISPUTED,WRONG_PROPOSAL,SCORE_MISMATCH)")
+                    default=["DISPUTED", "WRONG_PROPOSAL", "SCORE_MISMATCH", "LAST_OPEN"],
+                    help="для каких типов собирать досье (DISPUTED,WRONG_PROPOSAL,SCORE_MISMATCH,LAST_OPEN)")
     ap.add_argument("--dossier-max", type=int, default=5, help="не больше N досье за проход (5)")
     ap.add_argument("--log-kinds", type=lambda s: [x.strip().upper() for x in s.split(",") if x.strip()],
                     default=[], help="типы, которые не слать, а писать в --log-file, напр. WALLET,HUNTER")

@@ -1,0 +1,42 @@
+{
+ "id": "4275291",
+ "condition_id": "0x9ecd705626415e06cbe011cdadd4ce6e7679524c546d2f486d89990707db5f22",
+ "question": "Queens Park Rangers FC vs. Preston North End FC: O/U 12.5 Total Corners",
+ "event": "Queens Park Rangers FC vs. Preston North End FC - Total Corners",
+ "slug": "elc-qpr-pne-2026-09-19-total-corners",
+ "url": "https://polymarket.com/event/elc-qpr-pne-2026-09-19-total-corners",
+ "category": "other",
+ "event_tags": [],
+ "market_type": "total",
+ "outcomes": [
+  "Over",
+  "Under"
+ ],
+ "rules": "In the upcoming EFL Championship game between Queens Park Rangers FC and Preston North End FC, scheduled for September 19, 2026 at 10:00 AM ET: This market will resolve to \"Over\" if there are 13 or more total corners taken in this game (combining corners for both teams). If the total number of corners is fewer than 13, this market will resolve to \"Under\". Markets on number of corners refers to number of corners taken and not corners awarded. If the game is postponed, this market will remain open until the game has been completed. If the game is canceled entirely, with no make-up game, this market will resolve 50-50. This market refers only to corners taken within the first 90 minutes of regular play plus stoppage time. Corners awarded but not taken will not count. Corners awarded during extra time or penalty shootouts do not count. The primary resolution source for this market is the official statistics published by the governing body or event organizers. If the governing body or event organizers have not published final statistics within 2 hours of the event's conclusion, data from Flashscore may be used; if Flashscore data is unavailable, data from Sofascore may be used; if neither is available, a consensus of credible reporting may be used. Revisions to officially published final statistics made after market resolution will not be considered in determining the outcome. If no acceptable data is available within 24 hours of the event's conclusion, this market will resolve 50-50, or to \"Draw\" where applicable.",
+ "resolution_source": "https://www.efl.com/",
+ "event_start": "2026-09-19T14:00:00Z",
+ "event_end": "2026-09-19T14:00:00Z",
+ "first_seen": 1797884835,
+ "timeline": [
+  {
+   "ts": 1797884835,
+   "status": "disputed",
+   "disputes": 1,
+   "prices": [
+    0.5,
+    0.5
+   ],
+   "score": null
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [],
+ "max_disputes": 1,
+ "price_at_first_dispute": [
+  0.5,
+  0.5
+ ],
+ "final": null,
+ "tags": [],
+ "count_v": 2
+}

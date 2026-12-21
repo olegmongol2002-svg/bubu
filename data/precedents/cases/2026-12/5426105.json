@@ -1,0 +1,91 @@
+{
+ "id": "5426105",
+ "condition_id": "0x03aaf0743fea4b3399b3b1f15734186b427e3ed3dbfb06b68aff49f19c8f2de5",
+ "question": "Syrian troops enter Yemen by December 31, 2026?",
+ "event": "Syrian troops enter Yemen by...?",
+ "slug": "syrian-troops-enter-yemen-by",
+ "url": "https://polymarket.com/event/syrian-troops-enter-yemen-by",
+ "category": "other",
+ "event_tags": [],
+ "market_type": "other",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "This market will resolve to \"Yes\" if Syrian troops enter any part of Yemen by the specified date, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\n\"Syrian troops\" refers to active military personnel officially affiliated with Syria. Only members of the regular armed forces of Syria will qualify. Foreign fighters, private military contractors, mercenaries, or any other personnel recruited, paid, trained, equipped or directed by Syria who are not members of the Syrian armed forces will not qualify, regardless of whether they operate under Syrian command or on Syria’s behalf. Members of the armed forces of any other state, including those operating as part of a Syrian-led coalition, will not qualify.\n\n\"Enter\" means that the Syrian troops, even temporarily, deliberately operate within any part of Yemen, other than as prisoners of war or as emissaries as described below. Bombardment, sabotage, naval presence offshore, or temporary disruption of activity will not qualify on their own. An announcement, threat, or claim of Syrian troop entry will not qualify without actual entry being established.\n\nThe entrance of Syrian emissaries for the purpose of negotiating an agreement or other diplomatic or commercial endeavors will not alone qualify.\n\nIf the occurrence or timing of a potentially qualifying entry cannot be determined on the specified date, 11:59 PM ET, this market may remain open for three calendar days (ET) after the specified date. If Syrian troop entry into the specified territory is not established by this market's resolution sources by the end of the third calendar day, 11:59 PM ET, this market will resolve to \"No\".\n\nThe primary resolution source for this market will be official information from the government of Syria, including the Syrian Ministry of Defense; however, a consensus of credible reporting will also be used.",
+ "resolution_source": "",
+ "event_start": null,
+ "event_end": "2027-01-01T04:59:00Z",
+ "first_seen": 1797884835,
+ "timeline": [
+  {
+   "ts": 1797884835,
+   "status": "disputed",
+   "disputes": 7,
+   "prices": [
+    0.085,
+    0.915
+   ],
+   "score": null
+  }
+ ],
+ "comments": [
+  {
+   "ts": 1797884835,
+   "reason": "disputes=7",
+   "items": [
+    {
+     "at": "2026-12-14T11:23",
+     "name": "LevantLeverage",
+     "body": "the whales are trying to scam again!"
+    },
+    {
+     "at": "2026-12-15T08:54",
+     "name": "HannaWaltter",
+     "body": "This pond is a bit small for whales. Feels more like herrings shouting loud on discord to make themselves bigger than they are. That does not make the \"evidence\" they drone on about any more convincing. As many comments on the discord also notice, media reports based on unverified, anonymous sources in a conflict that is rife with disinformation/propaganda cannot overrule the explicit denials of the \"primary source of resolution\"."
+    },
+    {
+     "at": "2026-12-13T19:42",
+     "name": "HannaWaltter",
+     "body": "The resolution proposal borders on the frivolous. There is an explicit denial by the Syrian MoFA (the primary source) vs. a collection of reporting based on unverified sources, all more than a month old. If that passes as \"a consensus of credible reporting\", I might as well bet that my grandma has wheels. But I have seen things on this site before... and  the P2 people on discord channel are piping up. \nSo this is another test how credible the resolution process is, and whether bullies on discor"
+    },
+    {
+     "at": "2026-12-13T21:51",
+     "name": "Arman2",
+     "body": "\"If that passes as \"a consensus of credible reporting\", I might as well bet that my grandma has wheels.\" wide consensus there troops are there"
+    },
+    {
+     "at": "2026-12-14T04:40",
+     "name": "HannaWaltter",
+     "body": "I can see now why you would say that. You got the answers on the discord already."
+    },
+    {
+     "at": "2026-12-16T14:21",
+     "name": "HannaWaltter",
+     "body": "The UMA voters don't think my grandma has wheels... 😆"
+    },
+    {
+     "at": "2026-12-03T22:41",
+     "name": "Askeladd.",
+     "body": "syrian officers != syrian troops. Good luck"
+    },
+    {
+     "at": "2026-11-12T11:05",
+     "name": "JosephIsGreat",
+     "body": ""
+    }
+   ]
+  }
+ ],
+ "scanner_flags": [],
+ "max_disputes": 7,
+ "price_at_first_dispute": [
+  0.085,
+  0.915
+ ],
+ "final": null,
+ "tags": [
+  "by_date"
+ ],
+ "count_v": 2
+}

@@ -1,0 +1,44 @@
+{
+ "id": "6324659",
+ "condition_id": "0x72849e2b659307445c77b6c93130ad57df90692393c79ab5dda7a0a1e28d1f8d",
+ "question": "Will the U.S. 30-year Fixed-Rate Mortgage hit 7.75% (HIGH) by December 31, 2026?",
+ "event": "Will the 30-year Mortgage Rate hit __ in 2026?",
+ "slug": "will-the-30-year-mortgage-rate-hit-in-2026",
+ "url": "https://polymarket.com/event/will-the-30-year-mortgage-rate-hit-in-2026",
+ "category": "other",
+ "event_tags": [],
+ "market_type": "other",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "This market will resolve to \"Yes\" if, for any week ending after market creation and on or before December 31, 2026, the U.S. 30-year Fixed-Rate Mortgage (interest rate %) is equal to or beyond (equal to or above for ↑ HIGH rates, equal to or below for ↓ LOW rates) the listed rate, according to the Freddie Mac weekly Primary Mortgage Market Survey. Otherwise, this market will resolve to \"No\".\n\nThe resolution source for this market will be Freddie Mac — specifically, the 30-year Fixed Rate Mortgage rates published through the weekly Primary Mortgage Market Survey, which can be viewed at https://www.freddiemac.com/pmms.\n\nThis market will resolve as soon as the 30-year Fixed-Rate Mortgage is equal to or beyond the listed rate for a qualifying week, or once data for the final week ending on or before December 31, 2026 has been published. If no data for the final week ending on or before December 31, 2026 has been published by January 14, 2027, 11:59 PM, this market will resolve based on the available data at that time.\n\nNote: All published weekly levels of the 30-year Fixed-Rate Mortgage will be treated as final. Revisions to previously published data will not be considered.",
+ "resolution_source": "",
+ "event_start": null,
+ "event_end": "2027-01-15T04:59:00Z",
+ "first_seen": 1797884835,
+ "timeline": [
+  {
+   "ts": 1797884835,
+   "status": "disputed",
+   "disputes": 4,
+   "prices": [
+    0.023,
+    0.977
+   ],
+   "score": null
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [],
+ "max_disputes": 4,
+ "price_at_first_dispute": [
+  0.023,
+  0.977
+ ],
+ "final": null,
+ "tags": [
+  "by_date"
+ ],
+ "count_v": 2
+}

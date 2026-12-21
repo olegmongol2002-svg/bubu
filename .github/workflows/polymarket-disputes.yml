@@ -15,7 +15,7 @@ name: Polymarket disputes
 #     PM_INTERVAL     пауза между проходами, секунд (по умолч. 180)
 #     PM_LOOP_MINUTES сколько минут работает одна задача (по умолч. 340)
 #     PM_WATCH        кошельки для слежки через пробел, формат имя=0xадрес
-#                     (по умолч. cumuluscloud и 2ndSeconds); "none" — выключить
+#                     (по умолч. cumuluscloud, 2ndSeconds, CaJull, coby); "none" — выключить
 #     PM_DISCOVER     "false" — выключить автопоиск новых охотников за резолвами (HUNTER)
 
 on:
@@ -74,6 +74,7 @@ jobs:
           # спорные киберспортивные серии (regain–Marsborne, yngods–1wing) шлём всегда,
           # даже если в PM_ALERT_KINDS их нет
           case ",$KINDS," in *,SCORE_MISMATCH,*) ;; *) KINDS="$KINDS,SCORE_MISMATCH" ;; esac
+          case ",$KINDS," in *,LAST_OPEN,*) ;; *) KINDS="$KINDS,LAST_OPEN" ;; esac
           case ",$KINDS," in *,CLOSED,*) ;; *) KINDS="$KINDS,CLOSED" ;; esac
           # кошельки (WALLET, HUNTER) не шлём в Telegram, а молча пишем в data/wallets/ГГГГ-ММ.jsonl;
           # чтобы снова слать, добавь их в PM_ALERT_KINDS

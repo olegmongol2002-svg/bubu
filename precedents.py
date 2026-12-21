@@ -291,7 +291,8 @@ def record(events, get, d, flagged=None, score_of=None, max_new=40, closed_out=N
             if changed_now or new_disp:
                 bodies = list({i["body"] for s in c["comments"] for i in s["items"]})
                 c["tags"] = sorted(set(classify(c["question"], bodies, c.get("category")) + c.get("manual_tags", [])
-                                       + (["series_score_mismatch"] if "SCORE_MISMATCH" in c["scanner_flags"] else [])))
+                                       + (["series_score_mismatch"] if "SCORE_MISMATCH" in c["scanner_flags"] else [])
+                                       + (["last_open_market"] if "LAST_OPEN" in c["scanner_flags"] else [])))
                 _save(path, c)
                 idx[mid] = index_entry(c, path)
                 changed += 1

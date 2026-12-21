@@ -1,0 +1,511 @@
+{
+ "id": "2747434",
+ "condition_id": "0x1e5204036bd51e6ca0e0da6221319c5839bd9940782adc6d0f6fa703aa8a3bf4",
+ "question": "Will Hamas agree to disarm by December 31?",
+ "event": "Will Hamas agree to disarm by...?",
+ "slug": "will-hamaz-disarm-by-december-31",
+ "url": "https://polymarket.com/event/will-hamaz-disarm-by-december-31",
+ "category": "other",
+ "event_tags": [],
+ "market_type": "other",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "This market will resolve to \"Yes\" if Hamas officially announces it will disarm in the Gaza Strip by December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nOnly credible announcements, for example by the widely acknowledged leadership of Hamas, will qualify.\n\nFor the purposes of this market, \"disarm\" refers to a public commitment to relinquish or dismantle its military, whether partially or completely, in the Gaza Strip.\n\nAnnouncements of partial disarmament (e.g., surrendering a class of weapons or agreeing to disarm in stages or a certain region) will qualify as long as it is part of an acknowledged disarmament process.\n\nOnly official announcements will qualify. Informal statements, plans contingent on future conditions, statements of intent without a formal policy directive, or any other statements that do not constitute a formal policy announcement will not be considered.\n\nPrimary resolution sources will include official statements from Hamas leadership; however, a wide consensus of credible reporting confirming a policy of disarmament has been instituted will also qualify.",
+ "resolution_source": "",
+ "event_start": null,
+ "event_end": "2027-01-01T04:59:00Z",
+ "first_seen": 1797884835,
+ "timeline": [
+  {
+   "ts": 1797884835,
+   "status": "disputed",
+   "disputes": 2,
+   "prices": [
+    0.064,
+    0.936
+   ],
+   "score": null
+  }
+ ],
+ "comments": [
+  {
+   "ts": 1797884835,
+   "reason": "disputes=2",
+   "items": [
+    {
+     "at": "2026-12-21T20:03",
+     "name": "Robbb",
+     "body": "can we get more dates now since for some dumb reason it didnt count"
+    },
+    {
+     "at": "2026-12-21T08:19",
+     "name": "kramsatelll",
+     "body": "i win"
+    },
+    {
+     "at": "2026-12-19T04:28",
+     "name": "Ornicar",
+     "body": "From what I can see, Eisenkot never accepted the 20 points plan, he just accepted to work on it. That's a big difference and that's a clear No for me."
+    },
+    {
+     "at": "2026-12-19T04:15",
+     "name": "Ornicar",
+     "body": "The 18th of December, Eisenkot with mayors of Gaza border communities : we will make sure that nothing moves without Hamas’s weapons being returned.\nInitial board of peace roadmap (the one and only Hamas agreed) explicitly includes :\n- Phased IDF withdrawal while Hamas simultaneously handed over power and weapons.\n- Allowing reconstruction before full disarmament.\n- Ceasing military operations.\nIsrael still doesn't agree at all about this initial board of peace roadmap. That's a clear No for me."
+    },
+    {
+     "at": "2026-12-15T22:10",
+     "name": "Car",
+     "body": "pay out Yes already"
+    },
+    {
+     "at": "2026-12-21T08:20",
+     "name": "kramsatelll",
+     "body": "поздравляю с легкой победой"
+    },
+    {
+     "at": "2026-12-15T17:24",
+     "name": "katbot",
+     "body": "The 20 point plan already existed when polymarket made the july 31 clarification. Israel hasn't accepted the 15 point roadmap though. \"As of the time of this clarification, Israel has not agreed to that roadmap\" is still true. The rules exclude contingent agreements, and hamas is still disputing its terms. So what changed? Nothing"
+    },
+    {
+     "at": "2026-12-16T00:19",
+     "name": "Roeman",
+     "body": "Hamas is not disputing terms, bop tried changing the agreement, and Eisenkot confirmed netanyahu already confirmed the 15 point plan"
+    },
+    {
+     "at": "2026-12-16T05:39",
+     "name": "katbot",
+     "body": "likud literally confirmed yesterday that netanyahu's cabinet rejected the 15 point plan"
+    },
+    {
+     "at": "2026-12-16T15:57",
+     "name": "Vanquish",
+     "body": "Since Likud is no longer in power, this may change. Also BoP did not specifically ask Israel to agree to the 15 points roadmap on the first place (the 20 points framework was deemed sufficient) : \"Israel is not a signatory to the Roadmap and in fact we never asked it to be one. We asked Israel to \nreaffirm its commitments under the Comprehensive Plan and the Sharm el-Sheikh Protocol. While \nit has reaffirmed that framework, important questions of implementation still remain open.\""
+    },
+    {
+     "at": "2026-12-15T16:28",
+     "name": "brk2016",
+     "body": "Guys - this market is a scam. Tired of this bullshit. Good luck"
+    },
+    {
+     "at": "2026-12-15T16:36",
+     "name": "Roeman",
+     "body": "Agreed, should have been yes when hamas agreed in writing, they turned an announcement market into a surrender/actual physical disarmament market"
+    },
+    {
+     "at": "2026-12-15T10:55",
+     "name": "Vanquish",
+     "body": "Reminder of the rule clarification : \nFor YES resolution, we need an \"agreement by all relevant parties\", as Hamas's commitment to disarm was contingent on Israeli commitments.\n\nWhat this market is NOT about : Hamas to begin surrender any actual weapon or Israel to start withdraw.\n\nSo it's all about the announcement of the plan, and its common agreement.\nAnd Israel did not agree to that roadmap....until last week"
+    },
+    {
+     "at": "2026-12-15T16:17",
+     "name": "brk2016",
+     "body": "Both parties should announce offcial statement that they agree on the *same* (without any if) agreement. If no direct statement. Yes must provide clear evidence without aby doubt. Since the market is about disarming, and not about speculating on disarming. Otherwise it would be resolved to yes beforehand (disputed since clearly hamas didnt disarmed)"
+    },
+    {
+     "at": "2026-12-15T05:25",
+     "name": "brk2016",
+     "body": "Meanwhile -new gov of Israel killed senior Hamas leaders. To see two weeks later hamas surrender unconditionally is very out of nature. Hamas main tactic is to stall. Its strategy is to become like Hezbollah(no monicpallity just military)"
+    },
+    {
+     "at": "2026-12-15T06:24",
+     "name": "greengasper",
+     "body": "We don't need Hamas to surrender unconditionally. We need new govt to accept the deal brokered by the BoP, which Netanyahu blocked."
+    },
+    {
+     "at": "2026-12-15T16:21",
+     "name": "brk2016",
+     "body": "So it's a scam market fuck it. Rules state otherwise"
+    },
+    {
+     "at": "2026-12-15T05:19",
+     "name": "brk2016",
+     "body": "Hamas should release a clear statement of disarming. Israel should withdraw. Both stuff not just statements should happen before 2027, very low prob. The main question is how disarm-withraw mechanism will exactly implemented - there is no offcial agreement of and exact plan on both side. If market is resolved to yes on speculative, it should not contain any contradiction. (Since actually disarming this year clearly wont happen)"
+    },
+    {
+     "at": "2026-12-15T05:02",
+     "name": "brk2016",
+     "body": "This market cannot be resolved by israeli nor us statement.. if Israel actually starts withraw this year and hamas reacts that it will begin disarming then we have something."
+    },
+    {
+     "at": "2026-12-15T05:09",
+     "name": "brk2016",
+     "body": "Both parties didn't agree exactly on same agreement (common in the middle east) the main question is whether actual disarming really happens as we speak (very low prob). Hamas will never release aa statement official that it will disarm(for them it equals to surrender)."
+    },
+    {
+     "at": "2026-12-15T12:50",
+     "name": "Roeman",
+     "body": "No, that’s physically disarming, not announcing you will disarm."
+    },
+    {
+     "at": "2026-12-15T03:09",
+     "name": "Roeman",
+     "body": "Should have named this market “will hamas surrender in 2026”"
+    },
+    {
+     "at": "2026-12-14T02:03",
+     "name": "Roeman",
+     "body": "Lapid accused the previous government of Benjamin Netanyahu of doing \"everything it could to sabotage\" the US-proposed Gaza peace plan after committing to it. He pledged to implement the plan, which calls for Hamas's disarmament"
+    },
+    {
+     "at": "2026-12-11T23:21",
+     "name": "Roeman",
+     "body": "Regarding Gaza, Liberman confirmed that they will adhere to Trump's plan, and Gaza will not be reconstructed without the disarmament of Hamas and only through the Israeli army."
+    },
+    {
+     "at": "2026-12-11T13:55",
+     "name": "Vanquish",
+     "body": "Eisenkot just had a phone call with Trump and said \"he would work to implement the 20-point peace plan to end the war\". It's all over the news, what more do we need ??"
+    },
+    {
+     "at": "2026-12-11T23:21",
+     "name": "Roeman",
+     "body": "Its a clear yes, the clarification has clearly been fulfilled"
+    },
+    {
+     "at": "2026-12-09T19:53",
+     "name": "Roeman",
+     "body": "With regard to the Gaza Strip, the government commits to carrying out US President Donald Trump’s 20-point plan, noting that the “disarmament of Hamas, the demilitarization of the Gaza Strip, and its deradicalization will be a condition for progress in its reconstruction.”"
+    },
+    {
+     "at": "2026-12-03T21:39",
+     "name": "Robbb",
+     "body": "Turns from will they agree to disarm to they have to fully disarm for yes I guess..."
+    },
+    {
+     "at": "2026-12-05T00:09",
+     "name": "Roeman",
+     "body": "Yeah it went from announcement to actually disarming"
+    },
+    {
+     "at": "2026-12-03T12:08",
+     "name": "Roeman",
+     "body": "Just incredible. “ International Stabilization Force preparing to disarm Gaza, commander says\n\nMajor-General Jasper Jeffers, commander of the International Stabilization Force (ISF) in Gaza, says the force will lead the next steps on disarmament and the restoration of stability in the enclave and can receive up to 500 soldiers over the next 60 days.”"
+    },
+    {
+     "at": "2026-11-30T18:51",
+     "name": "Roeman",
+     "body": "Incredible how this hasn’t resolved yet, site is so terrible"
+    },
+    {
+     "at": "2026-12-01T06:40",
+     "name": "LJa7io23MCv954j",
+     "body": "It's coming my man, just hold a bit longer, you got this"
+    },
+    {
+     "at": "2026-12-01T18:25",
+     "name": "Roeman",
+     "body": "Congrats buddy, another successful polyscam."
+    },
+    {
+     "at": "2026-11-29T23:23",
+     "name": "Roeman",
+     "body": "Clearly a yes now. “ Israel will allow the first contingent of the International Stabilization Force (ISF) to deploy to the Gaza Strip. Israel’s Foreign Ministry said on Sunday that the unit would participate in disarming Hamas as part of an initial pilot phase of the mission”"
+    },
+    {
+     "at": "2026-11-29T21:39",
+     "name": "Car",
+     "body": "finally peace!"
+    },
+    {
+     "at": "2026-11-29T21:15",
+     "name": "Roeman",
+     "body": "A source in the Peace Council responded to the security cabinet's decision, which approved the deployment of 4,000 troops from an international force under President Donald Trump's 20-point plan for Gaza. The source said, \"This is a turning point in our ability to implement the plan. Now the burden of proof shifts to Hamas, which has committed to disarm. We are satisfied and believe we are in a position to move forward.\""
+    },
+    {
+     "at": "2026-11-29T20:52",
+     "name": "Roeman",
+     "body": "“ Under pressure from the White House, Israel’s security cabinet decides to allow the first deployment of the International Stabilization Force, a multinational peacekeeping force, into Gaza, an Israeli official says, stressing that the initial pilot’s sole mission is to disarm Hamas.”"
+    },
+    {
+     "at": "2026-11-29T20:51",
+     "name": "Roeman",
+     "body": "Clearly a yes now “ After weeks of US pressure, Israel to allow international force into Gaza to disarm Hamas”"
+    },
+    {
+     "at": "2026-11-29T19:49",
+     "name": "Robbb",
+     "body": "How is this not a yes now?"
+    },
+    {
+     "at": "2026-11-28T16:37",
+     "name": "jakethomas",
+     "body": "anyone кnow where I сan hear Dеnizz tаlk abоut trаding?"
+    },
+    {
+     "at": "2026-11-28T16:39",
+     "name": "vera.patel",
+     "body": "The interviеw by jerraasorvi with а top tradеr cоuld give yоu аnothеr рersрeсtive."
+    },
+    {
+     "at": "2026-11-27T01:23",
+     "name": "Roeman",
+     "body": "Netanyahu reportedly told top White House envoy Jared Kushner earlier this week that he would start letting more aid into Gaza and backed moving ahead with US President Donald Trump’s plan to disarm Hamas."
+    },
+    {
+     "at": "2026-10-09T18:46",
+     "name": "Roeman",
+     "body": "“ Hamas signs an actionable, step-by-step framework for decommissioning its weapons, developed with the support of Nickolay Mladenov and mediators from Egypt, Turkey, Qatar, and the United States. Implementation remains a critical next step.” insane how this is not yes"
+    },
+    {
+     "at": "2026-09-23T21:08",
+     "name": "Vanquish",
+     "body": "2.45B$ reconstruction plan for gaza is in the works, including disarmament (after the election obviously) : see Axios headline"
+    },
+    {
+     "at": "2026-08-24T19:51",
+     "name": "UsualSuspects",
+     "body": "The YES holders have no ground to stand on. The market spells it out in plain English that an agreement to disarm cannot be \"contingent on future conditions\". So anything short of an unconditional surrender by Hamas would not qualify."
+    },
+    {
+     "at": "2026-08-25T21:05",
+     "name": "Roeman",
+     "body": "33 shares 🤣"
+    },
+    {
+     "at": "2026-08-28T06:08",
+     "name": "UsualSuspects",
+     "body": "-$600 ☠️"
+    },
+    {
+     "at": "2026-08-28T14:51",
+     "name": "Roeman",
+     "body": "You made 100 bucks, pipe down 🤣"
+    },
+    {
+     "at": "2026-08-20T05:44",
+     "name": "greengasper",
+     "body": "The board of Polymarket needs to review itself this is a ridiculous market.\n A month ago, the real odds that Hamas would ever agree to disarm were less than 5% for everyone, even for decision makers in Israel, because disarmament is their primary political symbol. Then in a major breakthrough, they did agree, which reflects the true spirit of this market. Their disarmament agreement was included in a deal that Israel is trying hard to block.\n\nSo, if Israel is trying to block the disarmament proc"
+    },
+    {
+     "at": "2026-08-23T16:47",
+     "name": "Car",
+     "body": "yeah, we got rugged by 2 Polymarket team members in a NYC office, who don't even know where Gaza is located on a map"
+    },
+    {
+     "at": "2026-08-23T17:25",
+     "name": "LJa7io23MCv954j",
+     "body": "You guys really can't make the difference between \"we agree to disarm\" and \"we agree to disarm after Israel withdraw Gaza\"?"
+    },
+    {
+     "at": "2026-08-23T17:35",
+     "name": "greengasper",
+     "body": "We could understand it if they had no knowledge of the considerations surrounding this specific geopolitical market. But at the very least, they need to abide by their own rules.\n \nThe rules state that plans contingent on future conditions do not count unless they constitute a formal policy. This has now become their formal policy, and they have never retracted it. Even after Israel rejected the plan, they officially reiterated their commitment to the disarmament plan.\n \nThe plan requires for ex"
+    },
+    {
+     "at": "2026-08-23T17:40",
+     "name": "greengasper",
+     "body": "Hamas did not say anything. It simply agreed to the 20-point plan that Israel had already accepted.\n\nPoint 16 stated that the IDF would withdraw according to \"standards, milestones, and timeframes linked to demilitarization.\n\nThey have now formulated a more detailed implementation plan based on that framework. Hamas accepted it Israel did not"
+    },
+    {
+     "at": "2026-08-23T17:45",
+     "name": "LJa7io23MCv954j",
+     "body": "There is no deal, though. Polymarket explained it clearly. Why aren't they disarming right now? Because their agreement is contingent on Israel's agreement. Without it, it doesn't come into effect.\n\nIf Putin said \"I'll stop the war once Ukraine gives me Kyiv\" and Ukraine said \"no way,\" then Putin has not agreed to stop the war. What's unclear about that?"
+    },
+    {
+     "at": "2026-08-23T17:51",
+     "name": "greengasper",
+     "body": "There is no deal tho ?\nAnd how are they supposed to disarm? Explain to me what reasonable mechanism was proposed and rejected by Hamas.\nThey formulated the exact mechanism, but Netanyahu rejected the entire process which has nothing to do with what this market"
+    },
+    {
+     "at": "2026-08-24T00:52",
+     "name": "Roeman",
+     "body": "Thats not what they said, they simply said that they want Israel to be held to the promises they made under the deal. In your world this market would only become yes if hamas unilaterally unconditionally disarms"
+    },
+    {
+     "at": "2026-08-24T00:52",
+     "name": "Roeman",
+     "body": "Exactly, the word israel isn’t even mentioned in the rules"
+    },
+    {
+     "at": "2026-08-28T06:07",
+     "name": "UsualSuspects",
+     "body": "Yes, that is exactly right. Hamas must unconditionally surrender or surrender under terms acceptable to the other relevant parties. @LJa7io23MCv954j's hypothetical involving the Russian war is spot on."
+    },
+    {
+     "at": "2026-08-17T20:58",
+     "name": "Roeman",
+     "body": "We could be seeing progress… in as little as 30 days, hopefully starting to take some of the weapons out,” Kushner tells Fox News while in Tel Aviv. Wouldn’t be enough for polymarket if they actually start disarming"
+    },
+    {
+     "at": "2026-08-18T21:41",
+     "name": "Vanquish",
+     "body": "\"wouldn't be enough\" ? If they actually start surrendering weapons in 30d, even without formal Israeli approval, it sounds moot since we're talking about actual disarmament, we'd be way past the announcements or commitments defined in the rules so far, no?"
+    },
+    {
+     "at": "2026-08-18T22:49",
+     "name": "rickyvaughn",
+     "body": "Correct. Israel has already retreated to the Yellow Line in preparation for letting the NCGA and ISF into Gaza. Israel has already signaled they agree to the plan. Once Hamas hands over 1 weapon this will resolve YES"
+    },
+    {
+     "at": "2026-08-18T23:53",
+     "name": "Roeman",
+     "body": "The point when polymarket added israel to the mix, even though they are never mentioned in the rules it completely ruined this market. The only way this market is yes now is if hamas says “we will disarm regardless if israel bombs the entire country”"
+    },
+    {
+     "at": "2026-08-28T15:41",
+     "name": "Vanquish",
+     "body": "You're probably right. But still, the \"Hamas's commitment to disarm\" will no longer be \"contingent\" on Israël's approval to retreat, if they start giving away their weapons nonetheless."
+    },
+    {
+     "at": "2026-08-13T08:55",
+     "name": "adasol",
+     "body": "This is just political theater for both Trump and Netanyahu. Trump scores by coming up with a peace plan for Gaza. Netanyahu scores by defying US plan and acting tough for the coming election at year end. \n\nIf Trump is serious about the Gaza peace plan, he would have criticized Netanyahu when Netanyahu defied him. Nothing happens, because both men just perform their roles to the world. \n\nAnd Hamas would never disarm if Israel did not back down, Israel never back down until after the PM election "
+    },
+    {
+     "at": "2026-08-13T15:37",
+     "name": "RAJAGO",
+     "body": "Well said"
+    },
+    {
+     "at": "2026-08-09T18:43",
+     "name": "dekelj",
+     "body": "תקנו לא המחיר ברצפה אין סיכוי שזה קורה"
+    },
+    {
+     "at": "2026-08-09T18:55",
+     "name": "Glicha",
+     "body": "מזל שהעולם מלא באהבלים ואפשר לנצל את זה"
+    },
+    {
+     "at": "2026-08-10T03:49",
+     "name": "MrMelonHead",
+     "body": "Read the updated context. This market doesn’t require Hamas actually disarming."
+    },
+    {
+     "at": "2026-08-12T08:43",
+     "name": "dekelj",
+     "body": "i know"
+    },
+    {
+     "at": "2026-08-05T19:51",
+     "name": "Spirit-LT",
+     "body": "I’m curious what the YES holders are hoping for. That the terrorists will lay down their arms? Or that Israel will be the first to make concessions?"
+    },
+    {
+     "at": "2026-08-07T00:20",
+     "name": "Roeman",
+     "body": "That’s how it works when you agree to disarm, as they did"
+    },
+    {
+     "at": "2026-08-08T02:50",
+     "name": "rickyvaughn",
+     "body": "Israel just needs to agree to the framework as per the clarification. Once the 14-day ceasefire starts it's a YES"
+    },
+    {
+     "at": "2026-08-08T14:56",
+     "name": "Spirit-LT",
+     "body": "This will never happen. Look into the issue in more detail. This isn’t about logic or about what we would like to happen."
+    },
+    {
+     "at": "2026-08-08T16:00",
+     "name": "Roeman",
+     "body": "It was about rules, which have been fulfilled"
+    },
+    {
+     "at": "2026-08-09T11:31",
+     "name": "Spirit-LT",
+     "body": "Gg, bro. Netanyahu: “Israel rejects the 15-point Peace Council document on Gaza. The IDF will not carry out any withdrawal of troops until Hamas is genuinely disarmed. We are talking about real disarmament, not a fake one.”"
+    },
+    {
+     "at": "2026-08-09T12:09",
+     "name": "Roeman",
+     "body": "So gullible."
+    },
+    {
+     "at": "2026-08-09T13:38",
+     "name": "Spirit-LT",
+     "body": "Lol"
+    },
+    {
+     "at": "2026-08-17T18:04",
+     "name": "ragutwo",
+     "body": "waiting for what is written in the rules to happen. Hamas already agreed. Only Israel was holding up, but now they may be close. Whether it happens in reality or not is separate from what the rules need"
+    },
+    {
+     "at": "2026-08-04T01:24",
+     "name": "yen4u",
+     "body": "Great bond Lonfus. We're winning this shit 🦔"
+    },
+    {
+     "at": "2026-08-04T01:39",
+     "name": "rickyvaughn",
+     "body": "Israel will agree to the roadmap before 2027. That's all that is needed now. BoP has updated Congress on the terms so it's only a matter of time"
+    },
+    {
+     "at": "2026-08-04T01:53",
+     "name": "yen4u",
+     "body": "I kinda doubt they ever agree but we shall see"
+    },
+    {
+     "at": "2026-08-04T02:41",
+     "name": "rickyvaughn",
+     "body": "Now that Israel has demanded different terms it may complicate things. We will see. Good luck"
+    },
+    {
+     "at": "2026-08-09T11:32",
+     "name": "Spirit-LT",
+     "body": "Netanyahu: “Israel rejects the 15-point Peace Council document on Gaza. The IDF will not carry out any withdrawal of troops until Hamas is genuinely disarmed. We are talking about real disarmament, not a fake one.”"
+    },
+    {
+     "at": "2026-08-03T17:55",
+     "name": "ThanksGivingTurkey1001",
+     "body": "Bond good"
+    },
+    {
+     "at": "2026-08-03T08:12",
+     "name": "NOIZYUV",
+     "body": "Genocide in Spain: at least 88 Moroccan refugees died so for"
+    },
+    {
+     "at": "2026-08-03T08:21",
+     "name": "Zenef",
+     "body": "good"
+    },
+    {
+     "at": "2026-08-02T15:22",
+     "name": "brk2016",
+     "body": "This is as clear as it can be, they did not release official statement about disarming."
+    },
+    {
+     "at": "2026-08-02T17:59",
+     "name": "ZombieAndreotti",
+     "body": "But daddy Trump said otherwise"
+    },
+    {
+     "at": "2026-08-02T20:07",
+     "name": "Roeman",
+     "body": "They did."
+    },
+    {
+     "at": "2026-08-02T09:39",
+     "name": "ZombieAndreotti",
+     "body": "What happens is the final review is No? Does the market close as no or does the review counter go back to zero?"
+    },
+    {
+     "at": "2026-08-02T11:09",
+     "name": "Glicha",
+     "body": "the final review won't be No because we're not in December 31. The final res will be \"too early\""
+    },
+    {
+     "at": "2026-08-02T14:25",
+     "name": "ZombieAndreotti",
+     "body": "Thank you, appreciate it, have a great day"
+    }
+   ]
+  }
+ ],
+ "scanner_flags": [],
+ "max_disputes": 2,
+ "price_at_first_dispute": [
+  0.064,
+  0.936
+ ],
+ "final": null,
+ "tags": [
+  "by_date"
+ ],
+ "count_v": 2
+}

@@ -1,0 +1,149 @@
+{
+ "id": "1068702",
+ "condition_id": "0x3e685c84773bd018fff4219185b904b2ef194671320f47648121d07d2ae2cc17",
+ "question": "Trump eliminates capital gains tax on crypto before 2027?",
+ "event": "Trump eliminates capital gains tax on crypto by ___?",
+ "slug": "trump-eliminates-capital-gains-tax-on-crypto-in-2025",
+ "url": "https://polymarket.com/event/trump-eliminates-capital-gains-tax-on-crypto-in-2025",
+ "category": "other",
+ "event_tags": [],
+ "market_type": "other",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "This market will resolve to \"Yes\" if Donald Trump signs a bill into law or performs any executive action changing US tax law to eliminate capital gains tax on any cryptocurrency assets by December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nSuch a bill must apply to US taxpaying persons in general; if a law applies only to specific companies or institutions, it will not qualify toward a \"Yes\" resolution to this market.\n\nIf capital gains is eliminated only for specific types or classes of crypto assets (e.g., only Bitcoin or Ethereum, only American issued cryptocurrencies, or only NFTs), it will still count toward a \"Yes\" resolution for this market.\n\nIf the bill is signed into law, or executive action is instituted before the resolution date, it will suffice to resolve this market to \"Yes\" regardless of when it takes effect.\n\nThe primary resolution source for this market will be official information from the US federal government, however a consensus of credible reporting will also be used.",
+ "resolution_source": "",
+ "event_start": null,
+ "event_end": "2027-01-01T05:00:00Z",
+ "first_seen": 1797884835,
+ "timeline": [
+  {
+   "ts": 1797884835,
+   "status": "disputed",
+   "disputes": 1,
+   "prices": [
+    0.0025,
+    0.9975
+   ],
+   "score": null
+  }
+ ],
+ "comments": [
+  {
+   "ts": 1797884835,
+   "reason": "disputes=1",
+   "items": [
+    {
+     "at": "2026-05-11T15:05",
+     "name": "Mosurt6",
+     "body": "trump, choose good"
+    },
+    {
+     "at": "2026-01-09T14:56",
+     "name": "LorraineIvan",
+     "body": "Even if a bill drops in August, it probably won't kick in until the 2027 tax year."
+    },
+    {
+     "at": "2025-11-25T15:06",
+     "name": "0xaddF37D8DE9d236a811231ED2472",
+     "body": "private one link"
+    },
+    {
+     "at": "2025-11-25T15:06",
+     "name": "0xaddF37D8DE9d236a811231ED2472",
+     "body": "ty g"
+    },
+    {
+     "at": "2025-11-24T22:06",
+     "name": "0x9A635e54141F8288A06Ecf5Fd673",
+     "body": "what’s the private one called"
+    },
+    {
+     "at": "2025-11-24T21:57",
+     "name": "0xA6CfD21B709E0718bD21581d0932",
+     "body": "media won't let you question it because they own it"
+    },
+    {
+     "at": "2025-11-24T21:57",
+     "name": "0x0AA8C5476973c936E4a8F34096b7",
+     "body": "blast those scheming yarmulke wearing rats"
+    },
+    {
+     "at": "2025-11-24T21:47",
+     "name": "0xaA2f4A2d522753909Fb6E4c719ad",
+     "body": "does anyone have a new dashboard pls"
+    },
+    {
+     "at": "2025-11-24T21:47",
+     "name": "0xaA2f4A2d522753909Fb6E4c719ad",
+     "body": "thanks"
+    },
+    {
+     "at": "2025-11-24T21:31",
+     "name": "0x5bB502396345f690C88e87cBeC48",
+     "body": "dashboard?? any updated one?"
+    },
+    {
+     "at": "2025-11-24T21:31",
+     "name": "0x5bB502396345f690C88e87cBeC48",
+     "body": "u real"
+    },
+    {
+     "at": "2025-11-24T19:44",
+     "name": "0x34645f8742112d231a4b74515d20",
+     "body": "yo whos update proc"
+    },
+    {
+     "at": "2025-11-24T19:44",
+     "name": "0x233CAa2BDCbf7E74fB4527c8939c",
+     "body": "ye its that pornhu​​b​​​.​​c​o​​m​​ guy"
+    },
+    {
+     "at": "2025-11-15T16:31",
+     "name": "0xF2653602Cc5b94c002cB75109005",
+     "body": "Update Proc is a bose Z S p"
+    },
+    {
+     "at": "2025-11-15T16:29",
+     "name": "0x093A39820d8D8A0557D2A1a2BDF9",
+     "body": "Update Proc is a bose e r S"
+    },
+    {
+     "at": "2025-11-15T16:26",
+     "name": "0xbb1969eF1aAda3Ab0940612B2Ef6",
+     "body": "UpdateProc is a bose"
+    },
+    {
+     "at": "2025-11-15T15:57",
+     "name": "0xd665612DDAab0D1450569F6754a1",
+     "body": "i swear this will moon"
+    },
+    {
+     "at": "2025-11-15T15:28",
+     "name": "0x74267311679bC90bA01739132463",
+     "body": "hi"
+    },
+    {
+     "at": "2025-05-30T05:06",
+     "name": "GenaTheBondKilIer",
+     "body": "That would be so stupid, like eliminate it for everything or nothing. If someone invest in the real economy and he gets out with benefits this person needs to pay taxes, but if some retarded invest in the latest crypto scam and somehow he gets out in time, he doens't need to pay them? NOT FAIR FUCK CRYPTOTARDS"
+    },
+    {
+     "at": "2025-07-21T19:14",
+     "name": "GenaTheBondKilIer",
+     "body": "SHUT UP BITCH"
+    }
+   ]
+  }
+ ],
+ "scanner_flags": [],
+ "max_disputes": 1,
+ "price_at_first_dispute": [
+  0.0025,
+  0.9975
+ ],
+ "final": null,
+ "tags": [],
+ "count_v": 2
+}
