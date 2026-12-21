@@ -1924,5 +1924,25 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "7726396": {
+  "path": "data/precedents/cases/2026-12/7726396.json",
+  "q": "Will MrBeast's next video get between 60 and 70 million views on week 1?",
+  "event": "# of views of next MrBeast video on week 1?",
+  "slug": "of-views-of-next-mrbeast-video-on-week-1-20261210",
+  "category": "pop-culture",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1797868621,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }
