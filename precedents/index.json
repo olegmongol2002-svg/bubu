@@ -1552,8 +1552,8 @@
   ],
   "first_seen": 1797743245,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Under",
   "price_at_first_dispute": null,
   "outcomes": [
    "Over",
@@ -2034,6 +2034,66 @@
   "mtype": "other",
   "tags": [],
   "first_seen": 1797877560,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7917636": {
+  "path": "data/precedents/cases/2026-12/7917636.json",
+  "q": "Will the highest temperature in Helsinki be 5°C on December 21?",
+  "event": "Highest temperature in Helsinki on December 21?",
+  "slug": "highest-temperature-in-helsinki-on-december-21-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1797883147,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7918963": {
+  "path": "data/precedents/cases/2026-12/7918963.json",
+  "q": "Will the highest temperature in Dallas be between 70°F and 71°F on December 21?",
+  "event": "Highest temperature in Dallas on December 21?",
+  "slug": "highest-temperature-in-dallas-on-december-21-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1797883147,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7920088": {
+  "path": "data/precedents/cases/2026-12/7920088.json",
+  "q": "Will the highest temperature in San Francisco be between 56°F and 57°F on December 21?",
+  "event": "Highest temperature in San Francisco on December 21?",
+  "slug": "highest-temperature-in-san-francisco-on-december-21-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1797886054,
   "disputes": 0,
   "closed": false,
   "winner": null,
