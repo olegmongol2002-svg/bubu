@@ -49,7 +49,7 @@
   "last_open_prices": null
  },
  "seed": true,
- "notes": "Тот же турнир (CCT Europe Contenders #12). Серия 1-2, Games Total O/U 2.5 закрыт Over без единого диспута. Контрпример к regain: если никто не оспорил, присуждённая карта прошла как сыгранная.",
+ "notes": "Тот же турнир (CCT Europe Contenders #12). Серия 1-2, Games Total O/U 2.5 закрыт Over без единого диспута. Контрпример к regain: если никто не оспорил, присуждённая карта прошла как сыгранная. Из правил тоталов и фор CS2, Dota 2 и Valorant 30.11.2026 убрали пункт «карты за форфейт засчитываются». Со старым пунктом тоталы с форфейтом закрывали Over (12 из 14, ещё 2 — 50-50), без него: Bebop–Tulpar и BoysBand–Young27 Over без диспутов, затем regain (UMA), yngods и ENCELADE Under.",
  "uma_vote": null,
  "manual_tags": [
   "forfeit",

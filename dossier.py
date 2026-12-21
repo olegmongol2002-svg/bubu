@@ -25,6 +25,7 @@ import sys
 import time
 import urllib.request
 
+import pandascore as PS
 from precedents import count_runs
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -32,6 +33,7 @@ sys.path.insert(0, HERE)
 
 DATA_API = "https://data-api.polymarket.com"
 POLYGON_RPC = os.environ.get("POLYGON_RPC", "https://polygon-bor-rpc.publicnode.com")
+ALCHEMY = "https://polygon-mainnet.g.alchemy.com/v2"  # ключ — в POLYGON_RPC_KEY
 USDC = ["0x2791bca1f2de4661ed88a30c99a7a9449aa84174", "0x3c499c542cef5e3811e1192ce70d8cc03d5c3359"]
 TRANSFER = "0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef"
 DISPUTE_PRICE = "0x5165909c3d1c01c5d1e121ac6f6d01dda1ba24bc9e1f975b5a375339c15be7f3"
@@ -303,6 +305,38 @@ def wallet_profile(addr, head):
                     + (" — свежий" if n < 20 and code in ("0x", "0x0") else ""))
     except Exception:
         pass
+    funders, since = alchemy_funders(addr), "всего"
+    if funders is None:
+        funders, since = log_funders(addr, head), "за ~17ч"
+    if funders:
+        top = sorted(funders.items(), key=lambda kv: -kv[1])[:3]
+        bits.append(f"пополняли долларами {since}: " + ", ".join(f"{who(a)} ${v:,.0f}" for a, v in top))
+    return "; ".join(bits) or "нет данных"
+
+
+def alchemy_funders(addr):
+    """Кто присылал кошельку доллары за всё время (первые 1000 переводов). None — нет ключа или ошибка."""
+    key = os.environ.get("POLYGON_RPC_KEY")
+    if not key:
+        return None
+    body = {"jsonrpc": "2.0", "id": 1, "method": "alchemy_getAssetTransfers",
+            "params": [{"toAddress": addr, "category": ["erc20"], "order": "asc", "maxCount": "0x3e8"}]}
+    req = urllib.request.Request(ALCHEMY, data=json.dumps(body).encode(), headers={
+        "Content-Type": "application/json", "Authorization": f"Bearer {key}",
+        "User-Agent": "polymarket-disputes-scanner/1.0"})
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            rows = json.load(r)["result"]["transfers"]
+    except Exception:
+        return None
+    out = {}
+    for t in rows:
+        if (t.get("asset") or "").upper() in ("USDC", "USDC.E", "USDT", "PUSD") and int(t["from"], 16):
+            out[t["from"]] = out.get(t["from"], 0) + (t.get("value") or 0)
+    return out
+
+
+def log_funders(addr, head):
     funders = {}
     pad = "0x" + "0" * 24 + addr[2:]
     for tok in USDC:
@@ -317,10 +351,7 @@ def wallet_profile(addr, head):
                 src = _addr(lg["topics"][1])
                 funders[src] = funders.get(src, 0) + int(lg["data"], 16) / 1e6
             b += step
-    if funders:
-        top = sorted(funders.items(), key=lambda kv: -kv[1])[:3]
-        bits.append("пополняли USDC за ~17ч: " + ", ".join(f"{who(a)} ${v:,.0f}" for a, v in top))
-    return "; ".join(bits) or "нет данных"
+    return funders
 
 
 def comments_section(e, n=5):
@@ -360,13 +391,21 @@ def todo_section(m, e):
 
 # ---------------------------------------------------------------- сборка
 
-SECTIONS = [("правила", "rules"), ("статус UMA", "status"), ("событие", "siblings"), ("деньги за сутки", "money"),
+SECTIONS = [("правила", "rules"), ("статус UMA", "status"), ("Карты (PandaScore)", "maps"), ("событие", "siblings"), ("деньги за сутки", "money"),
             ("ончейн", "onchain"), ("обсуждение", "comments"), ("прецеденты", "precedents"), ("проверить руками", "todo")]
+
+
+def maps_section(e, m):
+    if not e.get("gameId") or not PS.is_esports(e):
+        return []
+    match = PS.fetch([e["gameId"]]).get(str(e["gameId"]))
+    return [x for x in (PS.describe(match), PS.market_hint(m, match)) if x]
 
 
 def build(e, m, onchain=True, extra_tags=()):
     parts = {}
     for name, fn in [("rules", lambda: rules_section(m, e)), ("status", lambda: status_section(m)),
+                     ("maps", lambda: maps_section(e, m)),
                      ("siblings", lambda: siblings_section(e, m)), ("money", lambda: money_section(m, e)),
                      ("onchain", (lambda: onchain_section(m)) if onchain and disputes(m) else (lambda: [])),
                      ("comments", lambda: comments_section(e)),

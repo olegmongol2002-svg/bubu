@@ -65,6 +65,8 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          PANDASCORE_TOKEN: ${{ secrets.PANDASCORE_TOKEN }}
+          POLYGON_RPC_KEY: ${{ secrets.POLYGON_RPC_KEY }}
           KINDS: ${{ vars.PM_ALERT_KINDS || 'WRONG_PROPOSAL,CHEAP_WINNER,SCORE_MISMATCH,DISPUTED,LADDER' }}
           INTERVAL: ${{ vars.PM_INTERVAL || '180' }}
           LOOP_MINUTES: ${{ vars.PM_LOOP_MINUTES || '340' }}
@@ -74,6 +76,7 @@ jobs:
           # спорные киберспортивные серии (regain–Marsborne, yngods–1wing) шлём всегда,
           # даже если в PM_ALERT_KINDS их нет
           case ",$KINDS," in *,SCORE_MISMATCH,*) ;; *) KINDS="$KINDS,SCORE_MISMATCH" ;; esac
+          case ",$KINDS," in *,FORFEIT,*) ;; *) KINDS="$KINDS,FORFEIT" ;; esac
           case ",$KINDS," in *,LAST_OPEN,*) ;; *) KINDS="$KINDS,LAST_OPEN" ;; esac
           case ",$KINDS," in *,CLOSED,*) ;; *) KINDS="$KINDS,CLOSED" ;; esac
           # кошельки (WALLET, HUNTER) не шлём в Telegram, а молча пишем в data/wallets/ГГГГ-ММ.jsonl;
