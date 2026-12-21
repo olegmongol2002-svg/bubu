@@ -212,7 +212,7 @@ def disputed_events(get, known_ids, d, max_fetch=20):
     return list(out.values())
 
 
-def record(events, get, d, flagged=None, score_of=None, max_new=40):
+def record(events, get, d, flagged=None, score_of=None, max_new=40, closed_out=None):
     """Обновить базу по открытым/недавно закрытым событиям сканера.
 
     flagged: {market_id: [kind, ...]} — находки сканера этого прохода (тоже заводим карточку).
@@ -275,6 +275,8 @@ def record(events, get, d, flagged=None, score_of=None, max_new=40):
             if closing:
                 c["final"] = final_of(m, c)
                 changed_now = True
+                if closed_out is not None and c["first_seen"] != t:  # был открыт при нас
+                    closed_out.append(c)
             if changed_now or new_disp:
                 bodies = list({i["body"] for s in c["comments"] for i in s["items"]})
                 c["tags"] = sorted(set(classify(c["question"], bodies, c.get("category")) + c.get("manual_tags", [])
@@ -310,6 +312,8 @@ def record(events, get, d, flagged=None, score_of=None, max_new=40):
             c["final"] = final_of(m, c)
             idx[mid] = index_entry(c, ent["path"])
             changed += 1
+            if closed_out is not None:
+                closed_out.append(c)
         elif t - c["first_seen"] > 45 * 86400:
             c["final"] = {"winner": None, "note": "не закрылся за 45 дней, бросили следить"}
             idx[mid] = index_entry(c, ent["path"])
@@ -346,6 +350,39 @@ def _parse(s):
         return dt.datetime.fromisoformat(str(s).replace("Z", "+00:00"))
     except ValueError:
         return None
+
+
+def seed_ids():
+    ids = set()
+    if os.path.isdir(SEED_DIR):
+        for fn in os.listdir(SEED_DIR):
+            m = re.search(r"__(\d+)\.json$", fn)
+            if m:
+                ids.add(m.group(1))
+    return ids
+
+
+def closure_text(c):
+    """Короткий итог закрытого кейса для уведомления."""
+    fin = c.get("final") or {}
+    bits = [f"закрыт: {fin.get('winner') or '?'}"]
+    h = fin.get("hours_end_to_close")
+    if h is not None:
+        bits.append(f"через {h / 24:.1f} дн. после конца события" if h >= 48 else f"через {h:.0f} ч после конца события")
+    n = c.get("max_disputes") or 0
+    bits.append(f"диспутов {n}" + (" — решало голосование UMA" if n >= 2 else "") if n else "без диспутов")
+    p, outs = c.get("price_at_first_dispute"), c.get("outcomes") or []
+    if p and outs and fin.get("winner") in outs and p[outs.index(fin["winner"])] is not None:
+        pw = p[outs.index(fin["winner"])]
+        bits.append(f"при первом диспуте победитель стоил {pw:.2f}" + (" — решили против рынка" if pw < 0.5 else ""))
+    lp = fin.get("last_open_prices")
+    if lp and outs and fin.get("winner") in outs and lp[outs.index(fin["winner"])] is not None:
+        bits.append(f"последняя цена победителя до закрытия {lp[outs.index(fin['winner'])]:.3f}")
+    if c.get("scanner_flags"):
+        bits.append("сигналы сканера: " + ", ".join(c["scanner_flags"]))
+    if c.get("tags"):
+        bits.append("метки: " + ", ".join(c["tags"]))
+    return "; ".join(bits)
 
 
 def add_dossier(d, mid, text, keep=5):

@@ -37,7 +37,7 @@ API = "https://gamma-api.polymarket.com"
 DATA_API = "https://data-api.polymarket.com"
 UA = "polymarket-disputes-scanner/1.0"
 
-KINDS = ["WALLET", "HUNTER", "WRONG_PROPOSAL", "CHEAP_WINNER", "SCORE_MISMATCH", "DISPUTED", "LADDER", "CONTESTED",
+KINDS = ["CLOSED", "WALLET", "HUNTER", "WRONG_PROPOSAL", "CHEAP_WINNER", "SCORE_MISMATCH", "DISPUTED", "LADDER", "CONTESTED",
          "WRONG_RESOLVED"]
 PRIORITY = {k: i for i, k in enumerate(KINDS)}
 
@@ -1138,8 +1138,18 @@ def attach_precedents(a, events, findings):
             flagged.setdefault(str(f["market_id"]), []).append(f["kind"])
     try:
         known = {str(m.get("id")) for e in events for m in e.get("markets") or []}
-        n = PR.record(events + PR.disputed_events(get, known, a.precedents), get, a.precedents, flagged)
-        print(f"прецеденты: обновлено карточек {n}", file=sys.stderr)
+        closed = []
+        n = PR.record(events + PR.disputed_events(get, known, a.precedents), get, a.precedents, flagged,
+                      closed_out=closed)
+        print(f"прецеденты: обновлено карточек {n}, закрылось {len(closed)}", file=sys.stderr)
+        ours = PR.seed_ids()
+        for c in closed:  # CLOSED: только рынки, по которым был сигнал сканера или ручной разбор
+            if not c.get("scanner_flags") and str(c["id"]) not in ours:
+                continue
+            findings.append({"kind": "CLOSED", "event": c.get("event") or "", "market": c.get("question") or "",
+                             "market_id": c["id"], "url": c.get("url"), "price": None, "liquidity": None,
+                             "disputes": c.get("max_disputes", 0), "status": "resolved", "score": None,
+                             "edge": None, "msg": PR.closure_text(c)})
     except Exception as ex:  # база — не повод ронять алерты
         print(f"прецеденты: ошибка записи: {ex}", file=sys.stderr)
     by_id = {str(m.get("id")): (e, m) for e in events for m in e.get("markets") or []}
@@ -1206,7 +1216,7 @@ def main():
     ap.add_argument("--telegram", action="store_true", help="слать новые находки в Telegram")
     ap.add_argument("--dry-run", action="store_true", help="показать, что ушло бы в Telegram, не отправляя")
     ap.add_argument("--alert-kinds", type=lambda s: [x.strip().upper() for x in s.split(",") if x.strip()],
-                    default=["WALLET", "HUNTER", "WRONG_PROPOSAL", "CHEAP_WINNER", "SCORE_MISMATCH", "DISPUTED", "LADDER"],
+                    default=["CLOSED", "WALLET", "HUNTER", "WRONG_PROPOSAL", "CHEAP_WINNER", "SCORE_MISMATCH", "DISPUTED", "LADDER"],
                     help="типы для уведомлений (по умолч. WALLET,HUNTER,WRONG_PROPOSAL,CHEAP_WINNER,SCORE_MISMATCH,"
                          "DISPUTED,LADDER)")
     ap.add_argument("--precedents", metavar="DIR",
