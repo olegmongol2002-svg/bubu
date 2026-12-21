@@ -68,10 +68,13 @@
   }
  ],
  "scanner_flags": [
-  "CHEAP_WINNER"
+  "CHEAP_WINNER",
+  "SCORE_MISMATCH"
  ],
  "max_disputes": 0,
  "price_at_first_dispute": null,
  "final": null,
- "tags": []
+ "tags": [
+  "series_score_mismatch"
+ ]
 }
