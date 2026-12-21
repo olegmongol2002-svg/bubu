@@ -1,0 +1,81 @@
+{
+ "id": "6917314",
+ "condition_id": "0x15ca6f7723dc5212f00da47fa1756c5f2fda9151dc3cd280690391af4c8fd422",
+ "question": "Dota 2: Rottweilas Latam vs Mena Warriors - Game 2 Winner",
+ "event": "Dota 2: Rottweilas Latam vs Mena Warriors (BO3) - Esports Pro Circuit  Decider",
+ "slug": "dota2-rl-menawa-2026-11-10",
+ "url": "https://polymarket.com/event/dota2-rl-menawa-2026-11-10",
+ "category": "esports",
+ "event_tags": [
+  "esports",
+  "dota-2",
+  "games",
+  "sports"
+ ],
+ "market_type": "map_winner",
+ "outcomes": [
+  "Rottweilas Latam",
+  "Mena Warriors"
+ ],
+ "rules": "This market refers to the Dota 2 match between Rottweilas Latam and Mena Warriors in the Esports Pro Circuit  Decider, initially scheduled for November 10, 2026 at 1:00 PM ET.\n\nThis market will resolve to \"Rottweilas Latam\" if Rottweilas Latam win Game 2 against Mena Warriors.\n\nThis market will resolve to \"Mena Warriors\" if Mena Warriors win Game 2 against Rottweilas Latam.\n\nIf the match begins but is not completed, and Game 2 is concluded with a winner determined, this market will resolve based on the completed Game 2. \n\nIf Game 2 is not completed for any reason, this market will resolve 50-50. \n\nIf the match is canceled (not played at all), this market will resolve 50-50.\n\nIf the match is postponed, it must be rescheduled to a start time on or before November 24, 2026 at 11:59 PM ET (14 calendar days after the originally scheduled start of November 10, 2026 at 1:00 PM ET). If, by that deadline, the most recently announced rescheduled start time is on or before the deadline, this market resolves based on the result of the match as played. Otherwise, this market resolves 50-50, regardless of whether the match is subsequently played.\n\nThe resolution source for this market will be official information from https://www.dotabuff.com. However, if https://www.dotabuff.com has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",
+ "resolution_source": "https://www.dotabuff.com",
+ "event_start": "2026-11-10T18:15:00Z",
+ "event_end": "2026-11-11T00:15:00Z",
+ "score": "000-000|0-2|Bo3",
+ "first_seen": 1797884214,
+ "timeline": [],
+ "comments": [
+  {
+   "ts": 1797884214,
+   "reason": "seed",
+   "items": [
+    {
+     "at": "2026-12-12T19:40",
+     "name": "RNGUzi",
+     "body": "dota=dogshits"
+    },
+    {
+     "at": "2026-11-24T21:22",
+     "name": "UCHIHA-MADARA",
+     "body": "add esports pro circuit"
+    },
+    {
+     "at": "2026-11-23T17:04",
+     "name": "solanamonster",
+     "body": "322 dota"
+    },
+    {
+     "at": "2026-11-22T13:26",
+     "name": "PrognosX",
+     "body": "HOW DID THIS FRESH WALLET GET SO CONFIDENT IN LEGION?\n\nWallet is 10 minutes old. $19.9k on LEGION at 49-50¢ (Dota 2, BLAST Slam). Potential payout ~$39.6k.\n\nWe track these. Caught at 13:00 UTC."
+    }
+   ]
+  }
+ ],
+ "scanner_flags": [],
+ "max_disputes": 2,
+ "price_at_first_dispute": null,
+ "final": {
+  "winner": "Mena Warriors",
+  "prices": [
+   0.0,
+   1.0
+  ],
+  "closed_time": "2026-11-15 00:42:10.028616+00",
+  "resolved_by": "0x65070BE91477460D8A7AeEb94ef92fe056C2f2A7",
+  "auto": true,
+  "disputes": 2,
+  "dvm": true,
+  "hours_end_to_close": 96.5,
+  "last_open_prices": null
+ },
+ "seed": true,
+ "notes": "Из прогона по истории 20.09–21.12.2026. Счёт серии 0-2, матч и остальные рынки закрыты 10-11.11, висел только Game 2 Winner. Закрыт 15.11 в пользу Mena Warriors (победитель серии), не 50-50. После матча ещё ~42 ч торговался, победитель в среднем 0.66. Почему оспаривали, не выяснено.",
+ "uma_vote": null,
+ "manual_tags": [
+  "last_open_market"
+ ],
+ "tags": [
+  "last_open_market"
+ ]
+}

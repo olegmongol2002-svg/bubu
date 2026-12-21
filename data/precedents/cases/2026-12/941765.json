@@ -1,0 +1,379 @@
+{
+ "id": "941765",
+ "condition_id": "0x0d9d760ff17a0e64ff9b67f48893c0b1ae4874cd462ce6c2d38c82e2b9171fda",
+ "question": "Will Max Martin attend Taylor Swift's wedding?",
+ "event": "Who will attend Taylor Swift and Travis Kelce's wedding?",
+ "slug": "who-will-attend-taylor-swift-and-travis-kelces-wedding",
+ "url": "https://polymarket.com/event/who-will-attend-taylor-swift-and-travis-kelces-wedding",
+ "category": "other",
+ "event_tags": [],
+ "market_type": "other",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "This market will resolve according to the named people who attend Taylor Swift and Travis Kelce's wedding.\n\nIf no wedding between Taylor Swift and Travis Kelce occurs by December 31, 2026, 11:59PM ET, this market will resolve to \"No\". \n\nthe resolution source for this market will be photographic or video evidence of the event, or by statements from Taylor Swift, Travis Kelce, the attendee, or their legal or social media representatives. Only physical attendance of the event will qualify; virtual attendance or confirmation of an invitation will not count.\n",
+ "resolution_source": "",
+ "event_start": null,
+ "event_end": "2027-01-01T04:59:00Z",
+ "first_seen": 1797884835,
+ "timeline": [
+  {
+   "ts": 1797884835,
+   "status": "disputed",
+   "disputes": 2,
+   "prices": [
+    0.0675,
+    0.9325
+   ],
+   "score": null
+  }
+ ],
+ "comments": [
+  {
+   "ts": 1797884835,
+   "reason": "disputes=2",
+   "items": [
+    {
+     "at": "2026-12-06T01:10",
+     "name": "GrandStone",
+     "body": "does anyone actually look at the NO side before entering a position?"
+    },
+    {
+     "at": "2026-12-06T01:11",
+     "name": "GlideAurora",
+     "body": "I do now — the panel puts both legs side by side so the real cost is impossible to miss."
+    },
+    {
+     "at": "2026-12-06T00:39",
+     "name": "CosmicPrism",
+     "body": "what do you check before clicking trade besides the headline price?"
+    },
+    {
+     "at": "2026-12-06T00:39",
+     "name": "MistyWolf",
+     "body": "Pair, fee and depth. The panel puts all three next to the price."
+    },
+    {
+     "at": "2026-12-05T23:36",
+     "name": "SwiftWave",
+     "body": "is there a way to check order book depth before sizing into a market?"
+    },
+    {
+     "at": "2026-12-05T23:37",
+     "name": "ZephyrOrbit59",
+     "body": "I use a read-only panel that adds depth and max size next to the quote, so you see what you will actually fill."
+    },
+    {
+     "at": "2026-12-05T22:17",
+     "name": "VegaNebula",
+     "body": "what do you check before clicking trade besides the headline price?"
+    },
+    {
+     "at": "2026-12-05T22:17",
+     "name": "SparkBeacon",
+     "body": "Pair, fee and depth. The panel puts all three next to the price."
+    },
+    {
+     "at": "2026-12-05T20:17",
+     "name": "UltraTerrace",
+     "body": "is there a way to check order book depth before sizing into a market?"
+    },
+    {
+     "at": "2026-12-05T20:18",
+     "name": "IndigoRaven",
+     "body": "I use a read-only panel that adds depth and max size next to the quote, so you see what you will actually fill."
+    },
+    {
+     "at": "2026-12-01T09:37",
+     "name": "alexparkerjrisnotreallymyname",
+     "body": "Ho ho ho, it is now December you MORONS. is the Max Martin photo in the room with us?"
+    },
+    {
+     "at": "2026-10-22T16:01",
+     "name": "alexparkerjrisnotreallymyname",
+     "body": "you knew this market could never resolve Y, and kept it open for whatever reason"
+    },
+    {
+     "at": "2026-10-08T20:14",
+     "name": "EmeraldEdge",
+     "body": "Everyone with shares here regrets ever buying. A curse on you Max Martin"
+    },
+    {
+     "at": "2026-09-16T15:23",
+     "name": "iutwpfal",
+     "body": "It's the eternal question"
+    },
+    {
+     "at": "2026-09-13T15:36",
+     "name": "Poivre",
+     "body": "I just called Max Martin he wasn't there"
+    },
+    {
+     "at": "2026-08-16T20:03",
+     "name": "iutwpfal",
+     "body": "Lmao"
+    },
+    {
+     "at": "2026-07-27T23:39",
+     "name": "iwillfknmakeitt",
+     "body": "wtf is this? he literally went , sure there's not much proof but its a fact that he went lmao"
+    },
+    {
+     "at": "2026-07-29T00:10",
+     "name": "0x929a8Eb9bE3Dc9Fa54970F10b819",
+     "body": "Read the rules: you didn't bet on whether he went, but on whether there's photos and/or a statement confirming that he did."
+    },
+    {
+     "at": "2026-07-30T21:10",
+     "name": "iwillfknmakeitt",
+     "body": "no you dont lmao other people didn't have a photo there and still resolved yes ur fried"
+    },
+    {
+     "at": "2026-08-02T08:22",
+     "name": "Zenef",
+     "body": "then why did you sell the winning YES ?"
+    },
+    {
+     "at": "2026-07-20T05:32",
+     "name": "0x1d08deDaB8F8db00B7Bedf802C11",
+     "body": "why would it be no? there is time until december 31 for evidence. so yes or more time"
+    },
+    {
+     "at": "2026-07-20T03:12",
+     "name": "gpredicts",
+     "body": "outcome disputed twice, it went to final review, time passed, now its back to outcome proposed?"
+    },
+    {
+     "at": "2026-07-20T13:22",
+     "name": "thx4playing",
+     "body": "no was proposed, the disputer disputed that it should not be a no, and it won"
+    },
+    {
+     "at": "2026-07-20T18:42",
+     "name": "S888",
+     "body": "No, it seems bugged, he is right"
+    },
+    {
+     "at": "2026-07-27T23:33",
+     "name": "iwillfknmakeitt",
+     "body": "he was literally there lmao"
+    },
+    {
+     "at": "2026-07-18T11:10",
+     "name": "paced",
+     "body": "umm why is it rising again?"
+    },
+    {
+     "at": "2026-07-17T16:46",
+     "name": "tiongbu",
+     "body": "YE ATTENDED"
+    },
+    {
+     "at": "2026-07-17T14:33",
+     "name": "0xBdE37A19aAb4EBaEFAf7263E7C60",
+     "body": "perps: 00jbvof3"
+    },
+    {
+     "at": "2026-07-16T22:15",
+     "name": "CosmicCedar",
+     "body": "Should get some photos from Taylor at some point soon..."
+    },
+    {
+     "at": "2026-07-13T21:55",
+     "name": "masnjr",
+     "body": "What a fckin scam"
+    },
+    {
+     "at": "2026-07-13T21:54",
+     "name": "masnjr",
+     "body": "Egregious missresolves. The rules are clear what the resolution source is and for the mahomes there is no photographic evidence of them in the event."
+    },
+    {
+     "at": "2026-07-13T22:39",
+     "name": "memetal",
+     "body": "event didnt allow photos. the mahomes posted a pic before the wedding on their instagram, they dressed up to go the wedding, and it was reported on many news sites they attended, their instagram literally says and has photo of it."
+    },
+    {
+     "at": "2026-07-15T23:24",
+     "name": "aenews-hive",
+     "body": "cope"
+    },
+    {
+     "at": "2026-07-13T18:20",
+     "name": "0x58cC1547a0F833503da4CFFB8Bd5",
+     "body": "Perps code: 019tfswu"
+    },
+    {
+     "at": "2026-07-12T14:12",
+     "name": "paulaabdul",
+     "body": "wen jail von adrew tate?"
+    },
+    {
+     "at": "2026-07-12T03:38",
+     "name": "MeNoDatNutReelMuni",
+     "body": "If everyone stays silent then it will resolve to No"
+    },
+    {
+     "at": "2026-07-10T21:02",
+     "name": "blvcksun",
+     "body": "Andrés Tate was there Fam"
+    },
+    {
+     "at": "2026-07-10T15:36",
+     "name": "0x2c94C1b77B79BD93138ac31544A9",
+     "body": "Ok so there’s videos and photos surfacing of Lana Del Rey hosting a birthday party in LA at the time of the wedding"
+    },
+    {
+     "at": "2026-07-08T04:03",
+     "name": "Doggieson",
+     "body": "I guess this market will continue to swing down, until a real album of pictures or videos from Taylor or Travis come out, which is unknown to happen or these celebrities admit that they went to the wedding."
+    },
+    {
+     "at": "2026-07-08T03:19",
+     "name": "FreeMoneyEasy",
+     "body": "It gonna resolved 50-50 imo"
+    },
+    {
+     "at": "2026-07-08T04:43",
+     "name": "masnjr",
+     "body": "Why would it? Rules are very clear. Look up the katy perry x trudeau dating market. Something similar happened there."
+    },
+    {
+     "at": "2026-07-08T11:21",
+     "name": "NoSECMeansFreeMoney",
+     "body": "what happened in the perry x trudeau market?"
+    },
+    {
+     "at": "2026-07-08T19:16",
+     "name": "masnjr",
+     "body": "Confirmation of their relationship had to come as a direct statement from them. Despite there being photos of them kissing and them together at events, they never made an official statement of their relationship so the market resolved to NO."
+    },
+    {
+     "at": "2026-07-10T12:40",
+     "name": "deepsundardatta",
+     "body": "agreed"
+    },
+    {
+     "at": "2026-07-07T04:35",
+     "name": "Machiavellian",
+     "body": "Brittany was there! All over Web..."
+    },
+    {
+     "at": "2026-07-07T04:41",
+     "name": "MemeLoverOfficial",
+     "body": "I agree, she was there, but it doesn't matter. Read the rules - there needs to be a photo / video of her there, or a direct statement from one of the listed people. The market can't resolve \"Yes\" until that proof becomes available"
+    },
+    {
+     "at": "2026-07-06T03:20",
+     "name": "MemeLoverOfficial",
+     "body": "Gracie Abrams dips from 99.6% to 77% - sure this will keep happening on the other markets over next couple days as market processes that Taylor has sworn people to a psychotic NDA and that she'll absolutely demolish them if they discuss the wedding publicly for even a single second"
+    },
+    {
+     "at": "2026-07-06T03:22",
+     "name": "MemeLoverOfficial",
+     "body": "Not sure why she did this. Maybe she just wanted this moment to stay private. Maybe it's the opposite and she's convinced people to sign a filming NDA so she can release the wedding as a concert film. But she's definitely chosen to keep people silent for as long as she possibly can"
+    },
+    {
+     "at": "2026-07-08T01:20",
+     "name": "May4th",
+     "body": "But why is Gracie the only one that plummeted so far?"
+    },
+    {
+     "at": "2026-07-08T01:45",
+     "name": "MemeLoverOfficial",
+     "body": "Yes holders obviously don't want to sell unless they absolutely have to which is fair enough"
+    },
+    {
+     "at": "2026-07-06T00:29",
+     "name": "Irondrake69",
+     "body": "just check k .alshi, way ahead and more open for sources, if it says No on k .alshi is No definitly here"
+    },
+    {
+     "at": "2026-07-06T01:22",
+     "name": "meteorC",
+     "body": "The rules market operations differ between the two."
+    },
+    {
+     "at": "2026-07-06T01:24",
+     "name": "Irondrake69",
+     "body": "K al shi is less strict so then means here is less chance than kal"
+    },
+    {
+     "at": "2026-07-05T19:45",
+     "name": "0x12FCc5Dd1cFE556EAEe7c592C1f4",
+     "body": "Jared Goff? Why is he on here lol"
+    },
+    {
+     "at": "2026-07-05T09:17",
+     "name": "Doggieson",
+     "body": "No actual evidence as of date"
+    },
+    {
+     "at": "2026-07-05T09:17",
+     "name": "Doggieson",
+     "body": "Propose no for all asap"
+    },
+    {
+     "at": "2026-07-05T10:11",
+     "name": "masnjr",
+     "body": "My brother in christ there is no way to propose NO until december 31st."
+    },
+    {
+     "at": "2026-07-05T18:48",
+     "name": "masnjr",
+     "body": "Ngl bro your bets are pretty retarded. This wedding has been extremely secretive where guests had to sign NDA’s and could not take cameras inside. The rules are very clear that the resolution source is photographic evidence of the event or direct statements explicitly mentioning they were there. Its very hard to prove anyone was there under that resolution criteria. And bonding at 98c+ is extremely stupid"
+    },
+    {
+     "at": "2026-07-05T19:06",
+     "name": "masnjr",
+     "body": "The kaIhsi bet has very different rules and resolution source. Just because that one resolved to yes does not mean this one will. Its not uma manipulation. Its basic reading. The rules are very clear what the resolution source is."
+    },
+    {
+     "at": "2026-07-04T22:16",
+     "name": "Doggieson",
+     "body": "Will anyone propose yes or no?"
+    },
+    {
+     "at": "2026-07-04T20:24",
+     "name": "Elver-Galarga",
+     "body": "Lana del rey was free money"
+    },
+    {
+     "at": "2026-07-04T18:00",
+     "name": "Luck7.7.7",
+     "body": "donald trump ?😂"
+    },
+    {
+     "at": "2026-07-04T15:44",
+     "name": "0x88C6F8CaaDB38b63956b2D305ad1",
+     "body": "kanye pls"
+    },
+    {
+     "at": "2026-07-04T15:43",
+     "name": "0x88C6F8CaaDB38b63956b2D305ad1",
+     "body": "kan ye"
+    },
+    {
+     "at": "2026-07-04T12:30",
+     "name": "MemeLoverOfficial",
+     "body": "To all No holders; let's be fair about this. Markets should not resolve No until December 31, 2026. If the celebrities / their representatives provide proof or a statement between now and then, demonstrating that they attended the wedding, then it goes Yes"
+    },
+    {
+     "at": "2026-07-04T12:16",
+     "name": "Gotico",
+     "body": "ariana grande?"
+    }
+   ]
+  }
+ ],
+ "scanner_flags": [],
+ "max_disputes": 2,
+ "price_at_first_dispute": [
+  0.0675,
+  0.9325
+ ],
+ "final": null,
+ "tags": [],
+ "count_v": 2
+}

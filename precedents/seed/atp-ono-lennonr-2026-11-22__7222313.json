@@ -1,0 +1,126 @@
+{
+ "id": "7222313",
+ "condition_id": "0x74ffa67463041114d94d56cbc2c06c78696327dd4c873e71229b2717d964f853",
+ "question": "Yokohama: Ryo Ono vs Lennon Roark Jones",
+ "event": "Yokohama: Ryo Ono vs Lennon Roark Jones",
+ "slug": "atp-ono-lennonr-2026-11-22",
+ "url": "https://polymarket.com/event/atp-ono-lennonr-2026-11-22",
+ "category": "sports",
+ "event_tags": [
+  "tennis",
+  "sports",
+  "games"
+ ],
+ "market_type": "moneyline",
+ "outcomes": [
+  "Ryo Ono",
+  "Lennon Roark Jones"
+ ],
+ "rules": "This market refers to the tennis match between Ryo Ono and Lennon Roark Jones in the Yokohama, originally scheduled for November 22, 2026 at 8:00PM ET.\n\nThis market will resolve to 'Ryo Ono' if Ryo Ono advances against Lennon Roark Jones.\n\nThis market will resolve to 'Lennon Roark Jones' if Lennon Roark Jones advances against Ryo Ono.\n\nIf the match is canceled (not played at all), ends in a tie, or a winner has not been determined by December 6, 2026, 11:59 PM ET (14 days after the scheduled start), this market will resolve to 50-50.\n\nIf the match begins but is not completed, and one player advances due to the opponent's retirement, default, or disqualification, this market will resolve to the player who advances.\n\nIf the match ends in a walkover (player withdraws before the start and the other advances automatically), this market will resolve to 50-50.\n\nThe primary resolution source will be official information from the ATP Tour. A consensus of credible reporting may also be used.",
+ "resolution_source": "https://www.atptour.com/en/scores/current",
+ "event_start": "2026-11-23T07:15:00Z",
+ "event_end": "2026-11-23T08:45:41.879627Z",
+ "score": "0-6, 4-6",
+ "first_seen": 1797884218,
+ "timeline": [],
+ "comments": [
+  {
+   "ts": 1797884218,
+   "reason": "seed",
+   "items": [
+    {
+     "at": "2026-11-24T09:33",
+     "name": "Zabaleta123",
+     "body": "Wondering the same thing. Given the additional context added one would hope it would settle it as Jones winning."
+    },
+    {
+     "at": "2026-11-23T18:22",
+     "name": "0x4738E7cB88fCc7B4E576A57DE74e",
+     "body": "This should resolve to Lennon Roark Jones, not 50–50. \"Ryo Ono\" is just an upstream feed typo for Rintarou Ono, and there’s zero confusion about the match. Jones won, so the typo is on the losing side anyway. If this gets ruled 50–50 just because \"Ryo Ono\" didn't play, anyone who bought shares of a non-existent player at a discount is guaranteed a free profit at $0.50, while people who correctly bet on Lennon Roark Jones take a loss on a match he actually won.\nOfficial ATP results show L. Jones "
+    },
+    {
+     "at": "2026-11-23T11:42",
+     "name": "Skrill-VIP",
+     "body": "What's going to happened with Lennon Roark Jones bettors? We wait for 3 days?"
+    },
+    {
+     "at": "2026-11-23T11:02",
+     "name": "aenews2",
+     "body": "Clear 50/50, but hopefully Polymarket does something to make it right to the Jones holders for their mistake"
+    },
+    {
+     "at": "2026-11-23T09:41",
+     "name": "bowlingreen",
+     "body": "This is why reputation of the Prediction market you are trading on matters. Scammers have done the same thing before. There are many scammers who make money exploiting such markets with naming issues. The name discrepancy has been deliberately added to scam unsuspecting users. This has been going on for a long time and PM just allows scammers to rip of those who traded based on the match  that was played. If you bought Lennon Roark Jones you got screwed. Welcome to the jungle"
+    },
+    {
+     "at": "2026-11-23T09:26",
+     "name": "dont-stop-believing",
+     "body": "This is a clear case of an attempt to exploit a first-name typo to force a 50-50 resolution.\n\nThe official ATP draw for the Yokohama Challenger R32 lists the match as [WC] Rintarou Ono versus [WC] Lennon Roark Jones. The match was played to completion and Lennon Roark Jones won 6-0 6-4. Multiple independent sources confirm both the result and that the player in question is Rintarou Ono. Polymarket listed the market under the name “Ryo Ono,” which is a first-name typo or abbreviation.\n\nUnder Poly"
+    },
+    {
+     "at": "2026-11-23T12:01",
+     "name": "Skrill-VIP",
+     "body": "are we receiving are winnings? LRJones bettor here."
+    },
+    {
+     "at": "2026-11-23T09:19",
+     "name": "Allepolmart",
+     "body": "The live scores they are using clearly refer to the match between Rintarou Ono and Lennon Roark Jones. It is their mistake to use the name \"Ryo Ono\" instead of \"Rintarou Ono\" in the market title.  This is clearly a misidentification on their part, and it would be extremely unfair to resolve the market 50-50 due to their own error. Polymarket should take responsibility for this mistake rather than penalizing users for an error made on their end."
+    },
+    {
+     "at": "2026-11-23T09:17",
+     "name": "soonand",
+     "body": "A dispute is already open on UMA (filed at 09:08 UTC), so it's now going to a UMA token-holder vote. No need to dispute again.\n\nSomeone is trying to exploit a first-name typo (\"Ryo\" instead of Rintarou Ono) to force a 50-50, against both the market rules and common sense. The match was played to completion and Jones won 6-0 6-4. Per the rules, 50-50 only applies to canceled, not-played or walkover matches. The official ATP draw clearly shows [WC] Rintarou ONO vs [WC] Lennon Roark JONES)\n\nThis ha"
+    },
+    {
+     "at": "2026-11-23T09:03",
+     "name": "Allepolmart",
+     "body": "The score and tournament listed refer to the match between Rintarou Ono and Lennon Roark Jones."
+    },
+    {
+     "at": "2026-11-23T08:58",
+     "name": "999585",
+     "body": "We only have 27 min to dispute this, otherwise it will resolve 50/50, quick, someone needs to dispute. The winner should be Lennon Roark Jones, as it's clear what this market refers to."
+    },
+    {
+     "at": "2026-11-23T08:52",
+     "name": "SnakeGG",
+     "body": "尽管“Ryo Ono”是真实姓名，但Polymarket市场中有明确的上下文（横滨挑战赛、对手Lennon Roark Jones），这些信息唯一地指向了参赛的Rintarou Ono。平台“按真实意图结算”的原则，会识别出“Ryo Ono”是标题中的笔误，而非指向那位青少年选手。因此，市场的结算依然会依据Rintarou Ono vs. Lennon Roark Jones 这场实际比赛的结果（Lennon Roark Jones获胜）来进行。"
+    },
+    {
+     "at": "2026-11-23T08:51",
+     "name": "soonand",
+     "body": "Round of 32 - Court 3\n01:34:09\nPlayer-Photo-j0db\nLennon Roark Jones (W)\n6\n6\nPlayer-Photo-o0ez\nRintarou Ono (W)\n0\n4\n\nLennon Roark Jones won\n\nthey will solve to Lennon Roark Jones"
+    },
+    {
+     "at": "2026-11-23T08:54",
+     "name": "Edenhazardous",
+     "body": "Match was between Rintarou ono and jones not ryo ono and jones. Ryo ono is a different junior and PMs got it wrong. This settles to 50-50"
+    }
+   ]
+  }
+ ],
+ "scanner_flags": [],
+ "max_disputes": 9,
+ "price_at_first_dispute": null,
+ "final": {
+  "winner": "Lennon Roark Jones",
+  "prices": [
+   0.0,
+   1.0
+  ],
+  "closed_time": "2026-11-27 00:41:38.254923+00",
+  "resolved_by": "0x65070BE91477460D8A7AeEb94ef92fe056C2f2A7",
+  "auto": true,
+  "disputes": 9,
+  "dvm": true,
+  "hours_end_to_close": 87.9,
+  "last_open_prices": null
+ },
+ "seed": true,
+ "notes": "Из прогона по истории 20.09–21.12.2026. Счёт 0-6, 4-6. Закрыт в пользу Lennon Roark Jones через ~88 ч. Первые часы после матча цена ~0.52.",
+ "uma_vote": null,
+ "manual_tags": [],
+ "tags": []
+}

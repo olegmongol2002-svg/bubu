@@ -1,0 +1,44 @@
+{
+ "id": "3502876",
+ "condition_id": "0x658de204cee381e402c5c9b98f2cd38d0ed514ff0154563b3527480912b83050",
+ "question": "Will Kyle Monangai have 249.5+ rushing yards in the 2026-27 NFL regular season?",
+ "event": "Pro Football: Kyle Monangai 2026-27 Regular Season Rushing Yards",
+ "slug": "kyle-monangai-rushing-yards-2026-27",
+ "url": "https://polymarket.com/event/kyle-monangai-rushing-yards-2026-27",
+ "category": "other",
+ "event_tags": [],
+ "market_type": "other",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "This market will resolve to \"Yes\" if the number of rushing yards Kyle Monangai records during the 2026-27 NFL regular season equals or exceeds 249.5. Otherwise, this market will resolve to \"No\".\n\nIf Kyle Monangai does not play in the 2026-27 NFL regular season for any reason, this market will resolve to \"No\".\n\nIf the 2026-27 NFL regular season is shortened, truncated, or ends early for any reason, the outcome shall be determined using available official data for completed games.\n\nIf the 2026-27 NFL regular season is cancelled, postponed after January 26, 2027, 11:59 PM ET, or it cannot be determined how many rushing yards Kyle Monangai recorded within that timeframe, this market will resolve to \"50-50\".\n\nThe resolution source for this market will be official information from the NFL; however, a consensus of credible reporting may also be used.",
+ "resolution_source": "",
+ "event_start": null,
+ "event_end": "2027-01-27T04:59:00Z",
+ "first_seen": 1797884835,
+ "timeline": [
+  {
+   "ts": 1797884835,
+   "status": "disputed",
+   "disputes": 1,
+   "prices": [
+    0.971,
+    0.029
+   ],
+   "score": null
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [],
+ "max_disputes": 1,
+ "price_at_first_dispute": [
+  0.971,
+  0.029
+ ],
+ "final": null,
+ "tags": [
+  "player_prop"
+ ],
+ "count_v": 2
+}

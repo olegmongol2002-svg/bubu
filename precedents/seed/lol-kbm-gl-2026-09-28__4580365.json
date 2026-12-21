@@ -1,0 +1,60 @@
+{
+ "id": "4580365",
+ "condition_id": "0x01579d0b4d0648c373ccf83cf1619ede0483f1e8919b4b76fe79a13e2ac2dddd",
+ "question": "LoL: KaBuM! Ilha das Lendas vs Golden Lions - Game 3 Winner",
+ "event": "LoL: KaBuM! Ilha das Lendas vs Golden Lions (BO5) - CBLOL Promotion Playoffs",
+ "slug": "lol-kbm-gl-2026-09-28",
+ "url": "https://polymarket.com/event/lol-kbm-gl-2026-09-28",
+ "category": "esports",
+ "event_tags": [
+  "esports",
+  "league-of-legends",
+  "games",
+  "sports"
+ ],
+ "market_type": "map_winner",
+ "outcomes": [
+  "KaBuM! Ilha das Lendas",
+  "Golden Lions"
+ ],
+ "rules": "This market refers to the LoL Upper bracket round 1 match between KaBuM! Ilha das Lendas and Golden Lions in the CBLOL Promotion Playoffs, initially scheduled for September 28, 2026 at 12:00 PM ET.\n\nThis market will resolve to \"KaBuM! Ilha das Lendas\" if KaBuM! Ilha das Lendas win Game 3 against Golden Lions.\n\nThis market will resolve to \"Golden Lions\" if Golden Lions win Game 3 against KaBuM! Ilha das Lendas.\n\nIf the match begins but is not completed, and Game 3 is concluded with a winner determined, this market will resolve based on the completed Game 3. \n\nIf Game 3 is not completed for any reason, this market will resolve 50-50. \n\nIf the match is canceled (not played at all), this market will resolve 50-50.\n\nIf the match is postponed, it must be rescheduled to a start time on or before October 12, 2026 at 11:59 PM ET (14 calendar days after the originally scheduled start of September 28, 2026 at 12:00 PM ET). If, by that deadline, the most recently announced rescheduled start time is on or before the deadline, this market resolves based on the result of the match as played. Otherwise, this market resolves 50-50, regardless of whether the match is subsequently played.\n\nThe resolution source for this market will be official information from https://gol.gg/esports/home. However, if https://gol.gg/esports/home has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",
+ "resolution_source": "https://gol.gg/esports/home",
+ "event_start": "2026-09-28T21:00:00Z",
+ "event_end": "2026-09-29T03:00:00Z",
+ "score": "000-000|3-0|Bo5",
+ "first_seen": 1797884217,
+ "timeline": [],
+ "comments": [
+  {
+   "ts": 1797884217,
+   "reason": "seed",
+   "items": []
+  }
+ ],
+ "scanner_flags": [],
+ "max_disputes": 2,
+ "price_at_first_dispute": null,
+ "final": {
+  "winner": "50-50",
+  "prices": [
+   0.5,
+   0.5
+  ],
+  "closed_time": "2026-10-02 00:42:26+00",
+  "resolved_by": "0x65070BE91477460D8A7AeEb94ef92fe056C2f2A7",
+  "auto": true,
+  "disputes": 2,
+  "dvm": true,
+  "hours_end_to_close": 69.7,
+  "last_open_prices": null
+ },
+ "seed": true,
+ "notes": "Из прогона по истории 20.09–21.12.2026. Серия 3-0 KaBuM, но Game 3 Winner закрыт 50-50 02.10. Победа в серии не равна победе на карте: если карта не доиграна, по правилам 50-50. Для сравнения: в Dota EPC (Mena Warriors, potn9ki) такие рынки закрыли в пользу победителя серии; одинаковые ли были обстоятельства, не проверено.",
+ "uma_vote": null,
+ "manual_tags": [
+  "last_open_market"
+ ],
+ "tags": [
+  "last_open_market"
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "id": "5560598",
+ "condition_id": "0x240377f2d5996853e92fc6e774224a46b6c5875865a9b47d179bb2c163e4edd8",
+ "question": "Sander Granheim: 1+ assists",
+ "event": "IK Start vs. Hamarkameratene - Player Props",
+ "slug": "nor-ik-ham-2026-10-11-player-props",
+ "url": "https://polymarket.com/event/nor-ik-ham-2026-10-11-player-props",
+ "category": "other",
+ "event_tags": [],
+ "market_type": "other",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "In the upcoming Norway Eliteserien game between IK Start and Hamarkameratene, scheduled for October 11, 2026 at 11:00 AM ET: This market will resolve to \"Yes\" if Sander Granheim records more than 0.5 assists within the first 90 minutes of regular play plus stoppage time. This market will resolve to \"No\" if Sander Granheim records 0.5 assists or fewer within the first 90 minutes of regular play plus stoppage time. Assists are counted only if credited to Sander Granheim in the official match statistics. If the game is postponed, this market will remain open until the game has been completed. If the game is canceled entirely, with no make-up game, this market will resolve 50-50. If Sander Granheim is listed as inactive or otherwise does not play, the market will resolve \"No\". This market refers only to the outcome within the first 90 minutes of regular play plus stoppage time. Extra time and penalty shoot-outs are excluded. The primary resolution source for this market is the official statistics published by the governing body or event organizers. If the governing body or event organizers have not published final statistics within 2 hours of the event's conclusion, data from Flashscore may be used; if Flashscore data is unavailable, data from Sofascore may be used; if neither is available, a consensus of credible reporting may be used. Revisions to officially published final statistics made after market resolution will not be considered in determining the outcome. If no acceptable data is available within 24 hours of the event's conclusion, this market will resolve 50-50, or to \"Draw\" where applicable.",
+ "resolution_source": "https://www.eliteserien.no/",
+ "event_start": "2026-10-11T15:00:00Z",
+ "event_end": "2026-10-11T17:01:45.974666Z",
+ "first_seen": 1797884835,
+ "timeline": [
+  {
+   "ts": 1797884835,
+   "status": "disputed",
+   "disputes": 1,
+   "prices": [
+    0.5,
+    0.5
+   ],
+   "score": "2-4"
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [],
+ "max_disputes": 1,
+ "price_at_first_dispute": [
+  0.5,
+  0.5
+ ],
+ "final": null,
+ "tags": [
+  "player_prop"
+ ],
+ "count_v": 2
+}

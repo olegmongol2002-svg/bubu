@@ -1,0 +1,66 @@
+{
+ "id": "7214824",
+ "condition_id": "0x8fde8cd4e336cf5662b5da9f3d6fb0dd22643c7619a4c32a1f47d56598edf1f0",
+ "question": "Daniel Gafford: Rebounds O/U 9.5",
+ "event": "Clippers vs. Mavericks",
+ "slug": "nba-lac-dal-2026-11-21",
+ "url": "https://polymarket.com/event/nba-lac-dal-2026-11-21",
+ "category": "sports",
+ "event_tags": [
+  "sports",
+  "nba",
+  "games",
+  "basketball"
+ ],
+ "market_type": "total",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "In the upcoming NBA game between Clippers and Mavericks, originally scheduled for Saturday, November 21, 2026 at 8:00 PM ET (as of creation of the first market related to the event):\n\nThis market will resolve to \"Yes\" if Daniel Gafford records more than 9.5 total rebounds during the game.\n\nThis market will resolve to \"No\" if Daniel Gafford records 9.5 rebounds or fewer during the game.\n\nThe entire game including all overtime periods will be considered.\n\nIf this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand. Otherwise, the following no-result provisions apply. If the game is canceled, does not start by Monday, November 23, 2026, 11:59 PM ET, or is abandoned with no official result by that time, this market will resolve 50-50.\n\nIf the player is listed as inactive or otherwise does not take the court at any point, the market will resolve \"No\".\n\nThe resolution source will be the earlier of (1) Daniel Gafford recording more than 11.5 rebounds during the game, based on the official NBA.com box score, and (2) the first official game book released by the NBA after the game concludes. Stat corrections after resolution is triggered will not count.",
+ "resolution_source": "https://www.nba.com/",
+ "event_start": "2026-11-22T01:00:00Z",
+ "event_end": "2026-11-22T03:27:23.699487Z",
+ "score": "100-110",
+ "first_seen": 1797884220,
+ "timeline": [],
+ "comments": [
+  {
+   "ts": 1797884220,
+   "reason": "seed",
+   "items": [
+    {
+     "at": "2026-11-29T20:47",
+     "name": "twesigomwekaleb",
+     "body": "clippers backcourt pressure with garland and dunn against a shorthanded warriors lineup feels super live tonight"
+    }
+   ]
+  }
+ ],
+ "scanner_flags": [],
+ "max_disputes": 7,
+ "price_at_first_dispute": null,
+ "final": {
+  "winner": "No",
+  "prices": [
+   0.0,
+   1.0
+  ],
+  "closed_time": "2026-11-25 00:31:27.633446+00",
+  "resolved_by": "0x65070BE91477460D8A7AeEb94ef92fe056C2f2A7",
+  "auto": true,
+  "disputes": 7,
+  "dvm": true,
+  "hours_end_to_close": 69.1,
+  "last_open_prices": null
+ },
+ "seed": true,
+ "notes": "Из прогона по истории 20.09–21.12.2026. Спор о числе подборов игрока. Закрыт No через ~69 ч. Победитель в среднем 0.55 в первые 4 ч. Была ли поправка статистики, не проверено.",
+ "uma_vote": null,
+ "manual_tags": [
+  "player_prop"
+ ],
+ "tags": [
+  "player_prop"
+ ]
+}

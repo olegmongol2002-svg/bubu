@@ -33,7 +33,7 @@
   }
  ],
  "scanner_flags": [],
- "max_disputes": 4,
+ "max_disputes": 2,
  "price_at_first_dispute": [
   0.02,
   0.98

@@ -1,0 +1,42 @@
+{
+ "id": "6274632",
+ "condition_id": "0x779942e78e393a75a1a63d0bde3c621c55b8a7d088b0b811cffe55b242fd75b0",
+ "question": "Gabriel Delfim: 6+ saves",
+ "event": "CR Flamengo vs. CA Mineiro - Player Props",
+ "slug": "bra-fla-cam-2026-10-26-player-props",
+ "url": "https://polymarket.com/event/bra-fla-cam-2026-10-26-player-props",
+ "category": "other",
+ "event_tags": [],
+ "market_type": "other",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "In the upcoming Brazil Série A game between CR Flamengo and CA Mineiro, scheduled for October 26, 2026 at 7:00 PM ET: This market will resolve to \"Yes\" if Gabriel Delfim records more than 5.5 saves within the first 90 minutes of regular play plus stoppage time. This market will resolve to \"No\" if Gabriel Delfim records 5.5 saves or fewer within the first 90 minutes of regular play plus stoppage time. Saves are counted only if credited to Gabriel Delfim in the official match statistics. If the game is postponed, this market will remain open until the game has been completed. If the game is canceled entirely, with no make-up game, this market will resolve 50-50. If Gabriel Delfim is listed as inactive or otherwise does not play, the market will resolve \"No\". This market refers only to the outcome within the first 90 minutes of regular play plus stoppage time. Extra time and penalty shoot-outs are excluded. The primary resolution source for this market is the official statistics published by the governing body or event organizers. If the governing body or event organizers have not published final statistics within 2 hours of the event's conclusion, data from Flashscore may be used; if Flashscore data is unavailable, data from Sofascore may be used; if neither is available, a consensus of credible reporting may be used. Revisions to officially published final statistics made after market resolution will not be considered in determining the outcome. If no acceptable data is available within 24 hours of the event's conclusion, this market will resolve 50-50, or to \"Draw\" where applicable.",
+ "resolution_source": "https://www.cbf.com.br/futebol-brasileiro/competicoes/campeonato-brasileiro-serie-a",
+ "event_start": "2026-10-26T23:00:00Z",
+ "event_end": "2026-10-27T01:05:11.1856Z",
+ "first_seen": 1797884835,
+ "timeline": [
+  {
+   "ts": 1797884835,
+   "status": "disputed",
+   "disputes": 1,
+   "prices": [
+    0.5,
+    0.5
+   ],
+   "score": "3-2"
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [],
+ "max_disputes": 1,
+ "price_at_first_dispute": [
+  0.5,
+  0.5
+ ],
+ "final": null,
+ "tags": [],
+ "count_v": 2
+}

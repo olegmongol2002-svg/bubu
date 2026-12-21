@@ -1,0 +1,129 @@
+{
+ "id": "6765347",
+ "condition_id": "0x5f2454242ad86c47e5cd04bcafc9a6e4e78c3d305ad6969d3dd1df6dcd4326df",
+ "question": "Will Yossi Cohen receive the second mandate to form a government after the 2026 Israeli election?",
+ "event": "Who will get the second mandate to form a government in Israel by December 31, 2027?",
+ "slug": "who-will-receive-the-second-mandate-to-form-israels-next-government-20261105190000000",
+ "url": "https://polymarket.com/event/who-will-receive-the-second-mandate-to-form-israels-next-government-20261105190000000",
+ "category": "other",
+ "event_tags": [],
+ "market_type": "other",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "Legislative elections were held in Israel on October 27, 2026.\n\nThis market will resolve to the second individual who is officially tasked by the President of Israel with forming a government following the 2026 parliamentary election. \n\nExtensions of the first individual's mandate will not count as a second mandate. If the first individual is tasked with forming a government again, including via a petition of 61 members of the Knesset, this will not count; only a mandate given to a different individual will count as the second mandate.\n\nTo count for resolution, the individual must be formally tasked with forming a government by the President of Israel. Recommendations made to the President by parties or members of the Knesset, and the President's consultations, will not count toward the resolution of this market.\n\nIf no second individual is tasked with forming a government by December 31, 2027, 11:59 PM ET, this market will resolve to “No second mandate”.\n\nIf the Knesset is dissolved or new elections are called before a second individual is tasked with forming a government, this market will resolve to “No second mandate”.\n\nThe primary resolution source for this market will be official information from the Government of Israel; however, a consensus of credible reporting may also be used.",
+ "resolution_source": "",
+ "event_start": null,
+ "event_end": "2028-01-01T04:59:00Z",
+ "first_seen": 1797884835,
+ "timeline": [
+  {
+   "ts": 1797884835,
+   "status": "disputed",
+   "disputes": 1,
+   "prices": [
+    0.0005,
+    0.9995
+   ],
+   "score": null
+  }
+ ],
+ "comments": [
+  {
+   "ts": 1797884835,
+   "reason": "disputes=1",
+   "items": [
+    {
+     "at": "2026-12-20T23:08",
+     "name": "CosmicCedar",
+     "body": "Big Yahu one time please"
+    },
+    {
+     "at": "2026-12-19T08:11",
+     "name": "ot1234",
+     "body": "Isn't it impossible to have a second mandate before the next election by now? A mandate is only given between an election and a formation of government."
+    },
+    {
+     "at": "2026-12-12T15:03",
+     "name": "RolandDrump",
+     "body": "I guess we'll have to wait until the end of the year"
+    },
+    {
+     "at": "2026-12-12T15:56",
+     "name": "HolyMoses7",
+     "body": "next year"
+    },
+    {
+     "at": "2026-12-12T19:34",
+     "name": "RolandDrump",
+     "body": "yes. but now that a goverment is formed there is no option for a \"second mandate\" \nonly re-election and then it's first mandate again... not second\nThis should resolve now"
+    },
+    {
+     "at": "2026-12-12T19:44",
+     "name": "HolyMoses7",
+     "body": "If Eisenkot resigns the president is tasked in assigning the mandate again. Is it a second mandate? IDK."
+    },
+    {
+     "at": "2026-12-12T20:36",
+     "name": "RolandDrump",
+     "body": "nah it's over. A goverment was formed.\nIf he resigns it's new elections, Not a second mandate."
+    },
+    {
+     "at": "2026-12-12T20:37",
+     "name": "HolyMoses7",
+     "body": "There are no elections if Eisenkot resigns. Read the Israeli law."
+    },
+    {
+     "at": "2026-12-11T23:19",
+     "name": "asitiet",
+     "body": "Someone propose resolution"
+    },
+    {
+     "at": "2026-12-11T14:48",
+     "name": "brk2016",
+     "body": "Since lately second mandate is not relevant, Constructive vote of no confidence. This is the mechanism us"
+    },
+    {
+     "at": "2026-12-11T08:25",
+     "name": "0xB79A61F209F991033e517021B3f9",
+     "body": "Why isn't this resolved yet?"
+    },
+    {
+     "at": "2026-12-11T08:51",
+     "name": "CosmicCedar",
+     "body": "second mandate not given yet. until Knesset dissolves there can be a second mandate"
+    },
+    {
+     "at": "2026-12-11T20:16",
+     "name": "NotLucky.",
+     "body": "So... You might prefer to sit down. I have bad news."
+    },
+    {
+     "at": "2026-12-12T19:36",
+     "name": "RolandDrump",
+     "body": "No. Now that a goverment is formed there is no option for a \"second mandate\".\nonly another election and then it's first mandate again... not second.\nEither way, this should resolve now."
+    },
+    {
+     "at": "2026-11-22T11:07",
+     "name": "TheJewishHammer",
+     "body": "What happened if x receive the mandate, but refuse?"
+    },
+    {
+     "at": "2026-12-06T20:07",
+     "name": "abatoda613",
+     "body": "לא ניראלי זה יקרה"
+    }
+   ]
+  }
+ ],
+ "scanner_flags": [],
+ "max_disputes": 1,
+ "price_at_first_dispute": [
+  0.0005,
+  0.9995
+ ],
+ "final": null,
+ "tags": [],
+ "count_v": 2
+}
