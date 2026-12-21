@@ -803,7 +803,8 @@ def add_pandascore(events, findings, now):
         hits = []
         for m in e.get("markets") or []:
             p0 = market_state(m)[0]
-            hint = None if m.get("closed") or p0 is None or not 0.03 < p0 < 0.97 else PS.market_hint(m, match)
+            # цену не фильтруем: сразу после матча Under по yngods стоил 0.01, по ENCELADE 0.10, оба выиграли
+            hint = None if m.get("closed") or p0 is None else PS.market_hint(m, match)
             if hint:
                 hits.append((m, p0, hint))
         # карта, которая уже стоит около 50-50, ничего не даёт

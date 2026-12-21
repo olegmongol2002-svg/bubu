@@ -98,10 +98,13 @@ def market_hint(m, match):
     line = re.search(r"^(?:Games|Maps) Total.*?(\d+\.5)", q)
     handicap = re.match(r"(?:Map|Game) Handicap", q)
     if line:
-        n_play, n_all, x = len(played(match)), len(played(match)) + len(ff) + extra, float(line[1])
+        # карта, которая идёт прямо сейчас, войдёт в счёт при любом прочтении
+        live = any(g.get("status") == "running" for g in match.get("games") or [])
+        n_play, x = len(played(match)) + live, float(line[1])
+        n_all = n_play + len(ff) + extra
         if (n_play > x) == (n_all > x):
             return None  # итог одинаковый в обоих прочтениях
-        how = f"в счёте карт {n_all} (Over), сыграно {n_play} (Under)"
+        how = f"в счёте карт {n_all} (Over), сыграно {n_play} (Under)" + (", матч ещё идёт" if live else "")
     elif handicap:
         how = "в счёте серии есть несыгранные карты"
     else:
@@ -111,4 +114,4 @@ def market_hint(m, match):
             " — с ним закрывали Over" if line else "")
     return how + "; пункта о зачёте форфейтов в правилах НЕТ" + (
         " — после голосования UMA по regain (17.12) такие закрыли Under (yngods, ENCELADE), "
-        "до него бывал и Over (BoysBand)" if line else "")
+        "до него бывал и Over (BoysBand); Kalshi такие закрывал Over" if line else "")
