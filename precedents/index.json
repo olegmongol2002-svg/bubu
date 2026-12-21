@@ -81,8 +81,8 @@
   ],
   "first_seen": 1797701491,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Under",
   "price_at_first_dispute": null,
   "outcomes": [
    "Over",
@@ -2014,6 +2014,26 @@
   "mtype": "other",
   "tags": [],
   "first_seen": 1797876675,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7918962": {
+  "path": "data/precedents/cases/2026-12/7918962.json",
+  "q": "Will the highest temperature in Dallas be between 68°F and 69°F on December 21?",
+  "event": "Highest temperature in Dallas on December 21?",
+  "slug": "highest-temperature-in-dallas-on-december-21-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1797877560,
   "disputes": 0,
   "closed": false,
   "winner": null,

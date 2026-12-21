@@ -112,6 +112,26 @@
     0.7545
    ],
    "score": "13-2,0-13,13-7|2-1|Bo3"
+  },
+  {
+   "ts": 1797878868,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.104,
+    0.896
+   ],
+   "score": "13-2,0-13,13-7|2-1|Bo3"
+  },
+  {
+   "ts": 1797879083,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.0005,
+    0.9995
+   ],
+   "score": "13-2,0-13,13-7|2-1|Bo3"
   }
  ],
  "comments": [],
@@ -120,8 +140,25 @@
  ],
  "max_disputes": 0,
  "price_at_first_dispute": null,
- "final": null,
+ "final": {
+  "winner": "Under",
+  "prices": [
+   0.0,
+   1.0
+  ],
+  "closed_time": "2026-12-21 18:52:47.139928+00",
+  "resolved_by": "0x0A0a0A0A8B00C51b7D810501b03F230028C04a87",
+  "auto": true,
+  "disputes": 0,
+  "dvm": false,
+  "hours_end_to_close": 158.9,
+  "last_open_prices": [
+   0.0005,
+   0.9995
+  ]
+ },
  "tags": [
   "series_score_mismatch"
- ]
+ ],
+ "checked": 1797879322
 }
