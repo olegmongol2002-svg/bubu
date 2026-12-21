@@ -1,0 +1,66 @@
+{
+ "id": "4869571",
+ "condition_id": "0x8017995902da552874b8932296f07016985388e383fff1823abe3905caae8908",
+ "question": "Counter-Strike: EXODIA vs Yawara Esports (BO3) - ESL Challenger League South America Cup #2 Playoffs",
+ "event": "Counter-Strike: EXODIA vs Yawara Esports (BO3) - ESL Challenger League South America Cup #2 Playoffs",
+ "slug": "cs2-exodia-yaw-2026-09-23",
+ "url": "https://polymarket.com/event/cs2-exodia-yaw-2026-09-23",
+ "category": "esports",
+ "event_tags": [
+  "esports",
+  "counter-strike-2",
+  "games",
+  "sports"
+ ],
+ "market_type": "moneyline",
+ "outcomes": [
+  "EXODIA",
+  "Yawara Esports"
+ ],
+ "rules": "This market refers to the Counter-Strike Lower Bracket Round 1 match between EXODIA and Yawara Esports in the ESL Challenger League South America Cup #2 Playoffs, initially scheduled for September 23, 2026 at 5:00 PM ET.\n\nThis market will resolve to \"EXODIA\" if EXODIA win the match against Yawara Esports.\n\nThis market will resolve to \"Yawara Esports\" if Yawara Esports win the match against EXODIA.\n\nIf the match is canceled (not played at all) or ends in a tie, this market will resolve to 50-50.\n\nIf the match is postponed, it must be rescheduled to a start time on or before October 7, 2026 at 11:59 PM ET (14 calendar days after the originally scheduled start of September 23, 2026 at 5:00 PM ET). If, by that deadline, the most recently announced rescheduled start time is on or before the deadline, this market resolves based on the result of the match as played. Otherwise, this market resolves 50-50, regardless of whether the match is subsequently played.\n\nIf the match begins but is not completed, and one team wins due to the opponent's forfeiture, disqualification, or walkover, this market will resolve to the team who wins. \n\nIf the match ends in a forfeit, disqualification, or walkover (team withdraws before the start and the other wins automatically), this market will resolve to 50-50. \n\nThe resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.\n\nIn cases where a team’s listed name includes minor discrepancies from the resolution source, this market will resolve based on the underlying real-world match rather than exact name matching. Recognizable abbreviations, alternate or erroneous spellings, sponsor tags, affiliate or academy designations, regional identifiers, and minor formatting differences will be treated as referring to the same team, provided the intended team can be clearly and uniquely identified within the relevant competition. If a listed team name has no reasonable connection to any participating team, or if it matches or could reasonably refer to another team in the same competition such that the intended team cannot be unambiguously determined, this market will resolve 50-50.",
+ "resolution_source": "https://hltv.org",
+ "event_start": "2026-09-23T21:15:00Z",
+ "event_end": "2026-09-24T03:15:00Z",
+ "score": "000-000|0-2|Bo3",
+ "first_seen": 1797884216,
+ "timeline": [],
+ "comments": [
+  {
+   "ts": 1797884216,
+   "reason": "seed",
+   "items": [
+    {
+     "at": "2026-12-20T06:03",
+     "name": "MoNasy",
+     "body": "poly is so dead, unclear policy, esports full of fixed game"
+    }
+   ]
+  }
+ ],
+ "scanner_flags": [],
+ "max_disputes": 2,
+ "price_at_first_dispute": null,
+ "final": {
+  "winner": "50-50",
+  "prices": [
+   0.5,
+   0.5
+  ],
+  "closed_time": "2026-09-28 00:31:14+00",
+  "resolved_by": "0x65070BE91477460D8A7AeEb94ef92fe056C2f2A7",
+  "auto": true,
+  "disputes": 2,
+  "dvm": true,
+  "hours_end_to_close": 93.3,
+  "last_open_prices": null
+ },
+ "seed": true,
+ "notes": "Из прогона по истории 20.09–21.12.2026. Yawara взяла карту 1, счёт в API 0-2, но карта 2, тотал и фора закрыты 50-50 24.09. Победитель матча закрыт 28.09 тоже 50-50. Дешёвая сторона (EXODIA) в среднем 0.18 при выплате 0.50: соседи 50-50 подсказывали итог.",
+ "uma_vote": null,
+ "manual_tags": [
+  "last_open_market"
+ ],
+ "tags": [
+  "last_open_market"
+ ]
+}

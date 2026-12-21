@@ -25,6 +25,8 @@ import sys
 import time
 import urllib.request
 
+from precedents import count_runs
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 
@@ -88,7 +90,7 @@ def _jl(v, default=None):
 
 
 def disputes(m):
-    return sum(1 for s in _jl(m.get("umaResolutionStatuses"), []) or [] if s == "disputed")
+    return count_runs(m.get("umaResolutionStatuses"))
 
 
 def short(w):
@@ -115,9 +117,8 @@ def rules_section(m, e):
 
 
 def status_section(m):
-    st = _jl(m.get("umaResolutionStatuses"), []) or []
-    props = sum(1 for s in st if s == "proposed")
-    disp = sum(1 for s in st if s == "disputed")
+    props = count_runs(m.get("umaResolutionStatuses"), "proposed")
+    disp = disputes(m)
     line = f"сейчас {m.get('umaResolutionStatus') or '-'}; предложений {props}, диспутов {disp}"
     if disp >= 2:
         line += " — дело у голосования UMA (DVM) или пойдёт туда"

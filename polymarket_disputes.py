@@ -33,6 +33,8 @@ import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
+from precedents import count_runs
+
 API = "https://gamma-api.polymarket.com"
 DATA_API = "https://data-api.polymarket.com"
 UA = "polymarket-disputes-scanner/1.0"
@@ -133,7 +135,7 @@ def norm(s):
 
 
 def dispute_count(m):
-    return sum(1 for s in jl(m.get("umaResolutionStatuses"), []) if s == "disputed")
+    return count_runs(m.get("umaResolutionStatuses"))
 
 
 def market_state(m):
@@ -1093,6 +1095,15 @@ def run_alerts(findings, a, state=None, ctx=None):
     state = state if state is not None else load_state(a.state)
     alerted = state.setdefault("alerted", {})
     now = int(time.time())
+    if state.get("count_v") != 2:
+        # раньше диспуты считались с дублями: номера сдвинулись, о рынках, про которые уже писали, не повторяем
+        old = {k.split(":")[1] for k in alerted if k.startswith("DISPUTED:")}
+        for f in findings:
+            if f["kind"] == "DISPUTED" and str(f["market_id"]) in old:
+                for k in [k for k in alerted if k.startswith(f"DISPUTED:{f['market_id']}:")]:
+                    del alerted[k]  # иначе старый #2 заглушит настоящий второй диспут
+                alerted[alert_key(f)] = now
+        state["count_v"] = 2
     new = [f for f in findings if f["kind"] in a.alert_kinds and alert_key(f) not in alerted]
     # типы из --log-kinds не шлём, а молча дописываем в --log-file (JSONL) для разбора
     logged = [f for f in findings if f["kind"] in (a.log_kinds or []) and f["kind"] not in a.alert_kinds

@@ -1,0 +1,81 @@
+{
+ "id": "7000345",
+ "condition_id": "0x44e6c9f1f4bf438e8ab4abdb17619f76d916455098fe1767d256e011b46bf26a",
+ "question": "Dota 2: potn9ki vs oveA - Game 2 Winner",
+ "event": "Dota 2: potn9ki vs oveA (BO3) - Esports Pro Circuit  Playoffs",
+ "slug": "dota2-p-ovea-2026-11-13",
+ "url": "https://polymarket.com/event/dota2-p-ovea-2026-11-13",
+ "category": "esports",
+ "event_tags": [
+  "esports",
+  "dota-2",
+  "games",
+  "sports"
+ ],
+ "market_type": "map_winner",
+ "outcomes": [
+  "potn9ki",
+  "oveA"
+ ],
+ "rules": "This market refers to the Dota 2 Upper bracket semifinal 2 match between potn9ki and oveA in the Esports Pro Circuit  Playoffs, initially scheduled for November 13, 2026 at 7:00 AM ET.\n\nThis market will resolve to \"potn9ki\" if potn9ki win Game 2 against oveA.\n\nThis market will resolve to \"oveA\" if oveA win Game 2 against potn9ki.\n\nIf the match begins but is not completed, and Game 2 is concluded with a winner determined, this market will resolve based on the completed Game 2. \n\nIf Game 2 is not completed for any reason, this market will resolve 50-50. \n\nIf the match is canceled (not played at all), this market will resolve 50-50.\n\nIf the match is postponed, it must be rescheduled to a start time on or before November 27, 2026 at 11:59 PM ET (14 calendar days after the originally scheduled start of November 13, 2026 at 7:00 AM ET). If, by that deadline, the most recently announced rescheduled start time is on or before the deadline, this market resolves based on the result of the match as played. Otherwise, this market resolves 50-50, regardless of whether the match is subsequently played.\n\nThe resolution source for this market will be official information from https://www.dotabuff.com. However, if https://www.dotabuff.com has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",
+ "resolution_source": "https://www.dotabuff.com",
+ "event_start": "2026-11-13T12:00:00Z",
+ "event_end": "2026-11-13T18:00:00Z",
+ "score": "000-000|2-0|Bo3",
+ "first_seen": 1797884215,
+ "timeline": [],
+ "comments": [
+  {
+   "ts": 1797884215,
+   "reason": "seed",
+   "items": [
+    {
+     "at": "2026-12-12T19:40",
+     "name": "RNGUzi",
+     "body": "dota=dogshits"
+    },
+    {
+     "at": "2026-11-24T21:22",
+     "name": "UCHIHA-MADARA",
+     "body": "add esports pro circuit"
+    },
+    {
+     "at": "2026-11-23T17:04",
+     "name": "solanamonster",
+     "body": "322 dota"
+    },
+    {
+     "at": "2026-11-22T13:26",
+     "name": "PrognosX",
+     "body": "HOW DID THIS FRESH WALLET GET SO CONFIDENT IN LEGION?\n\nWallet is 10 minutes old. $19.9k on LEGION at 49-50¢ (Dota 2, BLAST Slam). Potential payout ~$39.6k.\n\nWe track these. Caught at 13:00 UTC."
+    }
+   ]
+  }
+ ],
+ "scanner_flags": [],
+ "max_disputes": 2,
+ "price_at_first_dispute": null,
+ "final": {
+  "winner": "potn9ki",
+  "prices": [
+   1.0,
+   0.0
+  ],
+  "closed_time": "2026-11-17 00:31:06.213884+00",
+  "resolved_by": "0x65070BE91477460D8A7AeEb94ef92fe056C2f2A7",
+  "auto": true,
+  "disputes": 2,
+  "dvm": true,
+  "hours_end_to_close": 78.5,
+  "last_open_prices": null
+ },
+ "seed": true,
+ "notes": "Из прогона по истории 20.09–21.12.2026. Счёт серии 2-0, матч закрыт 13.11, висел Game 2 Winner. Закрыт 17.11 в пользу potn9ki (победитель серии), не 50-50. ~42 ч торговался, победитель в среднем 0.61. Почему оспаривали, не выяснено.",
+ "uma_vote": null,
+ "manual_tags": [
+  "last_open_market"
+ ],
+ "tags": [
+  "last_open_market"
+ ]
+}

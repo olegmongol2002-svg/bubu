@@ -70,8 +70,15 @@ def _f(v):
         return None
 
 
+def count_runs(statuses, kind="disputed"):
+    """Сколько раз был статус kind. Gamma часто пишет одно событие дважды подряд
+    (proposed, proposed, disputed, disputed — это один диспут), поэтому повторы схлопываем."""
+    st = _jl(statuses, []) or []
+    return sum(1 for i, s in enumerate(st) if s == kind and (i == 0 or st[i - 1] != kind))
+
+
 def disputes_of(m):
-    return sum(1 for s in _jl(m.get("umaResolutionStatuses"), []) if s == "disputed")
+    return count_runs(m.get("umaResolutionStatuses"))
 
 
 def market_type(q):
@@ -263,6 +270,10 @@ def record(events, get, d, flagged=None, score_of=None, max_new=40, closed_out=N
                     changed_now = True
             if disp >= 1 and c["price_at_first_dispute"] is None:
                 c["price_at_first_dispute"] = prices
+            if c.get("count_v") != 2:  # до v2 диспуты считались с дублями — берём текущее число
+                if disp:
+                    c["max_disputes"] = disp
+                c["count_v"] = 2
             new_disp = disp > c["max_disputes"]
             c["max_disputes"] = max(c["max_disputes"], disp)
             closing = m.get("closed") and not c["final"]

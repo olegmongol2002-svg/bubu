@@ -1,0 +1,75 @@
+{
+ "id": "5070099",
+ "condition_id": "0x285746de0e4f751fd4dc8f9dc2cecd0101ba9ad0096a43145ed9643b09514f01",
+ "question": "China Open, Qualification: Jiaqi Wang vs Zhuoxuan Bai",
+ "event": "China Open, Qualification: Jiaqi Wang vs Zhuoxuan Bai",
+ "slug": "wta-jiaqiwa-bai-2026-09-28",
+ "url": "https://polymarket.com/event/wta-jiaqiwa-bai-2026-09-28",
+ "category": "sports",
+ "event_tags": [
+  "tennis",
+  "sports",
+  "games"
+ ],
+ "market_type": "moneyline",
+ "outcomes": [
+  "Jiaqi Wang",
+  "Zhuoxuan Bai"
+ ],
+ "rules": "This market refers to the tennis match between Jiaqi Wang and Zhuoxuan Bai in the China Open, Qualification, originally scheduled for September 28, 2026 at 11:00PM ET.\n\nThis market will resolve to 'Jiaqi Wang' if Jiaqi Wang advances against Zhuoxuan Bai.\n\nThis market will resolve to 'Zhuoxuan Bai' if Zhuoxuan Bai advances against Jiaqi Wang.\n\nIf the match is canceled (not played at all), ends in a tie, or a winner has not been determined by October 12, 2026, 11:59 PM ET (14 days after the scheduled start), this market will resolve to 50-50.\n\nIf the match begins but is not completed, and one player advances due to the opponent's retirement, default, or disqualification, this market will resolve to the player who advances.\n\nIf the match ends in a walkover (player withdraws before the start and the other advances automatically), this market will resolve to 50-50.\n\nThe primary resolution source will be official information from the WTA Tour. A consensus of credible reporting may also be used.",
+ "resolution_source": "https://www.wtatennis.com/scores",
+ "event_start": "2026-09-29T03:05:00Z",
+ "event_end": "2026-09-29T04:01:55.006549Z",
+ "score": "1-6, 0-6",
+ "first_seen": 1797884218,
+ "timeline": [],
+ "comments": [
+  {
+   "ts": 1797884218,
+   "reason": "seed",
+   "items": [
+    {
+     "at": "2026-10-11T15:31",
+     "name": "HakariClutch",
+     "body": "The Queen of China delivered! Congratulations to Qinwen Zheng! 👸"
+    },
+    {
+     "at": "2026-09-29T09:28",
+     "name": "WalkenBet",
+     "body": "Disputed the 50/50. The match this market was made for was played to completion on 29 Sep: Zhuoxuan Bai d. Wang Jiayi 6-1 6-0, China Open qualifying final round, per the WTA draw sheet. Polymarket's own live feed scored it 1-6, 0-6 and showed FINAL. \"Jiaqi Wang\" is a labelling error by the market creator: the draw lists Wang Jiayi (WC); the real Jiaqi Wang was playing Jingshan that weekend. The rules resolve to Bai if Bai advances, and keep 50-50 only for a match not played at all, a tie, a walk"
+    },
+    {
+     "at": "2026-09-29T05:44",
+     "name": "benjaminglin",
+     "body": "又搞小动作了，正常开盘，然后名字搞错了。sofascore上面叫wang jiayi，这里的名字叫wang jiaqi，骗人买入，然后按照50美分结算？"
+    }
+   ]
+  }
+ ],
+ "scanner_flags": [],
+ "max_disputes": 3,
+ "price_at_first_dispute": null,
+ "final": {
+  "winner": "50-50",
+  "prices": [
+   0.5,
+   0.5
+  ],
+  "closed_time": "2026-09-29 09:38:44+00",
+  "resolved_by": "0x65070BE91477460D8A7AeEb94ef92fe056C2f2A7",
+  "auto": true,
+  "disputes": 3,
+  "dvm": true,
+  "hours_end_to_close": 5.6,
+  "last_open_prices": null
+ },
+ "seed": true,
+ "notes": "Из прогона по истории 20.09–21.12.2026. Счёт в API 1-6, 0-6, но рынок Completed Match закрыт No раньше, а победитель и все сеты - 50-50. Счёт в API не соответствовал правилам. Дешёвая сторона в среднем 0.21 при выплате 0.50.",
+ "uma_vote": null,
+ "manual_tags": [
+  "last_open_market"
+ ],
+ "tags": [
+  "last_open_market"
+ ]
+}

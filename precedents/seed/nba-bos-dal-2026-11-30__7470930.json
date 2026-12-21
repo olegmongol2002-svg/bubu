@@ -1,0 +1,60 @@
+{
+ "id": "7470930",
+ "condition_id": "0xaa5db632a3f532926b1d9b32198b7159cac2ced460a637ffd60c44e7f96753f6",
+ "question": "Derrick White: Rebounds O/U 1.5",
+ "event": "Celtics vs. Mavericks",
+ "slug": "nba-bos-dal-2026-11-30",
+ "url": "https://polymarket.com/event/nba-bos-dal-2026-11-30",
+ "category": "sports",
+ "event_tags": [
+  "sports",
+  "nba",
+  "games",
+  "basketball"
+ ],
+ "market_type": "total",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "In the upcoming NBA game between Celtics and Mavericks, originally scheduled for Monday, November 30, 2026 at 8:00 PM ET (as of creation of the first market related to the event):\n\nThis market will resolve to \"Yes\" if Derrick White records more than 1.5 total rebounds during the game.\n\nThis market will resolve to \"No\" if Derrick White records 1.5 rebounds or fewer during the game.\n\nThe entire game including all overtime periods will be considered.\n\nIf this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand. Otherwise, the following no-result provisions apply. If the game is canceled, does not start by Wednesday, December 2, 2026, 11:59 PM ET, or is abandoned with no official result by that time, this market will resolve 50-50.\n\nIf the player is listed as inactive or otherwise does not take the court at any point, the market will resolve \"No\".\n\nThe resolution source will be the earlier of (1) Derrick White recording more than 3.5 rebounds during the game, based on the official NBA.com box score, and (2) the first official game book released by the NBA after the game concludes. Stat corrections after resolution is triggered will not count.",
+ "resolution_source": "https://www.nba.com/",
+ "event_start": "2026-12-01T01:00:00Z",
+ "event_end": "2026-12-01T03:29:18.193407Z",
+ "score": "125-101",
+ "first_seen": 1797884219,
+ "timeline": [],
+ "comments": [
+  {
+   "ts": 1797884219,
+   "reason": "seed",
+   "items": []
+  }
+ ],
+ "scanner_flags": [],
+ "max_disputes": 8,
+ "price_at_first_dispute": null,
+ "final": {
+  "winner": "Yes",
+  "prices": [
+   1.0,
+   0.0
+  ],
+  "closed_time": "2026-12-05 00:31:02.836238+00",
+  "resolved_by": "0x65070BE91477460D8A7AeEb94ef92fe056C2f2A7",
+  "auto": true,
+  "disputes": 8,
+  "dvm": true,
+  "hours_end_to_close": 93.0,
+  "last_open_prices": null
+ },
+ "seed": true,
+ "notes": "Из прогона по истории 20.09–21.12.2026. Спор о числе подборов игрока. Закрыт Yes через ~93 ч. Победитель 0.55-0.80 сразу после матча. Была ли поправка статистики, не проверено.",
+ "uma_vote": null,
+ "manual_tags": [
+  "player_prop"
+ ],
+ "tags": [
+  "player_prop"
+ ]
+}

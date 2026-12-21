@@ -472,7 +472,7 @@
   }
  ],
  "scanner_flags": [],
- "max_disputes": 8,
+ "max_disputes": 6,
  "price_at_first_dispute": null,
  "final": null,
  "seed": true,

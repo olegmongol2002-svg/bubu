@@ -1,0 +1,62 @@
+{
+ "id": "5392195",
+ "condition_id": "0x51641034bc581d5162e21a1037fb7f8e7562707b5cf04724f109c09b0e8ac8ee",
+ "question": "Map Handicap: LDP (-1.5) vs METANOIA WOLVES (+1.5)",
+ "event": "Counter-Strike: METANOIA WOLVES vs largadosypelados (BO3) - ESL Challenger League South America Cup #3 Playoffs",
+ "slug": "cs2-mw-ldp-2026-10-07",
+ "url": "https://polymarket.com/event/cs2-mw-ldp-2026-10-07",
+ "category": "esports",
+ "event_tags": [
+  "esports",
+  "counter-strike-2",
+  "games",
+  "sports"
+ ],
+ "market_type": "spread",
+ "outcomes": [
+  "largadosypelados",
+  "METANOIA WOLVES"
+ ],
+ "rules": "This market refers to the Counter-Strike Upper Bracket Round 1 match between METANOIA WOLVES and largadosypelados in the ESL Challenger League South America Cup #3 Playoffs, initially scheduled for October 7, 2026 at 5:00 PM ET.\n\nThis market will resolve to \"largadosypelados\" if largadosypelados wins 2 or more maps than METANOIA WOLVES in this match.\n\nOtherwise, this market will resolve to \"METANOIA WOLVES\". \n\nMaps won by forfeit, disqualification, walkover, or default are counted towards the handicap, provided that the match is completed.\n\nIf the match is canceled (not played at all for any reason) or ends in a tie, this market will resolve to 50-50.\n\nIf the match is postponed, it must be rescheduled to a start time on or before October 21, 2026 at 11:59 PM ET (14 calendar days after the originally scheduled start of October 7, 2026 at 5:00 PM ET). If, by that deadline, the most recently announced rescheduled start time is on or before the deadline, this market resolves based on the result of the match as played. Otherwise, this market resolves 50-50, regardless of whether the match is subsequently played.\n\nIf the match begins but is not completed, and one team wins due to the opponent's match forfeiture, disqualification, or walkover, this market will resolve to 50-50. \n\nIf the match ends due to the clinching map being forfeited this will count as a completed match.\n\nThe resolution source for this market will be official information from https://hltv.org. However, if https://hltv.org has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",
+ "resolution_source": "https://hltv.org",
+ "event_start": "2026-10-07T21:00:00Z",
+ "event_end": "2026-10-08T03:00:00Z",
+ "score": "000-000|0-0|Bo3",
+ "first_seen": 1797884216,
+ "timeline": [],
+ "comments": [
+  {
+   "ts": 1797884216,
+   "reason": "seed",
+   "items": []
+  }
+ ],
+ "scanner_flags": [],
+ "max_disputes": 2,
+ "price_at_first_dispute": null,
+ "final": {
+  "winner": "largadosypelados",
+  "prices": [
+   1.0,
+   0.0
+  ],
+  "closed_time": "2026-10-12 00:41:57+00",
+  "resolved_by": "0x65070BE91477460D8A7AeEb94ef92fe056C2f2A7",
+  "auto": true,
+  "disputes": 2,
+  "dvm": true,
+  "hours_end_to_close": 93.7,
+  "last_open_prices": null
+ },
+ "seed": true,
+ "notes": "Из прогона по истории 20.09–21.12.2026. Счёт 0-0, карты закрыты 50-50, матч отдан LDP (похоже на форфейт, не проверено). По правилам карты за форфейт засчитываются в гандикап, если матч завершён. Фора LDP -1.5 закрыта в пользу LDP, тотал 2.5 - Under. LDP в среднем 0.76.",
+ "uma_vote": null,
+ "manual_tags": [
+  "last_open_market",
+  "forfeit"
+ ],
+ "tags": [
+  "forfeit",
+  "last_open_market"
+ ]
+}
