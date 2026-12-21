@@ -348,6 +348,20 @@ def _parse(s):
         return None
 
 
+def add_dossier(d, mid, text, keep=5):
+    """Сохранить текст досье в карточку кейса (если карточка есть)."""
+    ent = load_index(d).get(str(mid))
+    if not ent:
+        return False
+    c = _load(ent["path"], None)
+    if not c:
+        return False
+    c.setdefault("dossiers", []).append({"ts": now_ts(), "text": text})
+    c["dossiers"] = c["dossiers"][-keep:]
+    _save(ent["path"], c)
+    return True
+
+
 # ---------------------------------------------------------------- поиск
 
 def all_entries(d=DEFAULT_DIR):

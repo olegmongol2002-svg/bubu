@@ -1063,7 +1063,33 @@ def alert_key(f):
     return f"{f['kind']}:{f['market_id']}:{','.join(map(str, f.get('pair') or []))}{extra}"
 
 
-def run_alerts(findings, a, state=None):
+def send_dossier(f, a, ctx):
+    """Досье на рынок находки — отдельным сообщением; копия в карточку прецедента."""
+    e_m = ctx.get(str(f.get("market_id")))
+    if not e_m:
+        return
+    try:
+        import dossier as DS
+        e, m = e_m
+        parts = DS.build(e, m, extra_tags=["series_score_mismatch"] if f["kind"] == "SCORE_MISMATCH" else ())
+        text = DS.render(e, m, parts, html=True)
+    except Exception as ex:
+        print(f"досье не собралось: {ex}", file=sys.stderr)
+        return
+    if a.dry_run or not a.telegram:
+        print(text + "\n")
+    else:
+        telegram_send(text)
+        time.sleep(0.5)
+    if a.precedents and not a.dry_run:
+        try:
+            import precedents as PR
+            PR.add_dossier(a.precedents, str(m.get("id")), DS.render(e, m, parts))
+        except Exception as ex:
+            print(f"досье не записалось в базу: {ex}", file=sys.stderr)
+
+
+def run_alerts(findings, a, state=None, ctx=None):
     state = state if state is not None else load_state(a.state)
     alerted = state.setdefault("alerted", {})
     now = int(time.time())
@@ -1078,6 +1104,7 @@ def run_alerts(findings, a, state=None):
                 fh.write(json.dumps(dict(f, logged_at=now), ensure_ascii=False) + "\n")
     for f in logged:
         alerted[alert_key(f)] = now
+    dossiers = 0
     for f in new:
         msg = format_alert(f)
         if a.dry_run or not a.telegram:
@@ -1086,6 +1113,9 @@ def run_alerts(findings, a, state=None):
             telegram_send(msg)
             time.sleep(0.5)
         alerted[alert_key(f)] = now
+        if a.dossier and ctx and f["kind"] in a.dossier_kinds and dossiers < a.dossier_max:
+            dossiers += 1
+            send_dossier(f, a, ctx)
     # чистим старое (30 дней)
     state["alerted"] = {k: v for k, v in alerted.items() if now - v < 30 * 86400}
     if not a.dry_run:
@@ -1182,6 +1212,13 @@ def main():
     ap.add_argument("--precedents", metavar="DIR",
                     help="вести базу прецедентов спорных резолвов в DIR (см. precedents.py) и "
                          "дописывать в алерты похожие прошлые кейсы")
+    ap.add_argument("--dossier", action="store_true",
+                    help="к новым алертам --dossier-kinds слать досье (dossier.py): правила, соседние рынки, "
+                         "крупные покупатели и их позиции, диспуты UMA и кто финансирует спорщика, прецеденты")
+    ap.add_argument("--dossier-kinds", type=lambda s: [x.strip().upper() for x in s.split(",") if x.strip()],
+                    default=["DISPUTED", "WRONG_PROPOSAL", "SCORE_MISMATCH"],
+                    help="для каких типов собирать досье (DISPUTED,WRONG_PROPOSAL,SCORE_MISMATCH)")
+    ap.add_argument("--dossier-max", type=int, default=5, help="не больше N досье за проход (5)")
     ap.add_argument("--log-kinds", type=lambda s: [x.strip().upper() for x in s.split(",") if x.strip()],
                     default=[], help="типы, которые не слать, а писать в --log-file, напр. WALLET,HUNTER")
     ap.add_argument("--log-file", help="JSONL-файл для --log-kinds")
@@ -1204,7 +1241,8 @@ def main():
         if not (a.telegram or a.dry_run):
             save_state(a.state, state)
     if a.telegram or a.dry_run:
-        run_alerts(findings, a, state)
+        ctx = {str(m.get("id")): (e, m) for e in events for m in e.get("markets") or []}
+        run_alerts(findings, a, state, ctx)
         return
     if a.json:
         json.dump(findings, sys.stdout, ensure_ascii=False, indent=1)

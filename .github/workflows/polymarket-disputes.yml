@@ -91,7 +91,7 @@ jobs:
             echo "::group::scan $(date -u +%H:%M:%S)"
             python3 polymarket_disputes.py --telegram --state disputes-state.json \
               --alert-kinds "$KINDS" --log-kinds WALLET,HUNTER --log-file "data/wallets/$(date -u +%Y-%m).jsonl" \
-              --precedents data/precedents "${watch_args[@]}" ${{ vars.PM_EXTRA_ARGS }} \
+              --precedents data/precedents --dossier "${watch_args[@]}" ${{ vars.PM_EXTRA_ARGS }} \
               || echo "проход упал, пробую дальше"
             echo "::endgroup::"
             pass=$((pass + 1))
