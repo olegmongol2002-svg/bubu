@@ -1,0 +1,53 @@
+{
+ "id": "7330434",
+ "condition_id": "0x7ee09585824a8dc9269cd8c45c56861c525acecb574a05420ee3274fd2c1f736",
+ "question": "Will the Fear & Greed Index be between 35 and 44 on December 18?",
+ "event": "Fear & Greed Index on December 18?",
+ "slug": "fear-greed-index-on-december-18-2026",
+ "url": "https://polymarket.com/event/fear-greed-index-on-december-18-2026",
+ "category": "economy",
+ "event_tags": [
+  "stocks",
+  "economy",
+  "finance",
+  "rewards-50-4pt5-20",
+  "recurring"
+ ],
+ "market_type": "other",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "This market will resolve according to the CNN Fear & Greed Index closing value for December 18, 2026.\n\nThe closing value is the value shown for December 18, 2026 in the \"Timeline\" tab (the historical chart) of the Fear & Greed Index at https://www.cnn.com/markets/fear-and-greed at the time CNN first shows a value for the next trading day after December 18, 2026. Changes CNN makes to the value for December 18, 2026 after that time are not considered, unless the value shown at that time was clearly erroneous, in which case the correction paragraph below applies. Values shown for December 18, 2026 before then, while the index is still updating, and the separate previous-close and other summary figures CNN displays, are not used. If the value is shown with decimals, the decimals are dropped (e.g., 24.9 counts as 24).\n\nThe brackets are whole-number ranges that include both numbers shown (e.g., \"25–34\" includes 25 and 34). They follow CNN's own rating zones: 0–24 Extreme Fear; 25–44 Fear; 45–55 Neutral; 56–75 Greed; 76–100 Extreme Greed.\n\nIf CNN has not shown a value for the next trading day within seven (7) calendar days after December 18, 2026, the value shown for December 18, 2026 at the end of that period will be used. If CNN shows no value for December 18, 2026 within that period, this market will resolve according to the value for December 18, 2026 published by a successor index from CNN under the same or a substantially similar name, if one exists. Otherwise, this market will resolve to the \"45–55\" bracket.\n\nThe resolution source for this market is CNN's Fear & Greed Index, available at https://www.cnn.com/markets/fear-and-greed.\n\nIn the case that the Resolution Source publishes data, sufficient to settle a Market, that is clearly erroneous and the result of technical or operational error, or of unauthorized interference with the Resolution Source or its data, the Market may remain open for a period of up to seven (7) calendar days (ET) from the time of the original release, in anticipation of a correction by the Resolution Source. If the Resolution Source publishes a corrected value within that period, that value will be eligible for resolution. If no corrected value is published within that period, Polymarket will issue a Clarification to determine whether the originally published value may be eligible for resolution, or whether other action is required to preserve the orderly functioning of the Market.",
+ "resolution_source": "https://www.cnn.com/markets/fear-and-greed",
+ "event_start": null,
+ "event_end": "2026-12-19T04:59:00Z",
+ "score": null,
+ "first_seen": 1797858300,
+ "timeline": [],
+ "comments": [
+  {
+   "ts": 1797858300,
+   "reason": "seed",
+   "items": []
+  }
+ ],
+ "scanner_flags": [],
+ "max_disputes": 8,
+ "price_at_first_dispute": [
+  0.975,
+  0.025
+ ],
+ "final": null,
+ "seed": true,
+ "notes": "Neg-risk корзина интервалов CNN Fear & Greed за пятницу 18.12. Правило: значение за 18.12 на графике Timeline в момент, когда CNN впервые покажет следующий торговый день (понедельник 21.12). Timeline: 17.12 = 37, 18.12 = 39, точка 21.12 появилась до открытия рынка (Last updated 21.12 7:21 AM EST). Остальные 6 интервалов закрыты No 21.12 10:57 UTC без диспутов, по исключению остаётся 35-44. Предложения в выходные были преждевременными, их сбивали. 8 диспутов. Ончейн (оракул UMA 0x2c0367a9db231ddebd88a94b4f6461a6e47c58b1, адаптер 0x69c47de9d4d3dad79590d61b9e05918e03775f24): Yes предлагал ENORMOUZ 0x34dabb463594b4de13cc583c33d83d5a46bdc155 (52.5k Yes по 0.97). Оспаривал свежий кошелёк 0xe916cdcf8d429fd86d160cb03d2e6d173ff5cd0a (5 транзакций, на Polymarket не торгует); его финансировал прокси areubear/ttnnhh 0xafa02a21d8722d7e77491e9031ff996bcb985cec: 755 USDC в 09:46, 1000 в 10:34, 755 в 12:26; диспуты с залогом 750 в 10:40 и 12:32 UTC 21.12. У areubear 47,530 No по 0.016 ($772) плюс Yes на соседние интервалы (25-34, 45-55, 56-65), сгоревшие. Он же скупал No вверх по книге до 0.097; Arman2 разово купил 3,143 No по 0.317. Цель, вероятно, не No, а unresolvable/50-50 на голосовании UMA (47.5k × 0.5 = $23.8k) за счёт повторных диспутов и доводов о неоднозначности. Комментарии у события отключены. Урок: серийные диспуты при однозначных данных — смотреть, кто финансирует спорщика и какая у него позиция; риск для правильной стороны — 50-50, а не проигрыш. UPD 21.12: API CNN (production.dataviz.cnn.io/index/fearandgreed/graphdata) в 7:42 ET отдавал 18.12 = 45.11, в 7:54 ET = 45.4 (то же, что 21.12 и текущее значение), при этом previous_close = 38.57. Сайт CNN (вкладка Timeline) и после обновления в 8:01:22 AM ET показывал 18.12 = 39 (37 за 17.12 совпадает с API 37.4). Вывод: в API последняя историческая точка перезаписалась живым значением; правильное закрытие пятницы 38.57 = 39 на сайте. Вероятная ставка No/50-50: показать голосующим UMA выгрузку API с 45. Аргументы Yes: скрин 7:21 ET (21.12 уже показан, 18.12 = 39), previous_close 38.57, сайт после 8:01 всё ещё 39, остальные интервалы закрыты No.",
+ "uma_vote": null,
+ "manual_tags": [
+  "timing",
+  "dispute_manipulation"
+ ],
+ "tags": [
+  "dispute_manipulation",
+  "timing"
+ ]
+}
