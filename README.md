@@ -45,6 +45,8 @@ python3 polymarket_disputes.py --telegram             # отправить
 
 Метки типа кейса (`forfeit`, `series_score_mismatch`, `score_correction`, `death`, `timing`, `appearance`, `player_prop`, `by_date`, …) ставятся по вопросу и обсуждению. Ручные разборы с итогом голосования UMA и заметками лежат в `precedents/seed/`. В алерты `DISPUTED`, `SCORE_MISMATCH`, `WRONG_PROPOSAL`, `CHEAP_WINNER` дописываются похожие закрытые кейсы.
 
+Когда закрывается рынок, по которому был сигнал сканера или ручной разбор из `precedents/seed/`, приходит `CLOSED`: победитель, через сколько после конца события закрыли, сколько было диспутов и решало ли голосование UMA, сколько стоил победитель при первом диспуте. Рынки, которые завелись в базу уже закрытыми, не присылаются. Тип `CLOSED` в workflow включён всегда.
+
 ```bash
 git fetch origin data && git worktree add data origin/data   # забрать базу локально
 python3 precedents.py search --tag forfeit                    # прецеденты по форфейтам

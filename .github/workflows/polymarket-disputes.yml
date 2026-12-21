@@ -74,6 +74,7 @@ jobs:
           # спорные киберспортивные серии (regain–Marsborne, yngods–1wing) шлём всегда,
           # даже если в PM_ALERT_KINDS их нет
           case ",$KINDS," in *,SCORE_MISMATCH,*) ;; *) KINDS="$KINDS,SCORE_MISMATCH" ;; esac
+          case ",$KINDS," in *,CLOSED,*) ;; *) KINDS="$KINDS,CLOSED" ;; esac
           # кошельки (WALLET, HUNTER) не шлём в Telegram, а молча пишем в data/wallets/ГГГГ-ММ.jsonl;
           # чтобы снова слать, добавь их в PM_ALERT_KINDS
           watch_args=()
