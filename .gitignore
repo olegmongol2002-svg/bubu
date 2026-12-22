@@ -1,3 +1,5 @@
 __pycache__/
 disputes-state.json
 disputes-state.json.tmp
+# ветка data подключается сюда в workflow; в основной ветке этой папки быть не должно
+/data/

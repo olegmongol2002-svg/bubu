@@ -46,13 +46,16 @@ jobs:
         run: |
           git config --global user.name "precedents-bot"
           git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          rm -rf data  # папка с таким именем в чекауте не даёт подключить ветку
           if git fetch -q --depth 1 origin data 2>/dev/null; then
             git worktree add -q data FETCH_HEAD && git -C data checkout -q -B data
           else
-            git worktree add -q --detach data && cd data && git checkout -q --orphan data && git rm -rqf . \
-              && printf '# База прецедентов\n\nПишет бот, см. precedents.py в основной ветке.\n' > README.md
+            git worktree add -q --detach data && ( cd data && git checkout -q --orphan data && git rm -rqf . \
+              && printf '# База прецедентов\n\nПишет бот, см. precedents.py в основной ветке.\n' > README.md )
           fi
           mkdir -p data/precedents
+          # иначе бот молча пишет базу мимо ветки data и теряет её вместе с раннером
+          [ "$(git -C data branch --show-current)" = data ] || { echo "::error::ветка data не подключилась"; exit 1; }
 
       - name: Restore alert state
         uses: actions/cache/restore@v4
