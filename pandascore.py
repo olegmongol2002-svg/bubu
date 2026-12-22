@@ -69,8 +69,8 @@ def awarded(match):
 
 
 def unplayed(match):
-    """Весь матч отдан форфейтом до первой карты."""
-    return bool((match or {}).get("forfeit")) and not played(match) and not any(
+    """Весь матч отдан форфейтом или отменён до первой карты (правила закрывают их одинаково)."""
+    return bool((match or {}).get("forfeit") or (match or {}).get("status") == "canceled") and not played(match) and not any(
         g.get("status") == "running" for g in match.get("games") or [])
 
 
@@ -80,8 +80,12 @@ def unplayed_rule(m):
     return None if not a else "50-50" if a[1] == "50-50" else "fair"
 
 
-# история сен-дек 2026: матчи, целиком ушедшие форфейтом
-UNPLAYED_TEXT = {"fair": "по правилам закроют по последней справедливой цене (с 15.12 так закрыли 13 матчей из 13)",
+def unplayed_why(match):
+    return "весь матч ушёл форфейтом до начала" if match.get("forfeit") else "матч отменён до начала"
+
+
+# история сен-дек 2026: матчи, целиком ушедшие форфейтом или отменённые
+UNPLAYED_TEXT = {"fair": "по правилам закроют по последней справедливой цене (с 15.12 так закрыли 15 матчей из 15)",
                  "50-50": "по правилам закроют 50-50 (до 15.12 так закрыли 251 матч из 258)"}
 
 
@@ -95,6 +99,8 @@ def describe(match):
         return ""
     names = {(o.get("opponent") or {}).get("id"): (o.get("opponent") or {}).get("name")
              for o in match.get("opponents") or []}
+    if match.get("status") == "canceled" and not match.get("forfeit"):
+        return "матч отменён" + ("" if played(match) else ", карты не играли")
     if match.get("forfeit"):
         return "весь матч — форфейт, карты не играли" if not played(match) else "матч завершён форфейтом"
     bits = []

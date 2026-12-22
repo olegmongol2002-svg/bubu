@@ -862,7 +862,7 @@ def add_unplayed(e, match, findings, min_profit=100):
     _, m, rule, *_ = hits[0]
     # повторяем сигнал при каждом удвоении прибыли: первый слив часто не самый глубокий
     level = int(math.log2(total / min_profit)) if min_profit > 0 else 0
-    findings.append(finding("FORFEIT", e, m, f"весь матч ушёл форфейтом до начала; {PS.UNPLAYED_TEXT[rule]}. "
+    findings.append(finding("FORFEIT", e, m, f"{PS.unplayed_why(match)}; {PS.UNPLAYED_TEXT[rule]}. "
                             f"Если так и закроют, прибыль ~${total:.0f}. " + ". ".join(lines),
                             event_id=e.get("id"), level=level))
 
@@ -885,7 +885,7 @@ def add_pandascore(events, findings, now, min_profit=100):
                 if f["event"] == e.get("title") and f["kind"] in PRECEDENT_KINDS:
                     m = next((m for m in e["markets"] if str(m.get("id")) == str(f.get("market_id"))), {})
                     if f["kind"] != "FORFEIT" and PS.market_hint(m, match):
-                        f["msg"] = f["msg"].rstrip(" .") + ". Весь матч ушёл форфейтом до начала; " + PS.market_hint(m, match)
+                        f["msg"] = f["msg"].rstrip(" .") + f". PandaScore: {PS.unplayed_why(match)}; " + PS.market_hint(m, match)
                     # старые кейсы закрывались 50-50 по прежним правилам и здесь сбивают
                     f["skip_precedents"] = PS.unplayed_rule(m) == "fair"
             continue
