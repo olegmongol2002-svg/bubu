@@ -395,21 +395,21 @@ SECTIONS = [("правила", "rules"), ("статус UMA", "status"), ("Ка�
             ("ончейн", "onchain"), ("обсуждение", "comments"), ("прецеденты", "precedents"), ("проверить руками", "todo")]
 
 
-def maps_section(e, m):
-    if not e.get("gameId") or not PS.is_esports(e):
-        return []
-    match = PS.fetch([e["gameId"]]).get(str(e["gameId"]))
+def maps_section(m, match):
     return [x for x in (PS.describe(match), PS.market_hint(m, match)) if x]
 
 
 def build(e, m, onchain=True, extra_tags=()):
     parts = {}
+    match = PS.fetch([e["gameId"]]).get(str(e["gameId"])) if e.get("gameId") and PS.is_esports(e) else None
+    # матч не игрался, и правила закрывают его по последней цене: старые кейсы с 50-50 здесь сбивают
+    old_rules = PS.unplayed(match) and PS.unplayed_rule(m) == "fair"
     for name, fn in [("rules", lambda: rules_section(m, e)), ("status", lambda: status_section(m)),
-                     ("maps", lambda: maps_section(e, m)),
+                     ("maps", lambda: maps_section(m, match)),
                      ("siblings", lambda: siblings_section(e, m)), ("money", lambda: money_section(m, e)),
                      ("onchain", (lambda: onchain_section(m)) if onchain and disputes(m) else (lambda: [])),
                      ("comments", lambda: comments_section(e)),
-                     ("precedents", lambda: precedents_section(e, m, extra_tags)), ("todo", lambda: todo_section(m, e))]:
+                     ("precedents", lambda: [] if old_rules else precedents_section(e, m, extra_tags)), ("todo", lambda: todo_section(m, e))]:
         try:
             parts[name] = fn()
         except Exception as ex:  # раздел не собрался — остальные всё равно нужны
