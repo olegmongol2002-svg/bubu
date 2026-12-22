@@ -403,7 +403,8 @@ def build(e, m, onchain=True, extra_tags=()):
     parts = {}
     match = PS.fetch([e["gameId"]]).get(str(e["gameId"])) if e.get("gameId") and PS.is_esports(e) else None
     # матч не игрался, и правила закрывают его по последней цене: старые кейсы с 50-50 здесь сбивают
-    old_rules = PS.unplayed(match) and PS.unplayed_rule(m) == "fair"
+    # то же, если форфейтом отдана решающая карта: база собрана на форфейтах в середине матча
+    old_rules = (PS.unplayed(match) and PS.unplayed_rule(m) == "fair") or PS.counted_by_rules(m, match)
     for name, fn in [("rules", lambda: rules_section(m, e)), ("status", lambda: status_section(m)),
                      ("maps", lambda: maps_section(m, match)),
                      ("siblings", lambda: siblings_section(e, m)), ("money", lambda: money_section(m, e)),

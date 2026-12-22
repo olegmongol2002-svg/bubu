@@ -897,6 +897,11 @@ def add_pandascore(events, findings, now, min_profit=100):
             p0 = market_state(m)[0]
             # цену не фильтруем: сразу после матча Under по yngods стоил 0.01, по ENCELADE 0.10, оба выиграли
             hint = None if m.get("closed") or p0 is None else PS.market_hint(m, match)
+            # форфейт решающей карты правила засчитывают прямо: итог ясен, интересно, только если рынок с ним не согласен
+            if hint and PS.counted_by_rules(m, match):
+                over = [x.lower() for x in jl(m.get("outcomes"), [])] == ["over", "under"]
+                if p0 >= 0.95 or (not over and p0 <= 0.05):
+                    continue
             if hint:
                 hits.append((m, p0, hint))
         # карта, которая уже стоит около 50-50, ничего не даёт
@@ -910,7 +915,8 @@ def add_pandascore(events, findings, now, min_profit=100):
         findings[:] = [f for f in findings if not (f["kind"] == "SCORE_MISMATCH" and f["event"] == e.get("title"))]
         findings.append(finding("FORFEIT", e, m, f"{hint}. Цена {outs[0]} {p0:.3f}"
                                 + (f"; купить: {', '.join(buy)}" if buy else "")
-                                + (f"; ещё рынков под вопросом: {len(hits) - 1}" if len(hits) > 1 else "")))
+                                + (f"; ещё рынков под вопросом: {len(hits) - 1}" if len(hits) > 1 else ""),
+                                skip_precedents=PS.counted_by_rules(m, match)))
     for f in findings:
         if f["event"] in by_title and f["kind"] in ("FORFEIT", "SCORE_MISMATCH", "LAST_OPEN", "DISPUTED"):
             f["msg"] = f["msg"].rstrip(" .") + f". Карты (PandaScore): {by_title[f['event']]}"
