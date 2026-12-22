@@ -26,6 +26,7 @@ import datetime as dt
 import gzip
 import html
 import json
+import math
 import os
 import re
 import sys
@@ -820,11 +821,12 @@ def price_before(m, cut):
     return sum(p * q for _, p, q in hour) / size if size else hour[-1][1]
 
 
-def add_unplayed(e, match, findings):
+def add_unplayed(e, match, findings, min_profit=100):
     """Матч целиком ушёл форфейтом. Итог известен из правил (последняя цена или 50-50), поэтому сигнал нужен,
-    только если исход продают дешевле него хотя бы на FORFEIT_GAP. LAST_OPEN по таким рынкам убираем."""
+    только если на исходах дешевле него хотя бы на FORFEIT_GAP можно взять от min_profit $ по всем рынкам матча.
+    LAST_OPEN по таким рынкам убираем."""
     cuts = [t for t in (parse_time(e.get("startTime")), parse_time(match.get("modified_at"))) if t]
-    seen, best = set(), None
+    seen, hits = set(), []
     for m in e.get("markets") or []:
         rule, outs = PS.unplayed_rule(m), jl(m.get("outcomes"), [])
         if m.get("closed") or not rule or len(outs) != 2:
@@ -842,19 +844,30 @@ def add_unplayed(e, match, findings):
         seen.add(str(m.get("id")))
         for i, fair in ((0, ref), (1, 1 - ref)):
             asks = [(p, q) for p, q in books[i] if p <= fair - FORFEIT_GAP + 1e-9]
-            gain = sum((fair - p) * q for p, q in asks)
-            if asks and (not best or gain > best[0]):
-                best = (gain, m, rule, outs[i], fair, asks)
+            if asks:
+                hits.append((sum((fair - p) * q for p, q in asks), m, rule, i, fair, asks))
     findings[:] = [f for f in findings if not (f["kind"] == "LAST_OPEN" and str(f.get("market_id")) in seen)]
-    if best:
-        gain, m, rule, name, fair, asks = best
-        findings.append(finding("FORFEIT", e, m, f"весь матч ушёл форфейтом до начала; {PS.UNPLAYED_TEXT[rule]}. "
-                                + (f"До старта {name} стоил ~{fair:.2f}, сейчас" if rule == "fair" else f"{name}")
-                                + f" продают по {asks[0][0]:.3f}; дешевле {fair - FORFEIT_GAP:.2f} в стакане "
-                                f"{sum(q for _, q in asks):.0f} шт на ${sum(p * q for p, q in asks):.0f}"))
+    total = sum(h[0] for h in hits)
+    if not hits or total < min_profit:
+        return
+    hits.sort(key=lambda h: -h[0])
+    lines = []
+    for gain, m, rule, i, fair, asks in hits:
+        outs = jl(m.get("outcomes"))
+        base = (f"до старта {outs[0]} ~{fair if i == 0 else 1 - fair:.2f}, {outs[1]} ~{1 - fair if i == 0 else fair:.2f}"
+                if rule == "fair" else "итог 50-50")
+        name = re.sub(r"^.* - (?=(Map|Game) )", "", m.get("question") or "")[:60]
+        lines.append(f"{name}: {base}; {outs[i]} продают от {asks[0][0]:.3f}, до {fair - FORFEIT_GAP:.2f} в стакане "
+                     f"{sum(q for _, q in asks):.0f} шт на ${sum(p * q for p, q in asks):.0f}, прибыль ~${gain:.0f}")
+    _, m, rule, *_ = hits[0]
+    # повторяем сигнал при каждом удвоении прибыли: первый слив часто не самый глубокий
+    level = int(math.log2(total / min_profit)) if min_profit > 0 else 0
+    findings.append(finding("FORFEIT", e, m, f"весь матч ушёл форфейтом до начала; {PS.UNPLAYED_TEXT[rule]}. "
+                            f"Если так и закроют, прибыль ~${total:.0f}. " + ". ".join(lines),
+                            event_id=e.get("id"), level=level))
 
 
-def add_pandascore(events, findings, now):
+def add_pandascore(events, findings, now, min_profit=100):
     """FORFEIT: PandaScore отметил форфейт карты, а рынки, которые от него зависят, ещё открыты.
     К остальным находкам по матчу дописываем, какие карты сыграны."""
     def started(e):
@@ -867,7 +880,7 @@ def add_pandascore(events, findings, now):
     for gid, match in data.items():
         e = evs[gid]
         if PS.unplayed(match) and any(PS.unplayed_rule(m) for m in e.get("markets") or [] if not m.get("closed")):
-            add_unplayed(e, match, findings)
+            add_unplayed(e, match, findings, min_profit)
             for f in findings:
                 if f["event"] == e.get("title") and f["kind"] in PRECEDENT_KINDS:
                     m = next((m for m in e["markets"] if str(m.get("id")) == str(f.get("market_id"))), {})
@@ -1189,7 +1202,7 @@ def scan(a):
     findings = []
     for e in events:
         findings += analyze_event(e, a, now)
-    add_pandascore(events, findings, now)
+    add_pandascore(events, findings, now, a.forfeit_min_profit)
     if a.watch:
         findings += watch_wallets(a, now)
     findings = dedupe(findings)
@@ -1282,6 +1295,8 @@ def save_state(path, state):
 
 def alert_key(f):
     # DISPUTED: новое уведомление при каждом новом диспуте
+    if f.get("level") is not None:  # форфейт всего матча: один сигнал на событие и на каждое удвоение прибыли
+        return f"{f['kind']}:e{f['event_id']}:L{f['level']}"
     extra = f"#{f['disputes']}" if f["kind"] == "DISPUTED" else ""
     return f"{f['kind']}:{f['market_id']}:{','.join(map(str, f.get('pair') or []))}{extra}"
 
@@ -1314,6 +1329,12 @@ def send_dossier(f, a, ctx):
             PR.add_dossier(a.precedents, str(m.get("id")), DS.render(e, m, parts))
         except Exception as ex:
             print(f"досье не записалось в базу: {ex}", file=sys.stderr)
+
+
+def mark_alerted(alerted, f, now):
+    alerted[alert_key(f)] = now
+    for lv in range(f.get("level") or 0):  # прибыль упала обратно — о меньшей уже не пишем
+        alerted.setdefault(alert_key(dict(f, level=lv)), now)
 
 
 def health_check(state, limit=10):
@@ -1373,12 +1394,14 @@ def run_alerts(findings, a, state=None, ctx=None):
         else:
             unsent[alert_key(f)] = [now, msg]
             continue
-        alerted[alert_key(f)] = now
+        mark_alerted(alerted, f, now)
         if not a.dry_run:
             save_state(a.state, state)  # если проход оборвётся, отправленное не повторится
         # досье по этому рынку уже присылали (SCORE_MISMATCH → LAST_OPEN) — второй раз не надо
         dup = f["kind"] in ("LAST_OPEN", "SCORE_MISMATCH", "FORFEIT") and any(
             k.startswith(f"{kd}:{f['market_id']}:") for k in alerted for kd in a.dossier_kinds if kd != f["kind"])
+        dup = dup or (f.get("level") is not None and any(
+            k.startswith(f"FORFEIT:e{f['event_id']}:") and t < now for k, t in alerted.items()))
         if a.dossier and ctx and not dup and f["kind"] in a.dossier_kinds and dossiers < a.dossier_max:
             dossiers += 1
             send_dossier(f, a, ctx)
@@ -1450,6 +1473,9 @@ def main():
                     help="CHEAP_WINNER: сколько часов должно пройти после конца матча (0.25)")
     ap.add_argument("--min-profit", type=float, default=5,
                     help="CHEAP_WINNER: минимальная прибыль $, если выкупить всю книгу до --max-ask (5)")
+    ap.add_argument("--forfeit-min-profit", type=float, default=100,
+                    help="FORFEIT, когда весь матч ушёл форфейтом: минимальная прибыль $ по всем рынкам матча, если "
+                         "закроют по цене до старта (100)")
     ap.add_argument("--stale-hours", type=float, default=6, help="CONTESTED: часов после окончания (6)")
     ap.add_argument("--min-liq", type=float, default=500, help="CONTESTED: минимальная ликвидность $ (500)")
     ap.add_argument("--min-vol24", type=float, default=100,
