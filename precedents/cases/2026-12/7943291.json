@@ -40,8 +40,24 @@
  ],
  "max_disputes": 0,
  "price_at_first_dispute": null,
- "final": null,
+ "final": {
+  "winner": "0.44/0.56",
+  "prices": [
+   0.44,
+   0.56
+  ],
+  "closed_time": "2026-12-22 16:18:26.122974+00",
+  "resolved_by": "0x0A0a0A0A8B00C51b7D810501b03F230028C04a87",
+  "auto": true,
+  "disputes": 0,
+  "dvm": false,
+  "hours_end_to_close": 15.3,
+  "last_open_prices": [
+   0.415,
+   0.585
+  ]
+ },
  "tags": [],
  "count_v": 2,
- "comments_tried": 1797950131
+ "comments_tried": 1797956431
 }

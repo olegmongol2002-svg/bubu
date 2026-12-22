@@ -1875,8 +1875,8 @@
   "tags": [],
   "first_seen": 1797850849,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Yes",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -1895,8 +1895,8 @@
   "tags": [],
   "first_seen": 1797850849,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Yes",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -1915,8 +1915,8 @@
   "tags": [],
   "first_seen": 1797855128,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Yes",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -2137,12 +2137,32 @@
   "tags": [],
   "first_seen": 1797950131,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "0.44/0.56",
   "price_at_first_dispute": null,
   "outcomes": [
    "Team Synapse",
    "Team Lynx"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7911530": {
+  "path": "data/precedents/cases/2026-12/7911530.json",
+  "q": "Dota 2: Zero Tenacity vs Team Synapse (BO3) - EPL Masters Group A",
+  "event": "Dota 2: Zero Tenacity vs Team Synapse (BO3) - EPL Masters Group A",
+  "slug": "dota2-z10-synaps-2026-12-19-dh2",
+  "category": "esports",
+  "mtype": "moneyline",
+  "tags": [],
+  "first_seen": 1797955596,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Zero Tenacity",
+   "Team Synapse"
   ],
   "uma_vote": null,
   "seed": false
