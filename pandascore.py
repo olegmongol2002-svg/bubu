@@ -13,6 +13,9 @@ API = "https://api.pandascore.co"
 UA = "polymarket-disputes-scanner/1.0"
 # пункт правил вида «Maps won by forfeit, ... are counted towards the total»
 COUNTED = re.compile(r"won by forfeit[^.]*\bcount", re.I)
+# «If the match begins but is not completed, and one team wins due to forfeiture, … all remaining maps needed
+# to decide the match … will count as won by that team» — матч закончился форфейтом
+REMAINING = re.compile(r"remaining (?:games|maps) needed to decide the match[^.]*\bcount as won", re.I)
 # «If the match is canceled or forfeited before it begins (…), this market will resolve to …»
 UNPLAYED = re.compile(r"forfeited before it begins[^.]*?(last fair market price|50-50)", re.I)
 
@@ -111,6 +114,30 @@ def rules_count_forfeits(text):
     return bool(COUNTED.search(text or ""))
 
 
+def ended_by_forfeit(match):
+    """Сколько последних карт подряд отдано форфейтом, если на этом матч закончился (иначе 0)."""
+    games = sorted((g for g in (match or {}).get("games") or [] if g.get("status") == "finished"),
+                   key=lambda g: g["position"])
+    if (match or {}).get("status") != "finished" or match.get("forfeit"):
+        return 0
+    n = 0
+    while n < len(games) and games[-1 - n].get("forfeit"):
+        n += 1
+    return n
+
+
+def counted_by_rules(m, match):
+    """Матч закончился форфейтом решающей карты, и правила прямо засчитывают её победителю."""
+    q = m.get("question") or ""
+    if not ended_by_forfeit(match) or not REMAINING.search(re.sub(r"\s+", " ", m.get("description") or "")):
+        return False
+    line = re.search(r"^(?:Games|Maps) Total.*?(\d+\.5)", q)
+    if not line:
+        return bool(re.match(r"(?:Map|Game) Handicap", q)) and len(forfeits(match)) == ended_by_forfeit(match)
+    x, sure = float(line[1]), len(played(match)) + ended_by_forfeit(match)
+    return sure > x >= len(played(match))
+
+
 def market_hint(m, match):
     """Что форфейт значит для рынка (None — рынка не касается). Опирается на историю сен-дек 2026."""
     if unplayed(match) and unplayed_rule(m):
@@ -137,9 +164,13 @@ def market_hint(m, match):
         how = "в счёте серии есть несыгранные карты"
     else:
         return None
+    if counted_by_rules(m, match):
+        return ("матч закончился форфейтом решающей карты, и правила засчитывают её победителю матча"
+                + (f" ({how}): с декабря такие тоталы закрывали Over, 3 из 3 "
+                   "(Bebop–Tulpar, Inner Circle–EAC, Without–Marsborne)" if line else ""))
     if rules_count_forfeits(m.get("description")):
         return how + "; в правилах ЕСТЬ пункт «карты за форфейт засчитываются»" + (
             " — с ним закрывали Over" if line else "")
     return how + "; пункта о зачёте форфейтов в правилах НЕТ" + (
-        " — после голосования UMA по regain (17.12) такие закрыли Under (yngods, ENCELADE), "
-        "до него бывал и Over (BoysBand); Kalshi такие закрывал Over" if line else "")
+        " — после голосования UMA по regain (17.12) тоталы с форфейтом в середине матча закрыли Under "
+        "(yngods, ENCELADE), до него бывал и Over (BoysBand); Kalshi такие закрывал Over" if line else "")
