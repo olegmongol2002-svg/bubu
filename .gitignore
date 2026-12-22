@@ -3,3 +3,6 @@ disputes-state.json
 disputes-state.json.tmp
 # ветка data подключается сюда в workflow; в основной ветке этой папки быть не должно
 /data/
+bonds/
+bonds-state.json
+bonds-state.json.tmp

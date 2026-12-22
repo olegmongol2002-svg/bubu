@@ -1,0 +1,68 @@
+name: Polymarket bonds
+
+# Сканер залогов UMA (bond_scanner.py): предложения исхода, которые выгодно оспорить.
+# Окно на диспут бывает всего 15 минут, поэтому проверяем каждые 30 секунд. Одна задача крутится почти 6 часов,
+# cron раз в час поднимает следующую (одновременно идёт только одна: concurrency).
+#
+# Settings → Secrets and variables → Actions
+#   Secrets:   TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID — те же, что у сканера диспутов;
+#              BONDS_BOT_TOKEN, BONDS_CHAT_ID — необязательно, если нужен отдельный бот или чат;
+#              POLYGON_RPC_KEY — необязательно, запасной узел
+#   Variables: BONDS_RULES — какие правила слать (по умолч. PREGAME,LIVE,WRONG_SCORE,PRICE,CLOCK)
+
+on:
+  schedule:
+    - cron: "37 * * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: polymarket-bonds
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Restore state and journal
+        uses: actions/cache/restore@v4
+        with:
+          path: bonds
+          key: bonds-${{ github.run_id }}
+          restore-keys: bonds-
+
+      - name: Scan and notify (loop)
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.BONDS_BOT_TOKEN || secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.BONDS_CHAT_ID || secrets.TELEGRAM_CHAT_ID }}
+          POLYGON_RPC_KEY: ${{ secrets.POLYGON_RPC_KEY }}
+          RULES: ${{ vars.BONDS_RULES || 'PREGAME,LIVE,WRONG_SCORE,PRICE,CLOCK' }}
+        run: |
+          mkdir -p bonds
+          python3 bond_scanner.py --loop 340 --telegram --rules "$RULES" \
+            --state bonds/state.json --journal bonds/journal.jsonl
+
+      - name: Upload journal
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: bonds-journal
+          path: bonds/journal.jsonl
+          retention-days: 90
+          if-no-files-found: ignore
+
+      - name: Save state and journal
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: bonds
+          key: bonds-${{ github.run_id }}
