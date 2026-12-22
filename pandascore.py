@@ -13,6 +13,8 @@ API = "https://api.pandascore.co"
 UA = "polymarket-disputes-scanner/1.0"
 # пункт правил вида «Maps won by forfeit, ... are counted towards the total»
 COUNTED = re.compile(r"won by forfeit[^.]*\bcount", re.I)
+# «If the match is canceled or forfeited before it begins (…), this market will resolve to …»
+UNPLAYED = re.compile(r"forfeited before it begins[^.]*?(last fair market price|50-50)", re.I)
 
 
 def fetch(ids):
@@ -56,6 +58,23 @@ def awarded(match):
     return max(0, sum(x.get("score") or 0 for x in match.get("results") or []) - len(games))
 
 
+def unplayed(match):
+    """Весь матч отдан форфейтом до первой карты."""
+    return bool((match or {}).get("forfeit")) and not played(match) and not any(
+        g.get("status") == "running" for g in match.get("games") or [])
+
+
+def unplayed_rule(m):
+    """Чем закроют рынок несыгранного матча по его правилам: 'fair' (последняя цена), '50-50' или None."""
+    a = UNPLAYED.search(re.sub(r"\s+", " ", m.get("description") or ""))
+    return None if not a else "50-50" if a[1] == "50-50" else "fair"
+
+
+# история сен-дек 2026: матчи, целиком ушедшие форфейтом
+UNPLAYED_TEXT = {"fair": "по правилам закроют по последней справедливой цене (с 15.12 так закрыли 13 матчей из 13)",
+                 "50-50": "по правилам закроют 50-50 (до 15.12 так закрыли 251 матч из 258)"}
+
+
 def _t(sec):
     return "" if sec is None else f", {sec} сек" if sec < 60 else f", {sec // 60} мин"
 
@@ -87,6 +106,8 @@ def rules_count_forfeits(text):
 
 def market_hint(m, match):
     """Что форфейт значит для рынка (None — рынка не касается). Опирается на историю сен-дек 2026."""
+    if unplayed(match) and unplayed_rule(m):
+        return UNPLAYED_TEXT[unplayed_rule(m)]
     ff, extra, q = forfeits(match), awarded(match), m.get("question") or ""
     if not ff and not extra:
         return None

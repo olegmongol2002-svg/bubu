@@ -785,6 +785,56 @@ def analyze_event(e, a, now):
     return out
 
 
+FORFEIT_GAP = 0.05  # итог отличался от цены до старта обычно на 0-4¢, поэтому меньший сдвиг ничего не значит
+
+
+def price_before(m, cut):
+    """Средняя цена первого исхода в сделках за час до cut; если их не было — последняя сделка за сутки."""
+    o = jl(m.get("outcomes"), [])[0]
+    ts = [(int(t["timestamp"]), float(t["price"]) if t.get("outcome") == o else 1 - float(t["price"]), float(t["size"]))
+          for t in market_trades(m["conditionId"], cut - 86400, pages=20)]
+    ts = sorted(t for t in ts if t[0] <= cut)
+    if not ts:
+        return None
+    hour = [t for t in ts if t[0] > cut - 3600] or ts[-1:]
+    size = sum(q for *_, q in hour)
+    return sum(p * q for _, p, q in hour) / size if size else hour[-1][1]
+
+
+def add_unplayed(e, match, findings):
+    """Матч целиком ушёл форфейтом. Итог известен из правил (последняя цена или 50-50), поэтому сигнал нужен,
+    только если исход продают дешевле него хотя бы на FORFEIT_GAP. LAST_OPEN по таким рынкам убираем."""
+    cuts = [t for t in (parse_time(e.get("startTime")), parse_time(match.get("modified_at"))) if t]
+    seen, best = set(), None
+    for m in e.get("markets") or []:
+        rule, outs = PS.unplayed_rule(m), jl(m.get("outcomes"), [])
+        if m.get("closed") or not rule or len(outs) != 2:
+            continue
+        try:
+            ref = 0.5 if rule == "50-50" else price_before(m, min(cuts).timestamp())
+        except Exception as ex:  # noqa: BLE001 — без цены не судим, LAST_OPEN остаётся
+            print(f"цена до старта: {str(ex)[:100]}", file=sys.stderr)
+            continue
+        if ref is None:
+            continue
+        books = [book_asks(m, i, 1) for i in (0, 1)]
+        if None in books:
+            continue
+        seen.add(str(m.get("id")))
+        for i, fair in ((0, ref), (1, 1 - ref)):
+            asks = [(p, q) for p, q in books[i] if p <= fair - FORFEIT_GAP + 1e-9]
+            gain = sum((fair - p) * q for p, q in asks)
+            if asks and (not best or gain > best[0]):
+                best = (gain, m, rule, outs[i], fair, asks)
+    findings[:] = [f for f in findings if not (f["kind"] == "LAST_OPEN" and str(f.get("market_id")) in seen)]
+    if best:
+        gain, m, rule, name, fair, asks = best
+        findings.append(finding("FORFEIT", e, m, f"весь матч ушёл форфейтом до начала; {PS.UNPLAYED_TEXT[rule]}. "
+                                + (f"До старта {name} стоил ~{fair:.2f}, сейчас" if rule == "fair" else f"{name}")
+                                + f" продают по {asks[0][0]:.3f}; дешевле {fair - FORFEIT_GAP:.2f} в стакане "
+                                f"{sum(q for _, q in asks):.0f} шт на ${sum(p * q for p, q in asks):.0f}"))
+
+
 def add_pandascore(events, findings, now):
     """FORFEIT: PandaScore отметил форфейт карты, а рынки, которые от него зависят, ещё открыты.
     К остальным находкам по матчу дописываем, какие карты сыграны."""
@@ -797,6 +847,16 @@ def add_pandascore(events, findings, now):
     by_title = {}
     for gid, match in data.items():
         e = evs[gid]
+        if PS.unplayed(match) and any(PS.unplayed_rule(m) for m in e.get("markets") or [] if not m.get("closed")):
+            add_unplayed(e, match, findings)
+            for f in findings:
+                if f["event"] == e.get("title") and f["kind"] in PRECEDENT_KINDS:
+                    m = next((m for m in e["markets"] if str(m.get("id")) == str(f.get("market_id"))), {})
+                    if f["kind"] != "FORFEIT" and PS.market_hint(m, match):
+                        f["msg"] = f["msg"].rstrip(" .") + ". Весь матч ушёл форфейтом до начала; " + PS.market_hint(m, match)
+                    # старые кейсы закрывались 50-50 по прежним правилам и здесь сбивают
+                    f["skip_precedents"] = PS.unplayed_rule(m) == "fair"
+            continue
         text = PS.describe(match)
         if text:
             by_title[e.get("title")] = text
@@ -1277,7 +1337,7 @@ def attach_precedents(a, events, findings):
         print(f"прецеденты: ошибка записи: {ex}", file=sys.stderr)
     by_id = {str(m.get("id")): (e, m) for e in events for m in e.get("markets") or []}
     for f in findings:
-        if f["kind"] not in PRECEDENT_KINDS or str(f.get("market_id")) not in by_id:
+        if f["kind"] not in PRECEDENT_KINDS or str(f.get("market_id")) not in by_id or f.get("skip_precedents"):
             continue
         e, m = by_id[str(f["market_id"])]
         extra = KIND_TAGS.get(f["kind"], [])
