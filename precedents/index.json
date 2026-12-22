@@ -2426,5 +2426,85 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "7936960": {
+  "path": "data/precedents/cases/2026-12/7936960.json",
+  "q": "Will the highest temperature in Dallas be between 74°F and 75°F on December 22?",
+  "event": "Highest temperature in Dallas on December 22?",
+  "slug": "highest-temperature-in-dallas-on-december-22-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1797966229,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7936959": {
+  "path": "data/precedents/cases/2026-12/7936959.json",
+  "q": "Will the highest temperature in Dallas be between 72°F and 73°F on December 22?",
+  "event": "Highest temperature in Dallas on December 22?",
+  "slug": "highest-temperature-in-dallas-on-december-22-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1797966430,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7938285": {
+  "path": "data/precedents/cases/2026-12/7938285.json",
+  "q": "Will the highest temperature in Los Angeles be between 60°F and 61°F on December 22?",
+  "event": "Highest temperature in Los Angeles on December 22?",
+  "slug": "highest-temperature-in-los-angeles-on-december-22-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1797969671,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7936992": {
+  "path": "data/precedents/cases/2026-12/7936992.json",
+  "q": "Will the highest temperature in Chicago be between 58°F and 59°F on December 22?",
+  "event": "Highest temperature in Chicago on December 22?",
+  "slug": "highest-temperature-in-chicago-on-december-22-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1797969870,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }
