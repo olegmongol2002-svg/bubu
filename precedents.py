@@ -277,8 +277,12 @@ def record(events, get, d, flagged=None, score_of=None, max_new=40, closed_out=N
             new_disp = disp > c["max_disputes"]
             c["max_disputes"] = max(c["max_disputes"], disp)
             closing = m.get("closed") and not c["final"]
-            if new_disp or closing or not c["comments"]:
+            # комментариев может не быть вовсе: пустой ответ перепроверяем раз в 6 часов, а не каждый проход
+            if new_disp or closing or (not c["comments"] and t - c.get("comments_tried", 0) >= 6 * 3600):
                 snap = fetch_comments(get, e)
+                if not snap:
+                    c["comments_tried"] = t
+                    changed_now = True
                 if snap:
                     c["comments"].append({"ts": t, "reason": "close" if closing else f"disputes={disp}", "items": snap})
                     c["comments"] = c["comments"][-6:]
@@ -346,6 +350,8 @@ def final_of(m, c):
             winner = outs[1]
         elif prices[0] is not None and abs(prices[0] - 0.5) < 0.01:
             winner = "50-50"
+        elif m.get("closed") and len(prices) == 2 and None not in prices and abs(sum(prices) - 1) < 0.01:
+            winner = f"{prices[0]:g}/{prices[1]:g}"  # с 15.12.2026 несыгранные матчи закрывают по последней цене
     end = _parse(c.get("event_end"))
     closed = _parse((m.get("closedTime") or "").replace(" ", "T").split("+")[0] + "Z") if m.get("closedTime") else None
     return {"winner": winner, "prices": prices, "closed_time": m.get("closedTime"),

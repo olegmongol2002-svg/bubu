@@ -17,11 +17,17 @@ COUNTED = re.compile(r"won by forfeit[^.]*\bcount", re.I)
 UNPLAYED = re.compile(r"forfeited before it begins[^.]*?(last fair market price|50-50)", re.I)
 
 
+last_error = None  # текст последней ошибки; None — последний запрос прошёл
+
+
 def fetch(ids):
     """{id: матч} одним запросом на каждые 100 id (лимит бесплатного тарифа — 1000 запросов в час)."""
     token = os.environ.get("PANDASCORE_TOKEN")
     ids = sorted({int(i) for i in ids if str(i or "").isdigit()})
+    global last_error
     out = {}
+    if ids and token:
+        last_error = None
     if not token:
         return out
     for i in range(0, len(ids), 100):
@@ -31,7 +37,8 @@ def fetch(ids):
             with urllib.request.urlopen(req, timeout=30) as r:
                 out.update({str(m["id"]): m for m in json.load(r)})
         except Exception as ex:  # noqa: BLE001 — без этих данных сканер работает дальше
-            print(f"PandaScore: {str(ex)[:100]}", file=sys.stderr)
+            last_error = str(ex)[:100]
+            print(f"PandaScore: {last_error}", file=sys.stderr)
             break
     return out
 

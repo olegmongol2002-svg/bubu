@@ -93,14 +93,26 @@ jobs:
                 git commit -qm "precedents $(date -u +%F' '%H:%M)" && git push -q origin data; }; } ) \
               || echo "не удалось запушить базу прецедентов"
           }
+          tell() {  # служебное сообщение, если сам сканер не запускается
+            curl -sS -o /dev/null --max-time 30 "https://api.telegram.org/bot$TELEGRAM_BOT_TOKEN/sendMessage" \
+              --data-urlencode "chat_id=$TELEGRAM_CHAT_ID" --data-urlencode "text=$1" || true
+          }
           end=$(( $(date +%s) + LOOP_MINUTES * 60 ))
           pass=0
+          fails=0
           while :; do
             echo "::group::scan $(date -u +%H:%M:%S)"
-            python3 polymarket_disputes.py --telegram --state disputes-state.json \
+            if python3 polymarket_disputes.py --telegram --state disputes-state.json \
               --alert-kinds "$KINDS" --log-kinds WALLET,HUNTER --log-file "data/wallets/$(date -u +%Y-%m).jsonl" \
-              --precedents data/precedents --dossier "${watch_args[@]}" ${{ vars.PM_EXTRA_ARGS }} \
-              || echo "проход упал, пробую дальше"
+              --precedents data/precedents --dossier "${watch_args[@]}" ${{ vars.PM_EXTRA_ARGS }}
+            then
+              [ "$fails" -lt 5 ] || tell "сканер снова работает"
+              fails=0
+            else
+              echo "проход упал, пробую дальше"
+              fails=$((fails + 1))
+              [ "$fails" -ne 5 ] || tell "сканер: 5 проходов подряд упали, алерты пока не приходят"
+            fi
             echo "::endgroup::"
             pass=$((pass + 1))
             [ $((pass % 20)) -ne 0 ] || push_data  # примерно раз в час
@@ -108,6 +120,13 @@ jobs:
             sleep "$INTERVAL"
           done
           push_data
+
+      # при остановке запуска цикл обрывается до пуша, без этого шага пропадает до часа записей
+      - name: Save precedents
+        if: always()
+        run: |
+          cd data && git add -A && { git diff --cached --quiet || git commit -qm "precedents $(date -u +%F' '%H:%M)"; }
+          git push -q origin data
 
       # копия состояния (в т.ч. статистика HUNTER) для разбора: Actions → запуск → Artifacts
       - name: Upload state for stats

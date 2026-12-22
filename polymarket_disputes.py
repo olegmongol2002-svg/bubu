@@ -24,11 +24,13 @@
 import argparse
 import datetime as dt
 import gzip
+import html
 import json
 import os
 import re
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -68,9 +70,11 @@ def iso(t):
     return t.strftime("%Y-%m-%dT%H:%M:%SZ")
 
 
-def fetch_events(closed, since, until, tag_id=None, max_events=50000):
+def fetch_events(closed, since, until, tag_id=None, max_events=50000, by="end_date"):
+    """by: "end_date" или "start_time". endDate у матчей Polymarket ставит на 6 часов (киберспорт) или
+    на 7 дней (остальной спорт) позже старта, поэтому только что сыгранные матчи ищем по старту."""
     params = {"closed": str(closed).lower(), "limit": 500,
-              "end_date_min": iso(since), "end_date_max": iso(until)}
+              f"{by}_min": iso(since), f"{by}_max": iso(until)}
     if tag_id:
         params["tag_id"] = tag_id
     out, cursor = [], None
@@ -158,6 +162,8 @@ def book_asks(m, idx, max_price):
         req = urllib.request.Request(f"{CLOB}/book?token_id={tokens[idx]}", headers={"User-Agent": UA})
         with urllib.request.urlopen(req, timeout=30) as r:
             book = json.loads(r.read())
+    except urllib.error.HTTPError as ex:
+        return [] if ex.code == 404 else None  # 404 — торги уже остановлены, купить нечего
     except Exception:  # noqa: BLE001
         return None
     asks = [(fnum(x.get("price")), fnum(x.get("size"))) for x in book.get("asks") or []]
@@ -216,10 +222,10 @@ def unplayed_maps(e):
     return sorted(out)
 
 
-def suspicious_maps(e):
+def suspicious_maps(e, hanging=True):
     """Карты, которые могли быть не сыграны, хотя их рынок ещё не закрыт 50-50:
     счёт всухую 13-0/16-0 (так пишут техническое поражение) или рынок 'Map N Winner' всё ещё открыт,
-    хотя рынок на серию уже закрыт (сыгранную карту закрывают автоматически сразу)."""
+    хотя рынок на серию уже закрыт (сыгранную карту закрывают автоматически сразу; hanging=False — не учитывать)."""
     s = (e.get("score") or "").strip()
     if "|" not in s:
         return []
@@ -230,7 +236,7 @@ def suspicious_maps(e):
             out.add(i)
     ms = e.get("markets") or []
     series_closed = any(m.get("sportsMarketType") == "moneyline" and m.get("closed") for m in ms)
-    if series_closed:
+    if series_closed and hanging:
         for m in ms:
             mm = re.search(r"(?:Map|Game)\s*(\d+)\s+Winner", m.get("question") or "")
             if mm and m.get("sportsMarketType") == "child_moneyline" and not m.get("closed"):
@@ -238,8 +244,12 @@ def suspicious_maps(e):
     return sorted(out)
 
 
-def score_mismatch(e):
-    """Текст причины, если счёт события противоречит сам себе (киберспорт: карты vs серия, несыгранные карты)."""
+def score_mismatch(e, now=None):
+    """Текст причины, если счёт события противоречит сам себе (киберспорт: карты vs серия, несыгранные карты).
+
+    Сразу после матча рынки карт закрываются не одновременно с серией, а счёт обновляется с задержкой,
+    поэтому эти два признака учитываем с паузой (сен-дек 2026: через час висит карта в 75 матчах из 4847)."""
+    now = now or dt.datetime.now(dt.timezone.utc)
     s = (e.get("score") or "").strip()
     if not e.get("ended") or "|" not in s:
         return None
@@ -248,7 +258,10 @@ def score_mismatch(e):
     if skipped:
         return (f"рынок(и) на карту {', '.join(map(str, skipped))} закрыты 50-50 (карта не сыграна: техническое, "
                 f"форфейт или фора), а счёт {s} её учитывает — спор «сыграно» vs «засчитано» для тоталов/фор")
-    sus = suspicious_maps(e) if ms and ms.group(1) + ms.group(2) != "00" else []
+    closed = [t for m in e.get("markets") or [] if m.get("sportsMarketType") == "moneyline"
+              and (t := parse_time(m.get("closedTime")))]
+    settled = not closed or now - max(closed) >= dt.timedelta(hours=1)
+    sus = suspicious_maps(e, hanging=settled) if ms and ms.group(1) + ms.group(2) != "00" else []
     if sus:
         return (f"карта {', '.join(map(str, sus))}: счёт всухую или её рынок не закрыт вместе с серией — похоже на "
                 f"техническое поражение/форфейт (счёт {s}); спор «сыграно» vs «засчитано» для тоталов/фор")
@@ -260,6 +273,9 @@ def score_mismatch(e):
     a, b = int(m.group(1)), int(m.group(2))
     if series_consistent(parts[0], a, b, int(bo.group(1)) if bo else None):
         return None
+    finished = parse_time(e.get("finishedTimestamp"))
+    if finished and now - finished < dt.timedelta(minutes=30):
+        return None  # счёт ещё может обновиться
     return (f"счёт по картам ({parts[0]}) не сходится со счётом серии {a}-{b}"
             " — бывает при технической карте (фора из верхней сетки), переигровке или ошибке в данных")
 
@@ -636,6 +652,8 @@ def last_open(e, now, min_hours=1.0, min_vol=500, share=0.7):
         p0 = market_state(m)[0]
         if m.get("closed") or p0 is None or len(jl(m.get("outcomes"), [])) != 2:
             continue
+        if m.get("acceptingOrders") is False:
+            continue  # торги остановлены, купить уже нельзя
         if 0.03 < p0 < 0.97 and abs(p0 - 0.5) > 0.015 and (fnum(m.get("volumeNum") or m.get("volume")) or 0) >= min_vol:
             hang.append(m)
     if not done or not hang or len(hang) > 3 or len(done) < share * len(ms) and len(ms) - len(done) > 2:
@@ -754,7 +772,7 @@ def analyze_event(e, a, now):
                                f"кончилось {hours_since:.0f}ч назад, не закрыт, цена {outcomes[0]} {p0:.3f}, "
                                f"статус {status or '-'}"))
 
-    mismatch = score_mismatch(e)
+    mismatch = score_mismatch(e, now)
     if mismatch:
         open_ms = [m for m in markets if not m.get("closed") and fnum((jl(m.get("outcomePrices"), []) or [None])[0])
                    is not None]
@@ -785,6 +803,7 @@ def analyze_event(e, a, now):
     return out
 
 
+PRE_START_HOURS = 3  # за сколько часов до старта начинаем смотреть киберспортивные матчи
 FORFEIT_GAP = 0.05  # итог отличался от цены до старта обычно на 0-4¢, поэтому меньший сдвиг ничего не значит
 
 
@@ -840,7 +859,7 @@ def add_pandascore(events, findings, now):
     К остальным находкам по матчу дописываем, какие карты сыграны."""
     def started(e):
         s = parse_time(e.get("startTime"))
-        return s and now - dt.timedelta(days=14) < s < now
+        return s and now - dt.timedelta(days=14) < s < now + dt.timedelta(hours=PRE_START_HOURS)
     evs = {str(e["gameId"]): e for e in events if e.get("gameId") and not e.get("closed") and PS.is_esports(e)
            and started(e) and any(not m.get("closed") for m in e.get("markets") or [])}
     data = PS.fetch(evs) if evs else {}
@@ -1157,9 +1176,16 @@ def scan(a):
                 print(f"событие {s} не найдено", file=sys.stderr)
     else:
         since = now - dt.timedelta(days=a.days)
-        events += fetch_events(False, since, now)
+        jobs = [(False, since, now, None, "end_date"), (False, since, now, None, "start_time"),
+                # форфейт иногда объявляют до старта
+                (False, now, now + dt.timedelta(hours=PRE_START_HOURS), 64, "start_time")]
         if a.closed:
-            events += fetch_events(True, now - dt.timedelta(hours=a.closed_hours), now, tag_id=1)
+            jobs += [(True, now - dt.timedelta(hours=a.closed_hours), now, 1, "end_date"),
+                     (True, now - dt.timedelta(hours=24), now, 1, "start_time")]
+        with ThreadPoolExecutor(len(jobs)) as ex:
+            for part in ex.map(lambda j: fetch_events(j[0], j[1], j[2], tag_id=j[3], by=j[4]), jobs):
+                events += part
+        events = list({str(e.get("id")): e for e in events}.values())
     findings = []
     for e in events:
         findings += analyze_event(e, a, now)
@@ -1200,13 +1226,43 @@ def format_alert(f):
             f"{html_escape(f['msg'])}\n{f['url']}")
 
 
-def telegram_send(text):
+def telegram_send(text, tries=3):
+    """Отправить сообщение; True, если ушло. Ошибку не поднимаем: одно сообщение не должно ронять проход."""
     token, chat = os.environ["TELEGRAM_BOT_TOKEN"], os.environ["TELEGRAM_CHAT_ID"]
-    body = urllib.parse.urlencode({"chat_id": chat, "text": text, "parse_mode": "HTML",
-                                   "disable_web_page_preview": "true"}).encode()
-    req = urllib.request.Request(f"https://api.telegram.org/bot{token}/sendMessage", data=body)
-    with urllib.request.urlopen(req, timeout=30) as r:
-        r.read()
+    data = {"chat_id": chat, "text": text, "parse_mode": "HTML", "disable_web_page_preview": "true"}
+    if len(text) > 4000:  # предел Telegram — 4096; обрезанная разметка невалидна, шлём без неё
+        data["text"] = html.unescape(re.sub(r"</?(?:b|i|a|code|pre)\b[^>]*>", "", text))[:4000] + "…"
+        del data["parse_mode"]
+    err = None
+    for i in range(tries):
+        req = urllib.request.Request(f"https://api.telegram.org/bot{token}/sendMessage",
+                                     data=urllib.parse.urlencode(data).encode())
+        wait = 2 * (i + 1)
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                r.read()
+            return True
+        except urllib.error.HTTPError as ex:
+            err = f"HTTP {ex.code}"
+            try:
+                ans = json.loads(ex.read())
+            except Exception:  # noqa: BLE001
+                ans = {}
+            err += f" {ans.get('description', '')}"
+            if ex.code == 400 and "parse_mode" in data:
+                data["text"] = html.unescape(re.sub(r"</?(?:b|i|a|code|pre)\b[^>]*>", "", text))[:4000]
+                del data["parse_mode"]
+                continue
+            if ex.code == 429:
+                wait = min(60, (ans.get("parameters") or {}).get("retry_after", wait) + 1)
+            elif ex.code < 500:
+                break
+        except Exception as ex:  # noqa: BLE001
+            err = type(ex).__name__  # без текста: в нём может быть адрес с токеном
+        if i < tries - 1:
+            time.sleep(wait)
+    print(f"Telegram: сообщение не ушло: {err}", file=sys.stderr)
+    return False
 
 
 def load_state(path):
@@ -1260,6 +1316,20 @@ def send_dossier(f, a, ctx):
             print(f"досье не записалось в базу: {ex}", file=sys.stderr)
 
 
+def health_check(state, limit=10):
+    """Предупредить, если PandaScore не отвечает limit проходов подряд: без него FORFEIT молчит."""
+    h = state.setdefault("health", {})
+    if PS.last_error is None:
+        if h.get("ps_told") and telegram_send("сканер: PandaScore снова отвечает, FORFEIT работает"):
+            h["ps_told"] = False
+        h["ps"] = 0
+        return
+    h["ps"] = h.get("ps", 0) + 1
+    if h["ps"] >= limit and not h.get("ps_told"):
+        h["ps_told"] = telegram_send(f"сканер: PandaScore не отвечает {h['ps']} проходов подряд, "
+                                     f"FORFEIT пока не работает: {html_escape(PS.last_error)}")
+
+
 def run_alerts(findings, a, state=None, ctx=None):
     state = state if state is not None else load_state(a.state)
     alerted = state.setdefault("alerted", {})
@@ -1285,14 +1355,27 @@ def run_alerts(findings, a, state=None, ctx=None):
     for f in logged:
         alerted[alert_key(f)] = now
     dossiers = 0
+    # не дошедшие в прошлый раз: CLOSED сканер находит только один раз, поэтому текст храним
+    unsent = state.setdefault("unsent", {})
+    if a.telegram and not a.dry_run:
+        for k, (ts, msg) in list(unsent.items()):
+            if now - ts > 86400 or telegram_send(msg):
+                del unsent[k]
+                alerted[k] = now
+        new = [f for f in new if alert_key(f) not in unsent and alert_key(f) not in alerted]
+        health_check(state)
     for f in new:
         msg = format_alert(f)
         if a.dry_run or not a.telegram:
             print(msg + "\n")
-        else:
-            telegram_send(msg)
+        elif telegram_send(msg):
             time.sleep(0.5)
+        else:
+            unsent[alert_key(f)] = [now, msg]
+            continue
         alerted[alert_key(f)] = now
+        if not a.dry_run:
+            save_state(a.state, state)  # если проход оборвётся, отправленное не повторится
         # досье по этому рынку уже присылали (SCORE_MISMATCH → LAST_OPEN) — второй раз не надо
         dup = f["kind"] in ("LAST_OPEN", "SCORE_MISMATCH", "FORFEIT") and any(
             k.startswith(f"{kd}:{f['market_id']}:") for k in alerted for kd in a.dossier_kinds if kd != f["kind"])
@@ -1401,8 +1484,7 @@ def main():
     ap.add_argument("--alert-kinds", type=lambda s: [x.strip().upper() for x in s.split(",") if x.strip()],
                     default=["CLOSED", "WALLET", "HUNTER", "WRONG_PROPOSAL", "CHEAP_WINNER", "FORFEIT",
                              "SCORE_MISMATCH", "LAST_OPEN", "DISPUTED", "LADDER"],
-                    help="типы для уведомлений (по умолч. WALLET,HUNTER,WRONG_PROPOSAL,CHEAP_WINNER,SCORE_MISMATCH,"
-                         "DISPUTED,LADDER)")
+                    help="типы для уведомлений (по умолч. все, кроме CONTESTED и WRONG_RESOLVED)")
     ap.add_argument("--precedents", metavar="DIR",
                     help="вести базу прецедентов спорных резолвов в DIR (см. precedents.py) и "
                          "дописывать в алерты похожие прошлые кейсы")
