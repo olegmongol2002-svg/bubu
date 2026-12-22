@@ -2506,5 +2506,45 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "7936993": {
+  "path": "data/precedents/cases/2026-12/7936993.json",
+  "q": "Will the highest temperature in Chicago be between 60°F and 61°F on December 22?",
+  "event": "Highest temperature in Chicago on December 22?",
+  "slug": "highest-temperature-in-chicago-on-december-22-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1797972099,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7937003": {
+  "path": "data/precedents/cases/2026-12/7937003.json",
+  "q": "Will the highest temperature in Austin be between 74°F and 75°F on December 22?",
+  "event": "Highest temperature in Austin on December 22?",
+  "slug": "highest-temperature-in-austin-on-december-22-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1797973322,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }
