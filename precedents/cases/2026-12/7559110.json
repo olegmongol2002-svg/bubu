@@ -43,6 +43,16 @@
     0.73
    ],
    "score": null
+  },
+  {
+   "ts": 1797950131,
+   "status": "disputed",
+   "disputes": 6,
+   "prices": [
+    0.265,
+    0.735
+   ],
+   "score": null
   }
  ],
  "comments": [
@@ -384,7 +394,7 @@
   }
  ],
  "scanner_flags": [],
- "max_disputes": 7,
+ "max_disputes": 6,
  "price_at_first_dispute": [
   0.165,
   0.835
@@ -392,5 +402,6 @@
  "final": null,
  "tags": [
   "by_date"
- ]
+ ],
+ "count_v": 2
 }

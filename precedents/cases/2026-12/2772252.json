@@ -41,6 +41,16 @@
     0.0
    ],
    "score": null
+  },
+  {
+   "ts": 1797950131,
+   "status": "resolved",
+   "disputes": 6,
+   "prices": [
+    1.0,
+    0.0
+   ],
+   "score": null
   }
  ],
  "comments": [
@@ -1010,7 +1020,7 @@
  "scanner_flags": [
   "DISPUTED"
  ],
- "max_disputes": 8,
+ "max_disputes": 6,
  "price_at_first_dispute": [
   0.9995,
   0.0005
@@ -1034,5 +1044,6 @@
  },
  "tags": [
   "death"
- ]
+ ],
+ "count_v": 2
 }

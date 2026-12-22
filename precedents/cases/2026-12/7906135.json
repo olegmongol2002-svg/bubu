@@ -72,6 +72,16 @@
     0.51
    ],
    "score": "0-0|0-0|Bo3"
+  },
+  {
+   "ts": 1797950131,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.61,
+    0.39
+   ],
+   "score": "0-0|0-0|Bo3"
   }
  ],
  "comments": [
@@ -93,5 +103,6 @@
  "max_disputes": 0,
  "price_at_first_dispute": null,
  "final": null,
- "tags": []
+ "tags": [],
+ "count_v": 2
 }

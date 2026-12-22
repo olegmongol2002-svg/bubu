@@ -1,0 +1,48 @@
+{
+ "id": "7795997",
+ "condition_id": "0x0127ddeb8a568f84677ce16f87cc59234a000000000000000000000000000000",
+ "question": "Game Spread: Jie Cui (-1.5) vs Kasidit Samrej (+1.5)",
+ "event": "Nonthaburi 4: Jie Cui vs Kasidit Samrej",
+ "slug": "atp-cui-samrej-2026-12-13",
+ "url": "https://polymarket.com/event/atp-cui-samrej-2026-12-13",
+ "category": "sports",
+ "event_tags": [
+  "tennis",
+  "sports",
+  "games"
+ ],
+ "market_type": "moneyline",
+ "outcomes": [
+  "Jie Cui",
+  "Kasidit Samrej"
+ ],
+ "rules": "This market will resolve to \"Jie Cui\" if Jie Cui wins 1.5 or more total games than Kasidit Samrej in the upcoming tennis match, scheduled for December 14, 2026 at 11:00PM ET. Otherwise, this market will resolve to \"Kasidit Samrej\".\nGames won will be counted across all sets played in the match. A set decided by a tiebreak will count as one game for the winner of that tiebreak, and a match tiebreak played in place of a final set will also count as one game for its winner.\nIf the match is canceled (not played at all), or is delayed beyond 14 days from the scheduled date without completion at 11:59 PM ET, this market will resolve 50-50.\nIf the match begins but is not completed due to retirement, default, or disqualification, this market will resolve 50-50, unless the outcome of this market has already been unconditionally determined by the completed portion of play under the match format published by the tournament organizer for that round. For example, if the match ends at a point where Jie Cui could no longer have finished 1.5 or more games ahead even by winning every remaining game, this market will resolve to \"Kasidit Samrej\".\nIf the match ends in a walkover (player withdraws before the start and the other advances automatically), this market will resolve to 50-50.\nThe primary resolution source will be official information from the ATP Tour. A consensus of credible reporting may also be used.\nIn cases where a player's listed name differs slightly from the name used by the resolution source, this market will resolve based on the underlying real-world player rather than exact name matching. Recognizable nicknames, shortened or full forms of a name, alternate or erroneous spellings, transliterations, added or omitted diacritics, middle names, initials, or generational suffixes (e.g., \"Jr.\"), reversed name order, and official name changes will be treated as referring to the same player, provided the intended player can be clearly and uniquely identified within the relevant team or competition. If a listed player name has no reasonable connection to any player registered for the relevant team or competition, or if it matches or could reasonably refer to more than one player in the relevant team or competition such that the intended player cannot be unambiguously determined, this market will resolve 50-50. This clause addresses name discrepancies only; whether the identified player participates is governed by the remaining rules of this market.",
+ "resolution_source": "https://www.atptour.com/en/scores/current",
+ "event_start": "2026-12-15T11:45:00Z",
+ "event_end": "2026-12-15T14:12:04.558146Z",
+ "first_seen": 1797950131,
+ "timeline": [
+  {
+   "ts": 1797950131,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.038,
+    0.962
+   ],
+   "score": "6-4, 2-6, 5-3"
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "LAST_OPEN"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": [
+  "last_open_market"
+ ],
+ "count_v": 2,
+ "comments_tried": 1797950131
+}

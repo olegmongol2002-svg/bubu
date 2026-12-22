@@ -53,11 +53,21 @@
     0.0325
    ],
    "score": null
+  },
+  {
+   "ts": 1797950131,
+   "status": "disputed",
+   "disputes": 1,
+   "prices": [
+    0.9755,
+    0.0245
+   ],
+   "score": null
   }
  ],
  "comments": [],
  "scanner_flags": [],
- "max_disputes": 2,
+ "max_disputes": 1,
  "price_at_first_dispute": [
   0.975,
   0.025
@@ -65,5 +75,7 @@
  "final": null,
  "tags": [
   "player_prop"
- ]
+ ],
+ "count_v": 2,
+ "comments_tried": 1797950131
 }

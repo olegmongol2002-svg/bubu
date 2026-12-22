@@ -170,6 +170,57 @@
      "body": "i just saw you making profit ... you betted on above 400 , 400-415 , 415-430 ... avengers being the highest grossing film ... you have lost way more than you have made from this market ... its not even enough to cover your half loss you made on these markets . stop larping"
     }
    ]
+  },
+  {
+   "ts": 1797950131,
+   "reason": "close",
+   "items": [
+    {
+     "at": "2026-12-21T13:25",
+     "name": "Underdogkid",
+     "body": "Everytime its coming in lower than what is Predicted by the number and boxoffice mojo. It can probably go under 360 mill also. It never goes over their prediction."
+    },
+    {
+     "at": "2026-12-21T08:27",
+     "name": "Jagerist",
+     "body": "The reason Polymarket hasn't settled the Avengers: Doomsday opening weekend market yet is because the $365M figure is still just a studio Sunday estimate.\nDisney doesn't release the official Monday actuals until later today—and with a huge $180M Friday front-load followed by mixed reviews (41% RT / \"B\" CinemaScore), the final number could easily shift by a few million either way."
+    },
+    {
+     "at": "2026-12-21T06:30",
+     "name": "Karmjot",
+     "body": "\"If the reported value falls exactly between two brackets, then this market will resolve to the higher range bracket.\" Easiest money ever oml ggs"
+    },
+    {
+     "at": "2026-12-20T19:35",
+     "name": "0x0EE7465716B61f4f899c0d4657Fe",
+     "body": "“Sunday screenings are still ongoing, The domestic opening weekend isn't officially finished yet” 365-75m should be declarer once final numbers come out"
+    },
+    {
+     "at": "2026-12-20T17:35",
+     "name": "uohh",
+     "body": "The Numbers: Avengers: Doomsday $365,000,000"
+    },
+    {
+     "at": "2026-12-20T18:00",
+     "name": "Jagerist",
+     "body": "it’s either they’re waiting for numbers from box office, or we’re cooked"
+    },
+    {
+     "at": "2026-12-20T07:04",
+     "name": "Underdogkid",
+     "body": "Tell me why? Look at earlier films released the same weekend. It is possible."
+    },
+    {
+     "at": "2026-12-20T15:12",
+     "name": "ithinkthisisgod",
+     "body": "is that whyyou are down 2k. you clearly dont know how box office work do you"
+    },
+    {
+     "at": "2026-12-20T17:14",
+     "name": "PINKLODA13",
+     "body": "i just saw you making profit ... you betted on above 400 , 400-415 , 415-430 ... avengers being the highest grossing film ... you have lost way more than you have made from this market ... its not even enough to cover your half loss you made on these markets . stop larping"
+    }
+   ]
   }
  ],
  "scanner_flags": [
@@ -177,6 +228,23 @@
  ],
  "max_disputes": 0,
  "price_at_first_dispute": null,
- "final": null,
- "tags": []
+ "final": {
+  "winner": "Yes",
+  "prices": [
+   1.0,
+   0.0
+  ],
+  "closed_time": "2026-12-21 23:52:41.484778+00",
+  "resolved_by": "0x0A0a0A0A8B00C51b7D810501b03F230028C04a87",
+  "auto": true,
+  "disputes": 0,
+  "dvm": false,
+  "hours_end_to_close": 35.9,
+  "last_open_prices": [
+   0.365,
+   0.635
+  ]
+ },
+ "tags": [],
+ "checked": 1797950131
 }

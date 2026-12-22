@@ -181,6 +181,16 @@
     0.9995
    ],
    "score": null
+  },
+  {
+   "ts": 1797950131,
+   "status": "disputed",
+   "disputes": 3,
+   "prices": [
+    0.0005,
+    0.9995
+   ],
+   "score": null
   }
  ],
  "comments": [
@@ -2188,7 +2198,7 @@
   "CONTESTED",
   "DISPUTED"
  ],
- "max_disputes": 5,
+ "max_disputes": 3,
  "price_at_first_dispute": [
   0.615,
   0.385
@@ -2196,5 +2206,6 @@
  "final": null,
  "tags": [
   "death"
- ]
+ ],
+ "count_v": 2
 }

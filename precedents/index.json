@@ -10,7 +10,7 @@
    "death"
   ],
   "first_seen": 1797701491,
-  "disputes": 8,
+  "disputes": 6,
   "closed": true,
   "winner": "Yes",
   "price_at_first_dispute": [
@@ -35,7 +35,7 @@
    "death"
   ],
   "first_seen": 1797701491,
-  "disputes": 5,
+  "disputes": 3,
   "closed": false,
   "winner": null,
   "price_at_first_dispute": [
@@ -148,7 +148,7 @@
   "mtype": "other",
   "tags": [],
   "first_seen": 1797701491,
-  "disputes": 4,
+  "disputes": 2,
   "closed": false,
   "winner": null,
   "price_at_first_dispute": [
@@ -196,7 +196,7 @@
    "by_date"
   ],
   "first_seen": 1797701491,
-  "disputes": 15,
+  "disputes": 14,
   "closed": false,
   "winner": null,
   "price_at_first_dispute": [
@@ -221,7 +221,7 @@
    "by_date"
   ],
   "first_seen": 1797701491,
-  "disputes": 7,
+  "disputes": 6,
   "closed": false,
   "winner": null,
   "price_at_first_dispute": [
@@ -340,7 +340,7 @@
    "appearance"
   ],
   "first_seen": 1797701491,
-  "disputes": 8,
+  "disputes": 6,
   "closed": false,
   "winner": null,
   "price_at_first_dispute": [
@@ -365,7 +365,7 @@
    "appearance"
   ],
   "first_seen": 1797701491,
-  "disputes": 7,
+  "disputes": 5,
   "closed": false,
   "winner": null,
   "price_at_first_dispute": [
@@ -538,7 +538,7 @@
    "by_date"
   ],
   "first_seen": 1797701491,
-  "disputes": 5,
+  "disputes": 4,
   "closed": false,
   "winner": null,
   "price_at_first_dispute": [
@@ -563,7 +563,7 @@
    "by_date"
   ],
   "first_seen": 1797701491,
-  "disputes": 5,
+  "disputes": 4,
   "closed": false,
   "winner": null,
   "price_at_first_dispute": [
@@ -611,7 +611,7 @@
    "player_prop"
   ],
   "first_seen": 1797701491,
-  "disputes": 2,
+  "disputes": 1,
   "closed": false,
   "winner": null,
   "price_at_first_dispute": [
@@ -636,7 +636,7 @@
    "player_prop"
   ],
   "first_seen": 1797701491,
-  "disputes": 2,
+  "disputes": 1,
   "closed": false,
   "winner": null,
   "price_at_first_dispute": [
@@ -661,7 +661,7 @@
    "player_prop"
   ],
   "first_seen": 1797701491,
-  "disputes": 2,
+  "disputes": 1,
   "closed": false,
   "winner": null,
   "price_at_first_dispute": [
@@ -686,7 +686,7 @@
    "player_prop"
   ],
   "first_seen": 1797701491,
-  "disputes": 2,
+  "disputes": 1,
   "closed": false,
   "winner": null,
   "price_at_first_dispute": [
@@ -711,7 +711,7 @@
    "player_prop"
   ],
   "first_seen": 1797701491,
-  "disputes": 2,
+  "disputes": 1,
   "closed": false,
   "winner": null,
   "price_at_first_dispute": [
@@ -736,7 +736,7 @@
    "player_prop"
   ],
   "first_seen": 1797701491,
-  "disputes": 2,
+  "disputes": 1,
   "closed": false,
   "winner": null,
   "price_at_first_dispute": [
@@ -759,7 +759,7 @@
   "mtype": "total",
   "tags": [],
   "first_seen": 1797701491,
-  "disputes": 2,
+  "disputes": 1,
   "closed": false,
   "winner": null,
   "price_at_first_dispute": [
@@ -785,7 +785,7 @@
    "postponed"
   ],
   "first_seen": 1797701491,
-  "disputes": 10,
+  "disputes": 8,
   "closed": false,
   "winner": null,
   "price_at_first_dispute": [
@@ -808,7 +808,7 @@
   "mtype": "total",
   "tags": [],
   "first_seen": 1797701491,
-  "disputes": 2,
+  "disputes": 1,
   "closed": false,
   "winner": null,
   "price_at_first_dispute": [
@@ -831,7 +831,7 @@
   "mtype": "moneyline",
   "tags": [],
   "first_seen": 1797701491,
-  "disputes": 2,
+  "disputes": 1,
   "closed": false,
   "winner": null,
   "price_at_first_dispute": [
@@ -854,7 +854,7 @@
   "mtype": "moneyline",
   "tags": [],
   "first_seen": 1797701491,
-  "disputes": 2,
+  "disputes": 1,
   "closed": false,
   "winner": null,
   "price_at_first_dispute": [
@@ -879,7 +879,7 @@
    "by_date"
   ],
   "first_seen": 1797701491,
-  "disputes": 4,
+  "disputes": 2,
   "closed": false,
   "winner": null,
   "price_at_first_dispute": [
@@ -904,7 +904,7 @@
    "by_date"
   ],
   "first_seen": 1797701491,
-  "disputes": 13,
+  "disputes": 11,
   "closed": false,
   "winner": null,
   "price_at_first_dispute": [
@@ -929,7 +929,7 @@
    "by_date"
   ],
   "first_seen": 1797701491,
-  "disputes": 8,
+  "disputes": 7,
   "closed": false,
   "winner": null,
   "price_at_first_dispute": [
@@ -954,7 +954,7 @@
    "player_prop"
   ],
   "first_seen": 1797701491,
-  "disputes": 2,
+  "disputes": 1,
   "closed": false,
   "winner": null,
   "price_at_first_dispute": [
@@ -979,7 +979,7 @@
    "player_prop"
   ],
   "first_seen": 1797701692,
-  "disputes": 5,
+  "disputes": 4,
   "closed": false,
   "winner": null,
   "price_at_first_dispute": [
@@ -1004,7 +1004,7 @@
    "player_prop"
   ],
   "first_seen": 1797701692,
-  "disputes": 2,
+  "disputes": 1,
   "closed": false,
   "winner": null,
   "price_at_first_dispute": [
@@ -1029,7 +1029,7 @@
    "player_prop"
   ],
   "first_seen": 1797701692,
-  "disputes": 2,
+  "disputes": 1,
   "closed": false,
   "winner": null,
   "price_at_first_dispute": [
@@ -1054,7 +1054,7 @@
    "player_prop"
   ],
   "first_seen": 1797701692,
-  "disputes": 2,
+  "disputes": 1,
   "closed": false,
   "winner": null,
   "price_at_first_dispute": [
@@ -1077,7 +1077,7 @@
   "mtype": "other",
   "tags": [],
   "first_seen": 1797701692,
-  "disputes": 2,
+  "disputes": 1,
   "closed": false,
   "winner": null,
   "price_at_first_dispute": [
@@ -1102,7 +1102,7 @@
    "player_prop"
   ],
   "first_seen": 1797701692,
-  "disputes": 2,
+  "disputes": 1,
   "closed": false,
   "winner": null,
   "price_at_first_dispute": [
@@ -1127,7 +1127,7 @@
    "player_prop"
   ],
   "first_seen": 1797701692,
-  "disputes": 2,
+  "disputes": 1,
   "closed": false,
   "winner": null,
   "price_at_first_dispute": [
@@ -1150,7 +1150,7 @@
   "mtype": "other",
   "tags": [],
   "first_seen": 1797701692,
-  "disputes": 2,
+  "disputes": 1,
   "closed": false,
   "winner": null,
   "price_at_first_dispute": [
@@ -1175,7 +1175,7 @@
    "player_prop"
   ],
   "first_seen": 1797701692,
-  "disputes": 2,
+  "disputes": 1,
   "closed": false,
   "winner": null,
   "price_at_first_dispute": [
@@ -1198,7 +1198,7 @@
   "mtype": "other",
   "tags": [],
   "first_seen": 1797701692,
-  "disputes": 2,
+  "disputes": 1,
   "closed": false,
   "winner": null,
   "price_at_first_dispute": [
@@ -1221,7 +1221,7 @@
   "mtype": "other",
   "tags": [],
   "first_seen": 1797701692,
-  "disputes": 2,
+  "disputes": 1,
   "closed": false,
   "winner": null,
   "price_at_first_dispute": [
@@ -1490,8 +1490,8 @@
   "tags": [],
   "first_seen": 1797714129,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "0.26/0.74",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -1530,8 +1530,8 @@
   "tags": [],
   "first_seen": 1797730411,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "50-50",
   "price_at_first_dispute": null,
   "outcomes": [
    "FC Basel 1893",
@@ -1572,8 +1572,8 @@
   "tags": [],
   "first_seen": 1797748798,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "50-50",
   "price_at_first_dispute": null,
   "outcomes": [
    "FC Zurich",
@@ -1612,8 +1612,8 @@
   "tags": [],
   "first_seen": 1797767955,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "50-50",
   "price_at_first_dispute": null,
   "outcomes": [
    "Over",
@@ -1632,8 +1632,8 @@
   "tags": [],
   "first_seen": 1797773581,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "50-50",
   "price_at_first_dispute": null,
   "outcomes": [
    "Over",
@@ -1652,8 +1652,8 @@
   "tags": [],
   "first_seen": 1797789838,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -1812,8 +1812,8 @@
   "tags": [],
   "first_seen": 1797823111,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Yes",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -1831,7 +1831,7 @@
   "mtype": "other",
   "tags": [],
   "first_seen": 1797849770,
-  "disputes": 8,
+  "disputes": 7,
   "closed": false,
   "winner": null,
   "price_at_first_dispute": [
@@ -1955,8 +1955,8 @@
   "tags": [],
   "first_seen": 1797873652,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "50-50",
   "price_at_first_dispute": null,
   "outcomes": [
    "Over",
@@ -1975,8 +1975,8 @@
   "tags": [],
   "first_seen": 1797876033,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Yes",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -1995,8 +1995,8 @@
   "tags": [],
   "first_seen": 1797876033,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -2015,8 +2015,8 @@
   "tags": [],
   "first_seen": 1797876675,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -2035,8 +2035,8 @@
   "tags": [],
   "first_seen": 1797877560,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Yes",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -2055,8 +2055,8 @@
   "tags": [],
   "first_seen": 1797883147,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Yes",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -2075,8 +2075,8 @@
   "tags": [],
   "first_seen": 1797883147,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -2095,12 +2095,54 @@
   "tags": [],
   "first_seen": 1797886054,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
    "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7795997": {
+  "path": "data/precedents/cases/2026-12/7795997.json",
+  "q": "Game Spread: Jie Cui (-1.5) vs Kasidit Samrej (+1.5)",
+  "event": "Nonthaburi 4: Jie Cui vs Kasidit Samrej",
+  "slug": "atp-cui-samrej-2026-12-13",
+  "category": "sports",
+  "mtype": "moneyline",
+  "tags": [
+   "last_open_market"
+  ],
+  "first_seen": 1797950131,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Jie Cui",
+   "Kasidit Samrej"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7943291": {
+  "path": "data/precedents/cases/2026-12/7943291.json",
+  "q": "Dota 2: Team Synapse vs Team Lynx (BO3) - Esports Pro Circuit  Seed Stage Group A",
+  "event": "Dota 2: Team Synapse vs Team Lynx (BO3) - Esports Pro Circuit  Seed Stage Group A",
+  "slug": "dota2-synaps-lynx-2026-12-21",
+  "category": "esports",
+  "mtype": "moneyline",
+  "tags": [],
+  "first_seen": 1797950131,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Team Synapse",
+   "Team Lynx"
   ],
   "uma_vote": null,
   "seed": false
