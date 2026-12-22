@@ -2186,5 +2186,245 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "7936958": {
+  "path": "data/precedents/cases/2026-12/7936958.json",
+  "q": "Will the highest temperature in Dallas be between 70°F and 71°F on December 22?",
+  "event": "Highest temperature in Dallas on December 22?",
+  "slug": "highest-temperature-in-dallas-on-december-22-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1797962458,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7936991": {
+  "path": "data/precedents/cases/2026-12/7936991.json",
+  "q": "Will the highest temperature in Chicago be between 56°F and 57°F on December 22?",
+  "event": "Highest temperature in Chicago on December 22?",
+  "slug": "highest-temperature-in-chicago-on-december-22-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1797962458,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7937004": {
+  "path": "data/precedents/cases/2026-12/7937004.json",
+  "q": "Will the highest temperature in Austin be between 76°F and 77°F on December 22?",
+  "event": "Highest temperature in Austin on December 22?",
+  "slug": "highest-temperature-in-austin-on-december-22-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1797962458,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7937016": {
+  "path": "data/precedents/cases/2026-12/7937016.json",
+  "q": "Will the highest temperature in Houston be between 78°F and 79°F on December 22?",
+  "event": "Highest temperature in Houston on December 22?",
+  "slug": "highest-temperature-in-houston-on-december-22-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1797962458,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7938284": {
+  "path": "data/precedents/cases/2026-12/7938284.json",
+  "q": "Will the highest temperature in Los Angeles be between 58°F and 59°F on December 22?",
+  "event": "Highest temperature in Los Angeles on December 22?",
+  "slug": "highest-temperature-in-los-angeles-on-december-22-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1797962458,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7936899": {
+  "path": "data/precedents/cases/2026-12/7936899.json",
+  "q": "Will the highest temperature in New York City be between 46°F and 47°F on December 22?",
+  "event": "Highest temperature in NYC on December 22?",
+  "slug": "highest-temperature-in-nyc-on-december-22-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1797962658,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7938286": {
+  "path": "data/precedents/cases/2026-12/7938286.json",
+  "q": "Will the highest temperature in Los Angeles be between 62°F and 63°F on December 22?",
+  "event": "Highest temperature in Los Angeles on December 22?",
+  "slug": "highest-temperature-in-los-angeles-on-december-22-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1797962658,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7938299": {
+  "path": "data/precedents/cases/2026-12/7938299.json",
+  "q": "Will the highest temperature in San Francisco be between 56°F and 57°F on December 22?",
+  "event": "Highest temperature in San Francisco on December 22?",
+  "slug": "highest-temperature-in-san-francisco-on-december-22-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1797962658,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7936900": {
+  "path": "data/precedents/cases/2026-12/7936900.json",
+  "q": "Will the highest temperature in New York City be between 48°F and 49°F on December 22?",
+  "event": "Highest temperature in NYC on December 22?",
+  "slug": "highest-temperature-in-nyc-on-december-22-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1797963449,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7938297": {
+  "path": "data/precedents/cases/2026-12/7938297.json",
+  "q": "Will the highest temperature in San Francisco be between 52°F and 53°F on December 22?",
+  "event": "Highest temperature in San Francisco on December 22?",
+  "slug": "highest-temperature-in-san-francisco-on-december-22-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1797965045,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7938255": {
+  "path": "data/precedents/cases/2026-12/7938255.json",
+  "q": "Will the highest temperature in Toronto be 5°C on December 22?",
+  "event": "Highest temperature in Toronto on December 22?",
+  "slug": "highest-temperature-in-toronto-on-december-22-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1797965442,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7968809": {
+  "path": "data/precedents/cases/2026-12/7968809.json",
+  "q": "Games Total: O/U 2.5",
+  "event": "Dota 2: potn9ki vs V (BO3) - Esports Pro Circuit  Seed Stage Group B",
+  "slug": "dota2-p-v2-2026-12-22",
+  "category": "esports",
+  "mtype": "games_total",
+  "tags": [],
+  "first_seen": 1797965442,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Over",
+   "Under"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }
