@@ -2548,5 +2548,25 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "7938256": {
+  "path": "data/precedents/cases/2026-12/7938256.json",
+  "q": "Will the highest temperature in Toronto be 6°C on December 22?",
+  "event": "Highest temperature in Toronto on December 22?",
+  "slug": "highest-temperature-in-toronto-on-december-22-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1797983548,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }
