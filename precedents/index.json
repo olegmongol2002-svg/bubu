@@ -2588,5 +2588,25 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "7968796": {
+  "path": "data/precedents/cases/2026-12/7968796.json",
+  "q": "Dota 2: Team Synapse vs Legends Gaming (BO3) - Esports Pro Circuit  Seed Stage Group A",
+  "event": "Dota 2: Team Synapse vs Legends Gaming (BO3) - Esports Pro Circuit  Seed Stage Group A",
+  "slug": "dota2-synaps-legend1-2026-12-22",
+  "category": "esports",
+  "mtype": "moneyline",
+  "tags": [],
+  "first_seen": 1797992394,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Team Synapse",
+   "Legends Gaming"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }
