@@ -2568,5 +2568,25 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "7938265": {
+  "path": "data/precedents/cases/2026-12/7938265.json",
+  "q": "Will the highest temperature in Seattle be between 38°F and 39°F on December 22?",
+  "event": "Highest temperature in Seattle on December 22?",
+  "slug": "highest-temperature-in-seattle-on-december-22-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1797988320,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }
