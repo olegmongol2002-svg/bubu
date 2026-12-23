@@ -1594,8 +1594,8 @@
   ],
   "first_seen": 1797749625,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "0.61/0.39",
   "price_at_first_dispute": null,
   "outcomes": [
    "Zero Tenacity",
@@ -2159,8 +2159,8 @@
   "tags": [],
   "first_seen": 1797955596,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "0.6/0.4",
   "price_at_first_dispute": null,
   "outcomes": [
    "Zero Tenacity",
@@ -2179,8 +2179,8 @@
   "tags": [],
   "first_seen": 1797961443,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "0.57/0.43",
   "price_at_first_dispute": null,
   "outcomes": [
    "Zero Tenacity",
@@ -2639,8 +2639,8 @@
   "tags": [],
   "first_seen": 1798026854,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "0.33/0.67",
   "price_at_first_dispute": null,
   "outcomes": [
    "Over",

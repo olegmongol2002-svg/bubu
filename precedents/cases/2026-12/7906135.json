@@ -103,7 +103,23 @@
  ],
  "max_disputes": 0,
  "price_at_first_dispute": null,
- "final": null,
+ "final": {
+  "winner": "0.61/0.39",
+  "prices": [
+   0.61,
+   0.39
+  ],
+  "closed_time": "2026-12-23 15:29:31.609615+00",
+  "resolved_by": "0x0A0a0A0A8B00C51b7D810501b03F230028C04a87",
+  "auto": true,
+  "disputes": 0,
+  "dvm": false,
+  "hours_end_to_close": 88.5,
+  "last_open_prices": [
+   0.61,
+   0.39
+  ]
+ },
  "tags": [
   "last_open_market"
  ],
@@ -113,5 +129,6 @@
    "ts": 1797981557,
    "text": "ДОСЬЕ\nDota 2: Zero Tenacity vs Team Synapse (BO3) - CIS Battle Group Stage\nDota 2: Zero Tenacity vs Team Synapse (BO3) - CIS Battle Group Stage · цена 0.605\nhttps://polymarket.com/event/dota2-z10-synaps-2026-12-19\n\nПРАВИЛА\n— источник: The primary resolution source for this market will be official information from https://www.dotabuff.com.\n— момент: However, if, within two hours after the conclusion of the match and before this market is resolved, the tournament administrator announces a result, disqualification, void, award, or other ruling that contradicts https://www.dotabuff.com, the tournament admini\n— 50-50 / цена: If the match begins but is not completed, and one team wins due to the opponent’s forfeiture, disqualification, or walkover, this market wil / If the match ends in a tie, this market will resolve 50-50.\n— форфейт: If the match is canceled or forfeited before it begins (including by disqualification), this market will resolve to the last fair market price.\n\nСТАТУС UMA\n— сейчас -; предложений 0, диспутов 0\n\nСОБЫТИЕ\n— закрыт: Dota 2: Zero Tenacity vs Team Synapse - Game 1 Winner → 50-50\n— закрыт: Dota 2: Zero Tenacity vs Team Synapse - Game 2 Winner → 50-50\n— закрыт: Games Total: O/U 2.5 → 50-50\n— открыт: Game Handicap: Z10 (-1.5) vs Team Synapse (+1.5) (0.625), статус -\n\nДЕНЬГИ ЗА СУТКИ\n— сделок за 24ч: 7\n— крупных покупок (от $50) нет\n\nОБСУЖДЕНИЕ\n— комментариев нет (или отключены)\n\nПРЕЦЕДЕНТЫ\n— Counter-Strike: EXODIA vs Yawara Esports (BO3) - E · Counter-Strike: EXODIA vs Yawara Esports (BO3 → 50-50 (диспутов 2)\n— China Open, Qualification: Jiaqi Wang vs Zhuoxuan  · China Open, Qualification: Jiaqi Wang vs Zhuo → 50-50 (диспутов 3)\n— LoL: KaBuM! Ilha das Lendas vs Golden Lions (BO5)  · LoL: KaBuM! Ilha das Lendas vs Golden Lions - → 50-50 (диспутов 2)\n\nПРОВЕРИТЬ РУКАМИ\n— открыть источник и сверить значение: https://www.dotabuff.com\n— Liquipedia/HLTV: была ли карта сыграна, примечания о форфейте/техничке\n— Discord UMA: доводы сторон, если дело у голосования"
   }
- ]
+ ],
+ "checked": 1798039885
 }
