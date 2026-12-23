@@ -2119,8 +2119,8 @@
   ],
   "first_seen": 1797950131,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Kasidit Samrej",
   "price_at_first_dispute": null,
   "outcomes": [
    "Jie Cui",

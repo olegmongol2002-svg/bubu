@@ -39,10 +39,27 @@
  ],
  "max_disputes": 0,
  "price_at_first_dispute": null,
- "final": null,
+ "final": {
+  "winner": "Kasidit Samrej",
+  "prices": [
+   0.0,
+   1.0
+  ],
+  "closed_time": "2026-12-23 15:11:26.288895+00",
+  "resolved_by": "0x0A0a0A0A8B00C51b7D810501b03F230028C04a87",
+  "auto": true,
+  "disputes": 0,
+  "dvm": false,
+  "hours_end_to_close": 193.0,
+  "last_open_prices": [
+   0.038,
+   0.962
+  ]
+ },
  "tags": [
   "last_open_market"
  ],
  "count_v": 2,
- "comments_tried": 1798015267
+ "comments_tried": 1798037025,
+ "checked": 1798038874
 }
