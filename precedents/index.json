@@ -2199,8 +2199,8 @@
   "tags": [],
   "first_seen": 1797962458,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -2219,8 +2219,8 @@
   "tags": [],
   "first_seen": 1797962458,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -2239,8 +2239,8 @@
   "tags": [],
   "first_seen": 1797962458,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -2259,8 +2259,8 @@
   "tags": [],
   "first_seen": 1797962458,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -2439,8 +2439,8 @@
   "tags": [],
   "first_seen": 1797966229,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -2459,8 +2459,8 @@
   "tags": [],
   "first_seen": 1797966430,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Yes",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -2499,8 +2499,8 @@
   "tags": [],
   "first_seen": 1797969870,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Yes",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -2519,8 +2519,8 @@
   "tags": [],
   "first_seen": 1797972099,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -2539,8 +2539,8 @@
   "tags": [],
   "first_seen": 1797973322,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -2559,8 +2559,8 @@
   "tags": [],
   "first_seen": 1797983548,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -2605,6 +2605,26 @@
   "outcomes": [
    "Team Synapse",
    "Legends Gaming"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7673708": {
+  "path": "data/precedents/cases/2026-12/7673708.json",
+  "q": "Kennesaw State Owls vs. Paine Lions",
+  "event": "Kennesaw State Owls vs. Paine Lions",
+  "slug": "cbb-kenest-pain-2026-12-22",
+  "category": "sports",
+  "mtype": "moneyline",
+  "tags": [],
+  "first_seen": 1798009157,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Kennesaw State Owls",
+   "Paine Lions"
   ],
   "uma_vote": null,
   "seed": false

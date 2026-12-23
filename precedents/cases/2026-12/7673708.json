@@ -1,0 +1,48 @@
+{
+ "id": "7673708",
+ "condition_id": "0x015d48332804c9fb9dca585681d210818a000000000000000000000000000000",
+ "question": "Kennesaw State Owls vs. Paine Lions",
+ "event": "Kennesaw State Owls vs. Paine Lions",
+ "slug": "cbb-kenest-pain-2026-12-22",
+ "url": "https://polymarket.com/event/cbb-kenest-pain-2026-12-22",
+ "category": "sports",
+ "event_tags": [
+  "sports",
+  "basketball",
+  "ncaa",
+  "games",
+  "ncaa-basketball"
+ ],
+ "market_type": "moneyline",
+ "outcomes": [
+  "Kennesaw State Owls",
+  "Paine Lions"
+ ],
+ "rules": "In the upcoming CBB game between Kennesaw State Owls and Paine Lions, originally scheduled for Tuesday, December 22, 2026 at 7:00 PM ET (as of creation of the first market related to the event):\nIf the Kennesaw State Owls win, the market will resolve to \"Kennesaw State Owls\".\nIf the Paine Lions win, the market will resolve to \"Paine Lions\".\nIf this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand. Otherwise, the following no-result provisions apply. If the game is canceled, does not start by Thursday, December 24, 2026, 11:59 PM ET, or is abandoned with no official result by that time, this market will resolve 50-50.\nThe result will be determined based on the final score including any overtime periods.",
+ "resolution_source": "https://www.ncaa.com/",
+ "event_start": "2026-12-23T00:00:00Z",
+ "event_end": "2026-12-23T00:00:00Z",
+ "first_seen": 1798009157,
+ "timeline": [
+  {
+   "ts": 1798009157,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.48,
+    0.52
+   ],
+   "score": ""
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "CONTESTED"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": [],
+ "count_v": 2,
+ "comments_tried": 1798009157
+}
