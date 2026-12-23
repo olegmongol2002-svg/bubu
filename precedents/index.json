@@ -1937,8 +1937,8 @@
   "tags": [],
   "first_seen": 1797868621,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Yes",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -2599,8 +2599,8 @@
   "tags": [],
   "first_seen": 1797992394,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "0.46/0.54",
   "price_at_first_dispute": null,
   "outcomes": [
    "Team Synapse",
@@ -2982,6 +2982,31 @@
   "closed": false,
   "winner": null,
   "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "1390948": {
+  "path": "data/precedents/cases/2026-12/1390948.json",
+  "q": "Will Tesla sell a Cybercab for 30k or less in 2026?",
+  "event": "Will Tesla sell a Cybercab for 30k or less in 2026?",
+  "slug": "will-tesla-sell-a-cybercab-for-30k-or-less-in-2026",
+  "category": "tech",
+  "mtype": "other",
+  "tags": [
+   "by_date"
+  ],
+  "first_seen": 1798058406,
+  "disputes": 1,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.8445,
+   0.1555
+  ],
   "outcomes": [
    "Yes",
    "No"
