@@ -2648,5 +2648,225 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "7960094": {
+  "path": "data/precedents/cases/2026-12/7960094.json",
+  "q": "Will the highest temperature in Atlanta be between 66°F and 67°F on December 23?",
+  "event": "Highest temperature in Atlanta on December 23?",
+  "slug": "highest-temperature-in-atlanta-on-december-23-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798048952,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7960115": {
+  "path": "data/precedents/cases/2026-12/7960115.json",
+  "q": "Will the highest temperature in Chicago be between 56°F and 57°F on December 23?",
+  "event": "Highest temperature in Chicago on December 23?",
+  "slug": "highest-temperature-in-chicago-on-december-23-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798048952,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7961128": {
+  "path": "data/precedents/cases/2026-12/7961128.json",
+  "q": "Will the highest temperature in Seattle be between 42°F and 43°F on December 23?",
+  "event": "Highest temperature in Seattle on December 23?",
+  "slug": "highest-temperature-in-seattle-on-december-23-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798048952,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7961138": {
+  "path": "data/precedents/cases/2026-12/7961138.json",
+  "q": "Will the highest temperature in Denver be between 24°F and 25°F on December 23?",
+  "event": "Highest temperature in Denver on December 23?",
+  "slug": "highest-temperature-in-denver-on-december-23-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798048952,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7961149": {
+  "path": "data/precedents/cases/2026-12/7961149.json",
+  "q": "Will the highest temperature in Los Angeles be between 62°F and 63°F on December 23?",
+  "event": "Highest temperature in Los Angeles on December 23?",
+  "slug": "highest-temperature-in-los-angeles-on-december-23-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798048952,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7961160": {
+  "path": "data/precedents/cases/2026-12/7961160.json",
+  "q": "Will the highest temperature in San Francisco be between 52°F and 53°F on December 23?",
+  "event": "Highest temperature in San Francisco on December 23?",
+  "slug": "highest-temperature-in-san-francisco-on-december-23-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798049344,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7960026": {
+  "path": "data/precedents/cases/2026-12/7960026.json",
+  "q": "Will the highest temperature in New York City be between 64°F and 65°F on December 23?",
+  "event": "Highest temperature in NYC on December 23?",
+  "slug": "highest-temperature-in-nyc-on-december-23-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798049539,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7961118": {
+  "path": "data/precedents/cases/2026-12/7961118.json",
+  "q": "Will the highest temperature in Toronto be 11°C on December 23?",
+  "event": "Highest temperature in Toronto on December 23?",
+  "slug": "highest-temperature-in-toronto-on-december-23-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798049539,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7961148": {
+  "path": "data/precedents/cases/2026-12/7961148.json",
+  "q": "Will the highest temperature in Los Angeles be between 60°F and 61°F on December 23?",
+  "event": "Highest temperature in Los Angeles on December 23?",
+  "slug": "highest-temperature-in-los-angeles-on-december-23-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798049539,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7961161": {
+  "path": "data/precedents/cases/2026-12/7961161.json",
+  "q": "Will the highest temperature in San Francisco be between 54°F and 55°F on December 23?",
+  "event": "Highest temperature in San Francisco on December 23?",
+  "slug": "highest-temperature-in-san-francisco-on-december-23-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798050336,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7961130": {
+  "path": "data/precedents/cases/2026-12/7961130.json",
+  "q": "Will the highest temperature in Seattle be between 46°F and 47°F on December 23?",
+  "event": "Highest temperature in Seattle on December 23?",
+  "slug": "highest-temperature-in-seattle-on-december-23-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798050729,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }
