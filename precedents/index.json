@@ -3000,13 +3000,33 @@
    "by_date"
   ],
   "first_seen": 1798058406,
-  "disputes": 1,
+  "disputes": 2,
   "closed": false,
   "winner": null,
   "price_at_first_dispute": [
    0.8445,
    0.1555
   ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7961129": {
+  "path": "data/precedents/cases/2026-12/7961129.json",
+  "q": "Will the highest temperature in Seattle be between 44°F and 45°F on December 23?",
+  "event": "Highest temperature in Seattle on December 23?",
+  "slug": "highest-temperature-in-seattle-on-december-23-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798063251,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
    "No"
