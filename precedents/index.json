@@ -2628,5 +2628,25 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "7988896": {
+  "path": "data/precedents/cases/2026-12/7988896.json",
+  "q": "Games Total: O/U 2.5",
+  "event": "Dota 2: Kalmychata vs Spirit Academy (BO3) - EPL Masters Group B",
+  "slug": "dota2-kalmy-spirit1-2026-12-23",
+  "category": "esports",
+  "mtype": "games_total",
+  "tags": [],
+  "first_seen": 1798026854,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Over",
+   "Under"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }
