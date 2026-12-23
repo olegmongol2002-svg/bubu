@@ -809,16 +809,63 @@ FORFEIT_GAP = 0.05  # итог отличался от цены до старт�
 
 
 def price_before(m, cut):
-    """Средняя цена первого исхода в сделках за час до cut; если их не было — последняя сделка за сутки."""
+    """(цена первого исхода, в скольких минутах за последний час до cut были сделки).
+
+    Цена — средняя по сделкам за этот час; если их не было — последняя сделка за сутки. Нет сделок — (None, 0)."""
     o = jl(m.get("outcomes"), [])[0]
     ts = [(int(t["timestamp"]), float(t["price"]) if t.get("outcome") == o else 1 - float(t["price"]), float(t["size"]))
           for t in market_trades(m["conditionId"], cut - 86400, pages=20)]
     ts = sorted(t for t in ts if t[0] <= cut)
     if not ts:
-        return None
-    hour = [t for t in ts if t[0] > cut - 3600] or ts[-1:]
+        return None, 0
+    hour = [t for t in ts if t[0] > cut - 3600]
+    minutes, hour = len({t[0] // 60 for t in hour}), hour or ts[-1:]
     size = sum(q for *_, q in hour)
-    return sum(p * q for _, p, q in hour) / size if size else hour[-1][1]
+    return (sum(p * q for _, p, q in hour) / size if size else hour[-1][1]), minutes
+
+
+def map_chance(series):
+    """Шанс выиграть одну карту, при котором Bo3 выигрывают с вероятностью series."""
+    lo, hi = 0.0, 1.0
+    for _ in range(30):
+        p = (lo + hi) / 2
+        lo, hi = (p, hi) if p * p * (3 - 2 * p) < series else (lo, p)
+    return p
+
+
+def implied_prices(e, own):
+    """{id рынка: цена первого исхода, какой она следует из соседних рынков}, только для Bo3.
+
+    own: {id: (цена, минут со сделками)}. На 21 несыгранном матче 15-23.12.2026 карты, тоталы и форы закрывали ближе
+    к этой оценке (медиана 1-2¢), чем к их собственным редким сделкам (2-8¢); победителя матча — наоборот."""
+    if not re.search(r"\|Bo3$", e.get("score") or "") and "(BO3)" not in (e.get("title") or ""):
+        return {}
+    ms = [m for m in e.get("markets") or [] if len(jl(m.get("outcomes"), [])) == 2]
+    ml = next((m for m in ms if m.get("sportsMarketType") == "moneyline"), None)
+    if not ml:
+        return {}
+    a = jl(ml.get("outcomes"))[0]
+    price = lambda m: own.get(str(m.get("id")), (None, 0))[0]
+    first = lambda m, p: p if jl(m.get("outcomes"))[0] == a else 1 - p
+    maps = [first(m, price(m)) for m in ms if m.get("sportsMarketType") == "child_moneyline" and price(m) is not None]
+    by_maps = sum(maps) / len(maps) if maps else None
+    by_match = map_chance(price(ml)) if price(ml) is not None else None
+    p = by_maps if by_maps is not None else by_match
+    out = {}
+    for m in ms:
+        t, q = m.get("sportsMarketType"), m.get("question") or ""
+        x = None
+        if t == "moneyline" and by_maps is not None:
+            x = by_maps ** 2 * (3 - 2 * by_maps)
+        elif t == "child_moneyline" and by_match is not None:
+            x = first(m, by_match)
+        elif t == "totals" and p is not None and "2.5" in q and jl(m.get("outcomes"))[0].lower() == "over":
+            x = 2 * p * (1 - p)
+        elif t == "map_handicap" and p is not None and "(-1.5)" in q.split(" vs ")[0]:
+            x = first(m, p) ** 2
+        if x is not None:
+            out[str(m.get("id"))] = x
+    return out
 
 
 def add_unplayed(e, match, findings, min_profit=100):
@@ -826,36 +873,51 @@ def add_unplayed(e, match, findings, min_profit=100):
     только если на исходах дешевле него хотя бы на FORFEIT_GAP можно взять от min_profit $ по всем рынкам матча.
     LAST_OPEN по таким рынкам убираем."""
     cuts = [t for t in (parse_time(e.get("startTime")), parse_time(match.get("modified_at"))) if t]
-    seen, hits = set(), []
-    for m in e.get("markets") or []:
-        rule, outs = PS.unplayed_rule(m), jl(m.get("outcomes"), [])
-        if m.get("closed") or not rule or len(outs) != 2:
+    seen, hits, own = set(), [], {}
+    todo = [m for m in e.get("markets") or [] if PS.unplayed_rule(m) and len(jl(m.get("outcomes"), [])) == 2]
+    for m in todo:
+        p0 = market_state(m)[0]
+        if m.get("closed"):  # уже закрыт: его итог — лучшая подсказка для соседей
+            if p0 is not None and 0.01 < p0 < 0.99:
+                own[str(m.get("id"))] = (p0, 60)
             continue
         try:
-            ref = 0.5 if rule == "50-50" else price_before(m, min(cuts).timestamp())
+            own[str(m.get("id"))] = price_before(m, min(cuts).timestamp())
         except Exception as ex:  # noqa: BLE001 — без цены не судим, LAST_OPEN остаётся
             print(f"цена до старта: {str(ex)[:100]}", file=sys.stderr)
+    implied = implied_prices(e, own)
+    for m in todo:
+        mid, rule = str(m.get("id")), PS.unplayed_rule(m)
+        if m.get("closed") or mid not in own:
             continue
-        if ref is None:
+        price, minutes = own[mid]
+        # своим сделкам верим, если их подтверждают соседи или они шли хотя бы в трёх разных минутах
+        refs = [x for x in (price, implied.get(mid)) if x is not None]
+        if rule == "50-50":
+            refs = [0.5]
+        elif not refs:
             continue
         books = [book_asks(m, i, 1) for i in (0, 1)]
         if None in books:
             continue
-        seen.add(str(m.get("id")))
-        for i, fair in ((0, ref), (1, 1 - ref)):
+        seen.add(mid)
+        if rule == "fair" and implied.get(mid) is None and minutes < 3:
+            continue
+        for i, fair in ((0, min(refs)), (1, 1 - max(refs))):  # из двух оценок берём худшую для покупателя
             asks = [(p, q) for p, q in books[i] if p <= fair - FORFEIT_GAP + 1e-9]
             if asks:
-                hits.append((sum((fair - p) * q for p, q in asks), m, rule, i, fair, asks))
+                hits.append((sum((fair - p) * q for p, q in asks), m, rule, i, fair, asks, price, implied.get(mid)))
     findings[:] = [f for f in findings if not (f["kind"] == "LAST_OPEN" and str(f.get("market_id")) in seen)]
     total = sum(h[0] for h in hits)
     if not hits or total < min_profit:
         return
     hits.sort(key=lambda h: -h[0])
     lines = []
-    for gain, m, rule, i, fair, asks in hits:
+    for gain, m, rule, i, fair, asks, price, near in hits:
         outs = jl(m.get("outcomes"))
-        base = (f"до старта {outs[0]} ~{fair if i == 0 else 1 - fair:.2f}, {outs[1]} ~{1 - fair if i == 0 else fair:.2f}"
-                if rule == "fair" else "итог 50-50")
+        both = lambda x: f"{outs[0]} {x:.2f} / {outs[1]} {1 - x:.2f}"
+        base = "итог 50-50" if rule == "50-50" else "до старта " + ", ".join(
+            [f"по сделкам {both(price)}"] * (price is not None) + [f"по соседним рынкам {both(near)}"] * (near is not None))
         name = re.sub(r"^.* - (?=(Map|Game) )", "", m.get("question") or "")[:60]
         lines.append(f"{name}: {base}; {outs[i]} продают от {asks[0][0]:.3f}, до {fair - FORFEIT_GAP:.2f} в стакане "
                      f"{sum(q for _, q in asks):.0f} шт на ${sum(p * q for p, q in asks):.0f}, прибыль ~${gain:.0f}")
