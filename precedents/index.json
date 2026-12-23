@@ -341,8 +341,8 @@
   ],
   "first_seen": 1797701491,
   "disputes": 6,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Yes",
   "price_at_first_dispute": [
    0.305,
    0.695
@@ -366,8 +366,8 @@
   ],
   "first_seen": 1797701491,
   "disputes": 5,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Yes",
   "price_at_first_dispute": [
    0.885,
    0.115
