@@ -2419,8 +2419,8 @@
   "tags": [],
   "first_seen": 1797965442,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Over",
   "price_at_first_dispute": null,
   "outcomes": [
    "Over",
