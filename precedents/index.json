@@ -3066,8 +3066,8 @@
   "tags": [],
   "first_seen": 1798084830,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "0.67/0.33",
   "price_at_first_dispute": null,
   "outcomes": [
    "HULIGANI",
@@ -3108,8 +3108,8 @@
   "tags": [],
   "first_seen": 1798095454,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "0.61/0.39",
   "price_at_first_dispute": null,
   "outcomes": [
    "HULIGANI",
@@ -3128,8 +3128,8 @@
   "tags": [],
   "first_seen": 1798114583,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Melbourne Renegades",
   "price_at_first_dispute": null,
   "outcomes": [
    "Melbourne Renegades",
