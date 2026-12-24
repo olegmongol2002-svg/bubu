@@ -54,6 +54,96 @@
     0.2415
    ],
    "score": null
+  },
+  {
+   "ts": 1798142061,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.5005,
+    0.4995
+   ],
+   "score": null
+  },
+  {
+   "ts": 1798142253,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.6445,
+    0.3555
+   ],
+   "score": null
+  },
+  {
+   "ts": 1798142445,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.8655,
+    0.1345
+   ],
+   "score": null
+  },
+  {
+   "ts": 1798143212,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.7475,
+    0.2525
+   ],
+   "score": null
+  },
+  {
+   "ts": 1798143810,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.5105,
+    0.4895
+   ],
+   "score": null
+  },
+  {
+   "ts": 1798144001,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.647,
+    0.353
+   ],
+   "score": null
+  },
+  {
+   "ts": 1798144382,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.835,
+    0.165
+   ],
+   "score": null
+  },
+  {
+   "ts": 1798144959,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.7085,
+    0.2915
+   ],
+   "score": null
+  },
+  {
+   "ts": 1798145152,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.8605,
+    0.1395
+   ],
+   "score": null
   }
  ],
  "comments": [],

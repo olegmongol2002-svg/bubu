@@ -3379,5 +3379,25 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "7981108": {
+  "path": "data/precedents/cases/2026-12/7981108.json",
+  "q": "Will the highest temperature in Denver be between 46°F and 47°F on December 24?",
+  "event": "Highest temperature in Denver on December 24?",
+  "slug": "highest-temperature-in-denver-on-december-24-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798142445,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }
