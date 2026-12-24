@@ -1,0 +1,47 @@
+{
+ "id": "7977441",
+ "condition_id": "0x01f84e5459876348a52b5cce2217fe43a3000000000000000000000000000000",
+ "question": "Big Bash League: Melbourne Renegades vs Hobart Hurricanes",
+ "event": "Big Bash League: Melbourne Renegades vs Hobart Hurricanes",
+ "slug": "cricbbl-mre-hhu-2026-12-24",
+ "url": "https://polymarket.com/event/cricbbl-mre-hhu-2026-12-24",
+ "category": "sports",
+ "event_tags": [
+  "sports",
+  "games",
+  "cricket",
+  "big-bash-league"
+ ],
+ "market_type": "moneyline",
+ "outcomes": [
+  "Melbourne Renegades",
+  "Hobart Hurricanes"
+ ],
+ "rules": "In the upcoming Big Bash League cricket match between Melbourne Renegades and Hobart Hurricanes, originally scheduled for Thursday, December 24, 2026 at 3:15 AM ET (as of creation of the first market related to the event):\n\nDLS/DRS, over-rate penalties, forfeit/walkover, or any other on-field ruling that leads the competition to declare a winner are treated as ordinary wins.\n\nIf the match ends tied and the playing conditions provide an on-field tiebreak (e.g., Super Over), the winner determined by that tiebreak will be used for resolution. If the match ends tied and no on-field tiebreak is used or available under the playing conditions (e.g., group-stage ODI with no Super Over), the market will resolve 50-50.\n\nIf this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand. Otherwise, the following no-result provisions apply. If the match is canceled, does not start by Saturday, December 26, 2026, 11:59 PM ET, or is abandoned with no official result by that time, the market will resolve 50-50. If the match otherwise is completed without a winner, the market will resolve 50-50.\n\nThe primary resolution source for this market is the official statistics of the event as recognized by the governing body or event organizers. However, if the governing body or event organizers have not published final match statistics within 2 hours after the event's conclusion, a consensus of credible reporting may be used instead.\n",
+ "resolution_source": "https://www.espncricinfo.com/",
+ "event_start": "2026-12-24T08:15:00Z",
+ "event_end": "2026-12-24T11:59:14.220205Z",
+ "first_seen": 1798114583,
+ "timeline": [
+  {
+   "ts": 1798114583,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.9995,
+    0.0005
+   ],
+   "score": "134-153"
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "CHEAP_WINNER"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": [],
+ "count_v": 2,
+ "comments_tried": 1798114583
+}

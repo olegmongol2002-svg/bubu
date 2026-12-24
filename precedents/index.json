@@ -3117,5 +3117,25 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "7977441": {
+  "path": "data/precedents/cases/2026-12/7977441.json",
+  "q": "Big Bash League: Melbourne Renegades vs Hobart Hurricanes",
+  "event": "Big Bash League: Melbourne Renegades vs Hobart Hurricanes",
+  "slug": "cricbbl-mre-hhu-2026-12-24",
+  "category": "sports",
+  "mtype": "moneyline",
+  "tags": [],
+  "first_seen": 1798114583,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Melbourne Renegades",
+   "Hobart Hurricanes"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }
