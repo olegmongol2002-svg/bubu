@@ -333,7 +333,23 @@ def parse_score(e):
     m = re.match(r"^(\d+)\s*-\s*(\d+)$", s)
     if not m:
         return None
-    return {"kind": "points", "a": int(m.group(1)), "b": int(m.group(2))}
+    a, b = int(m.group(1)), int(m.group(2))
+    if (sport.startswith("cric") or (e.get("slug") or "").startswith("cric")) and not cricket_score_ok(e, a, b):
+        return None
+    return {"kind": "points", "a": a, "b": b}
+
+
+def cricket_score_ok(e, a, b):
+    """Верить ли счёту в крикете: больше ранов — не всегда победа.
+
+    В дождь цель пересчитывают по DLS (Renegades – Hurricanes 24.12.2026: 134-153, выиграли Renegades), при
+    равенстве играют супер-овер, а несыгранный матч закрывают 50-50. За сен-дек 2026 счёт разошёлся с итогом
+    в 9 матчах из 114. Поэтому верим счёту, только если рынок победителя за ту же команду."""
+    m = next((m for m in e.get("markets") or [] if m.get("sportsMarketType") == "moneyline"), None)
+    p0 = market_state(m)[0] if m else None
+    if a == b or p0 is None:
+        return False
+    return (p0 if a > b else 1 - p0) > 0.5
 
 
 def team_names(e):
