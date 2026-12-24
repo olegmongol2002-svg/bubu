@@ -1,0 +1,55 @@
+{
+ "id": "7995683",
+ "condition_id": "0x01070b8b47b6a46df16922fec33d33e8c5000000000000000000000000000000",
+ "question": "Toumani Camara: Rebounds O/U 7.5",
+ "event": "Trail Blazers vs. Celtics",
+ "slug": "nba-por-bos-2026-12-23",
+ "url": "https://polymarket.com/event/nba-por-bos-2026-12-23",
+ "category": "sports",
+ "event_tags": [
+  "sports",
+  "nba",
+  "games",
+  "basketball"
+ ],
+ "market_type": "total",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "In the upcoming NBA game between Trail Blazers and Celtics, originally scheduled for Wednesday, December 23, 2026 at 7:30 PM ET (as of creation of the first market related to the event):\n\nThis market will resolve to \"Yes\" if Toumani Camara records more than 7.5 total rebounds during the game.\n\nThis market will resolve to \"No\" if Toumani Camara records 7.5 rebounds or fewer during the game.\n\nThe entire game including all overtime periods will be considered.\n\nIf this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand. Otherwise, the following no-result provisions apply. If the game is canceled, does not start by Friday, December 25, 2026, 11:59 PM ET, or is abandoned with no official result by that time, this market will resolve 50-50.\n\nIf the player is listed as inactive or otherwise does not take the court at any point, the market will resolve \"No\".\n\nThe resolution source will be the earlier of (1) Toumani Camara recording more than 9.5 rebounds during the game, based on the official NBA.com box score, and (2) the first official game book released by the NBA after the game concludes. Stat corrections after resolution is triggered will not count.",
+ "resolution_source": "https://www.nba.com/",
+ "event_start": "2026-12-24T00:30:00Z",
+ "event_end": "2026-12-24T03:18:22.214203Z",
+ "first_seen": 1798090110,
+ "timeline": [
+  {
+   "ts": 1798090110,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.84,
+    0.16
+   ],
+   "score": "104-107"
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "LAST_OPEN"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": [
+  "last_open_market"
+ ],
+ "count_v": 2,
+ "comments_tried": 1798090110,
+ "dossiers": [
+  {
+   "ts": 1798090114,
+   "text": "ДОСЬЕ\nToumani Camara: Rebounds O/U 7.5\nTrail Blazers vs. Celtics · цена 0.84\nhttps://polymarket.com/event/nba-por-bos-2026-12-23\n\nПРАВИЛА\n— источник: If this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand.\n— 50-50 / цена: If the game is canceled, does not start by Friday, December 25, 2026, 11:59 PM ET, or is abandoned with no official result by that time, thi\n— ошибки: Stat corrections after resolution is triggered will not count.\n\nСТАТУС UMA\n— сейчас -; предложений 0, диспутов 0\n\nСОБЫТИЕ\n— закрыт: Trail Blazers vs. Celtics → Celtics\n— закрыт: Spread: Celtics (-9.5) → Trail Blazers\n— закрыт: Trail Blazers vs. Celtics: O/U 218.5 → Under\n— закрыт: Spread: Celtics (-8.5) → Trail Blazers\n— закрыт: Trail Blazers vs. Celtics: O/U 216.5 → Under\n— закрыт: Spread: Celtics (-10.5) → Trail Blazers\n\nДЕНЬГИ ЗА СУТКИ\n— сделок за 24ч: 1\n— No: 0x802EB 616 шт по 0.325–0.325 ($200); в событии: Toumani Camara: Rebounds O/U 7.5 No 616 по 0.325\n\nОБСУЖДЕНИЕ\n— комментариев нет (или отключены)\n\nПРЕЦЕДЕНТЫ\n— China Open, Qualification: Jiaqi Wang vs Zhuoxuan  · China Open, Qualification: Jiaqi Wang vs Zhuo → 50-50 (диспутов 3)\n— LoL: KaBuM! Ilha das Lendas vs Golden Lions (BO5)  · LoL: KaBuM! Ilha das Lendas vs Golden Lions - → 50-50 (диспутов 2)\n— Counter-Strike: EXODIA vs Yawara Esports (BO3) - E · Counter-Strike: EXODIA vs Yawara Esports (BO3 → 50-50 (диспутов 2)\n\nПРОВЕРИТЬ РУКАМИ\n— открыть источник и сверить значение: https://www.nba.com/\n— Discord UMA: доводы сторон, если дело у голосования"
+  }
+ ]
+}

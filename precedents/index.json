@@ -3075,5 +3075,27 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "7995683": {
+  "path": "data/precedents/cases/2026-12/7995683.json",
+  "q": "Toumani Camara: Rebounds O/U 7.5",
+  "event": "Trail Blazers vs. Celtics",
+  "slug": "nba-por-bos-2026-12-23",
+  "category": "sports",
+  "mtype": "total",
+  "tags": [
+   "last_open_market"
+  ],
+  "first_seen": 1798090110,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }
