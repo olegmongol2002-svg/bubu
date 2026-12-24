@@ -57,6 +57,22 @@
      "body": "Guys, why do you still buy 5 and 6 C? It's done ;) .... This weather phenomenon is called Föhn, and it’s normal for there to be large fluctuations in temperature. Have a look at the weather stations in the surrounding area – it’s been like that there all along. Temperatures of more than 7 degrees are still easily possible."
     }
    ]
+  },
+  {
+   "ts": 1798156163,
+   "reason": "close",
+   "items": [
+    {
+     "at": "2026-12-24T21:09",
+     "name": "Bambusbunker",
+     "body": "Guys, why do you still buy 5 and 6 C? It's done ;) .... This weather phenomenon is called Föhn, and it’s normal for there to be large fluctuations in temperature. Have a look at the weather stations in the surrounding area – it’s been like that there all along. Temperatures of more than 7 degrees are still easily possible."
+    },
+    {
+     "at": "2026-12-24T21:37",
+     "name": "Ezioauditore0",
+     "body": "This isn't the Föhn phenomenon; it's a very rare event called “A guy with a hair dryer.” They know it very well in France. If you check the five airports closest to LIMC, you'll see that there wasn't a temperature change of more than 2 degrees during that hour."
+    }
+   ]
   }
  ],
  "scanner_flags": [
@@ -64,7 +80,23 @@
  ],
  "max_disputes": 0,
  "price_at_first_dispute": null,
- "final": null,
+ "final": {
+  "winner": "No",
+  "prices": [
+   0.0,
+   1.0
+  ],
+  "closed_time": "2026-12-24 23:47:30.245258+00",
+  "resolved_by": "0x0A0a0A0A8B00C51b7D810501b03F230028C04a87",
+  "auto": true,
+  "disputes": 0,
+  "dvm": false,
+  "hours_end_to_close": 11.8,
+  "last_open_prices": [
+   0.008,
+   0.992
+  ]
+ },
  "tags": [],
  "count_v": 2
 }
