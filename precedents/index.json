@@ -3210,8 +3210,8 @@
   ],
   "first_seen": 1798137985,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Over",
   "price_at_first_dispute": null,
   "outcomes": [
    "Over",
@@ -3389,6 +3389,86 @@
   "mtype": "other",
   "tags": [],
   "first_seen": 1798142445,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7980160": {
+  "path": "data/precedents/cases/2026-12/7980160.json",
+  "q": "Will the highest temperature in Dallas be between 44°F and 45°F on December 24?",
+  "event": "Highest temperature in Dallas on December 24?",
+  "slug": "highest-temperature-in-dallas-on-december-24-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798146913,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7978735": {
+  "path": "data/precedents/cases/2026-12/7978735.json",
+  "q": "Will the highest temperature in Milan be 7°C on December 24?",
+  "event": "Highest temperature in Milan on December 24?",
+  "slug": "highest-temperature-in-milan-on-december-24-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798147106,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7978737": {
+  "path": "data/precedents/cases/2026-12/7978737.json",
+  "q": "Will the highest temperature in Milan be 9°C on December 24?",
+  "event": "Highest temperature in Milan on December 24?",
+  "slug": "highest-temperature-in-milan-on-december-24-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798147299,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7981118": {
+  "path": "data/precedents/cases/2026-12/7981118.json",
+  "q": "Will the highest temperature in Los Angeles be between 68°F and 69°F on December 24?",
+  "event": "Highest temperature in Los Angeles on December 24?",
+  "slug": "highest-temperature-in-los-angeles-on-december-24-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798148651,
   "disputes": 0,
   "closed": false,
   "winner": null,
