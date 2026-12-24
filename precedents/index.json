@@ -2679,8 +2679,8 @@
   "tags": [],
   "first_seen": 1798048952,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -2879,8 +2879,8 @@
   "tags": [],
   "first_seen": 1798051919,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Yes",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -3046,8 +3046,8 @@
   ],
   "first_seen": 1798084614,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Under",
   "price_at_first_dispute": null,
   "outcomes": [
    "Over",
@@ -3088,8 +3088,8 @@
   ],
   "first_seen": 1798090110,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Yes",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",

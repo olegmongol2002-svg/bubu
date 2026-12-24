@@ -32,6 +32,16 @@
     0.615
    ],
    "score": "129-114"
+  },
+  {
+   "ts": 1798097623,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.0005,
+    0.9995
+   ],
+   "score": "129-114"
   }
  ],
  "comments": [],
@@ -40,12 +50,28 @@
  ],
  "max_disputes": 0,
  "price_at_first_dispute": null,
- "final": null,
+ "final": {
+  "winner": "Under",
+  "prices": [
+   0.0,
+   1.0
+  ],
+  "closed_time": "2026-12-24 07:35:44.117495+00",
+  "resolved_by": "0x0A0a0A0A8B00C51b7D810501b03F230028C04a87",
+  "auto": true,
+  "disputes": 0,
+  "dvm": false,
+  "hours_end_to_close": 5.0,
+  "last_open_prices": [
+   0.0005,
+   0.9995
+  ]
+ },
  "tags": [
   "last_open_market"
  ],
  "count_v": 2,
- "comments_tried": 1798084614,
+ "comments_tried": 1798097818,
  "dossiers": [
   {
    "ts": 1798084637,
