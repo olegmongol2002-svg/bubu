@@ -1,0 +1,90 @@
+{
+ "id": "7978990",
+ "condition_id": "0x024d43a817f9e6276fdfbfb2c1f10d1534000b00000000000000000000000600",
+ "question": "Will the highest temperature in Karachi be 25°C on December 24?",
+ "event": "Highest temperature in Karachi on December 24?",
+ "slug": "highest-temperature-in-karachi-on-december-24-2026",
+ "url": "https://polymarket.com/event/highest-temperature-in-karachi-on-december-24-2026",
+ "category": "weather",
+ "event_tags": [
+  "weather",
+  "recurring",
+  "hide-from-new",
+  "daily-temperature",
+  "karachi",
+  "highest-temperature"
+ ],
+ "market_type": "other",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "This market will resolve to the temperature range that contains the highest temperature reported at Jinnah International Airport (OPKC) on 24 Dec '26.\n\nThe qualifying value is the highest temperature reported in the hourly temperature remark of any routine (METAR) observation for Jinnah International Airport (OPKC) on that date, in tenths of a degree Celsius as reported. A report whose line begins with SPECI is a special observation and does not count. Every other report is routine, including one issued off the nominal hour and one that carries no METAR or SPECI label.\n\nFor How to Read the METAR Report, see: https://polymarket-upload.s3.us-east-2.amazonaws.com/market_products/Weather/How+to+Read+the+METAR+Report.pdf\n\nThe hourly temperature remark is the group beginning with the letter T followed by exactly eight digits. After the T, one digit for sign (0 positive, 1 negative) and three for tenths of a degree Celsius give the temperature; the following four are the dew point and are not used. T01390133 is 13.9°C; T10171022 is −1.7°C.\n\nIf a routine observation does not carry the hourly temperature remark, the temperature group in the body of that observation governs for that observation, in whole degrees Celsius as reported. It appears as temperature and dew point separated by a slash, with M marking a negative value: 18/12 is 18°C; M11/M17 is −11°C. An observation that reports no temperature in either place is disregarded.\n\nEach market in this event states its range in whole degrees Celsius. The qualifying value is rounded to the nearest whole degree, with a value ending in exactly half rounded up to the next higher whole degree, and that whole Celsius value determines which range contains it. For example, 13.9°C counts as 14°C; 17.4°C counts as 17°C; 16.5°C counts as 17°C; −1.7°C counts as −2°C; −8.5°C counts as −8°C.\n\nAn observation counts if its time stamp, converted to the station's local time (including any daylight-saving shift in effect), falls on the observation date.\n\nThis market will resolve at the issuance of the first METAR observation for the station on the day following the observation date or by 11:59 PM ET on the day following the observation date, whichever comes first. Resolution is determined from the observations the resolution source shows for the observation date.\n\nIn the event that the Aviation Weather Center has published no routine observation reporting a temperature for the observation date by 11:59 PM ET on the day following the observation date, the Weather Underground Daily Observations table will be used as the resolution source. In the event that neither source has published data sufficient to determine a temperature for the observation date by 11:59 PM ET on the day following the observation date, this market will resolve to the lowest bracket.\n\nThe report the resolution source shows for a given observation time is the one that counts, whether or not it is marked as a correction (COR). Changes to observations within this market's timeframe will be considered until the first datapoint for the following date has been published, after which any alterations will not be considered. Where the first routine observation for the following date is published before that deadline, resolution is determined from a read taken after it. Where it is not, resolution is determined from a read taken at that deadline.\n\nIn the case that the Resolution Source publishes data, sufficient to settle a Market, that is clearly erroneous and the result of technical or operational error, or of unauthorized interference with the Resolution Source or its data, the Market may remain open for a period of up to seven (7) calendar days (ET) from the time of the original release, in anticipation of a correction by the Resolution Source. If the Resolution Source publishes a corrected value within that period, that value will be eligible for resolution. If no corrected value is published within that period, Polymarket will issue a Clarification to determine whether the originally published value may be eligible for resolution, or whether other action is required to preserve the orderly functioning of the Market.\n\nThe resolution source for this market will be the routine observations for Jinnah International Airport (OPKC) published here:\nhttps://aviationweather.gov/api/data/metar?ids=OPKC&format=raw&date=2026-12-24T22:00:00Z&hours=30",
+ "resolution_source": "https://aviationweather.gov/api/data/metar?ids=OPKC&format=raw&date=2026-12-24T22:00:00Z&hours=30",
+ "event_start": "2026-12-22T05:13:53.53Z",
+ "event_end": "2026-12-24T12:00:00Z",
+ "first_seen": 1798137794,
+ "timeline": [
+  {
+   "ts": 1798137794,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.8825,
+    0.1175
+   ],
+   "score": null
+  },
+  {
+   "ts": 1798138949,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.5665,
+    0.4335
+   ],
+   "score": null
+  },
+  {
+   "ts": 1798139141,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.8715,
+    0.1285
+   ],
+   "score": null
+  }
+ ],
+ "comments": [
+  {
+   "ts": 1798137794,
+   "reason": "disputes=0",
+   "items": [
+    {
+     "at": "2026-12-24T17:49",
+     "name": "i-pushed-env-to-github",
+     "body": ">Per the Erroneous Data provision, the 27°C reading in the 1300Z routine METAR for Jinnah International Airport (OPKC) on December 24, 2026 will not qualify toward this market’s resolution, as it is clearly erroneous and the result of technical or operational error. \n\nclearly for who???"
+    },
+    {
+     "at": "2026-12-24T16:47",
+     "name": "moodywombat8939",
+     "body": "The original rules require evidence of a technical or operational error. An unusual temperature fluctuation alone does not establish such an error.\n\nHas the official reporting authority confirmed that the 27°C reading was incorrect? If not, what verifiable evidence justifies excluding a qualifying routine METAR?\n\nPolymarket should respect its original resolution criteria and provide a transparent explanation for this decision."
+    },
+    {
+     "at": "2026-12-24T16:41",
+     "name": "0xAc9F406C5c703BeB25CA43331857",
+     "body": "This clarification makes no sense and should be disputed.\n\n1. The official resolution source (routine METAR from Jinnah International Airport, OPKC, on NOAA / Aviation Weather / Wunderground) officially published 27°C at 1300Z and has NOT issued any correction or SPECI retraction.\n2. Calling a +3°C step (24°C → 27°C) \"clearly erroneous\" has zero factual proof. In the last 6 months alone (June–Dec 2026), OPKC official METAR history shows 65 jumps of +3°C or more between consecutive observations —"
+    }
+   ]
+  }
+ ],
+ "scanner_flags": [
+  "CONTESTED"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": [],
+ "count_v": 2
+}

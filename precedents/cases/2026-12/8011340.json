@@ -1,0 +1,55 @@
+{
+ "id": "8011340",
+ "condition_id": "0x0161beabb0660f04676b9b40cef4b0d7c6000000000000000000000000000000",
+ "question": "Hornets Team Total: O/U 92.5",
+ "event": "Hornets vs. Magic",
+ "slug": "nba-cha-orl-2026-12-23",
+ "url": "https://polymarket.com/event/nba-cha-orl-2026-12-23",
+ "category": "sports",
+ "event_tags": [
+  "sports",
+  "nba",
+  "games",
+  "basketball"
+ ],
+ "market_type": "total",
+ "outcomes": [
+  "Over",
+  "Under"
+ ],
+ "rules": "In the upcoming NBA game between Hornets and Magic, originally scheduled for Wednesday, December 23, 2026 at 7:00 PM ET (as of creation of the first market related to the event):\n\nThis market will resolve to \"Over\" if the Hornets score 93 or more points in this game.\n\nIf the Hornets score less than 93 points in this game, this market will resolve to \"Under\".\n\nOnly points scored by the Hornets count toward this market.\n\nThe entire game including all overtime periods will be considered.\n\nIf this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand. Otherwise, the following no-result provisions apply. If the game is canceled, does not start by Friday, December 25, 2026, 11:59 PM ET, or is abandoned with no official result by that time, this market will resolve 50-50.",
+ "resolution_source": "https://www.nba.com/",
+ "event_start": "2026-12-24T00:00:00Z",
+ "event_end": "2026-12-24T02:33:14.883415Z",
+ "first_seen": 1798137985,
+ "timeline": [
+  {
+   "ts": 1798137985,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.6005,
+    0.3995
+   ],
+   "score": "129-114"
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "LAST_OPEN"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": [
+  "last_open_market"
+ ],
+ "count_v": 2,
+ "comments_tried": 1798137985,
+ "dossiers": [
+  {
+   "ts": 1798137990,
+   "text": "ДОСЬЕ\nHornets Team Total: O/U 92.5\nHornets vs. Magic · цена 0.6005\nhttps://polymarket.com/event/nba-cha-orl-2026-12-23\n\nПРАВИЛА\n— источник: If this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand.\n— 50-50 / цена: If the game is canceled, does not start by Friday, December 25, 2026, 11:59 PM ET, or is abandoned with no official result by that time, thi\n\nСТАТУС UMA\n— сейчас -; предложений 0, диспутов 0\n\nСОБЫТИЕ\n— закрыт: Hornets vs. Magic → Hornets\n— закрыт: Spread: Magic (-2.5) → Hornets\n— закрыт: Hornets vs. Magic: O/U 205.5 → Over\n— закрыт: Spread: Magic (-1.5) → Hornets\n— закрыт: Hornets vs. Magic: O/U 203.5 → Over\n— закрыт: Spread: Magic (-3.5) → Hornets\n\nДЕНЬГИ ЗА СУТКИ\n— сделок за 24ч: 6\n— Over: jach31 889 шт по 0.999–0.999 ($888); в событии: Hornets Team Total: O/U 92.5 Over 889 по 0.999\n— Over: 0x6c8b…ec48 83 шт по 0.999–0.999 ($83); в событии: Hornets Team Total: O/U 92.5 Over 83 по 0.999\n\nОБСУЖДЕНИЕ\n— комментариев нет (или отключены)\n\nПРЕЦЕДЕНТЫ\n— China Open, Qualification: Jiaqi Wang vs Zhuoxuan  · China Open, Qualification: Jiaqi Wang vs Zhuo → 50-50 (диспутов 3)\n— Trail Blazers vs. Celtics · Toumani Camara: Rebounds O/U 7.5 → Yes (без диспутов)\n— Hornets vs. Magic · Hornets vs. Magic: 1Q O/U 65.5 → Under (без диспутов)\n\nПРОВЕРИТЬ РУКАМИ\n— открыть источник и сверить значение: https://www.nba.com/\n— Discord UMA: доводы сторон, если дело у голосования"
+  }
+ ]
+}
