@@ -143,6 +143,26 @@
     0.0185
    ],
    "score": null
+  },
+  {
+   "ts": 1798124434,
+   "status": "disputed",
+   "disputes": 1,
+   "prices": [
+    0.851,
+    0.149
+   ],
+   "score": null
+  },
+  {
+   "ts": 1798124814,
+   "status": "disputed",
+   "disputes": 1,
+   "prices": [
+    0.9835,
+    0.0165
+   ],
+   "score": null
   }
  ],
  "comments": [],
@@ -157,5 +177,5 @@
   "player_prop"
  ],
  "count_v": 2,
- "comments_tried": 1798102130
+ "comments_tried": 1798123843
 }
