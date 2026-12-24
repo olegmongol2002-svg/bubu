@@ -1,0 +1,55 @@
+{
+ "id": "8011550",
+ "condition_id": "0x019af5ff850cf0ccd2c30cca3b4d880ca6000000000000000000000000000000",
+ "question": "Hornets vs. Magic: 1Q O/U 65.5",
+ "event": "Hornets vs. Magic",
+ "slug": "nba-cha-orl-2026-12-23",
+ "url": "https://polymarket.com/event/nba-cha-orl-2026-12-23",
+ "category": "sports",
+ "event_tags": [
+  "sports",
+  "nba",
+  "games",
+  "basketball"
+ ],
+ "market_type": "total",
+ "outcomes": [
+  "Over",
+  "Under"
+ ],
+ "rules": "In the upcoming NBA game between Hornets and Magic, originally scheduled for Wednesday, December 23, 2026 at 7:00 PM ET (as of creation of the first market related to the event):\n\nThis market will resolve to \"Over\" if the Hornets and Magic combine to score 66 or more points in the first quarter.\n\nIf the combined first quarter total is less than 66, this market will resolve to \"Under\".\n\nOnly points scored during that period count; overtime is not included.\n\nIf this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand. Otherwise, the following no-result provisions apply. If the game is canceled, does not start by Friday, December 25, 2026, 11:59 PM ET, or is abandoned with no official result by that time, this market will resolve 50-50.\n\nExcept for the no-result and already-determined outcomes expressly specified above, this market may resolve only when the listed period of play has concluded and the result can be definitively determined by the listed resolution source(s).",
+ "resolution_source": "https://www.nba.com/",
+ "event_start": "2026-12-24T00:00:00Z",
+ "event_end": "2026-12-24T02:33:14.883415Z",
+ "first_seen": 1798084614,
+ "timeline": [
+  {
+   "ts": 1798084614,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.385,
+    0.615
+   ],
+   "score": "129-114"
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "LAST_OPEN"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": [
+  "last_open_market"
+ ],
+ "count_v": 2,
+ "comments_tried": 1798084614,
+ "dossiers": [
+  {
+   "ts": 1798084637,
+   "text": "ДОСЬЕ\nHornets vs. Magic: 1Q O/U 65.5\nHornets vs. Magic · цена 0.385\nhttps://polymarket.com/event/nba-cha-orl-2026-12-23\n\nПРАВИЛА\n— источник: If this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand.\n— 50-50 / цена: If the game is canceled, does not start by Friday, December 25, 2026, 11:59 PM ET, or is abandoned with no official result by that time, thi\n\nСТАТУС UMA\n— сейчас -; предложений 0, диспутов 0\n\nСОБЫТИЕ\n— закрыт: Hornets vs. Magic → Hornets\n— закрыт: Spread: Magic (-2.5) → Hornets\n— закрыт: Hornets vs. Magic: O/U 205.5 → Over\n— закрыт: Spread: Magic (-1.5) → Hornets\n— закрыт: Hornets vs. Magic: O/U 203.5 → Over\n— закрыт: Spread: Magic (-3.5) → Hornets\n— открыт: Hornets vs. Magic: 2Q O/U 54.5 (0.335), статус -\n— открыт: Hornets Team Total: O/U 92.5 (0.9975), статус -\n\nДЕНЬГИ ЗА СУТКИ\n— сделок за 24ч: 108\n— Over: AgricultureSecretary 1,797 шт по 0.840–0.988 ($1,738); в событии: Hornets vs. Magic: 1Q O/U 65.5 Over 1,882 по 0.968, Hornets Team Total: O/U 92.5 Under 300 по 0.001\n— Over: 08sdc94erg346416pico90 466 шт по 0.803–0.897 ($413); в событии: Hornets vs. Magic: 1Q O/U 61.5 Over 18 по 0.990 (закрыт)\n— Over: 0xw9wet940196vwzorrase 329 шт по 0.804–0.990 ($308)\n— Under: shoemanhere 1,997 шт по 0.020–0.920 ($960); в событии: Hornets vs. Magic: 1Q O/U 65.5 Under 1,997 по 0.480, Hornets vs. Magic: 2Q O/U 54.5 Over 80 по 0.500\n— Under: 0x1bc3…dc6e 1,002 шт по 0.197–0.768 ($768); в событии: Hornets vs. Magic: 1Q O/U 65.5 Under 1,002 по 0.767, Hornets vs. Magic: 2Q O/U 54.5 Over 77 по 0.500\n— Under: dips. 999 шт по 0.700–0.763 ($762)\n\nОБСУЖДЕНИЕ\n— комментариев нет (или отключены)\n\nПРЕЦЕДЕНТЫ\n— China Open, Qualification: Jiaqi Wang vs Zhuoxuan  · China Open, Qualification: Jiaqi Wang vs Zhuo → 50-50 (диспутов 3)\n— LoL: KaBuM! Ilha das Lendas vs Golden Lions (BO5)  · LoL: KaBuM! Ilha das Lendas vs Golden Lions - → 50-50 (диспутов 2)\n— Counter-Strike: EXODIA vs Yawara Esports (BO3) - E · Counter-Strike: EXODIA vs Yawara Esports (BO3 → 50-50 (диспутов 2)\n\nПРОВЕРИТЬ РУКАМИ\n— открыть источник и сверить значение: https://www.nba.com/\n— Discord UMA: доводы сторон, если дело у голосования"
+  }
+ ]
+}

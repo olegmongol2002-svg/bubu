@@ -3033,5 +3033,47 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "8011550": {
+  "path": "data/precedents/cases/2026-12/8011550.json",
+  "q": "Hornets vs. Magic: 1Q O/U 65.5",
+  "event": "Hornets vs. Magic",
+  "slug": "nba-cha-orl-2026-12-23",
+  "category": "sports",
+  "mtype": "total",
+  "tags": [
+   "last_open_market"
+  ],
+  "first_seen": 1798084614,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Over",
+   "Under"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7850882": {
+  "path": "data/precedents/cases/2026-12/7850882.json",
+  "q": "Dota 2: HULIGANI vs Team Synapse - Game 1 Winner",
+  "event": "Dota 2: HULIGANI vs Team Synapse (BO3) - EPL Masters Group A",
+  "slug": "dota2-huliga-synaps-2026-12-16",
+  "category": "esports",
+  "mtype": "map_winner",
+  "tags": [],
+  "first_seen": 1798084830,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "HULIGANI",
+   "Team Synapse"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }
