@@ -36,8 +36,8 @@
   ],
   "first_seen": 1797701491,
   "disputes": 3,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": [
    0.615,
    0.385
@@ -1834,8 +1834,8 @@
   "tags": [],
   "first_seen": 1797849770,
   "disputes": 7,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Yes",
   "price_at_first_dispute": [
    0.969,
    0.031
@@ -3469,6 +3469,26 @@
   "mtype": "other",
   "tags": [],
   "first_seen": 1798148651,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7981128": {
+  "path": "data/precedents/cases/2026-12/7981128.json",
+  "q": "Will the highest temperature in San Francisco be between 56°F and 57°F on December 24?",
+  "event": "Highest temperature in San Francisco on December 24?",
+  "slug": "highest-temperature-in-san-francisco-on-december-24-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798158888,
   "disputes": 0,
   "closed": false,
   "winner": null,
