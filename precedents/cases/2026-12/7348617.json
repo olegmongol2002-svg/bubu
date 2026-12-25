@@ -1,0 +1,71 @@
+{
+ "id": "7348617",
+ "condition_id": "0x1e16d60fa88116d03596b3e77bc35e351fee739a8942ced28a98fdfb3cc0b137",
+ "question": "Will it snow in Burlington, VT on Christmas 2026?",
+ "event": "Where will it snow on Christmas 2026?",
+ "slug": "where-will-it-snow-on-christmas-2026",
+ "url": "https://polymarket.com/event/where-will-it-snow-on-christmas-2026",
+ "category": "snow",
+ "event_tags": [
+  "snow",
+  "weather",
+  "christmas",
+  "climate-weather",
+  "climate",
+  "weather-science",
+  "snow-storm"
+ ],
+ "market_type": "other",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "This market will resolve to \"Yes\" if the National Weather Service Daily Climate Report (CLI) for Burlington International Airport, VT headed \"CLIMATE SUMMARY FOR DECEMBER 25 2026\" and issued on December 26, 2026 reports a \"YESTERDAY\" value under \"SNOWFALL (IN)\" of 0.1 or more. Otherwise, this market will resolve to \"No\". A trace (\"T\") or a missing value (\"MM\") counts as less than 0.1.\n\nThat report covers the full day of December 25, 2026. CLI reports issued on December 25, 2026, which cover only part of the day and label it \"TODAY\", will not be considered, nor will any CLI headed with another date.\n\nThis market will resolve after 11:59 PM ET on December 26, 2026, based on the reports the National Weather Service has published by that time. If no such report is available by that time, this market will resolve to \"No\". Missing data is not treated as a clearly erroneous report under the following paragraph.\n\nIf the Resolution Source publishes a clearly erroneous report because of a technical or operational error or unauthorized interference, this market may remain open for up to seven (7) calendar days ET awaiting a correction. A correction published in that window is eligible. Otherwise, Polymarket will issue a Clarification.\n\nChanges to the December 25, 2026 snowfall value, including a corrected CLI, will be considered until 11:59 PM ET on December 26, 2026, after which any alterations will not be considered. The only exception is a correction of a clearly erroneous report under the preceding paragraph, which will be used even if published after that point.\n\nResolution Source: National Weather Service Daily Climate Report for Burlington International Airport, VT (CLIBTV): https://forecast.weather.gov/product.php?site=NWS&issuedby=BTV&product=CLI&format=CI&version=1&glossary=0. Archive of past CLIBTV reports: https://mesonet.agron.iastate.edu/wx/afos/list.phtml?by=pil&pil=CLIBTV",
+ "resolution_source": "https://forecast.weather.gov/product.php?site=NWS&issuedby=BTV&product=CLI&format=CI&version=1&glossary=0",
+ "event_start": null,
+ "event_end": "2026-12-25T12:00:00Z",
+ "first_seen": 1798238358,
+ "timeline": [
+  {
+   "ts": 1798238358,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.86,
+    0.14
+   ],
+   "score": null
+  },
+  {
+   "ts": 1798239296,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.555,
+    0.445
+   ],
+   "score": null
+  }
+ ],
+ "comments": [
+  {
+   "ts": 1798238358,
+   "reason": "disputes=0",
+   "items": [
+    {
+     "at": "2026-12-24T22:31",
+     "name": "STANIS11",
+     "body": "Wow, there's everything like a market on Poly"
+    }
+   ]
+  }
+ ],
+ "scanner_flags": [
+  "CONTESTED"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": [],
+ "count_v": 2
+}

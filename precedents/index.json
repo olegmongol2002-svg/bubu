@@ -4103,5 +4103,25 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "7348617": {
+  "path": "data/precedents/cases/2026-12/7348617.json",
+  "q": "Will it snow in Burlington, VT on Christmas 2026?",
+  "event": "Where will it snow on Christmas 2026?",
+  "slug": "where-will-it-snow-on-christmas-2026",
+  "category": "snow",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798238358,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }
