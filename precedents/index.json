@@ -3583,5 +3583,405 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "8003921": {
+  "path": "data/precedents/cases/2026-12/8003921.json",
+  "q": "Will the highest temperature in Dallas be between 58°F and 59°F on December 25?",
+  "event": "Highest temperature in Dallas on December 25?",
+  "slug": "highest-temperature-in-dallas-on-december-25-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798221706,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8003943": {
+  "path": "data/precedents/cases/2026-12/8003943.json",
+  "q": "Will the highest temperature in Miami be between 62°F and 63°F on December 25?",
+  "event": "Highest temperature in Miami on December 25?",
+  "slug": "highest-temperature-in-miami-on-december-25-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798221706,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8003955": {
+  "path": "data/precedents/cases/2026-12/8003955.json",
+  "q": "Will the highest temperature in Chicago be between 34°F and 35°F on December 25?",
+  "event": "Highest temperature in Chicago on December 25?",
+  "slug": "highest-temperature-in-chicago-on-december-25-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798221706,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8003968": {
+  "path": "data/precedents/cases/2026-12/8003968.json",
+  "q": "Will the highest temperature in Austin be between 64°F and 65°F on December 25?",
+  "event": "Highest temperature in Austin on December 25?",
+  "slug": "highest-temperature-in-austin-on-december-25-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798221706,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8003976": {
+  "path": "data/precedents/cases/2026-12/8003976.json",
+  "q": "Will the highest temperature in Houston be between 58°F and 59°F on December 25?",
+  "event": "Highest temperature in Houston on December 25?",
+  "slug": "highest-temperature-in-houston-on-december-25-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798221706,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8005943": {
+  "path": "data/precedents/cases/2026-12/8005943.json",
+  "q": "Will the highest temperature in Seattle be between 50°F and 51°F on December 25?",
+  "event": "Highest temperature in Seattle on December 25?",
+  "slug": "highest-temperature-in-seattle-on-december-25-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798221706,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8005961": {
+  "path": "data/precedents/cases/2026-12/8005961.json",
+  "q": "Will the highest temperature in Los Angeles be between 62°F and 63°F on December 25?",
+  "event": "Highest temperature in Los Angeles on December 25?",
+  "slug": "highest-temperature-in-los-angeles-on-december-25-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798221706,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8005974": {
+  "path": "data/precedents/cases/2026-12/8005974.json",
+  "q": "Will the highest temperature in San Francisco be between 56°F and 57°F on December 25?",
+  "event": "Highest temperature in San Francisco on December 25?",
+  "slug": "highest-temperature-in-san-francisco-on-december-25-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798221706,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8003942": {
+  "path": "data/precedents/cases/2026-12/8003942.json",
+  "q": "Will the highest temperature in Miami be between 60°F and 61°F on December 25?",
+  "event": "Highest temperature in Miami on December 25?",
+  "slug": "highest-temperature-in-miami-on-december-25-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798221903,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8005942": {
+  "path": "data/precedents/cases/2026-12/8005942.json",
+  "q": "Will the highest temperature in Seattle be between 48°F and 49°F on December 25?",
+  "event": "Highest temperature in Seattle on December 25?",
+  "slug": "highest-temperature-in-seattle-on-december-25-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798221903,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8003934": {
+  "path": "data/precedents/cases/2026-12/8003934.json",
+  "q": "Will the highest temperature in Atlanta be between 44°F and 45°F on December 25?",
+  "event": "Highest temperature in Atlanta on December 25?",
+  "slug": "highest-temperature-in-atlanta-on-december-25-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798222101,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8003967": {
+  "path": "data/precedents/cases/2026-12/8003967.json",
+  "q": "Will the highest temperature in Austin be between 62°F and 63°F on December 25?",
+  "event": "Highest temperature in Austin on December 25?",
+  "slug": "highest-temperature-in-austin-on-december-25-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798222101,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8005932": {
+  "path": "data/precedents/cases/2026-12/8005932.json",
+  "q": "Will the highest temperature in Toronto be 0°C on December 25?",
+  "event": "Highest temperature in Toronto on December 25?",
+  "slug": "highest-temperature-in-toronto-on-december-25-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798222319,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8005953": {
+  "path": "data/precedents/cases/2026-12/8005953.json",
+  "q": "Will the highest temperature in Denver be between 52°F and 53°F on December 25?",
+  "event": "Highest temperature in Denver on December 25?",
+  "slug": "highest-temperature-in-denver-on-december-25-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798222319,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8003923": {
+  "path": "data/precedents/cases/2026-12/8003923.json",
+  "q": "Will the highest temperature in Dallas be between 62°F and 63°F on December 25?",
+  "event": "Highest temperature in Dallas on December 25?",
+  "slug": "highest-temperature-in-dallas-on-december-25-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798222517,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8005931": {
+  "path": "data/precedents/cases/2026-12/8005931.json",
+  "q": "Will the highest temperature in Toronto be -1°C on December 25?",
+  "event": "Highest temperature in Toronto on December 25?",
+  "slug": "highest-temperature-in-toronto-on-december-25-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798222517,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8005987": {
+  "path": "data/precedents/cases/2026-12/8005987.json",
+  "q": "Will the highest temperature in Mexico City be 20°C on December 25?",
+  "event": "Highest temperature in Mexico City on December 25?",
+  "slug": "highest-temperature-in-mexico-city-on-december-25-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798222712,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8005962": {
+  "path": "data/precedents/cases/2026-12/8005962.json",
+  "q": "Will the highest temperature in Los Angeles be between 64°F and 65°F on December 25?",
+  "event": "Highest temperature in Los Angeles on December 25?",
+  "slug": "highest-temperature-in-los-angeles-on-december-25-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798223102,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8003977": {
+  "path": "data/precedents/cases/2026-12/8003977.json",
+  "q": "Will the highest temperature in Houston be between 60°F and 61°F on December 25?",
+  "event": "Highest temperature in Houston on December 25?",
+  "slug": "highest-temperature-in-houston-on-december-25-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798223880,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8003935": {
+  "path": "data/precedents/cases/2026-12/8003935.json",
+  "q": "Will the highest temperature in Atlanta be between 46°F and 47°F on December 25?",
+  "event": "Highest temperature in Atlanta on December 25?",
+  "slug": "highest-temperature-in-atlanta-on-december-25-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798224292,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }
