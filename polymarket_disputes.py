@@ -1516,8 +1516,9 @@ def attach_precedents(a, events, findings):
                       closed_out=closed)
         print(f"прецеденты: обновлено карточек {n}, закрылось {len(closed)}", file=sys.stderr)
         ours = PR.seed_ids()
-        for c in closed:  # CLOSED: только рынки, по которым был сигнал сканера или ручной разбор
-            if not c.get("scanner_flags") and str(c["id"]) not in ours:
+        for c in closed:  # CLOSED: только рынки, о которых писали в Telegram, или ручной разбор
+            # CONTESTED и WRONG_RESOLVED только копим в базе: иначе каждую ночь десятки «закрылась погода»
+            if not set(c.get("scanner_flags") or []) & set(a.alert_kinds) and str(c["id"]) not in ours:
                 continue
             findings.append({"kind": "CLOSED", "event": c.get("event") or "", "market": c.get("question") or "",
                              "market_id": c["id"], "url": c.get("url"), "price": None, "liquidity": None,
