@@ -9,8 +9,8 @@
   CONTESTED       событие давно кончилось, рынок не закрыт, цена в середине и книга живая
   WRONG_RESOLVED  рынок уже закрыт, но не так, как следует из счёта (денег тут нет, это статистика)
   WALLET          отслеживаемый кошелёк (--watch) купил исход в рынке, где матч уже кончился или идёт спор
-  HUNTER          автопоиск (--discover): кошелёк уже несколько раз дёшево покупал исход, который потом выиграл,
-                  в рынках со спором или после конца матча — кандидат в --watch
+  HUNTER          автопоиск (--discover): кошелёк стабильно зарабатывает на спорах и после конца матча
+                  (считаем чистый итог вместе с проигрышами) — кандидат в --watch
 
 Данные: публичный Gamma API Polymarket, счёт берётся из поля event.score.
 Нужен только Python 3.8+, без зависимостей.
@@ -1128,19 +1128,81 @@ def market_trades(cid, since_ts, pages=3):
     return out
 
 
+DISCOVER_V = 2  # формат накопленных данных; старые попадания включали ставки по ходу матча и не видели проигрышей
+
+
+def event_over(e, m):
+    """Когда событие кончилось. У матчей endDate часто равен старту, поэтому без finishedTimestamp ждём 6 часов."""
+    fin = parse_time(e.get("finishedTimestamp"))
+    if fin:
+        return fin
+    end = parse_time(m.get("endDate")) or parse_time(e.get("endDate"))
+    if end and (e.get("sport") or m.get("sportsMarketType")):
+        end = max(end, (parse_time(e.get("startTime")) or end) + dt.timedelta(hours=6))
+    return end
+
+
+def add_trade(buys, t, max_price, min_profit):
+    """Учесть сделку кошелька: покупки не дороже max_price, продажи — в пределах купленного."""
+    price, size = fnum(t.get("price")), fnum(t.get("size")) or 0
+    w = (t.get("proxy_wallet") or t.get("proxyWallet") or "").lower()
+    if not w or price is None or size <= 0:
+        return
+    key = f"{w}|{t.get('outcome')}"
+    b = buys.get(key)
+    if t.get("side") == "SELL":
+        if b:
+            sold = min(size, b["shares"])
+            b["shares"] -= sold
+            b["net"] -= sold * price
+        return
+    if price > max_price or size * (1 - price) < min_profit:
+        return
+    if not b:
+        b = buys[key] = {"name": t.get("name") or t.get("pseudonym") or w[:8], "shares": 0, "net": 0, "cost": 0}
+    b["shares"] += size
+    b["net"] += size * price  # потрачено минус выручено с продаж
+    b["cost"] += size * price
+
+
+def settle(buys, payout):
+    """{кошелёк: {name, cost, profit}} — чистый итог по всем исходам рынка."""
+    res = {}
+    for key, b in buys.items():
+        w, outcome = key.split("|", 1)
+        r = res.setdefault(w, {"name": b["name"], "cost": 0, "profit": 0, "main": (0, "")})
+        r["cost"] += b["cost"]
+        r["profit"] += b["shares"] * payout.get(outcome, 0) - b["net"]
+        r["main"] = max(r["main"], (b["cost"], outcome))
+    return res
+
+
+def hunter_stats(hits, big):
+    """Итог кошелька по событиям (десять линий одного матча — одно событие)."""
+    ev = {}
+    for h in hits:
+        ev[h["slug"]] = ev.get(h["slug"], 0) + h["profit"]
+    return {"big": sum(v >= big for v in ev.values()), "won": sum(v > 0 for v in ev.values()),
+            "total": len(ev), "profit": sum(ev.values())}
+
+
 def discover(a, state, events, now):
-    """HUNTER: ищем кошельки, которые охотятся за резолвами.
+    """HUNTER: ищем кошельки, которые зарабатывают на резолвах.
 
     1. Для «горячих» открытых рынков (резолв предложен/в споре, был диспут, либо событие кончилось
-       больше --discover-after-hours назад, а рынок не закрыт) записываем, кто после конца события
-       покупает исход по цене <= --discover-max-price.
-    2. Когда такой рынок закрывается, засчитываем попадание тем, кто покупал победивший исход.
-    3. Кошелёк с >= --discover-min-hits попаданий от --discover-min-hit-profit ($) в разных рынках — находка HUNTER.
+       больше --discover-after-hours назад, а рынок не закрыт) записываем сделки после конца события:
+       покупки по цене <= --discover-max-price и продажи купленного.
+    2. Когда рынок закрывается, считаем чистый итог каждого кошелька, и выигрыши, и проигрыши.
+    3. Находка — от --discover-min-hits событий с прибылью от --discover-min-hit-profit ($), при этом в плюсе
+       не меньше --discover-min-winrate событий и общий итог положительный.
     """
-    disc = state.setdefault("discover", {"obs": {}, "wallets": {}})
+    disc = state.setdefault("discover", {})
+    if disc.get("v") != DISCOVER_V:
+        disc.clear()
+        disc["v"] = DISCOVER_V
     obs, wallets = disc.setdefault("obs", {}), disc.setdefault("wallets", {})
     now_ts = int(now.timestamp())
-    watched = {addr for _, addr in (a.watch or [])}
+    watched = {addr.lower() for _, addr in (a.watch or [])}
     if now_ts - disc.get("ran", 0) < a.discover_every * 60:
         return []
     disc["ran"] = now_ts
@@ -1148,106 +1210,87 @@ def discover(a, state, events, now):
     # 1. наблюдаем горячие рынки
     todo = []
     for e in events:
-        finished = parse_time(e.get("finishedTimestamp"))
         for m in e.get("markets") or []:
             if m.get("closed") or len(jl(m.get("outcomes"), [])) != 2:
                 continue
             status = m.get("umaResolutionStatus")
-            end = finished or parse_time(m.get("endDate")) or parse_time(e.get("endDate"))
+            end = event_over(e, m)
             if not end or end > now:
                 continue
             hot = status in ("proposed", "disputed") or dispute_count(m) >= 1 \
                 or (now - end).total_seconds() >= a.discover_after_hours * 3600
             if not hot or (fnum(m.get("volume")) or 0) < a.discover_min_volume:
                 continue
-            cid = m.get("conditionId")
-            o = obs.setdefault(cid, {"id": m.get("id"), "q": m.get("question"), "slug": e.get("slug"),
-                                     "end": int(end.timestamp()), "last": int(end.timestamp()),
-                                     "seen": now_ts, "buys": {}})
+            o = obs.setdefault(m.get("conditionId"), {
+                "id": m.get("id"), "q": m.get("question"), "slug": e.get("slug"),
+                "last": int(end.timestamp()), "seen": now_ts, "buys": {}})
             o["seen"] = now_ts
-            todo.append(dict(o, cid=cid))
+            todo.append(dict(o, cid=m.get("conditionId")))
 
     def fetch(o):
         try:
-            return o["cid"], market_trades(o["cid"], o["last"])
+            return o["cid"], market_trades(o["cid"], o["last"], pages=10)
         except RuntimeError:
             return o["cid"], []
 
-    with ThreadPoolExecutor(8) as ex:
-        results = list(ex.map(fetch, todo))
-    for cid, trades in results:
-        o = obs[cid]
-        for t in trades:
-            o["last"] = max(o["last"], int(t.get("timestamp") or 0))
-            price, size = fnum(t.get("price")), fnum(t.get("size")) or 0
-            if t.get("side") != "BUY" or price is None or price > a.discover_max_price:
-                continue
-            if size * (1 - price) < a.discover_min_profit:
-                continue
-            w = (t.get("proxy_wallet") or t.get("proxyWallet") or "").lower()
-            if not w:
-                continue
-            b = o["buys"].setdefault(f"{w}|{t.get('outcome')}", {
-                "name": t.get("name") or t.get("pseudonym") or w[:8], "shares": 0, "cost": 0})
-            b["shares"] += size
-            b["cost"] += size * price
-
-    # 2. закрытые рынки -> попадания
-    for cid in list(obs):
-        o = obs[cid]
-        if not o["buys"]:
-            if now_ts - o["seen"] > 2 * 86400:
-                del obs[cid]
-            continue
-        if now_ts - o["seen"] < 600:  # ещё в списке открытых — не закрыт
-            continue
+    def fetch_market(o):
         try:
-            m = get(f"/markets/{o['id']}")
+            return get(f"/markets/{o['id']}")
         except RuntimeError:
+            return None
+
+    with ThreadPoolExecutor(8) as ex:
+        for cid, trades in ex.map(fetch, todo):
+            o = obs[cid]
+            for t in sorted(trades, key=lambda t: int(t.get("timestamp") or 0)):
+                o["last"] = max(o["last"], int(t.get("timestamp") or 0))
+                add_trade(o["buys"], t, a.discover_max_price, a.discover_min_profit)
+
+    # 2. пропали из открытых (не видели 10+ минут) — проверяем, не закрылись ли
+    gone = [cid for cid, o in obs.items() if now_ts - o["seen"] >= 600]
+    with ThreadPoolExecutor(8) as ex:
+        markets = list(ex.map(fetch_market, [obs[cid] for cid in gone]))
+        ready = [(cid, m) for cid, m in zip(gone, markets) if m and m.get("closed")]
+        # сделки между последним проходом и закрытием
+        tails = list(ex.map(fetch, [dict(obs[cid], cid=cid) for cid, _ in ready]))
+    for (cid, m), (_, tail) in zip(ready, tails):
+        o = obs.pop(cid)
+        for t in sorted(tail, key=lambda t: int(t.get("timestamp") or 0)):
+            add_trade(o["buys"], t, a.discover_max_price, a.discover_min_profit)
+        prices = [fnum(x) for x in jl(m.get("outcomePrices"), [])]
+        outcomes = jl(m.get("outcomes"), [])
+        if len(prices) != 2 or len(outcomes) != 2 or None in prices or abs(sum(prices) - 1) > 0.02:
             continue
-        if not m.get("closed"):
-            if now_ts - o["seen"] > 14 * 86400:
-                del obs[cid]
-            continue
-        prices, outcomes = jl(m.get("outcomePrices"), []), jl(m.get("outcomes"), [])
-        p0 = fnum(prices[0]) if prices else None
-        if p0 is not None and (p0 >= 0.99 or p0 <= 0.01) and len(outcomes) == 2:
-            winner = outcomes[0] if p0 >= 0.99 else outcomes[1]
-            for key, b in o["buys"].items():
-                w, outcome = key.split("|", 1)
-                if outcome != winner:
-                    continue
-                rec = wallets.setdefault(w, {"name": b["name"], "hits": []})
-                rec["name"] = b["name"]
-                if all(h["cid"] != cid for h in rec["hits"]):
-                    rec["hits"].append({"cid": cid, "q": o["q"], "slug": o["slug"], "outcome": outcome,
-                                        "avg": round(b["cost"] / b["shares"], 4) if b["shares"] else None,
-                                        "cost": round(b["cost"], 2), "profit": round(b["shares"] - b["cost"], 2),
-                                        "ts": now_ts})
-        del obs[cid]
+        for w, r in settle(o["buys"], dict(zip(outcomes, prices))).items():
+            if abs(r["profit"]) < a.discover_min_profit:
+                continue
+            rec = wallets.setdefault(w, {"name": r["name"], "hits": []})
+            rec["name"] = r["name"]
+            rec["hits"].append({"cid": cid, "q": o["q"], "slug": o["slug"], "outcome": r["main"][1],
+                                "cost": round(r["cost"], 2), "profit": round(r["profit"], 2), "ts": now_ts})
+    for cid in gone:
+        if cid in obs and now_ts - obs[cid]["seen"] > 14 * 86400:
+            del obs[cid]
 
     # 3. находки
     out = []
     for w, rec in wallets.items():
         rec["hits"] = [h for h in rec["hits"] if now_ts - h["ts"] < 60 * 86400]
-        # засчитываем только крупные попадания (прибыль со сделки >= --discover-min-hit-profit),
-        # мелкие храним для статистики
-        big = [h for h in rec["hits"] if h["profit"] >= a.discover_min_hit_profit]
-        n = len(big)
-        if n < a.discover_min_hits or w in watched:
+        st = hunter_stats(rec["hits"], a.discover_min_hit_profit)
+        if w in watched or st["big"] < a.discover_min_hits or st["profit"] <= 0 \
+                or st["won"] < a.discover_min_winrate * st["total"]:
             continue
-        profit = sum(h["profit"] for h in big)
-        last = big[-3:]
-        lines = "; ".join(f"{h['q']} → {h['outcome']} по {h['avg']} (+${h['profit']:,.0f})" for h in last)
-        out.append({"kind": "HUNTER", "event": f"{rec['name']} · {w}", "market": f"новый охотник за резолвами: {rec['name']}",
+        top = sorted(rec["hits"], key=lambda h: -abs(h["profit"]))[:3]
+        lines = "; ".join(f"{h['q']} → {h['outcome']} ({h['profit']:+,.0f}$)" for h in top)
+        out.append({"kind": "HUNTER", "event": f"{rec['name']} · {w}",
+                    "market": f"новый охотник за резолвами: {rec['name']}",
                     "market_id": w, "url": f"https://polymarket.com/profile/{w}", "price": None,
                     "liquidity": None, "disputes": 0, "status": None, "score": None, "edge": None,
-                    "pair": [n], "wallet": w,
-                    "msg": f"{n} попаданий от ${a.discover_min_hit_profit:,.0f}, прибыль ~${profit:,.0f} "
-                           f"(всего попаданий {len(rec['hits'])}). Последние: {lines}. "
+                    "pair": ["v2", st["big"]], "wallet": w, "stats": st,
+                    "msg": f"в плюсе {st['won']} из {st['total']} событий, чистый итог ${st['profit']:,.0f}, "
+                           f"от ${a.discover_min_hit_profit:,.0f}: {st['big']}. Крупнейшие: {lines}. "
                            f"В слежку: --watch {rec['name']}={w}"})
-    wallets_keep = {w: r for w, r in wallets.items() if r["hits"]}
-    disc["wallets"] = wallets_keep
+    disc["wallets"] = {w: r for w, r in wallets.items() if r["hits"]}
     return out
 
 
@@ -1574,14 +1617,16 @@ def main():
                     help="WALLET: слать все покупки, а не только по закончившимся/спорным рынкам")
     ap.add_argument("--discover", action="store_true",
                     help="HUNTER: автопоиск охотников за резолвами (копит данные в --state)")
-    ap.add_argument("--discover-max-price", type=float, default=0.2,
-                    help="HUNTER: учитывать покупки не дороже (0.2)")
+    ap.add_argument("--discover-max-price", type=float, default=0.85,
+                    help="HUNTER: учитывать покупки не дороже (0.85)")
     ap.add_argument("--discover-min-profit", type=float, default=20,
-                    help="HUNTER: и с потенциальной прибылью не меньше, $ (20)")
+                    help="HUNTER: и с возможной прибылью не меньше, $ (20)")
     ap.add_argument("--discover-min-hit-profit", type=float, default=1000,
-                    help="попадание засчитывается в HUNTER, только если прибыль со сделки >= $N (по умолч. 1000)")
+                    help="HUNTER: удачным считается событие с чистой прибылью от $N (1000)")
+    ap.add_argument("--discover-min-winrate", type=float, default=0.6,
+                    help="HUNTER: в плюсе должна быть хотя бы такая доля событий (0.6)")
     ap.add_argument("--discover-min-hits", type=int, default=2,
-                    help="HUNTER: сколько попаданий в разных рынках нужно для сигнала (2)")
+                    help="HUNTER: сколько удачных событий нужно для сигнала (2)")
     ap.add_argument("--discover-every", type=float, default=30,
                     help="HUNTER: запускать автопоиск не чаще раза в N минут (30)")
     ap.add_argument("--discover-min-volume", type=float, default=200,
