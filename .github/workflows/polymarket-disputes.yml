@@ -15,7 +15,8 @@ name: Polymarket disputes
 #     PM_INTERVAL     пауза между проходами, секунд (по умолч. 180)
 #     PM_LOOP_MINUTES сколько минут работает одна задача (по умолч. 340)
 #     PM_WATCH        кошельки для слежки через пробел, формат имя=0xадрес
-#                     (по умолч. cumuluscloud, 2ndSeconds, CaJull, coby); "none" — выключить
+#                     (по умолч. cumuluscloud, 2ndSeconds, CaJull, coby, yen4u, aenews2,
+#                     bestkeralagambler2026, ithinkthisisgod); "none" — выключить
 #     PM_DISCOVER     "false" — выключить автопоиск новых охотников за резолвами (HUNTER)
 
 on:
@@ -73,7 +74,7 @@ jobs:
           KINDS: ${{ vars.PM_ALERT_KINDS || 'WRONG_PROPOSAL,CHEAP_WINNER,SCORE_MISMATCH,DISPUTED,LADDER' }}
           INTERVAL: ${{ vars.PM_INTERVAL || '180' }}
           LOOP_MINUTES: ${{ vars.PM_LOOP_MINUTES || '340' }}
-          WATCH: ${{ vars.PM_WATCH || 'cumuluscloud=0x9140cb3294681cc3d7b944124b87babd2c6c2449 2ndSeconds=0xf658449199d0bcf544de0ff928a3b66685f3dcfe CaJull=0x55198fae49da9b00175ed4e0c857a0bcf305878b coby=0x574e3aa34743c81f8f9e65c38599e4da95e83ef1' }}
+          WATCH: ${{ vars.PM_WATCH || 'cumuluscloud=0x9140cb3294681cc3d7b944124b87babd2c6c2449 2ndSeconds=0xf658449199d0bcf544de0ff928a3b66685f3dcfe CaJull=0x55198fae49da9b00175ed4e0c857a0bcf305878b coby=0x574e3aa34743c81f8f9e65c38599e4da95e83ef1 yen4u=0xf0d5eb1cbe7350f1f896ade6c172e6700414c665 aenews2=0x44c1dfe43260c94ed4f1d00de2e1f80fb113ebc1 bestkeralagambler2026=0x608532073e9727f4b442204ebf6fc6de3b5c4219 ithinkthisisgod=0xf1ff40f082633619cd012bb96affb4ac7a645b03' }}
           DISCOVER: ${{ vars.PM_DISCOVER || 'true' }}
         run: |
           # спорные киберспортивные серии (regain–Marsborne, yngods–1wing) шлём всегда,
