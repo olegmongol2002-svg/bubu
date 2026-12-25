@@ -3543,5 +3543,25 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "7330443": {
+  "path": "data/precedents/cases/2026-12/7330443.json",
+  "q": "Will the Fear & Greed Index be between 56 and 65 on December 24?",
+  "event": "Fear & Greed Index on December 24?",
+  "slug": "fear-greed-index-on-december-24-2026",
+  "category": "economy",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798199418,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }
