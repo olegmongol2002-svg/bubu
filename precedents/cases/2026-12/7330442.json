@@ -1,0 +1,48 @@
+{
+ "id": "7330442",
+ "condition_id": "0x664812daf90d002a4e7895a0ebb234a0480d81d0cfce37c3985aa8dd64d805a2",
+ "question": "Will the Fear & Greed Index be between 45 and 55 on December 24?",
+ "event": "Fear & Greed Index on December 24?",
+ "slug": "fear-greed-index-on-december-24-2026",
+ "url": "https://polymarket.com/event/fear-greed-index-on-december-24-2026",
+ "category": "economy",
+ "event_tags": [
+  "stocks",
+  "economy",
+  "finance",
+  "rewards-50-4pt5-20",
+  "recurring"
+ ],
+ "market_type": "other",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "This market will resolve according to the CNN Fear & Greed Index closing value for December 24, 2026.\n\nThe closing value is the value shown for December 24, 2026 in the \"Timeline\" tab (the historical chart) of the Fear & Greed Index at https://www.cnn.com/markets/fear-and-greed at the time CNN first shows a value for the next trading day after December 24, 2026. Changes CNN makes to the value for December 24, 2026 after that time are not considered, unless the value shown at that time was clearly erroneous, in which case the correction paragraph below applies. Values shown for December 24, 2026 before then, while the index is still updating, and the separate previous-close and other summary figures CNN displays, are not used. If the value is shown with decimals, the decimals are dropped (e.g., 24.9 counts as 24).\n\nThe brackets are whole-number ranges that include both numbers shown (e.g., \"25–34\" includes 25 and 34). They follow CNN's own rating zones: 0–24 Extreme Fear; 25–44 Fear; 45–55 Neutral; 56–75 Greed; 76–100 Extreme Greed.\n\nIf CNN has not shown a value for the next trading day within seven (7) calendar days after December 24, 2026, the value shown for December 24, 2026 at the end of that period will be used. If CNN shows no value for December 24, 2026 within that period, this market will resolve according to the value for December 24, 2026 published by a successor index from CNN under the same or a substantially similar name, if one exists. Otherwise, this market will resolve to the \"45–55\" bracket.\n\nThe resolution source for this market is CNN's Fear & Greed Index, available at https://www.cnn.com/markets/fear-and-greed.\n\nIn the case that the Resolution Source publishes data, sufficient to settle a Market, that is clearly erroneous and the result of technical or operational error, or of unauthorized interference with the Resolution Source or its data, the Market may remain open for a period of up to seven (7) calendar days (ET) from the time of the original release, in anticipation of a correction by the Resolution Source. If the Resolution Source publishes a corrected value within that period, that value will be eligible for resolution. If no corrected value is published within that period, Polymarket will issue a Clarification to determine whether the originally published value may be eligible for resolution, or whether other action is required to preserve the orderly functioning of the Market.",
+ "resolution_source": "https://www.cnn.com/markets/fear-and-greed",
+ "event_start": null,
+ "event_end": "2026-12-25T04:59:00Z",
+ "first_seen": 1798202461,
+ "timeline": [
+  {
+   "ts": 1798202461,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.875,
+    0.125
+   ],
+   "score": null
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "CONTESTED"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": [],
+ "count_v": 2,
+ "comments_tried": 1798202461
+}
