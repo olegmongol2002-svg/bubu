@@ -3983,5 +3983,65 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "8005954": {
+  "path": "data/precedents/cases/2026-12/8005954.json",
+  "q": "Will the highest temperature in Denver be between 54°F and 55°F on December 25?",
+  "event": "Highest temperature in Denver on December 25?",
+  "slug": "highest-temperature-in-denver-on-december-25-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798225649,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8003922": {
+  "path": "data/precedents/cases/2026-12/8003922.json",
+  "q": "Will the highest temperature in Dallas be between 60°F and 61°F on December 25?",
+  "event": "Highest temperature in Dallas on December 25?",
+  "slug": "highest-temperature-in-dallas-on-december-25-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798226032,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8005952": {
+  "path": "data/precedents/cases/2026-12/8005952.json",
+  "q": "Will the highest temperature in Denver be between 50°F and 51°F on December 25?",
+  "event": "Highest temperature in Denver on December 25?",
+  "slug": "highest-temperature-in-denver-on-december-25-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798226820,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }
