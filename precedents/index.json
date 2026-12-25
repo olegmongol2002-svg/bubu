@@ -3499,5 +3499,27 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "7966124": {
+  "path": "data/precedents/cases/2026-12/7966124.json",
+  "q": "O/U 7.5 Rounds",
+  "event": "Boxing: Jake Paul vs. Cédric Doumbé",
+  "slug": "boxing-paul-doumbe-2026-12-24",
+  "category": "sports",
+  "mtype": "total",
+  "tags": [
+   "last_open_market"
+  ],
+  "first_seen": 1798169704,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Over",
+   "Under"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }
