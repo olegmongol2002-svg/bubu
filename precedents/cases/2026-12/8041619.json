@@ -1,0 +1,65 @@
+{
+ "id": "8041619",
+ "condition_id": "0x01d2a8949ed0125ab7436ca1e9806f0a46000000000000000000000000000000",
+ "question": "Games Total: O/U 2.5",
+ "event": "Counter-Strike: 5star vs Wept Xyloid Melancholy (BO3) - VOID Masters Group B",
+ "slug": "cs2-5s-wxm-2026-12-26",
+ "url": "https://polymarket.com/event/cs2-5s-wxm-2026-12-26",
+ "category": "esports",
+ "event_tags": [
+  "esports",
+  "counter-strike-2",
+  "games",
+  "sports"
+ ],
+ "market_type": "games_total",
+ "outcomes": [
+  "Over",
+  "Under"
+ ],
+ "rules": "This market refers to the Counter-Strike Winners match between 5star and Wept Xyloid Melancholy in the VOID Masters Group B, originally scheduled for December 26, 2026 at 12:00 AM ET.\n\nThis market will resolve to \"Over\" if 5star and Wept Xyloid Melancholy play 3 or more maps in this match.\n\nIf fewer than 3 maps are played, this market will resolve to \"Under\".\n\nIf the match ends in a tie, this market will resolve 50-50. If the match is canceled or forfeited before it begins (including by disqualification), this market will resolve to the last fair market price.\n\nIf the match is postponed, it must be rescheduled to a start time on or before January 9, 2027 at 11:59 PM ET (two weeks after the originally scheduled start of December 26, 2026 at 12:00 AM ET). If, by that deadline, the most recently announced rescheduled start time is on or before the deadline, this market resolves based on the result of the match as played. Otherwise, this market resolves to the last fair market price, regardless of whether the match is subsequently played.\n\nIf the match is delayed, suspended or otherwise rescheduled after it begins and is not resumed and completed on or before that deadline, this market will resolve to the last fair market price.\n\nThe match is considered to have begun once live play begins in its first map or game. A round forced live because a team did not ready up within the allotted time counts as live play.\n\nIf the match begins but is not completed, and one team wins due to the opponent’s forfeiture, disqualification, or walkover, all remaining maps needed to decide the match, including a map in progress, will count as won by that team, unless the forfeiture or disqualification is because of an integrity violation or an ineligible player or roster, in which case this market will resolve to the last fair market price.\n\nThe primary resolution source for this market will be official information from https://hltv.org. If https://hltv.org has not published final results, this market will resolve based on a consensus of credible sources, including video evidence.\n\nHowever, if, within two hours after the conclusion of the match and before this market is resolved, the tournament administrator announces a result, disqualification, void, award, or other ruling that contradicts https://hltv.org, the tournament administrator’s ruling will take precedence, and this market will resolve according to these rules based on that ruling.\n\nServer or match platforms do not qualify as tournament administrators.\n\nAny result, disqualification, void, or other ruling announced by the tournament administrator more than two hours after the conclusion of the match, or after this market is resolved, will not be considered.\n\nIn cases where a team’s listed name includes minor discrepancies from the resolution source, this market will resolve based on the underlying real-world match rather than exact name matching. Recognizable abbreviations, alternate or erroneous spellings, sponsor tags, affiliate or academy designations, regional identifiers, and minor formatting differences will be treated as referring to the same team, provided the intended team can be clearly and uniquely identified within the relevant competition. If a listed team name has no reasonable connection to any participating team, or if it matches or could reasonably refer to another team in the same competition such that the intended team cannot be unambiguously determined, this market will resolve to the last fair market price.",
+ "resolution_source": "https://hltv.org",
+ "event_start": "2026-12-26T05:30:00Z",
+ "event_end": "2026-12-26T11:30:00Z",
+ "first_seen": 1798269691,
+ "timeline": [
+  {
+   "ts": 1798269691,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.075,
+    0.925
+   ],
+   "score": "13-2,missing,NA|2-0|Bo3"
+  },
+  {
+   "ts": 1798270825,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.0005,
+    0.9995
+   ],
+   "score": "13-2,13-11,NA|2-0|Bo3"
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "SCORE_MISMATCH"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": [
+  "series_score_mismatch"
+ ],
+ "count_v": 2,
+ "comments_tried": 1798269691,
+ "dossiers": [
+  {
+   "ts": 1798269695,
+   "text": "ДОСЬЕ\nGames Total: O/U 2.5\nCounter-Strike: 5star vs Wept Xyloid Melancholy (BO3) - VOID Masters Group B · цена 0.075\nhttps://polymarket.com/event/cs2-5s-wxm-2026-12-26\n\nПРАВИЛА\n— источник: The primary resolution source for this market will be official information from https://hltv.org.\n— момент: However, if, within two hours after the conclusion of the match and before this market is resolved, the tournament administrator announces a result, disqualification, void, award, or other ruling that contradicts https://hltv.org, the tournament administrator’\n— 50-50 / цена: If the match begins but is not completed, and one team wins due to the opponent’s forfeiture, disqualification, or walkover, all remaining m / If the match ends in a tie, this market will resolve 50-50.\n— форфейт: If the match is canceled or forfeited before it begins (including by disqualification), this market will resolve to the last fair market price.\n\nСТАТУС UMA\n— сейчас -; предложений 0, диспутов 0\n\nКАРТЫ (PANDASCORE)\n— карта 1 5star, 31 мин; карта 2 5star, 63 мин\n\nСОБЫТИЕ\n— закрыт: Counter-Strike: 5star vs Wept Xyloid Melancholy - Map 1 Winner → 5star\n— открыт: Counter-Strike: 5star vs Wept Xyloid Melancholy - Map 2 Winner (0.995), статус -\n— открыт: Counter-Strike: 5star vs Wept Xyloid Melancholy (BO3) - VOID Masters G (0.99), статус -\n\nДЕНЬГИ ЗА СУТКИ\n— сделок за 24ч: 56\n— Over: yishiwucheng 323 шт по 0.260–0.578 ($150); в событии: Counter-Strike: 5star vs Wept Xyloid Mel 5star 5,458 по 0.694, Games Total: O/U 2.5 Over 199 по 0.452, Counter-Strike: 5star vs Wept Xyloid Mel Wept Xyloid Melancholy 1,285 по 0.464\n— Over: caibaoz 149 шт по 0.536–0.536 ($80); в событии: Games Total: O/U 2.5 Over 149 по 0.536\n— Over: nascent1134513 65 шт по 0.801–0.801 ($52)\n— Under: Jimmyman132 127 шт по 0.580–0.610 ($75); в событии: Games Total: O/U 2.5 Under 127 по 0.590, Counter-Strike: 5star vs Wept Xyloid Mel 5star 50 по 0.940, Counter-Strike: 5star vs Wept Xyloid Mel Wept Xyloid Melancholy 211 по 0.531\n— Under: yishiwucheng 129 шт по 0.510–0.760 ($67); в событии: Counter-Strike: 5star vs Wept Xyloid Mel 5star 5,458 по 0.694, Games Total: O/U 2.5 Over 199 по 0.452, Counter-Strike: 5star vs Wept Xyloid Mel Wept Xyloid Melancholy 1,285 по 0.464\n\nОБСУЖДЕНИЕ\n— комментариев нет (или отключены)\n\nПРЕЦЕДЕНТЫ\n— Counter-Strike: ENCELADE vs POOHANK (BO3) - CCT Eu · Games Total: O/U 2.5 → Under (без диспутов)\n— Counter-Strike: yngods vs 1wing Lab (BO3) - CCT Eu · Games Total: O/U 2.5 → Under (без диспутов)\n— Counter-Strike: BoysBand vs Young27 (BO3) - CCT Eu · Games Total: O/U 2.5 → Over (без диспутов)\n\nПРОВЕРИТЬ РУКАМИ\n— открыть источник и сверить значение: https://hltv.org\n— Liquipedia/HLTV: была ли карта сыграна, примечания о форфейте/техничке\n— Discord UMA: доводы сторон, если дело у голосования"
+  }
+ ]
+}

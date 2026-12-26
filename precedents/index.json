@@ -3594,8 +3594,8 @@
   "tags": [],
   "first_seen": 1798221706,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -3634,8 +3634,8 @@
   "tags": [],
   "first_seen": 1798221706,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -3654,8 +3654,8 @@
   "tags": [],
   "first_seen": 1798221706,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -3674,8 +3674,8 @@
   "tags": [],
   "first_seen": 1798221706,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -3754,8 +3754,8 @@
   "tags": [],
   "first_seen": 1798221903,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Yes",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -3814,8 +3814,8 @@
   "tags": [],
   "first_seen": 1798222101,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Yes",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -3874,8 +3874,8 @@
   "tags": [],
   "first_seen": 1798222517,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -3914,8 +3914,8 @@
   "tags": [],
   "first_seen": 1798222712,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -3954,8 +3954,8 @@
   "tags": [],
   "first_seen": 1798223880,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Yes",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -4014,8 +4014,8 @@
   "tags": [],
   "first_seen": 1798226032,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Yes",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -4054,8 +4054,8 @@
   "tags": [],
   "first_seen": 1798230513,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Yes",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -4094,8 +4094,8 @@
   "tags": [],
   "first_seen": 1798235512,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -4162,6 +4162,28 @@
   "outcomes": [
    "Yes",
    "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8041619": {
+  "path": "data/precedents/cases/2026-12/8041619.json",
+  "q": "Games Total: O/U 2.5",
+  "event": "Counter-Strike: 5star vs Wept Xyloid Melancholy (BO3) - VOID Masters Group B",
+  "slug": "cs2-5s-wxm-2026-12-26",
+  "category": "esports",
+  "mtype": "games_total",
+  "tags": [
+   "series_score_mismatch"
+  ],
+  "first_seen": 1798269691,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Over",
+   "Under"
   ],
   "uma_vote": null,
   "seed": false
