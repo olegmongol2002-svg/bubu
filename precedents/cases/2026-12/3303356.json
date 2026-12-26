@@ -132,6 +132,16 @@
     0.7495
    ],
    "score": null
+  },
+  {
+   "ts": 1798294051,
+   "status": "disputed",
+   "disputes": 4,
+   "prices": [
+    0.0615,
+    0.9385
+   ],
+   "score": null
   }
  ],
  "comments": [],
@@ -146,5 +156,5 @@
   "by_date"
  ],
  "count_v": 2,
- "comments_tried": 1798275786
+ "comments_tried": 1798297402
 }
