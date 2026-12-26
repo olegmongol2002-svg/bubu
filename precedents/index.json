@@ -4513,5 +4513,45 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "8021952": {
+  "path": "data/precedents/cases/2026-12/8021952.json",
+  "q": "Will the highest temperature in Los Angeles be between 72°F and 73°F on December 26?",
+  "event": "Highest temperature in Los Angeles on December 26?",
+  "slug": "highest-temperature-in-los-angeles-on-december-26-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798318872,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8021342": {
+  "path": "data/precedents/cases/2026-12/8021342.json",
+  "q": "Will the highest temperature in Dallas be between 70°F and 71°F on December 26?",
+  "event": "Highest temperature in Dallas on December 26?",
+  "slug": "highest-temperature-in-dallas-on-december-26-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798319256,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }
