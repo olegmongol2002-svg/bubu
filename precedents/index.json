@@ -4491,5 +4491,27 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "8023561": {
+  "path": "data/precedents/cases/2026-12/8023561.json",
+  "q": "Emersonn: Anytime Goalscorer",
+  "event": "Ipswich Town FC vs. Brentford FC - Player Props",
+  "slug": "epl-ips-bre-2026-12-26-player-props",
+  "category": "sports",
+  "mtype": "other",
+  "tags": [
+   "last_open_market"
+  ],
+  "first_seen": 1798318094,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }

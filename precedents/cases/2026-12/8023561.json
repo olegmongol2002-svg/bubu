@@ -1,0 +1,67 @@
+{
+ "id": "8023561",
+ "condition_id": "0x019c67c15e546a33ab2e6801a171d836f0000000000000000000000000000000",
+ "question": "Emersonn: Anytime Goalscorer",
+ "event": "Ipswich Town FC vs. Brentford FC - Player Props",
+ "slug": "epl-ips-bre-2026-12-26-player-props",
+ "url": "https://polymarket.com/event/epl-ips-bre-2026-12-26-player-props",
+ "category": "sports",
+ "event_tags": [
+  "sports",
+  "games",
+  "soccer",
+  "premier-league",
+  "EPL"
+ ],
+ "market_type": "other",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "In the upcoming Premier League match between Ipswich Town FC and Brentford FC, originally scheduled for Saturday, December 26, 2026 at 10:00 AM ET (as of creation of the first market related to the event): This market will resolve to \"Yes\" if Emersonn is credited with a goal in the official match statistics, or on the official live match centre at the time resolution is triggered under the accelerated resolution terms. Otherwise, this market will resolve to \"No\". Extra time is included if played. Penalty shootouts are not included if played. Own goals do not count. If Emersonn does not start the match, this market will resolve to the last fair market price. Accelerated resolution: This market may resolve to \"Yes\" before the match has concluded once Emersonn has been credited with 2 or more goals on the official Premier League live match centre (https://www.premierleague.com/) and the most recent of those goals has stood past the next kick-off. The goal credit shown on the live match centre at the time resolution is triggered will be used; goals later re-credited to another player or ruled own goals, including changes made by a goal accreditation panel, will not be accounted for. This market may only resolve to \"No\" once the match has concluded. An outcome triggered under the accelerated resolution terms above counts as unconditionally determined under its rules, and the no-result provisions below do not apply to it. If this market's outcome was unconditionally determined under its rules by the listed resolution sources before play stopped, that outcome will stand. Otherwise, the following no-result provisions apply. If the match is canceled, delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, or is abandoned and not resumed within 48 hours of the originally scheduled date and time, this market will resolve to the last fair market price. Recognizable abbreviations, alternate or erroneous spellings, sponsor names, regional identifiers, and minor formatting differences in a team's or player's name will not affect resolution, provided the intended team or player can be clearly and uniquely identified as a participant in the listed fixture or competition. If a listed name has no reasonable connection to any participant, or could reasonably refer to more than one participant such that the intended team or player cannot be determined, this market will resolve as it would if the listed fixture had been canceled entirely; a listed participant who cannot be identified does not count as inactive or absent. The primary resolution source for this market will be official match information from Premier League (https://www.premierleague.com/), including its live match centre during the match. If the governing body or event organizers have not published final statistics within two hours of the event's conclusion, data from Flashscore may be used; if Flashscore data is unavailable, data from Sofascore may be used; if neither is available, a consensus of credible reporting may be used. Revisions to official final scores or statistics made after resolution is triggered will not be accounted for in determining the outcome. If no acceptable data is available within 24 hours of the event's conclusion, this market will resolve to the last fair market price, unless resolution was already triggered under the accelerated resolution terms above.",
+ "resolution_source": "https://www.premierleague.com/",
+ "event_start": "2026-12-26T15:00:00Z",
+ "event_end": "2026-12-26T16:56:54.96279Z",
+ "first_seen": 1798318094,
+ "timeline": [
+  {
+   "ts": 1798318094,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.1,
+    0.9
+   ],
+   "score": "0-0"
+  }
+ ],
+ "comments": [
+  {
+   "ts": 1798318094,
+   "reason": "disputes=0",
+   "items": [
+    {
+     "at": "2026-12-26T15:51",
+     "name": "Voymous",
+     "body": "Is brentford winning?"
+    }
+   ]
+  }
+ ],
+ "scanner_flags": [
+  "LAST_OPEN"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": [
+  "last_open_market"
+ ],
+ "count_v": 2,
+ "dossiers": [
+  {
+   "ts": 1798318097,
+   "text": "ДОСЬЕ\nEmersonn: Anytime Goalscorer\nIpswich Town FC vs. Brentford FC - Player Props · цена 0.1\nhttps://polymarket.com/event/epl-ips-bre-2026-12-26-player-props\n\nПРАВИЛА\n— источник: If this market's outcome was unconditionally determined under its rules by the listed resolution sources before play stopped, that outcome will stand.\n— момент: In the upcoming Premier League match between Ipswich Town FC and Brentford FC, originally scheduled for Saturday, December 26, 2026 at 10:00 AM ET (as of creation of the first market related to the event): This market will resolve to \"Yes\" if Emersonn is credi\n— 50-50 / цена: If Emersonn does not start the match, this market will resolve to the last fair market price. / If no acceptable data is available within 24 hours of the event's conclusion, this market will resolve to the last fair market price, unless\n— ошибки: Revisions to official final scores or statistics made after resolution is triggered will not be accounted for in determining the outcome.\n\nСТАТУС UMA\n— сейчас -; предложений 0, диспутов 0\n\nСОБЫТИЕ\n— закрыт: Vitaly Janelt: Anytime Goalscorer → No\n— закрыт: Keane Lewis-Potter: Anytime Goalscorer → No\n— закрыт: Igor Thiago: Anytime Goalscorer → No\n— закрыт: Dango Ouattara: Anytime Goalscorer → No\n— закрыт: Vitaly Janelt: 2+ goals → No\n— закрыт: Vitaly Janelt: 3+ goals → No\n— открыт: Julio César Enciso: Anytime Goalscorer (0.0005), статус -\n— открыт: Julio César Enciso: 2+ goals (0.0005), статус -\n— открыт: Julio César Enciso: 3+ goals (0.0005), статус -\n— открыт: Emersonn: 2+ goals (0.0005), статус -\n\nДЕНЬГИ ЗА СУТКИ\n— сделок за 24ч: 28\n— No: 0055501 5,445 шт по 0.940–0.995 ($5,368); в событии: Emersonn: Anytime Goalscorer No 5,445 по 0.986, Emersonn: Anytime Goalscorer Yes 1,503 по 0.198, Julio César Enciso: Anytime Goalscorer Yes 4 по 0.260\n— No: asf2q 4,640 шт по 0.999–0.999 ($4,635); в событии: Emersonn: Anytime Goalscorer No 4,650 по 0.999\n— No: zaeda 1,044 шт по 0.760–0.899 ($871)\n\nОБСУЖДЕНИЕ\n— 12-26T15:51 Voymous: Is brentford winning?\n\nПРЕЦЕДЕНТЫ\n— China Open, Qualification: Jiaqi Wang vs Zhuoxuan  · China Open, Qualification: Jiaqi Wang vs Zhuo → 50-50 (диспутов 3)\n— LoL: KaBuM! Ilha das Lendas vs Golden Lions (BO5)  · LoL: KaBuM! Ilha das Lendas vs Golden Lions - → 50-50 (диспутов 2)\n— Counter-Strike: EXODIA vs Yawara Esports (BO3) - E · Counter-Strike: EXODIA vs Yawara Esports (BO3 → 50-50 (диспутов 2)\n\nПРОВЕРИТЬ РУКАМИ\n— открыть источник и сверить значение: https://www.premierleague.com/\n— Discord UMA: доводы сторон, если дело у голосования"
+  }
+ ]
+}
