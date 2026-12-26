@@ -1,0 +1,53 @@
+{
+ "id": "8043599",
+ "condition_id": "0x01f96014fa207c5b57c5e7f6eedbf34d05000000000000000000000000000000",
+ "question": "Dota 2: NS Club vs Stariy Bog Club - Game 1 Winner",
+ "event": "Dota 2: NS Club vs Stariy Bog Club (BO3) - Winline Star Series Playoffs",
+ "slug": "dota2-nsclub-stariy-2026-12-26",
+ "url": "https://polymarket.com/event/dota2-nsclub-stariy-2026-12-26",
+ "category": "esports",
+ "event_tags": [
+  "esports",
+  "dota-2",
+  "games",
+  "sports"
+ ],
+ "market_type": "map_winner",
+ "outcomes": [
+  "NS Club",
+  "Stariy Bog Club"
+ ],
+ "rules": "This market refers to the Dota 2 Lower Bracket Semifinal match between NS Club and Stariy Bog Club in the Winline Star Series Playoffs, originally scheduled for December 26, 2026 at 11:00 AM ET.\n\nThis market will resolve to \"NS Club\" if NS Club win Game 1 against Stariy Bog Club.\n\nThis market will resolve to \"Stariy Bog Club\" if Stariy Bog Club win Game 1 against NS Club.\n\nIf Game 1 is not played, including because the match is canceled or forfeited before it begins (including by disqualification) or is decided before Game 1, this market will resolve to the last fair market price.\n\nIf the match is postponed, it must be rescheduled to a start time on or before January 9, 2027 at 11:59 PM ET (two weeks after the originally scheduled start of December 26, 2026 at 11:00 AM ET). If, by that deadline, the most recently announced rescheduled start time is on or before the deadline, this market resolves based on the result of the match as played. Otherwise, this market resolves to the last fair market price, regardless of whether the match is subsequently played.\n\nIf Game 1 is delayed, suspended or otherwise rescheduled after it begins and is not resumed and completed on or before that deadline, this market will resolve to the last fair market price.\n\nGame 1 is considered to have begun once the game clock starts in Game 1, after the pick and ban phase. A forfeiture during the pick and ban phase counts as a forfeiture before Game 1 begins.\n\nA game that ends because a team concedes (for example, by typing “gg” and leaving the game) counts as a completed game won by the other team.\n\nIf Game 1 is remade, this market will resolve based on the winner in the remade game only. If Game 1 is paused and resumed, or restored from a saved game state, it counts as the same game, and the final result of the resumed or restored game counts.\n\nIf Game 1 begins but is not completed, and one team wins Game 1 due to the opponent’s forfeiture, disqualification, or walkover, this market will resolve to the team who wins Game 1, unless the forfeiture or disqualification is because of an integrity violation or an ineligible player or roster, in which case this market will resolve to the last fair market price. A forfeiture or disqualification after Game 1 is completed does not change this market.\n\nThe primary resolution source for this market will be official information from https://www.dotabuff.com. If https://www.dotabuff.com has not published final results, this market will resolve based on a consensus of credible sources, including video evidence.\n\nHowever, if, within two hours after the conclusion of the match and before this market is resolved, the tournament administrator announces a result, disqualification, void, award, or other ruling that contradicts https://www.dotabuff.com, the tournament administrator’s ruling will take precedence, and this market will resolve according to these rules based on that ruling.\n\nServer or match platforms do not qualify as tournament administrators.\n\nAny result, disqualification, void, or other ruling announced by the tournament administrator more than two hours after the conclusion of the match, or after this market is resolved, will not be considered.\n\nIn cases where a team’s listed name includes minor discrepancies from the resolution source, this market will resolve based on the underlying real-world match rather than exact name matching. Recognizable abbreviations, alternate or erroneous spellings, sponsor tags, affiliate or academy designations, regional identifiers, and minor formatting differences will be treated as referring to the same team, provided the intended team can be clearly and uniquely identified within the relevant competition. If a listed team name has no reasonable connection to any participating team, or if it matches or could reasonably refer to another team in the same competition such that the intended team cannot be unambiguously determined, this market will resolve to the last fair market price.",
+ "resolution_source": "https://www.dotabuff.com",
+ "event_start": "2026-12-26T13:55:00Z",
+ "event_end": "2026-12-26T19:55:00Z",
+ "first_seen": 1798294014,
+ "timeline": [
+  {
+   "ts": 1798294014,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.595,
+    0.405
+   ],
+   "score": "000-000|1-0|Bo3"
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "FORFEIT"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": [],
+ "count_v": 2,
+ "comments_tried": 1798294014,
+ "dossiers": [
+  {
+   "ts": 1798294018,
+   "text": "ДОСЬЕ\nDota 2: NS Club vs Stariy Bog Club - Game 1 Winner\nDota 2: NS Club vs Stariy Bog Club (BO3) - Winline Star Series Playoffs · цена 0.595\nhttps://polymarket.com/event/dota2-nsclub-stariy-2026-12-26\n\nПРАВИЛА\n— источник: The primary resolution source for this market will be official information from https://www.dotabuff.com.\n— момент: However, if, within two hours after the conclusion of the match and before this market is resolved, the tournament administrator announces a result, disqualification, void, award, or other ruling that contradicts https://www.dotabuff.com, the tournament admini\n— 50-50 / цена: If Game 1 begins but is not completed, and one team wins Game 1 due to the opponent’s forfeiture, disqualification, or walkover, this market / If Game 1 is delayed, suspended or otherwise rescheduled after it begins and is not resumed and completed on or befor\n— форфейт: A forfeiture during the pick and ban phase counts as a forfeiture before Game 1 begins.\n\nСТАТУС UMA\n— сейчас -; предложений 0, диспутов 0\n\nКАРТЫ (PANDASCORE)\n— карта 1 ФОРФЕЙТ → NS Club, 1 мин\n— победитель карты 1, отданной форфейтом: в CS2 такие почти всегда закрывали 50-50 (51 из 53)\n\nСОБЫТИЕ\n— открыт: Dota 2: NS Club vs Stariy Bog Club - Game 2 Winner (0.62), статус -\n— открыт: Dota 2: NS Club vs Stariy Bog Club (BO3) - Winline Star Series Playoff (0.77), статус -\n— открыт: Games Total: O/U 2.5 (0.26), статус -\n\nДЕНЬГИ ЗА СУТКИ\n— сделок за 24ч: 27\n— NS Club: allornothing8 498 шт по 0.582–0.582 ($290)\n— NS Club: laIaIalala 121 шт по 0.627–0.627 ($76); в событии: Dota 2: NS Club vs Stariy Bog Club (BO3) NS Club 112 по 0.714\n\nОБСУЖДЕНИЕ\n— комментариев нет (или отключены)\n\nПРЕЦЕДЕНТЫ\n— LoL: KaBuM! Ilha das Lendas vs Golden Lions (BO5)  · LoL: KaBuM! Ilha das Lendas vs Golden Lions - → 50-50 (диспутов 2)\n— Dota 2: potn9ki vs oveA (BO3) - Esports Pro Circui · Dota 2: potn9ki vs oveA - Game 2 Winner → potn9ki (диспутов 2)\n— Counter-Strike: METANOIA WOLVES vs largadosypelado · Map Handicap: LDP (-1.5) vs METANOIA WOLVES ( → largadosypelados (диспутов 2)\n\nПРОВЕРИТЬ РУКАМИ\n— открыть источник и сверить значение: https://www.dotabuff.com\n— Liquipedia/HLTV: была ли карта сыграна, примечания о форфейте/техничке\n— Discord UMA: доводы сторон, если дело у голосования"
+  }
+ ]
+}

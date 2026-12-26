@@ -4209,5 +4209,25 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "8043599": {
+  "path": "data/precedents/cases/2026-12/8043599.json",
+  "q": "Dota 2: NS Club vs Stariy Bog Club - Game 1 Winner",
+  "event": "Dota 2: NS Club vs Stariy Bog Club (BO3) - Winline Star Series Playoffs",
+  "slug": "dota2-nsclub-stariy-2026-12-26",
+  "category": "esports",
+  "mtype": "map_winner",
+  "tags": [],
+  "first_seen": 1798294014,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "NS Club",
+   "Stariy Bog Club"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }
