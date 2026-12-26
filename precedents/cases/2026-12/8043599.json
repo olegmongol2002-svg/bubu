@@ -65,6 +65,27 @@
      "body": "There’s a precedent on Dec 16, Team Synapse vs CyberHero. Game 1 was forfeited, and Dotabuff also listed the only game played as Game 1. Yet Polymarket resolved Game 1 at LFMP (32/68) and Game 2 as a CyberHero win."
     }
    ]
+  },
+  {
+   "ts": 1798329586,
+   "reason": "close",
+   "items": [
+    {
+     "at": "2026-12-26T16:36",
+     "name": "er1cTrumpIsAB0ardM3mberAtP0ly",
+     "body": "YES 223 12/26/26 8:00am start time. Threw first game look at the draft."
+    },
+    {
+     "at": "2026-12-26T15:20",
+     "name": "superior3030",
+     "body": "And how so is my bet going down lol, this is a joke. Even dota2buff graded it as game 1."
+    },
+    {
+     "at": "2026-12-26T15:44",
+     "name": "jup11",
+     "body": "There’s a precedent on Dec 16, Team Synapse vs CyberHero. Game 1 was forfeited, and Dotabuff also listed the only game played as Game 1. Yet Polymarket resolved Game 1 at LFMP (32/68) and Game 2 as a CyberHero win."
+    }
+   ]
   }
  ],
  "scanner_flags": [
@@ -73,7 +94,23 @@
  ],
  "max_disputes": 0,
  "price_at_first_dispute": null,
- "final": null,
+ "final": {
+  "winner": "0.63/0.37",
+  "prices": [
+   0.63,
+   0.37
+  ],
+  "closed_time": "2026-12-26 23:58:47.122446+00",
+  "resolved_by": "0x0A0a0A0A8B00C51b7D810501b03F230028C04a87",
+  "auto": true,
+  "disputes": 0,
+  "dvm": false,
+  "hours_end_to_close": 4.1,
+  "last_open_prices": [
+   0.625,
+   0.375
+  ]
+ },
  "tags": [
   "last_open_market"
  ],

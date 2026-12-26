@@ -4222,8 +4222,8 @@
   ],
   "first_seen": 1798294014,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "0.63/0.37",
   "price_at_first_dispute": null,
   "outcomes": [
    "NS Club",
