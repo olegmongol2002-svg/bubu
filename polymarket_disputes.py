@@ -191,8 +191,12 @@ def series_consistent(maps_part, a, b, bo):
     или побед по картам больше, чем в счёте серии.
     """
     maps = [x.strip() for x in maps_part.split(",") if x.strip()]
+    while len(maps) > a + b and maps[-1].upper() == "NA":
+        maps.pop()  # «13-2,13-11,NA» при 2-0: до третьей карты просто не дошло
     if not maps or all(re.fullmatch(r"0+-0+", x) for x in maps):
         return True  # по картам данных нет (бывает '000-000')
+    if "missing" in maps:
+        return False  # счёт карты ещё не пришёл (или его не было)
     need = bo // 2 + 1 if bo else max(a, b)
     wa = wb = 0
     for i, x in enumerate(maps):
@@ -275,8 +279,12 @@ def score_mismatch(e, now=None):
     if series_consistent(parts[0], a, b, int(bo.group(1)) if bo else None):
         return None
     finished = parse_time(e.get("finishedTimestamp"))
-    if finished and now - finished < dt.timedelta(minutes=30):
+    over = finished or (max(closed) if closed else None)
+    start = parse_time(e.get("startTime"))
+    if over and now - over < dt.timedelta(minutes=30):
         return None  # счёт ещё может обновиться
+    if not over and "missing" in parts[0] and start and now - start < dt.timedelta(hours=6):
+        return None  # матч только что кончился, рынок серии ещё не закрыт — ждём счёт карты
     return (f"счёт по картам ({parts[0]}) не сходится со счётом серии {a}-{b}"
             " — бывает при технической карте (фора из верхней сетки), переигровке или ошибке в данных")
 
