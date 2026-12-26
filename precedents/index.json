@@ -2619,8 +2619,8 @@
   "tags": [],
   "first_seen": 1798009157,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "50-50",
   "price_at_first_dispute": null,
   "outcomes": [
    "Kennesaw State Owls",
