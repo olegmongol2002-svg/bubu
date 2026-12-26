@@ -104,6 +104,26 @@
     0.16
    ],
    "score": null
+  },
+  {
+   "ts": 1798246864,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.7,
+    0.3
+   ],
+   "score": null
+  },
+  {
+   "ts": 1798247051,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.885,
+    0.115
+   ],
+   "score": null
   }
  ],
  "comments": [],
