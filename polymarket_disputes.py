@@ -1012,7 +1012,10 @@ def add_pandascore(events, findings, now, min_profit=100):
         findings.append(finding("FORFEIT", e, m, f"{hint}. Цена {outs[0]} {p0:.3f}"
                                 + (f"; купить: {', '.join(buy)}" if buy else "")
                                 + (f"; ещё рынков под вопросом: {len(hits) - 1}" if len(hits) > 1 else ""),
-                                skip_precedents=PS.counted_by_rules(m, match)))
+                                # прецеденты 50-50 на карты — по старым правилам, новым они противоречат
+                                skip_precedents=PS.counted_by_rules(m, match) or bool(
+                                    re.search(r"(Map|Game) \d+ Winner", m.get("question") or "")
+                                    and PS.unplayed_rule(m) == "fair")))
     for f in findings:
         if f["event"] in by_title and f["kind"] in ("FORFEIT", "SCORE_MISMATCH", "LAST_OPEN", "DISPUTED"):
             f["msg"] = f["msg"].rstrip(" .") + f". Карты (PandaScore): {by_title[f['event']]}"

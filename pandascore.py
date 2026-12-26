@@ -155,6 +155,9 @@ def market_hint(m, match):
     if a:
         if int(a[1]) not in ff:
             return None
+        if unplayed_rule(m) == "fair":
+            return (f"карту {a[1]} отдали форфейтом: если она не началась, по правилам рынок закроют по последней "
+                    "справедливой цене (в декабре так закрыли 3 из 3), если началась — победой того, кому её отдали")
         return f"победитель карты {a[1]}, отданной форфейтом: в CS2 такие почти всегда закрывали 50-50 (51 из 53)"
     line = re.search(r"^(?:Games|Maps) Total.*?(\d+\.5)", q)
     handicap = re.match(r"(?:Map|Game) Handicap", q)
