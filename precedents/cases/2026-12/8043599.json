@@ -46,12 +46,15 @@
  ],
  "comments": [],
  "scanner_flags": [
-  "FORFEIT"
+  "FORFEIT",
+  "LAST_OPEN"
  ],
  "max_disputes": 0,
  "price_at_first_dispute": null,
  "final": null,
- "tags": [],
+ "tags": [
+  "last_open_market"
+ ],
  "count_v": 2,
  "comments_tried": 1798294014,
  "dossiers": [

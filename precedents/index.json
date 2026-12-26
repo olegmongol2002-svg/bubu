@@ -4217,7 +4217,9 @@
   "slug": "dota2-nsclub-stariy-2026-12-26",
   "category": "esports",
   "mtype": "map_winner",
-  "tags": [],
+  "tags": [
+   "last_open_market"
+  ],
   "first_seen": 1798294014,
   "disputes": 0,
   "closed": false,
@@ -4339,6 +4341,146 @@
   "mtype": "other",
   "tags": [],
   "first_seen": 1798309640,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8021363": {
+  "path": "data/precedents/cases/2026-12/8021363.json",
+  "q": "Will the highest temperature in Miami be between 76°F and 77°F on December 26?",
+  "event": "Highest temperature in Miami on December 26?",
+  "slug": "highest-temperature-in-miami-on-december-26-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798310228,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8021950": {
+  "path": "data/precedents/cases/2026-12/8021950.json",
+  "q": "Will the highest temperature in Los Angeles be between 68°F and 69°F on December 26?",
+  "event": "Highest temperature in Los Angeles on December 26?",
+  "slug": "highest-temperature-in-los-angeles-on-december-26-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798310621,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8021362": {
+  "path": "data/precedents/cases/2026-12/8021362.json",
+  "q": "Will the highest temperature in Miami be between 74°F and 75°F on December 26?",
+  "event": "Highest temperature in Miami on December 26?",
+  "slug": "highest-temperature-in-miami-on-december-26-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798310816,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8021343": {
+  "path": "data/precedents/cases/2026-12/8021343.json",
+  "q": "Will the highest temperature in Dallas be between 72°F and 73°F on December 26?",
+  "event": "Highest temperature in Dallas on December 26?",
+  "slug": "highest-temperature-in-dallas-on-december-26-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798311626,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8021386": {
+  "path": "data/precedents/cases/2026-12/8021386.json",
+  "q": "Will the highest temperature in Austin be between 76°F and 77°F on December 26?",
+  "event": "Highest temperature in Austin on December 26?",
+  "slug": "highest-temperature-in-austin-on-december-26-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798312218,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8021341": {
+  "path": "data/precedents/cases/2026-12/8021341.json",
+  "q": "Will the highest temperature in Dallas be between 68°F and 69°F on December 26?",
+  "event": "Highest temperature in Dallas on December 26?",
+  "slug": "highest-temperature-in-dallas-on-december-26-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798313414,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8021352": {
+  "path": "data/precedents/cases/2026-12/8021352.json",
+  "q": "Will the highest temperature in Atlanta be between 54°F and 55°F on December 26?",
+  "event": "Highest temperature in Atlanta on December 26?",
+  "slug": "highest-temperature-in-atlanta-on-december-26-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798313610,
   "disputes": 0,
   "closed": false,
   "winner": null,
