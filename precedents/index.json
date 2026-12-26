@@ -3834,8 +3834,8 @@
   "tags": [],
   "first_seen": 1798222319,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -3894,8 +3894,8 @@
   "tags": [],
   "first_seen": 1798222517,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Yes",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -4113,6 +4113,48 @@
   "mtype": "other",
   "tags": [],
   "first_seen": 1798238358,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8034207": {
+  "path": "data/precedents/cases/2026-12/8034207.json",
+  "q": "Counter-Strike: Lynn Vision vs Morningstar - Map 2 Winner",
+  "event": "Counter-Strike: Lynn Vision vs Morningstar (BO3) - VOID Masters Group A",
+  "slug": "cs2-lvg-mornin-2026-12-25",
+  "category": "esports",
+  "mtype": "map_winner",
+  "tags": [
+   "series_score_mismatch"
+  ],
+  "first_seen": 1798261216,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Lynn Vision",
+   "Morningstar"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7348619": {
+  "path": "data/precedents/cases/2026-12/7348619.json",
+  "q": "Will it snow in Philadelphia on Christmas 2026?",
+  "event": "Where will it snow on Christmas 2026?",
+  "slug": "where-will-it-snow-on-christmas-2026",
+  "category": "snow",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798263665,
   "disputes": 0,
   "closed": false,
   "winner": null,
