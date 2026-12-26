@@ -191,8 +191,12 @@ def series_consistent(maps_part, a, b, bo):
     или побед по картам больше, чем в счёте серии.
     """
     maps = [x.strip() for x in maps_part.split(",") if x.strip()]
+    while len(maps) > a + b and maps[-1].upper() == "NA":
+        maps.pop()  # «13-2,13-11,NA» при 2-0: до третьей карты просто не дошло
     if not maps or all(re.fullmatch(r"0+-0+", x) for x in maps):
         return True  # по картам данных нет (бывает '000-000')
+    if "missing" in maps:
+        return False  # счёт карты ещё не пришёл (или его не было)
     need = bo // 2 + 1 if bo else max(a, b)
     wa = wb = 0
     for i, x in enumerate(maps):
@@ -275,10 +279,24 @@ def score_mismatch(e, now=None):
     if series_consistent(parts[0], a, b, int(bo.group(1)) if bo else None):
         return None
     finished = parse_time(e.get("finishedTimestamp"))
-    if finished and now - finished < dt.timedelta(minutes=30):
+    over = finished or (max(closed) if closed else None)
+    if not finished and "missing" in parts[0] and e.get("_ended_seen"):
+        # время конца неизвестно: ждём счёт карты с момента, когда сами увидели конец, даже если серия ещё открыта
+        seen = dt.datetime.fromtimestamp(e["_ended_seen"], dt.timezone.utc)
+        over = min(over, seen) if over else seen
+    if over and now - over < dt.timedelta(minutes=30):
         return None  # счёт ещё может обновиться
     return (f"счёт по картам ({parts[0]}) не сходится со счётом серии {a}-{b}"
             " — бывает при технической карте (фора из верхней сетки), переигровке или ошибке в данных")
+
+
+def mark_ended(events, state, now):
+    """Запомнить, когда впервые увидели конец матча со счётом карты «missing»: Polymarket это время даёт не всегда."""
+    ts, seen = int(now.timestamp()), state.setdefault("ended_seen", {})
+    for e in events:
+        if e.get("ended") and "missing" in (e.get("score") or ""):
+            e["_ended_seen"] = seen.setdefault(str(e.get("id")), ts)
+    state["ended_seen"] = {k: t for k, t in seen.items() if ts - t < 14 * 86400}
 
 
 def parse_score(e):
@@ -1304,7 +1322,7 @@ def dedupe(findings):
     return out
 
 
-def scan(a):
+def scan(a, state=None):
     now = dt.datetime.now(dt.timezone.utc)
     events = []
     if a.slug:
@@ -1326,6 +1344,8 @@ def scan(a):
             for part in ex.map(lambda j: fetch_events(j[0], j[1], j[2], tag_id=j[3], by=j[4]), jobs):
                 events += part
         events = list({str(e.get("id")): e for e in events}.values())
+    if state is not None:
+        mark_ended(events, state, now)
     findings = []
     for e in events:
         findings += analyze_event(e, a, now)
@@ -1662,12 +1682,12 @@ def main():
     if a.telegram and not a.dry_run and not (os.environ.get("TELEGRAM_BOT_TOKEN") and os.environ.get("TELEGRAM_CHAT_ID")):
         ap.error("для --telegram задай TELEGRAM_BOT_TOKEN и TELEGRAM_CHAT_ID")
 
-    events, findings = scan(a)
+    # при разовом запуске без состояния ждать нечего: показываем всё сразу
+    state = load_state(a.state) if a.discover or a.telegram or a.dry_run else None
+    events, findings = scan(a, state if a.telegram or a.dry_run else None)
     if a.precedents:
         attach_precedents(a, events, findings)
-    state = None
     if a.discover:
-        state = load_state(a.state)
         hunters = discover(a, state, events, dt.datetime.now(dt.timezone.utc))
         findings += [f for f in hunters if not a.kinds or f["kind"] in a.kinds]
         if not (a.telegram or a.dry_run):
