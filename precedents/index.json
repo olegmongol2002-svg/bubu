@@ -3614,8 +3614,8 @@
   "tags": [],
   "first_seen": 1798221706,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -3794,8 +3794,8 @@
   "tags": [],
   "first_seen": 1798222101,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -3974,8 +3974,8 @@
   "tags": [],
   "first_seen": 1798224292,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Yes",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -4136,8 +4136,8 @@
   ],
   "first_seen": 1798261216,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Lynn Vision",
   "price_at_first_dispute": null,
   "outcomes": [
    "Lynn Vision",
