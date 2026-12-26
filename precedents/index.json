@@ -3694,8 +3694,8 @@
   "tags": [],
   "first_seen": 1798221706,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -3714,8 +3714,8 @@
   "tags": [],
   "first_seen": 1798221706,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -3734,8 +3734,8 @@
   "tags": [],
   "first_seen": 1798221706,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Yes",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -3774,8 +3774,8 @@
   "tags": [],
   "first_seen": 1798221903,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Yes",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -4074,8 +4074,8 @@
   "tags": [],
   "first_seen": 1798234573,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -4180,6 +4180,28 @@
   "disputes": 0,
   "closed": true,
   "winner": "Under",
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Over",
+   "Under"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8048936": {
+  "path": "data/precedents/cases/2026-12/8048936.json",
+  "q": "Games Total: O/U 2.5",
+  "event": "Counter-Strike: DQZS vs Kaleido Gaming (BO3) - VOID Masters Group A",
+  "slug": "cs2-dqzs-kg-2026-12-26",
+  "category": "esports",
+  "mtype": "games_total",
+  "tags": [
+   "series_score_mismatch"
+  ],
+  "first_seen": 1798276566,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
   "price_at_first_dispute": null,
   "outcomes": [
    "Over",
