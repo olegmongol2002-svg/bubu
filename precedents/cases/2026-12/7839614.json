@@ -61,6 +61,16 @@
     0.1215
    ],
    "score": "16-6"
+  },
+  {
+   "ts": 1798405566,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.991,
+    0.009
+   ],
+   "score": "16-6"
   }
  ],
  "comments": [],
@@ -69,8 +79,24 @@
  ],
  "max_disputes": 0,
  "price_at_first_dispute": null,
- "final": null,
+ "final": {
+  "winner": "Panthers",
+  "prices": [
+   1.0,
+   0.0
+  ],
+  "closed_time": "2026-12-27 21:32:44.120239+00",
+  "resolved_by": "0x0A0a0A0A8B00C51b7D810501b03F230028C04a87",
+  "auto": true,
+  "disputes": 0,
+  "dvm": false,
+  "hours_end_to_close": 16.5,
+  "last_open_prices": [
+   0.991,
+   0.009
+  ]
+ },
  "tags": [],
  "count_v": 2,
- "comments_tried": 1798402444
+ "comments_tried": 1798407356
 }
