@@ -4617,5 +4617,45 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "7788302": {
+  "path": "data/precedents/cases/2026-12/7788302.json",
+  "q": "Buccaneers vs. Falcons",
+  "event": "Buccaneers vs. Falcons",
+  "slug": "nfl-tb-atl-2026-12-27",
+  "category": "sports",
+  "mtype": "moneyline",
+  "tags": [],
+  "first_seen": 1798369319,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Buccaneers",
+   "Falcons"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7788312": {
+  "path": "data/precedents/cases/2026-12/7788312.json",
+  "q": "Panthers vs. Steelers",
+  "event": "Panthers vs. Steelers",
+  "slug": "nfl-car-pit-2026-12-27",
+  "category": "sports",
+  "mtype": "moneyline",
+  "tags": [],
+  "first_seen": 1798369319,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Panthers",
+   "Steelers"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }
