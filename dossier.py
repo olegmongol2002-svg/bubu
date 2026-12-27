@@ -25,6 +25,7 @@ import sys
 import time
 import urllib.request
 
+import oracle as OR
 import pandascore as PS
 from precedents import count_runs
 
@@ -232,8 +233,27 @@ def event_positions(wallet, slug):
     return out
 
 
+def oracle_section(m):
+    """Новые рынки: кто что предложил и кто оспорил, уже собрано в oracle.py."""
+    o, out = m["_oracle"], []
+    cur = o["current"] or {}
+    for d in o["disputes"]:
+        out.append(f"{OR._when(d['ts'])} UTC {who(d['by'])} предлагал «{OR.outcome(d['price'], cur.get('names') or {})}», "
+                   f"оспорил {who(d['disputer'])}")
+    out += OR.history(m)[len(o["disputes"]):]
+    try:
+        head = int(rpc("eth_blockNumber", []), 16)
+        for w in list(dict.fromkeys(d["disputer"] for d in o["disputes"]))[:3]:
+            out.append(f"спорщик {short(w)}: " + wallet_profile(w, head))
+    except Exception as ex:
+        out.append(f"узел Polygon недоступен ({str(ex)[:60]})")
+    return out
+
+
 def onchain_section(m, days=3):
     """Диспуты через события адаптера UMA: в транзакции диспута есть DisputePrice (предложивший и спорщик)."""
+    if m.get("_oracle"):
+        return oracle_section(m)
     adapter = (m.get("resolvedBy") or "").lower()
     keys = {k[2:].lower() for k in (m.get("questionID"), m.get("negRiskRequestID"), m.get("requestId")) if k}
     if not adapter or not keys:
