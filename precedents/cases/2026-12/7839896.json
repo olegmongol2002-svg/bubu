@@ -1,0 +1,46 @@
+{
+ "id": "7839896",
+ "condition_id": "0x017f7aee2943d35885627f7cefc8f04866000000000000000000000000000000",
+ "question": "Spread: Buccaneers (-6.5)",
+ "event": "Buccaneers vs. Falcons",
+ "slug": "nfl-tb-atl-2026-12-27",
+ "url": "https://polymarket.com/event/nfl-tb-atl-2026-12-27",
+ "category": "sports",
+ "event_tags": [
+  "sports",
+  "nfl",
+  "games"
+ ],
+ "market_type": "spread",
+ "outcomes": [
+  "Buccaneers",
+  "Falcons"
+ ],
+ "rules": "In the upcoming NFL football game between Buccaneers and Falcons, originally scheduled for Sunday, December 27, 2026 at 12:00 AM ET (as of creation of the first market related to the event):\n\nThis market will resolve to \"Buccaneers\" if the Buccaneers win the game by 7 or more points.\n\nOtherwise, this market will resolve to \"Falcons\".\n\nOvertime is included if played.\n\nIf this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand. Otherwise, the following no-result provisions apply. If the game is canceled, does not start by Tuesday, December 29, 2026, 11:59 PM ET, or is abandoned with no official result by that time, this market will resolve 50-50.",
+ "resolution_source": "https://www.nfl.com/scores",
+ "event_start": "2026-12-27T18:00:00Z",
+ "event_end": "2026-12-27T05:00:00Z",
+ "first_seen": 1798402058,
+ "timeline": [
+  {
+   "ts": 1798402058,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.885,
+    0.115
+   ],
+   "score": "23-9"
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "CONTESTED"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": [],
+ "count_v": 2,
+ "comments_tried": 1798402058
+}

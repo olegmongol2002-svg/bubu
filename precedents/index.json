@@ -4690,8 +4690,8 @@
   ],
   "first_seen": 1798391950,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "0.22/0.78",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -5196,6 +5196,228 @@
   "outcomes": [
    "Buccaneers",
    "Falcons"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7839893": {
+  "path": "data/precedents/cases/2026-12/7839893.json",
+  "q": "Spread: Buccaneers (-3.5)",
+  "event": "Buccaneers vs. Falcons",
+  "slug": "nfl-tb-atl-2026-12-27",
+  "category": "sports",
+  "mtype": "spread",
+  "tags": [],
+  "first_seen": 1798398941,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Buccaneers",
+   "Falcons"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8033407": {
+  "path": "data/precedents/cases/2026-12/8033407.json",
+  "q": "Will the highest temperature in San Francisco be between 58°F and 59°F on December 27?",
+  "event": "Highest temperature in San Francisco on December 27?",
+  "slug": "highest-temperature-in-san-francisco-on-december-27-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798399146,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7839892": {
+  "path": "data/precedents/cases/2026-12/7839892.json",
+  "q": "Spread: Buccaneers (-2.5)",
+  "event": "Buccaneers vs. Falcons",
+  "slug": "nfl-tb-atl-2026-12-27",
+  "category": "sports",
+  "mtype": "spread",
+  "tags": [],
+  "first_seen": 1798399725,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Buccaneers",
+   "Falcons"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8032638": {
+  "path": "data/precedents/cases/2026-12/8032638.json",
+  "q": "Will the highest temperature in Austin be between 64°F and 65°F on December 27?",
+  "event": "Highest temperature in Austin on December 27?",
+  "slug": "highest-temperature-in-austin-on-december-27-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798400304,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8033387": {
+  "path": "data/precedents/cases/2026-12/8033387.json",
+  "q": "Will the highest temperature in Denver be between 52°F and 53°F on December 27?",
+  "event": "Highest temperature in Denver on December 27?",
+  "slug": "highest-temperature-in-denver-on-december-27-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798400497,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8037942": {
+  "path": "data/precedents/cases/2026-12/8037942.json",
+  "q": "Matheus Cunha: Anytime Goalscorer",
+  "event": "Manchester United FC vs. Nottingham Forest FC - Player Props",
+  "slug": "epl-mun-not-2026-12-27-player-props",
+  "category": "sports",
+  "mtype": "other",
+  "tags": [
+   "last_open_market"
+  ],
+  "first_seen": 1798400885,
+  "disputes": 0,
+  "closed": true,
+  "winner": "0.3/0.7",
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7839897": {
+  "path": "data/precedents/cases/2026-12/7839897.json",
+  "q": "Spread: Buccaneers (-7.5)",
+  "event": "Buccaneers vs. Falcons",
+  "slug": "nfl-tb-atl-2026-12-27",
+  "category": "sports",
+  "mtype": "spread",
+  "tags": [],
+  "first_seen": 1798401285,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Buccaneers",
+   "Falcons"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7839895": {
+  "path": "data/precedents/cases/2026-12/7839895.json",
+  "q": "Spread: Buccaneers (-5.5)",
+  "event": "Buccaneers vs. Falcons",
+  "slug": "nfl-tb-atl-2026-12-27",
+  "category": "sports",
+  "mtype": "spread",
+  "tags": [],
+  "first_seen": 1798401672,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Buccaneers",
+   "Falcons"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7839896": {
+  "path": "data/precedents/cases/2026-12/7839896.json",
+  "q": "Spread: Buccaneers (-6.5)",
+  "event": "Buccaneers vs. Falcons",
+  "slug": "nfl-tb-atl-2026-12-27",
+  "category": "sports",
+  "mtype": "spread",
+  "tags": [],
+  "first_seen": 1798402058,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Buccaneers",
+   "Falcons"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7839613": {
+  "path": "data/precedents/cases/2026-12/7839613.json",
+  "q": "Spread: Panthers (-2.5)",
+  "event": "Panthers vs. Steelers",
+  "slug": "nfl-car-pit-2026-12-27",
+  "category": "sports",
+  "mtype": "spread",
+  "tags": [],
+  "first_seen": 1798402251,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Panthers",
+   "Steelers"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7839614": {
+  "path": "data/precedents/cases/2026-12/7839614.json",
+  "q": "Spread: Panthers (-3.5)",
+  "event": "Panthers vs. Steelers",
+  "slug": "nfl-car-pit-2026-12-27",
+  "category": "sports",
+  "mtype": "spread",
+  "tags": [],
+  "first_seen": 1798402444,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Panthers",
+   "Steelers"
   ],
   "uma_vote": null,
   "seed": false

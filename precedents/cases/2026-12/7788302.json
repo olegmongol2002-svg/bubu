@@ -91,6 +91,46 @@
     0.075
    ],
    "score": "13-3"
+  },
+  {
+   "ts": 1798398941,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.945,
+    0.055
+   ],
+   "score": "20-3"
+  },
+  {
+   "ts": 1798399532,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.935,
+    0.065
+   ],
+   "score": "20-6"
+  },
+  {
+   "ts": 1798401478,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.965,
+    0.035
+   ],
+   "score": "23-6"
+  },
+  {
+   "ts": 1798402058,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.9765,
+    0.0235
+   ],
+   "score": "23-9"
   }
  ],
  "comments": [],
