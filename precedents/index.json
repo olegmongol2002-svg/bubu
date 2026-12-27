@@ -4677,5 +4677,347 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "8035990": {
+  "path": "data/precedents/cases/2026-12/8035990.json",
+  "q": "Jack Rudoni: Anytime Goalscorer",
+  "event": "Coventry City FC vs. Chelsea FC - Player Props",
+  "slug": "epl-cov-che-2026-12-27-player-props",
+  "category": "sports",
+  "mtype": "other",
+  "tags": [
+   "last_open_market"
+  ],
+  "first_seen": 1798391950,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7660105": {
+  "path": "data/precedents/cases/2026-12/7660105.json",
+  "q": "Will \"Jumanji: Open World\" Opening Weekend Box Office be between 50m and 55m?",
+  "event": "\"Jumanji: Open World\" Opening Weekend Box Office?",
+  "slug": "jumanji-open-world-opening-weekend-box-office",
+  "category": "movies",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798394471,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7967459": {
+  "path": "data/precedents/cases/2026-12/7967459.json",
+  "q": "Will \"Avengers: Doomsday\" gross at least $117.5M on its 2nd weekend?",
+  "event": "\"Avengers: Doomsday\" 2nd Weekend Box Office?",
+  "slug": "avengers-doomsday-2nd-weekend-box-office",
+  "category": "movies",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798394471,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8032593": {
+  "path": "data/precedents/cases/2026-12/8032593.json",
+  "q": "Will the highest temperature in Dallas be between 58°F and 59°F on December 27?",
+  "event": "Highest temperature in Dallas on December 27?",
+  "slug": "highest-temperature-in-dallas-on-december-27-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798394471,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8032637": {
+  "path": "data/precedents/cases/2026-12/8032637.json",
+  "q": "Will the highest temperature in Austin be between 62°F and 63°F on December 27?",
+  "event": "Highest temperature in Austin on December 27?",
+  "slug": "highest-temperature-in-austin-on-december-27-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798394471,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8032649": {
+  "path": "data/precedents/cases/2026-12/8032649.json",
+  "q": "Will the highest temperature in Houston be between 62°F and 63°F on December 27?",
+  "event": "Highest temperature in Houston on December 27?",
+  "slug": "highest-temperature-in-houston-on-december-27-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798394471,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8033386": {
+  "path": "data/precedents/cases/2026-12/8033386.json",
+  "q": "Will the highest temperature in Denver be between 50°F and 51°F on December 27?",
+  "event": "Highest temperature in Denver on December 27?",
+  "slug": "highest-temperature-in-denver-on-december-27-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798394471,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8033394": {
+  "path": "data/precedents/cases/2026-12/8033394.json",
+  "q": "Will the highest temperature in Los Angeles be between 70°F and 71°F on December 27?",
+  "event": "Highest temperature in Los Angeles on December 27?",
+  "slug": "highest-temperature-in-los-angeles-on-december-27-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798394471,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8033406": {
+  "path": "data/precedents/cases/2026-12/8033406.json",
+  "q": "Will the highest temperature in San Francisco be between 56°F and 57°F on December 27?",
+  "event": "Highest temperature in San Francisco on December 27?",
+  "slug": "highest-temperature-in-san-francisco-on-december-27-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798394471,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8031575": {
+  "path": "data/precedents/cases/2026-12/8031575.json",
+  "q": "Will the highest temperature in London be 11°C on December 27?",
+  "event": "Highest temperature in London on December 27?",
+  "slug": "highest-temperature-in-london-on-december-27-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798394665,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8031863": {
+  "path": "data/precedents/cases/2026-12/8031863.json",
+  "q": "Will the highest temperature in Amsterdam be 9°C on December 27?",
+  "event": "Highest temperature in Amsterdam on December 27?",
+  "slug": "highest-temperature-in-amsterdam-on-december-27-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798394665,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8032601": {
+  "path": "data/precedents/cases/2026-12/8032601.json",
+  "q": "Will the highest temperature in Atlanta be between 42°F and 43°F on December 27?",
+  "event": "Highest temperature in Atlanta on December 27?",
+  "slug": "highest-temperature-in-atlanta-on-december-27-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798394665,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8032628": {
+  "path": "data/precedents/cases/2026-12/8032628.json",
+  "q": "Will the highest temperature in Chicago be between 44°F and 45°F on December 27?",
+  "event": "Highest temperature in Chicago on December 27?",
+  "slug": "highest-temperature-in-chicago-on-december-27-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798394665,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8033373": {
+  "path": "data/precedents/cases/2026-12/8033373.json",
+  "q": "Will the highest temperature in Seattle be between 48°F and 49°F on December 27?",
+  "event": "Highest temperature in Seattle on December 27?",
+  "slug": "highest-temperature-in-seattle-on-december-27-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798394665,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8033405": {
+  "path": "data/precedents/cases/2026-12/8033405.json",
+  "q": "Will the highest temperature in San Francisco be between 54°F and 55°F on December 27?",
+  "event": "Highest temperature in San Francisco on December 27?",
+  "slug": "highest-temperature-in-san-francisco-on-december-27-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798394665,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7678724": {
+  "path": "data/precedents/cases/2026-12/7678724.json",
+  "q": "Will \"Werwulf\" Opening Weekend Box Office be between 16m and 20m?",
+  "event": "\"Werwulf\" Opening Weekend Box Office?",
+  "slug": "werwulf-opening-weekend-box-office",
+  "category": "movies",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798394860,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8032616": {
+  "path": "data/precedents/cases/2026-12/8032616.json",
+  "q": "Will the highest temperature in Miami be between 78°F and 79°F on December 27?",
+  "event": "Highest temperature in Miami on December 27?",
+  "slug": "highest-temperature-in-miami-on-december-27-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798394860,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }

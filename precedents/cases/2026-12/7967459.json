@@ -1,0 +1,47 @@
+{
+ "id": "7967459",
+ "condition_id": "0x04e774ed00ac82074b24333bf0a082e310008000000000000000000000802f00",
+ "question": "Will \"Avengers: Doomsday\" gross at least $117.5M on its 2nd weekend?",
+ "event": "\"Avengers: Doomsday\" 2nd Weekend Box Office?",
+ "slug": "avengers-doomsday-2nd-weekend-box-office",
+ "url": "https://polymarket.com/event/avengers-doomsday-2nd-weekend-box-office",
+ "category": "movies",
+ "event_tags": [
+  "movies",
+  "pop-culture",
+  "box-office",
+  "avengers-doomsday"
+ ],
+ "market_type": "other",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "This market will resolve to \"Yes\" if it contains the domestic gross of \"Avengers: Doomsday\" for its 3-day second weekend (December 25 - 27). Otherwise, this market will resolve to \"No\".\n\nThis market will resolve as soon as a final (i.e., not studio estimates) second weekend figure is available, and no later than January 27, 2027, 11:59 PM ET. The primary resolution source is the second weekend figure in the \"Weekend Box Office Performance\" table on the \"Box Office\" tab of this movie's The Numbers (https://www.the-numbers.com/) page. If The Numbers does not have a final figure by January 27, 2027, 11:59 PM ET, this market will resolve according to the \"Weekend\" figure for the movie's second weekend on the \"Domestic Weekend\" tab of this movie's Box Office Mojo (https://www.boxofficemojo.com/) release page.\n\nIf neither source has a final figure by January 27, 2027, 11:59 PM ET, this market will resolve according to the figure The Numbers reports at that time, or, if The Numbers reports none, the figure Box Office Mojo reports at that time. If neither source reports any figure by January 27, 2027, 11:59 PM ET, the figure will be treated as $0.\n\nA figure exactly equal to a market's lower bound is contained in that market.\n\nThis market will resolve according to the figure for the 3-day weekend, regardless of whether domestic refers to only the USA, or to USA and Canada, etc.",
+ "resolution_source": "https://www.the-numbers.com/",
+ "event_start": null,
+ "event_end": "2026-12-27T12:00:00Z",
+ "first_seen": 1798394471,
+ "timeline": [
+  {
+   "ts": 1798394471,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.435,
+    0.565
+   ],
+   "score": null
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "CONTESTED"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": [],
+ "count_v": 2,
+ "comments_tried": 1798394471
+}

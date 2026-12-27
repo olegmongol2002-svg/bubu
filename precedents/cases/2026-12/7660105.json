@@ -1,0 +1,46 @@
+{
+ "id": "7660105",
+ "condition_id": "0x0249ca1069045e1e5652b1196c14145160008000000000000000000000000400",
+ "question": "Will \"Jumanji: Open World\" Opening Weekend Box Office be between 50m and 55m?",
+ "event": "\"Jumanji: Open World\" Opening Weekend Box Office?",
+ "slug": "jumanji-open-world-opening-weekend-box-office",
+ "url": "https://polymarket.com/event/jumanji-open-world-opening-weekend-box-office",
+ "category": "movies",
+ "event_tags": [
+  "movies",
+  "pop-culture",
+  "box-office"
+ ],
+ "market_type": "other",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "This market will resolve according to how much \"Jumanji: Open World\" will gross domestically on its 3-day wide opening weekend (December 25 - 27).\n\nThis market will resolve as soon as a final (i.e., not studio estimates) figure for that weekend is available, and no later than January 27, 2027, 11:59 PM ET. The primary resolution source is the figure for the weekend of December 25 - 27 in the \"Weekend Box Office Performance\" table on the \"Box Office\" tab of this movie's The Numbers (https://www.the-numbers.com/) page. If The Numbers does not have a final figure by January 27, 2027, 11:59 PM ET, this market will resolve according to the \"Weekend\" figure for the weekend of December 25 - 27 on the \"Domestic Weekend\" tab of this movie's Box Office Mojo (https://www.boxofficemojo.com/) release page.\n\nIf neither source has a final figure by January 27, 2027, 11:59 PM ET, this market will resolve according to the figure The Numbers reports at that time, or, if The Numbers reports none, the figure Box Office Mojo reports at that time. If neither source reports any figure by January 27, 2027, 11:59 PM ET, this market will resolve to the lowest bracket.\n\nIf the reported value falls exactly between two brackets, then this market will resolve to the higher range bracket.\n\nThis market will resolve according to the figure for the 3-day weekend (which typically includes Thursday's previews), regardless of whether domestic refers to only the USA, or to USA and Canada, etc.",
+ "resolution_source": "",
+ "event_start": null,
+ "event_end": "2026-12-27T12:00:00Z",
+ "first_seen": 1798394471,
+ "timeline": [
+  {
+   "ts": 1798394471,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.1,
+    0.9
+   ],
+   "score": null
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "CONTESTED"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": [],
+ "count_v": 2,
+ "comments_tried": 1798394471
+}
