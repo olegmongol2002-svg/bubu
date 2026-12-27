@@ -85,12 +85,33 @@
     0.9995
    ],
    "score": null
+  },
+  {
+   "ts": 1798354989,
+   "status": "resolved",
+   "disputes": 0,
+   "prices": [
+    0.0,
+    1.0
+   ],
+   "score": null
   }
  ],
  "comments": [
   {
    "ts": 1798238358,
    "reason": "disputes=0",
+   "items": [
+    {
+     "at": "2026-12-24T22:31",
+     "name": "STANIS11",
+     "body": "Wow, there's everything like a market on Poly"
+    }
+   ]
+  },
+  {
+   "ts": 1798354989,
+   "reason": "close",
    "items": [
     {
      "at": "2026-12-24T22:31",
@@ -105,7 +126,23 @@
  ],
  "max_disputes": 0,
  "price_at_first_dispute": null,
- "final": null,
+ "final": {
+  "winner": "No",
+  "prices": [
+   0.0,
+   1.0
+  ],
+  "closed_time": "2026-12-27 07:01:24.025113+00",
+  "resolved_by": "0x65070BE91477460D8A7AeEb94ef92fe056C2f2A7",
+  "auto": true,
+  "disputes": 0,
+  "dvm": false,
+  "hours_end_to_close": 43.0,
+  "last_open_prices": [
+   0.0,
+   1.0
+  ]
+ },
  "tags": [],
  "count_v": 2
 }
