@@ -46,6 +46,17 @@
      "body": "Is brentford winning?"
     }
    ]
+  },
+  {
+   "ts": 1798381164,
+   "reason": "close",
+   "items": [
+    {
+     "at": "2026-12-26T15:51",
+     "name": "Voymous",
+     "body": "Is brentford winning?"
+    }
+   ]
   }
  ],
  "scanner_flags": [
@@ -53,7 +64,23 @@
  ],
  "max_disputes": 0,
  "price_at_first_dispute": null,
- "final": null,
+ "final": {
+  "winner": "0.17/0.83",
+  "prices": [
+   0.17,
+   0.83
+  ],
+  "closed_time": "2026-12-27 14:18:26.11915+00",
+  "resolved_by": "0x0A0a0A0A8B00C51b7D810501b03F230028C04a87",
+  "auto": true,
+  "disputes": 0,
+  "dvm": false,
+  "hours_end_to_close": 21.4,
+  "last_open_prices": [
+   0.1,
+   0.9
+  ]
+ },
  "tags": [
   "last_open_market"
  ],
