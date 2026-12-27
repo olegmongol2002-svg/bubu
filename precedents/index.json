@@ -4597,5 +4597,25 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "8022421": {
+  "path": "data/precedents/cases/2026-12/8022421.json",
+  "q": "Big Bash League: Sydney Thunder vs Melbourne Renegades",
+  "event": "Big Bash League: Sydney Thunder vs Melbourne Renegades",
+  "slug": "cricbbl-sth-mre-2026-12-27",
+  "category": "sports",
+  "mtype": "moneyline",
+  "tags": [],
+  "first_seen": 1798367920,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Sydney Thunder",
+   "Melbourne Renegades"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }

@@ -1,0 +1,57 @@
+{
+ "id": "8022421",
+ "condition_id": "0x01504259057009fb1c048b36b743ea3e9f000000000000000000000000000000",
+ "question": "Big Bash League: Sydney Thunder vs Melbourne Renegades",
+ "event": "Big Bash League: Sydney Thunder vs Melbourne Renegades",
+ "slug": "cricbbl-sth-mre-2026-12-27",
+ "url": "https://polymarket.com/event/cricbbl-sth-mre-2026-12-27",
+ "category": "sports",
+ "event_tags": [
+  "sports",
+  "games",
+  "cricket",
+  "big-bash-league"
+ ],
+ "market_type": "moneyline",
+ "outcomes": [
+  "Sydney Thunder",
+  "Melbourne Renegades"
+ ],
+ "rules": "This market refers to the Big Bash League cricket match between Sydney Thunder and Melbourne Renegades, originally scheduled for Sunday, December 27, 2026 at 3:15 AM ET (as of creation of the first market related to the event).\n\nThis market will resolve to \"Sydney Thunder\" if Sydney Thunder is the official winner of the match.\n\nThis market will resolve to \"Melbourne Renegades\" if Melbourne Renegades is the official winner of the match.\n\nThe match begins when the first ball is bowled. A result decided by DLS (Duckworth-Lewis-Stern), DRS, over-rate penalties, or any other on-field ruling that leads the competition to declare a winner counts as an ordinary win. If, after the first ball is bowled, a team concedes, refuses to continue, or is disqualified, this market will resolve to the team officially declared the winner.\n\nIf the match ends in a tie and the playing conditions provide an on-field tiebreak (for example, a Super Over), this market will resolve to the winner of that tiebreak. If the first ball is bowled and the match ends in a tie with no on-field tiebreak used or available under the playing conditions (for example, a group-stage ODI with no Super Over), or ends in a no result, including an abandonment with no official winner declared, this market will resolve 50-50.\n\nIf the match is canceled, delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, or is abandoned before the first ball is bowled, this market will resolve to the last fair market price, unless an official result has been declared after the first ball was bowled. If the match does not begin because a team forfeits, withdraws, refuses to play, or is disqualified, this market will resolve to the last fair market price, even if a team is awarded the match.\n\nIf the match begins but is not completed within 48 hours of the originally scheduled date and time and an official result is declared, this market will resolve to the official winner of the match, or 50-50 if the official result is a tie with no tiebreak or a no result; otherwise this market will resolve to the last fair market price.\n\nThe primary resolution source for this market will be official information from the league's governing body, including the official scorecard. A consensus of credible reporting may also be used.\n\nRecognizable abbreviations, alternate or erroneous spellings, sponsor names, regional identifiers, and minor formatting differences in a team's or player's name will not affect resolution, provided the intended team or player can be clearly and uniquely identified as a participant in the listed fixture or competition. If a listed name has no reasonable connection to any participant, or could reasonably refer to more than one participant such that the intended team or player cannot be determined, this market will resolve as it would if the listed fixture had been canceled entirely; a listed participant who cannot be identified does not count as inactive or absent.",
+ "resolution_source": "https://www.espncricinfo.com/",
+ "event_start": "2026-12-27T08:15:00Z",
+ "event_end": "2026-12-27T10:21:32.628988Z",
+ "first_seen": 1798367920,
+ "timeline": [
+  {
+   "ts": 1798367920,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.585,
+    0.415
+   ],
+   "score": "176-20"
+  },
+  {
+   "ts": 1798368320,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.735,
+    0.265
+   ],
+   "score": "176-20"
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "CHEAP_WINNER"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": [],
+ "count_v": 2,
+ "comments_tried": 1798367920
+}
