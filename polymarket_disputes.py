@@ -4,7 +4,7 @@
 Что ищет (по всем рынкам, не только спорт):
   WRONG_PROPOSAL  рынок ещё не закрыт, исход предложен или в диспуте, а счёт матча говорит обратное
   CHEAP_WINNER    матч закончился, по счёту исход известен, а его можно купить дешевле $1
-  DISPUTED        рынок с диспутами (история umaResolutionStatuses)
+  DISPUTED        рынок с диспутами (umaResolutionStatuses, у новых рынков — события в Polygon, см. oracle.py)
   LADDER          лестница линий противоречит сама себе (O/U 2.5 = No, а O/U 3.5 = Yes)
   CONTESTED       событие давно кончилось, рынок не закрыт, цена в середине и книга живая
   WRONG_RESOLVED  рынок уже закрыт, но не так, как следует из счёта (денег тут нет, это статистика)
@@ -36,6 +36,7 @@ import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
+import oracle as OR
 import pandascore as PS
 from precedents import count_runs
 
@@ -636,7 +637,7 @@ def finding(kind, e, m, msg, edge=None, **extra):
     p0, _ = market_state(m)
     d = {"kind": kind, "event": e.get("title"), "market": m.get("question"), "market_id": m.get("id"),
          "url": event_url(e), "price": p0, "liquidity": fnum(m.get("liquidity")),
-         "disputes": dispute_count(m), "status": m.get("umaResolutionStatus"),
+         "event_id": e.get("id"), "disputes": dispute_count(m), "status": m.get("umaResolutionStatus"),
          "score": e.get("score"), "msg": msg, "edge": edge}
     d.update(extra)
     return d
@@ -741,7 +742,7 @@ def last_open_msg(e, m, hang, hours, top):
             + (f". Соседи: {sib}" if sib else "") + (f" (50-50: {halves} из {len(top)})" if halves else ""))
 
 
-def analyze_event(e, a, now):
+def analyze_event(e, a, now, state=None):
     out = []
     markets = e.get("markets") or []
     sc = parse_score(e)
@@ -761,8 +762,6 @@ def analyze_event(e, a, now):
         p0, closed = market_state(m)
         if p0 is None or len(outcomes) != 2:
             continue
-        status = m.get("umaResolutionStatus")
-        disputes = dispute_count(m)
         liq = fnum(m.get("liquidity")) or 0
         exp = expected_outcome(m, e, sc, teams)
         exp_name = (outcomes[exp] if exp in (0, 1) else "50-50") if exp is not None else None
@@ -777,6 +776,11 @@ def analyze_event(e, a, now):
             continue
 
         # ---- открытые рынки
+        # цена против счёта: у новых рынков предложенный исход виден только в блокчейне
+        if exp in (0, 1) and (p0 if exp == 0 else 1 - p0) < 0.5 and m.get("_oracle") is None:
+            OR.apply(m, state)
+        status = m.get("umaResolutionStatus")
+        disputes = dispute_count(m)
         if exp in (0, 1):
             want = p0 if exp == 0 else 1 - p0
             vol24 = fnum(m.get("volume24hr")) or 0
@@ -810,7 +814,7 @@ def analyze_event(e, a, now):
                             f"(${cost:,.0f} → прибыль ~${profit:,.0f})",
                             edge=round(1 - lo, 3), ask=lo, profit=round(profit, 2),
                             suspect_correction=correction))
-        if disputes >= 1:
+        if disputes >= 1 and status != "resolved":
             out.append(finding("DISPUTED", e, m,
                                f"{disputes} диспут(ов), статус {status}, цена {outcomes[0]} {p0:.3f}"
                                + (f"; по счёту {exp_name}" if exp_name else "")))
@@ -1074,7 +1078,7 @@ def wallet_buys(addr, since_ts, pages=3):
     return out
 
 
-def watch_wallets(a, now):
+def watch_wallets(a, now, state=None):
     """WALLET: отслеживаемый кошелёк покупает в рынке, где матч уже кончился или идёт резолв/спор.
 
     Обычные ставки до матча и докупку почти решённых исходов (цена > --watch-max-price) пропускаем,
@@ -1107,6 +1111,7 @@ def watch_wallets(a, now):
             m = next((x for x in (e or {}).get("markets") or [] if x.get("conditionId") == cid), None)
             if not e or not m:
                 continue
+            OR.fill([{"markets": [m]}], state)
             status = m.get("umaResolutionStatus")
             finished = parse_time(e.get("finishedTimestamp"))
             ended = bool(e.get("ended")) or (finished is not None and finished <= now)
@@ -1342,6 +1347,23 @@ def dedupe(findings):
     return out
 
 
+ORACLE_KINDS = ("DISPUTED", "WRONG_PROPOSAL", "FORFEIT", "SCORE_MISMATCH", "LAST_OPEN", "CHEAP_WINNER")
+
+
+def add_oracle(events, findings, state, limit=40):
+    """Дописать в сигналы, какой исход предложен и что уже оспорили."""
+    by_id = {str(m.get("id")): m for e in events for m in e.get("markets") or []}
+    todo = [(f, by_id[str(f["market_id"])]) for f in findings
+            if f["kind"] in ORACLE_KINDS and str(f.get("market_id")) in by_id][:limit]
+    ms = list({str(m["id"]): m for _, m in todo}.values())
+    with ThreadPoolExecutor(6) as ex:
+        list(ex.map(lambda m: OR.apply(m, state), ms))
+    for f, m in todo:
+        lines = OR.history(m)
+        if lines:
+            f["msg"] = f["msg"].rstrip(" .") + ". Оракул: " + "; ".join(lines)
+
+
 def scan(a, state=None):
     now = dt.datetime.now(dt.timezone.utc)
     events = []
@@ -1366,13 +1388,18 @@ def scan(a, state=None):
         events = list({str(e.get("id")): e for e in events}.values())
     if state is not None:
         mark_ended(events, state, now)
+    chain = state if state is not None else {}  # разовый запуск: диспуты за неделю, без сохранения
+    if any(OR.supported(m) for e in events for m in e.get("markets") or []):
+        OR.update(chain)
+        OR.fill(events, chain)
     findings = []
     for e in events:
-        findings += analyze_event(e, a, now)
+        findings += analyze_event(e, a, now, chain)
     add_pandascore(events, findings, now, a.forfeit_min_profit)
     if a.watch:
-        findings += watch_wallets(a, now)
+        findings += watch_wallets(a, now, chain)
     findings = dedupe(findings)
+    add_oracle(events, findings, chain)
     if a.kinds:
         findings = [f for f in findings if f["kind"] in a.kinds]
     findings.sort(key=lambda f: (PRIORITY[f["kind"]], -(f.get("edge") or 0), -(f.get("liquidity") or 0)))
@@ -1505,17 +1532,39 @@ def mark_alerted(alerted, f, now):
 
 
 def health_check(state, limit=10):
-    """Предупредить, если PandaScore не отвечает limit проходов подряд: без него FORFEIT молчит."""
+    """Предупредить, если источник не отвечает limit проходов подряд: без него часть сигналов молчит."""
     h = state.setdefault("health", {})
-    if PS.last_error is None:
-        if h.get("ps_told") and telegram_send("сканер: PandaScore снова отвечает, FORFEIT работает"):
-            h["ps_told"] = False
-        h["ps"] = 0
-        return
-    h["ps"] = h.get("ps", 0) + 1
-    if h["ps"] >= limit and not h.get("ps_told"):
-        h["ps_told"] = telegram_send(f"сканер: PandaScore не отвечает {h['ps']} проходов подряд, "
-                                     f"FORFEIT пока не работает: {html_escape(PS.last_error)}")
+    for key, name, err, what in (("ps", "PandaScore", PS.last_error, "FORFEIT"),
+                                 ("chain", "узел Polygon", OR.last_error, "диспуты новых рынков")):
+        if err is None:
+            if h.get(key + "_told") and telegram_send(f"сканер: {name} снова отвечает, снова вижу: {what}"):
+                h[key + "_told"] = False
+            h[key] = 0
+            continue
+        h[key] = h.get(key, 0) + 1
+        if h[key] >= limit and not h.get(key + "_told"):
+            h[key + "_told"] = telegram_send(f"сканер: {name} не отвечает {h[key]} проходов подряд, "
+                                             f"пока не вижу: {what}. {html_escape(err)}")
+
+
+def group_disputed(new):
+    """Споры по многим линиям одного события (погода, тоталы НБА) — одним сообщением, а не десятью."""
+    out, first = [], {}
+    for f in new:
+        if f["kind"] != "DISPUTED" or not f.get("event_id"):
+            out.append(f)
+            continue
+        k = (f["event_id"], f["disputes"])
+        if k in first:
+            first[k].setdefault("also", []).append(f)
+        else:
+            first[k] = f
+            out.append(f)
+    for f in first.values():
+        if f.get("also"):
+            names = "; ".join((g["market"] or "")[:60] for g in f["also"][:5])
+            f["msg"] += f". Ещё в споре рынков этого события: {len(f['also'])} ({names}{'…' if len(f['also']) > 5 else ''})"
+    return out
 
 
 def run_alerts(findings, a, state=None, ctx=None):
@@ -1532,6 +1581,7 @@ def run_alerts(findings, a, state=None, ctx=None):
                 alerted[alert_key(f)] = now
         state["count_v"] = 2
     new = [f for f in findings if f["kind"] in a.alert_kinds and alert_key(f) not in alerted]
+    new = group_disputed(new)
     # типы из --log-kinds не шлём, а молча дописываем в --log-file (JSONL) для разбора
     logged = [f for f in findings if f["kind"] in (a.log_kinds or []) and f["kind"] not in a.alert_kinds
               and alert_key(f) not in alerted]
@@ -1560,8 +1610,11 @@ def run_alerts(findings, a, state=None, ctx=None):
             time.sleep(0.5)
         else:
             unsent[alert_key(f)] = [now, msg]
+            for g in f.pop("also", []):
+                mark_alerted(alerted, g, now)
             continue
-        mark_alerted(alerted, f, now)
+        for g in [f] + f.pop("also", []):
+            mark_alerted(alerted, g, now)
         if not a.dry_run:
             save_state(a.state, state)  # если проход оборвётся, отправленное не повторится
         # досье по этому рынку уже присылали (SCORE_MISMATCH → LAST_OPEN) — второй раз не надо
@@ -1582,7 +1635,7 @@ def run_alerts(findings, a, state=None, ctx=None):
 PRECEDENT_KINDS = ("DISPUTED", "FORFEIT", "SCORE_MISMATCH", "LAST_OPEN", "WRONG_PROPOSAL", "CHEAP_WINNER", "CONTESTED", "WRONG_RESOLVED")
 
 
-def attach_precedents(a, events, findings):
+def attach_precedents(a, events, findings, state=None):
     """Записать проход в базу прецедентов и дописать в находки похожие прошлые кейсы."""
     try:
         import precedents as PR
@@ -1595,7 +1648,8 @@ def attach_precedents(a, events, findings):
     try:
         known = {str(m.get("id")) for e in events for m in e.get("markets") or []}
         closed = []
-        n = PR.record(events + PR.disputed_events(get, known, a.precedents), get, a.precedents, flagged,
+        n = PR.record(events + PR.disputed_events(get, known, a.precedents)
+                      + OR.extra_events(get, state, known), get, a.precedents, flagged,
                       closed_out=closed)
         print(f"прецеденты: обновлено карточек {n}, закрылось {len(closed)}", file=sys.stderr)
         ours = PR.seed_ids()
@@ -1706,7 +1760,7 @@ def main():
     state = load_state(a.state) if a.discover or a.telegram or a.dry_run else None
     events, findings = scan(a, state if a.telegram or a.dry_run else None)
     if a.precedents:
-        attach_precedents(a, events, findings)
+        attach_precedents(a, events, findings, state)
     if a.discover:
         hunters = discover(a, state, events, dt.datetime.now(dt.timezone.utc))
         findings += [f for f in hunters if not a.kinds or f["kind"] in a.kinds]
