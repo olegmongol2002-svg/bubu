@@ -1,0 +1,98 @@
+{
+ "id": "6552408",
+ "condition_id": "0xb601863c9e4143f49a19c2c942db379ab05d0beaca48e7c243fcfbfac5b00bea",
+ "question": "Dota 2: potn9ki vs HellNight- - Game 2 Winner",
+ "event": "Dota 2: potn9ki vs HellNight- (BO3) - Esports Pro Circuit  Group C",
+ "slug": "dota2-p-hn-2026-11-02",
+ "url": "https://polymarket.com/event/dota2-p-hn-2026-11-02",
+ "category": "esports",
+ "event_tags": [
+  "esports",
+  "dota-2",
+  "games",
+  "sports"
+ ],
+ "market_type": "map_winner",
+ "outcomes": [
+  "potn9ki",
+  "HellNight-"
+ ],
+ "rules": "This market refers to the Dota 2 match between potn9ki and HellNight- in the Esports Pro Circuit  Group C, initially scheduled for November 2, 2026 at 7:00 AM ET.\n\nThis market will resolve to \"potn9ki\" if potn9ki win Game 2 against HellNight-.\n\nThis market will resolve to \"HellNight-\" if HellNight- win Game 2 against potn9ki.\n\nIf the match begins but is not completed, and Game 2 is concluded with a winner determined, this market will resolve based on the completed Game 2. \n\nIf Game 2 is not completed for any reason, this market will resolve 50-50. \n\nIf the match is canceled (not played at all), this market will resolve 50-50.\n\nIf the match is postponed, it must be rescheduled to a start time on or before November 16, 2026 at 11:59 PM ET (14 calendar days after the originally scheduled start of November 2, 2026 at 7:00 AM ET). If, by that deadline, the most recently announced rescheduled start time is on or before the deadline, this market resolves based on the result of the match as played. Otherwise, this market resolves 50-50, regardless of whether the match is subsequently played.\n\nThe resolution source for this market will be official information from https://www.dotabuff.com. However, if https://www.dotabuff.com has not published final results within 2 hours after the event’s conclusion, a consensus of credible reporting may be used instead including video evidence.",
+ "resolution_source": "https://www.dotabuff.com",
+ "event_start": "2026-11-03T10:40:41Z",
+ "event_end": "2026-11-03T16:40:41Z",
+ "score": "000-000|1-2|Bo3",
+ "first_seen": 1798411169,
+ "timeline": [],
+ "comments": [
+  {
+   "ts": 1798411169,
+   "reason": "seed",
+   "items": [
+    {
+     "at": "2026-12-27T16:46",
+     "name": "er1cTrumpIsAB0ardM3mberAtP0ly",
+     "body": "match fixing & corrupt platform, corrupt politicians , corrupt dota players, corrupt companies, search the song \"Deep Fake\""
+    },
+    {
+     "at": "2026-12-26T15:20",
+     "name": "superior3030",
+     "body": "And how so is my bet going down lol, this is a joke. Even dota2buff graded it as game 1."
+    },
+    {
+     "at": "2026-12-26T15:44",
+     "name": "jup11",
+     "body": "There’s a precedent on Dec 16, Team Synapse vs CyberHero. Game 1 was forfeited, and Dotabuff also listed the only game played as Game 1. Yet Polymarket resolved Game 1 at LFMP (32/68) and Game 2 as a CyberHero win."
+    },
+    {
+     "at": "2026-12-27T16:03",
+     "name": "er1cTrumpIsAB0ardM3mberAtP0ly",
+     "body": "Bro Monaspa = V team simultaneously, we are betting our 50$ free money from paycheck to paycheck while they double dip the pro circuit for what? Match fixing and bullshit? & what about this platform? hide comments of criticism, have corruption sitting on your board for legislative positioning"
+    },
+    {
+     "at": "2026-12-24T22:56",
+     "name": "STANIS11",
+     "body": "used to run spirit breaker and crystal maiden mid in dota duo combo1 😂 frostbite into charge one shot their whole team before they even left fountain 💀 i freeze the market i predict on poly with my skill then i charge straight into the odds that suit me if u dont get it ur literally a creep in ur head lol"
+    },
+    {
+     "at": "2026-12-12T19:40",
+     "name": "RNGUzi",
+     "body": "dota=dogshits"
+    },
+    {
+     "at": "2026-11-24T21:22",
+     "name": "UCHIHA-MADARA",
+     "body": "add esports pro circuit"
+    }
+   ]
+  }
+ ],
+ "scanner_flags": [],
+ "max_disputes": 1,
+ "price_at_first_dispute": null,
+ "final": {
+  "winner": "50-50",
+  "prices": [
+   0.5,
+   0.5
+  ],
+  "closed_time": "2026-11-02 20:25:05.918528+00",
+  "resolved_by": "0x65070BE91477460D8A7AeEb94ef92fe056C2f2A7",
+  "auto": true,
+  "disputes": 1,
+  "dvm": false,
+  "hours_end_to_close": -20.3,
+  "last_open_prices": null
+ },
+ "seed": true,
+ "notes": "Счёт серии 1-2, рынок закрыт 50-50. По словам участников обсуждения в Discord UMA (декабрь 2026, ссылки мы не открывали): карта 2 сыграна, сначала предложили победу HellNight, затем EPC снял HellNight за договорняк и аннулировал результаты группы, и Polymarket уточнил, что матч считается неначавшимся. Диспут один, тоже по их словам. В правилах не было пунктов про integrity и gg. Карту 1 закрыли победой potn9ki. Источники из обсуждения: ruleswatch.com/market/pm/6552407/record, ruleswatch.com/change/150514, x.com/EPC_dota2/status/2117287430042841440.",
+ "uma_vote": null,
+ "manual_tags": [
+  "forfeit",
+  "integrity_dq"
+ ],
+ "tags": [
+  "forfeit",
+  "integrity_dq"
+ ]
+}
