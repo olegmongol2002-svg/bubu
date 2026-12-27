@@ -1,0 +1,66 @@
+{
+ "id": "7351307",
+ "condition_id": "0xc8db445a19f52ca13fed6f5408eaa3b2171748075e419b416970b2191efbf749",
+ "question": "Big Bash League, Women: Sydney Thunder vs Sydney Sixers",
+ "event": "Big Bash League, Women: Sydney Thunder vs Sydney Sixers",
+ "slug": "cricwbbl-syt-sys-2026-11-28",
+ "url": "https://polymarket.com/event/cricwbbl-syt-sys-2026-11-28",
+ "category": "sports",
+ "event_tags": [
+  "sports",
+  "games",
+  "cricket",
+  "cricwbbl"
+ ],
+ "market_type": "moneyline",
+ "outcomes": [
+  "Sydney Thunder",
+  "Sydney Sixers"
+ ],
+ "rules": "In the upcoming Big Bash League, Women cricket match between Sydney Thunder and Sydney Sixers, originally scheduled for Saturday, November 28, 2026 at 3:10 AM ET (as of creation of the first market related to the event):\n\nDLS/DRS, over-rate penalties, forfeit/walkover, or any other on-field ruling that leads the competition to declare a winner are treated as ordinary wins.\n\nIf the match ends tied and the playing conditions provide an on-field tiebreak (e.g., Super Over), the winner determined by that tiebreak will be used for resolution. If the match ends tied and no on-field tiebreak is used or available under the playing conditions (e.g., group-stage ODI with no Super Over), the market will resolve 50-50.\n\nIf this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand. Otherwise, the following no-result provisions apply. If the match is canceled, does not start by Monday, November 30, 2026, 11:59 PM ET, or is abandoned with no official result by that time, the market will resolve 50-50. If the match otherwise is completed without a winner, the market will resolve 50-50.\n\nThe primary resolution source for this market is the official statistics of the event as recognized by the governing body or event organizers. However, if the governing body or event organizers have not published final match statistics within 2 hours after the event's conclusion, a consensus of credible reporting may be used instead.\n",
+ "resolution_source": "https://www.bigbash.com.au/",
+ "event_start": "2026-11-28T08:10:00Z",
+ "event_end": "2026-12-04T21:18:57.945242Z",
+ "score": "152-154",
+ "first_seen": 1798372675,
+ "timeline": [],
+ "comments": [
+  {
+   "ts": 1798372675,
+   "reason": "seed",
+   "items": [
+    {
+     "at": "2026-12-01T09:01",
+     "name": "Sabarinathan",
+     "body": "3rd Place - Melbourne Renegades Women\n\n4th Place - Brisbane Heat Women \n\nIf BrisbaneW Won , 4th Place will Win . If RenegadesW Won , 3rd Place will be Win"
+    }
+   ]
+  }
+ ],
+ "scanner_flags": [],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": {
+  "winner": "Sydney Sixers",
+  "prices": [
+   0.0,
+   1.0
+  ],
+  "closed_time": "2026-11-28 14:01:25.742607+00",
+  "resolved_by": "0x65070BE91477460D8A7AeEb94ef92fe056C2f2A7",
+  "auto": true,
+  "disputes": 0,
+  "dvm": false,
+  "hours_end_to_close": -151.3,
+  "last_open_prices": null
+ },
+ "seed": true,
+ "notes": "period CAN и счёт 152-154, но рынок закрыли победой Sydney Sixers, а не 50-50. Метка CAN сама по себе исход не определяет.",
+ "uma_vote": null,
+ "manual_tags": [
+  "can_label"
+ ],
+ "tags": [
+  "can_label"
+ ]
+}

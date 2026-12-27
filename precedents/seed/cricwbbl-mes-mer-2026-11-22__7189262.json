@@ -1,0 +1,66 @@
+{
+ "id": "7189262",
+ "condition_id": "0x9ab89a313eb0a48f380ef8592d6c233c634e37e7a9582241d09aef2492749baf",
+ "question": "Big Bash League, Women: Melbourne Stars vs Melbourne Renegades",
+ "event": "Big Bash League, Women: Melbourne Stars vs Melbourne Renegades",
+ "slug": "cricwbbl-mes-mer-2026-11-22",
+ "url": "https://polymarket.com/event/cricwbbl-mes-mer-2026-11-22",
+ "category": "sports",
+ "event_tags": [
+  "sports",
+  "games",
+  "cricket",
+  "cricwbbl"
+ ],
+ "market_type": "moneyline",
+ "outcomes": [
+  "Melbourne Stars",
+  "Melbourne Renegades"
+ ],
+ "rules": "In the upcoming Big Bash League, Women cricket match between Melbourne Stars and Melbourne Renegades, originally scheduled for Sunday, November 22, 2026 at 3:10 AM ET (as of creation of the first market related to the event):\n\nDLS/DRS, over-rate penalties, forfeit/walkover, or any other on-field ruling that leads the competition to declare a winner are treated as ordinary wins.\n\nIf the match ends tied and the playing conditions provide an on-field tiebreak (e.g., Super Over), the winner determined by that tiebreak will be used for resolution. If the match ends tied and no on-field tiebreak is used or available under the playing conditions (e.g., group-stage ODI with no Super Over), the market will resolve 50-50.\n\nIf this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand. Otherwise, the following no-result provisions apply. If the match is canceled, does not start by Tuesday, November 24, 2026, 11:59 PM ET, or is abandoned with no official result by that time, the market will resolve 50-50. If the match otherwise is completed without a winner, the market will resolve 50-50.\n\nThe primary resolution source for this market is the official statistics of the event as recognized by the governing body or event organizers. However, if the governing body or event organizers have not published final match statistics within 2 hours after the event's conclusion, a consensus of credible reporting may be used instead.\n",
+ "resolution_source": "https://www.bigbash.com.au/",
+ "event_start": "2026-11-22T08:10:00Z",
+ "event_end": "2026-11-28T09:17:14.984616Z",
+ "score": "159-28",
+ "first_seen": 1798372675,
+ "timeline": [],
+ "comments": [
+  {
+   "ts": 1798372675,
+   "reason": "seed",
+   "items": [
+    {
+     "at": "2026-12-01T09:01",
+     "name": "Sabarinathan",
+     "body": "3rd Place - Melbourne Renegades Women\n\n4th Place - Brisbane Heat Women \n\nIf BrisbaneW Won , 4th Place will Win . If RenegadesW Won , 3rd Place will be Win"
+    }
+   ]
+  }
+ ],
+ "scanner_flags": [],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": {
+  "winner": "50-50",
+  "prices": [
+   0.5,
+   0.5
+  ],
+  "closed_time": "2026-11-22 14:38:18.958842+00",
+  "resolved_by": "0x65070BE91477460D8A7AeEb94ef92fe056C2f2A7",
+  "auto": true,
+  "disputes": 0,
+  "dvm": false,
+  "hours_end_to_close": -138.6,
+  "last_open_prices": null
+ },
+ "seed": true,
+ "notes": "Обратный пример: period CAN, счёт 159-28, рынок закрыли 50-50. С меткой CAN смотреть, есть ли официальный победитель; больше ранов у одной команды ничего не доказывает.",
+ "uma_vote": null,
+ "manual_tags": [
+  "can_label"
+ ],
+ "tags": [
+  "can_label"
+ ]
+}
