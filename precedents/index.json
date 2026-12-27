@@ -4553,5 +4553,27 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "7910060": {
+  "path": "data/precedents/cases/2026-12/7910060.json",
+  "q": "Newcastle United FC vs. Manchester City FC: 1st Half O/U 4.5 Total Corners",
+  "event": "Newcastle United FC vs. Manchester City FC - Total Corners",
+  "slug": "epl-new-mac-2026-12-26-total-corners",
+  "category": "sports",
+  "mtype": "total",
+  "tags": [
+   "last_open_market"
+  ],
+  "first_seen": 1798334579,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Over",
+   "Under"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }

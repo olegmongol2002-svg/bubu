@@ -1,0 +1,72 @@
+{
+ "id": "7910060",
+ "condition_id": "0x0140cc6475add1bb4f79c54eba83385e0b000000000000000000000000000000",
+ "question": "Newcastle United FC vs. Manchester City FC: 1st Half O/U 4.5 Total Corners",
+ "event": "Newcastle United FC vs. Manchester City FC - Total Corners",
+ "slug": "epl-new-mac-2026-12-26-total-corners",
+ "url": "https://polymarket.com/event/epl-new-mac-2026-12-26-total-corners",
+ "category": "sports",
+ "event_tags": [
+  "sports",
+  "games",
+  "soccer",
+  "premier-league",
+  "EPL"
+ ],
+ "market_type": "total",
+ "outcomes": [
+  "Over",
+  "Under"
+ ],
+ "rules": "In the upcoming Premier League match between Newcastle United FC and Manchester City FC, originally scheduled for Saturday, December 26, 2026 at 3:00 PM ET (as of creation of the first market related to the event): This market will resolve to \"Over\" if there are 5 or more total corners taken by both teams combined in the first half. If the total number of first-half corners is fewer than 5, this market will resolve to \"Under\". This market refers to corners taken, not corners awarded, within the first half of regulation. Second-half corners, extra time, and penalty shootouts are excluded if played. This market refers only to the outcome within the first half of regulation. Second-half goals, extra time, and penalty shootouts are excluded if played. If this market's outcome was unconditionally determined under its rules by the listed resolution sources before play stopped, that outcome will stand. Otherwise, the following no-result provisions apply. If the match is canceled, delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, or is abandoned and not resumed within 48 hours of the originally scheduled date and time, this market will resolve to the last fair market price. Recognizable abbreviations, alternate or erroneous spellings, sponsor names, regional identifiers, and minor formatting differences in a team's or player's name will not affect resolution, provided the intended team or player can be clearly and uniquely identified as a participant in the listed fixture or competition. If a listed name has no reasonable connection to any participant, or could reasonably refer to more than one participant such that the intended team or player cannot be determined, this market will resolve as it would if the listed fixture had been canceled entirely; a listed participant who cannot be identified does not count as inactive or absent. The primary resolution source for this market will be official match information from Premier League (https://www.premierleague.com/). If the governing body or event organizers have not published final statistics within two hours of the event's conclusion, data from Flashscore may be used; if Flashscore data is unavailable, data from Sofascore may be used; if neither is available, a consensus of credible reporting may be used. Revisions to official final scores or statistics made after market resolution will not be accounted for in determining the outcome. If no acceptable data is available within 24 hours of the event's conclusion, this market will resolve to the last fair market price.",
+ "resolution_source": "https://www.premierleague.com/",
+ "event_start": "2026-12-26T20:00:00Z",
+ "event_end": "2026-12-26T20:00:00Z",
+ "first_seen": 1798334579,
+ "timeline": [
+  {
+   "ts": 1798334579,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.3545,
+    0.6455
+   ],
+   "score": null
+  }
+ ],
+ "comments": [
+  {
+   "ts": 1798334579,
+   "reason": "disputes=0",
+   "items": [
+    {
+     "at": "2026-12-26T19:49",
+     "name": "Join-WhaleWatch-9887",
+     "body": "0F62 is holding 20014,85 USD of Manchester City FC on Newcastle United FC (-3.5)."
+    },
+    {
+     "at": "2026-12-26T17:46",
+     "name": "Sharkbets.pro",
+     "body": "Hull city takes 13 points in last 6 matches ( 18 points )"
+    }
+   ]
+  }
+ ],
+ "scanner_flags": [
+  "LAST_OPEN"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": [
+  "last_open_market"
+ ],
+ "count_v": 2,
+ "dossiers": [
+  {
+   "ts": 1798334583,
+   "text": "ДОСЬЕ\nNewcastle United FC vs. Manchester City FC: 1st Half O/U 4.5 Total Corners\nNewcastle United FC vs. Manchester City FC - Total Corners · цена 0.3545\nhttps://polymarket.com/event/epl-new-mac-2026-12-26-total-corners\n\nПРАВИЛА\n— источник: If this market's outcome was unconditionally determined under its rules by the listed resolution sources before play stopped, that outcome will stand.\n— момент: If the match is canceled, delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, or is abandoned and not resumed within 48 hours of the originally scheduled date and time, this m\n— 50-50 / цена: If no acceptable data is available within 24 hours of the event's conclusion, this market will resolve to the last fair market price.\n— ошибки: Revisions to official final scores or statistics made after market resolution will not be accounted for in determining the outcome.\n\nСТАТУС UMA\n— сейчас -; предложений 0, диспутов 0\n\nСОБЫТИЕ\n— закрыт: Newcastle United FC vs. Manchester City FC: O/U 7.5 Total Corners → Over\n— закрыт: Newcastle United FC vs. Manchester City FC: O/U 8.5 Total Corners → Over\n— закрыт: Newcastle United FC vs. Manchester City FC: O/U 9.5 Total Corners → Over\n— закрыт: Newcastle United FC vs. Manchester City FC: O/U 10.5 Total Corners → Under\n— закрыт: Newcastle United FC vs. Manchester City FC: O/U 11.5 Total Corners → Under\n— закрыт: Newcastle United FC vs. Manchester City FC: O/U 12.5 Total Corners → Under\n\nДЕНЬГИ ЗА СУТКИ\n— сделок за 24ч: 20\n— Over: 0x6daae04265d65cb2aae7 1,639 шт по 0.574–0.589 ($952); в событии: Newcastle United FC vs. Manchester City  Over 1,639 по 0.581\n— Over: Its86 99 шт по 0.550–0.550 ($55)\n— Under: filipredress 3,099 шт по 0.484–0.484 ($1,500)\n— Under: khv183 1,276 шт по 0.900–0.970 ($1,172); в событии: Newcastle United FC vs. Manchester City  Under 1,276 по 0.919\n\nОБСУЖДЕНИЕ\n— 12-26T19:49 Join-WhaleWatch-: 0F62 is holding 20014,85 USD of Manchester City FC on Newcastle United FC (-3.5).\n— 12-26T17:46 Sharkbets.pro: Hull city takes 13 points in last 6 matches ( 18 points )\n\nПРЕЦЕДЕНТЫ\n— China Open, Qualification: Jiaqi Wang vs Zhuoxuan  · China Open, Qualification: Jiaqi Wang vs Zhuo → 50-50 (диспутов 3)\n— Boxing: Jake Paul vs. Cédric Doumbé · O/U 6.5 Rounds → Under (без диспутов)\n— Boxing: Jake Paul vs. Cédric Doumbé · O/U 7.5 Rounds → Under (без диспутов)\n\nПРОВЕРИТЬ РУКАМИ\n— открыть источник и сверить значение: https://www.premierleague.com/\n— Discord UMA: доводы сторон, если дело у голосования"
+  }
+ ]
+}
