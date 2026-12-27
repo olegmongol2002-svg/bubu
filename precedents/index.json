@@ -5019,5 +5019,185 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "8033388": {
+  "path": "data/precedents/cases/2026-12/8033388.json",
+  "q": "Will the highest temperature in Denver be between 54°F and 55°F on December 27?",
+  "event": "Highest temperature in Denver on December 27?",
+  "slug": "highest-temperature-in-denver-on-december-27-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798395454,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8033363": {
+  "path": "data/precedents/cases/2026-12/8033363.json",
+  "q": "Will the highest temperature in Toronto be 4°C on December 27?",
+  "event": "Highest temperature in Toronto on December 27?",
+  "slug": "highest-temperature-in-toronto-on-december-27-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798395647,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8033375": {
+  "path": "data/precedents/cases/2026-12/8033375.json",
+  "q": "Will the highest temperature in Seattle be between 52°F and 53°F on December 27?",
+  "event": "Highest temperature in Seattle on December 27?",
+  "slug": "highest-temperature-in-seattle-on-december-27-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798395647,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8031738": {
+  "path": "data/precedents/cases/2026-12/8031738.json",
+  "q": "Will the highest temperature in Warsaw be 5°C on December 27?",
+  "event": "Highest temperature in Warsaw on December 27?",
+  "slug": "highest-temperature-in-warsaw-on-december-27-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798395840,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8032592": {
+  "path": "data/precedents/cases/2026-12/8032592.json",
+  "q": "Will the highest temperature in Dallas be between 56°F and 57°F on December 27?",
+  "event": "Highest temperature in Dallas on December 27?",
+  "slug": "highest-temperature-in-dallas-on-december-27-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798395840,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8032650": {
+  "path": "data/precedents/cases/2026-12/8032650.json",
+  "q": "Will the highest temperature in Houston be between 64°F and 65°F on December 27?",
+  "event": "Highest temperature in Houston on December 27?",
+  "slug": "highest-temperature-in-houston-on-december-27-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798396228,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8033353": {
+  "path": "data/precedents/cases/2026-12/8033353.json",
+  "q": "Will the highest temperature in Buenos Aires be 29°C on December 27?",
+  "event": "Highest temperature in Buenos Aires on December 27?",
+  "slug": "highest-temperature-in-buenos-aires-on-december-27-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798396614,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7660106": {
+  "path": "data/precedents/cases/2026-12/7660106.json",
+  "q": "Will \"Jumanji: Open World\" Opening Weekend Box Office be between 55m and 60m?",
+  "event": "\"Jumanji: Open World\" Opening Weekend Box Office?",
+  "slug": "jumanji-open-world-opening-weekend-box-office",
+  "category": "movies",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798397975,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7839891": {
+  "path": "data/precedents/cases/2026-12/7839891.json",
+  "q": "Spread: Buccaneers (-1.5)",
+  "event": "Buccaneers vs. Falcons",
+  "slug": "nfl-tb-atl-2026-12-27",
+  "category": "sports",
+  "mtype": "spread",
+  "tags": [],
+  "first_seen": 1798398746,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Buccaneers",
+   "Falcons"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }
