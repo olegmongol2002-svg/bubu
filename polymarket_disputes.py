@@ -310,6 +310,8 @@ def parse_score(e):
     s = (e.get("score") or "").strip()
     if not s or not e.get("ended"):
         return None
+    if (e.get("period") or "").upper() == "CAN":
+        return None  # помечен отменённым: счёт застыл, а матч мог и не кончиться (Thunder – Renegades 27.12.2026)
     sport = ((e.get("sport") or {}).get("sport") or "").lower()
     if "|" in s:
         parts = s.split("|")
