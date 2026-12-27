@@ -310,6 +310,8 @@ def parse_score(e):
     s = (e.get("score") or "").strip()
     if not s or not e.get("ended"):
         return None
+    if (e.get("period") or "").upper() == "CAN":
+        return None  # помечен отменённым: счёт застыл, а матч мог и не кончиться (Thunder – Renegades 27.12.2026)
     sport = ((e.get("sport") or {}).get("sport") or "").lower()
     if "|" in s:
         parts = s.split("|")
@@ -671,6 +673,19 @@ def result_name(m):
     return outs[0] if p0 >= 0.99 else outs[1] if p0 <= 0.01 else "50-50" if 0.49 < p0 < 0.51 else f"{p0:g}/{1 - p0:g}"
 
 
+NOT_STARTED = re.compile(r"(?:does not|doesn't|did not) (?:start|play|appear)\b[^.]*last fair market price", re.I)
+
+
+def absent_player(e, m):
+    """Проп на игрока, который не вышел: по правилам последняя справедливая цена, соседний рынок на него
+    уже закрыт дробью. Спорить не о чем, рынок просто ещё не дошёл до закрытия (Rudoni, 27.12.2026)."""
+    who, colon, _ = (m.get("question") or "").partition(":")
+    if not colon or not NOT_STARTED.search(re.sub(r"\s+", " ", m.get("description") or "")):
+        return False
+    return any(x.get("closed") and (x.get("question") or "").startswith(who + ":")
+               and 0.01 <= (market_state(x)[0] or 0) <= 0.99 for x in e.get("markets") or [])
+
+
 def last_open(e, now, min_hours=1.0, min_vol=500, share=0.7):
     """Матч кончился, почти все его рынки закрыты, а 1-3 висят с живой ценой.
 
@@ -689,6 +704,8 @@ def last_open(e, now, min_hours=1.0, min_vol=500, share=0.7):
             continue
         if m.get("acceptingOrders") is False:
             continue  # торги остановлены, купить уже нельзя
+        if absent_player(e, m):
+            continue
         if 0.03 < p0 < 0.97 and abs(p0 - 0.5) > 0.015 and (fnum(m.get("volumeNum") or m.get("volume")) or 0) >= min_vol:
             hang.append(m)
     if not done or not hang or len(hang) > 3 or len(done) < share * len(ms) and len(ms) - len(done) > 2:
