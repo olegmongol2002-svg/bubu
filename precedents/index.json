@@ -4657,5 +4657,25 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "8059180": {
+  "path": "data/precedents/cases/2026-12/8059180.json",
+  "q": "Dota 2: Pandilo Brothers vs Troll Division - Game 2 Winner",
+  "event": "Dota 2: Pandilo Brothers vs Troll Division (BO3) - Esports Pro Circuit  Decider Stage B",
+  "slug": "dota2-pandil-trolld-2026-12-27",
+  "category": "esports",
+  "mtype": "map_winner",
+  "tags": [],
+  "first_seen": 1798389415,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Pandilo Brothers",
+   "Troll Division"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }
