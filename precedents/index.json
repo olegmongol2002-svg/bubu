@@ -4575,5 +4575,27 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "8049415": {
+  "path": "data/precedents/cases/2026-12/8049415.json",
+  "q": "Ja'Kobe Walter: Steals O/U 0.5",
+  "event": "Raptors vs. Magic",
+  "slug": "nba-tor-orl-2026-12-26",
+  "category": "sports",
+  "mtype": "total",
+  "tags": [
+   "last_open_market"
+  ],
+  "first_seen": 1798343527,
+  "disputes": 0,
+  "closed": true,
+  "winner": "No",
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }
