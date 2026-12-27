@@ -33,12 +33,38 @@
     0.6455
    ],
    "score": null
+  },
+  {
+   "ts": 1798360811,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.0,
+    1.0
+   ],
+   "score": null
   }
  ],
  "comments": [
   {
    "ts": 1798334579,
    "reason": "disputes=0",
+   "items": [
+    {
+     "at": "2026-12-26T19:49",
+     "name": "Join-WhaleWatch-9887",
+     "body": "0F62 is holding 20014,85 USD of Manchester City FC on Newcastle United FC (-3.5)."
+    },
+    {
+     "at": "2026-12-26T17:46",
+     "name": "Sharkbets.pro",
+     "body": "Hull city takes 13 points in last 6 matches ( 18 points )"
+    }
+   ]
+  },
+  {
+   "ts": 1798360811,
+   "reason": "close",
    "items": [
     {
      "at": "2026-12-26T19:49",
@@ -58,7 +84,23 @@
  ],
  "max_disputes": 0,
  "price_at_first_dispute": null,
- "final": null,
+ "final": {
+  "winner": "Under",
+  "prices": [
+   0.0,
+   1.0
+  ],
+  "closed_time": "2026-12-27 07:54:43.878115+00",
+  "resolved_by": "0x0A0a0A0A8B00C51b7D810501b03F230028C04a87",
+  "auto": true,
+  "disputes": 0,
+  "dvm": false,
+  "hours_end_to_close": 11.9,
+  "last_open_prices": [
+   0.0,
+   1.0
+  ]
+ },
  "tags": [
   "last_open_market"
  ],
