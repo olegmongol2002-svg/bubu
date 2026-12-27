@@ -1,0 +1,66 @@
+{
+ "id": "7839617",
+ "condition_id": "0x016dfc2991288ab39d2607bb9725808ce6000000000000000000000000000000",
+ "question": "Spread: Panthers (-6.5)",
+ "event": "Panthers vs. Steelers",
+ "slug": "nfl-car-pit-2026-12-27",
+ "url": "https://polymarket.com/event/nfl-car-pit-2026-12-27",
+ "category": "sports",
+ "event_tags": [
+  "sports",
+  "nfl",
+  "games"
+ ],
+ "market_type": "spread",
+ "outcomes": [
+  "Panthers",
+  "Steelers"
+ ],
+ "rules": "In the upcoming NFL football game between Panthers and Steelers, originally scheduled for Sunday, December 27, 2026 at 12:00 AM ET (as of creation of the first market related to the event):\n\nThis market will resolve to \"Panthers\" if the Panthers win the game by 7 or more points.\n\nOtherwise, this market will resolve to \"Steelers\".\n\nOvertime is included if played.\n\nIf this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand. Otherwise, the following no-result provisions apply. If the game is canceled, does not start by Tuesday, December 29, 2026, 11:59 PM ET, or is abandoned with no official result by that time, this market will resolve 50-50.",
+ "resolution_source": "https://www.nfl.com/scores",
+ "event_start": "2026-12-27T18:00:00Z",
+ "event_end": "2026-12-27T05:00:00Z",
+ "first_seen": 1798404008,
+ "timeline": [
+  {
+   "ts": 1798404008,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.865,
+    0.135
+   ],
+   "score": "10-0"
+  },
+  {
+   "ts": 1798404201,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.955,
+    0.045
+   ],
+   "score": "16-0"
+  },
+  {
+   "ts": 1798404782,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.84,
+    0.16
+   ],
+   "score": "16-6"
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "CONTESTED"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": [],
+ "count_v": 2,
+ "comments_tried": 1798404008
+}

@@ -1,0 +1,46 @@
+{
+ "id": "7678725",
+ "condition_id": "0x02d81e67a05a12c64e8be6bd256ae2a2ca008000000000000000000000000300",
+ "question": "Will \"Werwulf\" Opening Weekend Box Office be between 20m and 24m?",
+ "event": "\"Werwulf\" Opening Weekend Box Office?",
+ "slug": "werwulf-opening-weekend-box-office",
+ "url": "https://polymarket.com/event/werwulf-opening-weekend-box-office",
+ "category": "movies",
+ "event_tags": [
+  "movies",
+  "pop-culture",
+  "box-office"
+ ],
+ "market_type": "other",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "This market will resolve according to how much \"Werwulf\" will gross domestically on its 3-day wide opening weekend (December 25 - 27).\n\nThis market will resolve as soon as a final (i.e., not studio estimates) figure for that weekend is available, and no later than January 27, 2027, 11:59 PM ET. The primary resolution source is the figure for the weekend of December 25 - 27 in the \"Weekend Box Office Performance\" table on the \"Box Office\" tab of this movie's The Numbers (https://www.the-numbers.com/) page. If The Numbers does not have a final figure by January 27, 2027, 11:59 PM ET, this market will resolve according to the \"Weekend\" figure for the weekend of December 25 - 27 on the \"Domestic Weekend\" tab of this movie's Box Office Mojo (https://www.boxofficemojo.com/) release page.\n\nIf neither source has a final figure by January 27, 2027, 11:59 PM ET, this market will resolve according to the figure The Numbers reports at that time, or, if The Numbers reports none, the figure Box Office Mojo reports at that time. If neither source reports any figure by January 27, 2027, 11:59 PM ET, this market will resolve to the lowest bracket.\n\nIf the reported value falls exactly between two brackets, then this market will resolve to the higher range bracket.\n\nThis market will resolve according to the figure for the 3-day weekend (which typically includes Thursday's previews), regardless of whether domestic refers to only the USA, or to USA and Canada, etc.",
+ "resolution_source": "",
+ "event_start": null,
+ "event_end": "2026-12-27T12:00:00Z",
+ "first_seen": 1798404782,
+ "timeline": [
+  {
+   "ts": 1798404782,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.435,
+    0.565
+   ],
+   "score": null
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "CONTESTED"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": [],
+ "count_v": 2,
+ "comments_tried": 1798404782
+}

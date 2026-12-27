@@ -5421,5 +5421,225 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "7839612": {
+  "path": "data/precedents/cases/2026-12/7839612.json",
+  "q": "Spread: Panthers (-1.5)",
+  "event": "Panthers vs. Steelers",
+  "slug": "nfl-car-pit-2026-12-27",
+  "category": "sports",
+  "mtype": "spread",
+  "tags": [],
+  "first_seen": 1798402834,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Panthers",
+   "Steelers"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7839615": {
+  "path": "data/precedents/cases/2026-12/7839615.json",
+  "q": "Spread: Panthers (-4.5)",
+  "event": "Panthers vs. Steelers",
+  "slug": "nfl-car-pit-2026-12-27",
+  "category": "sports",
+  "mtype": "spread",
+  "tags": [],
+  "first_seen": 1798403814,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Panthers",
+   "Steelers"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7839617": {
+  "path": "data/precedents/cases/2026-12/7839617.json",
+  "q": "Spread: Panthers (-6.5)",
+  "event": "Panthers vs. Steelers",
+  "slug": "nfl-car-pit-2026-12-27",
+  "category": "sports",
+  "mtype": "spread",
+  "tags": [],
+  "first_seen": 1798404008,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Panthers",
+   "Steelers"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7839621": {
+  "path": "data/precedents/cases/2026-12/7839621.json",
+  "q": "Spread: Panthers (-10.5)",
+  "event": "Panthers vs. Steelers",
+  "slug": "nfl-car-pit-2026-12-27",
+  "category": "sports",
+  "mtype": "spread",
+  "tags": [],
+  "first_seen": 1798404201,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Panthers",
+   "Steelers"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7839902": {
+  "path": "data/precedents/cases/2026-12/7839902.json",
+  "q": "Spread: Buccaneers (-14.5)",
+  "event": "Buccaneers vs. Falcons",
+  "slug": "nfl-tb-atl-2026-12-27",
+  "category": "sports",
+  "mtype": "spread",
+  "tags": [],
+  "first_seen": 1798404395,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Buccaneers",
+   "Falcons"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7839619": {
+  "path": "data/precedents/cases/2026-12/7839619.json",
+  "q": "Spread: Panthers (-8.5)",
+  "event": "Panthers vs. Steelers",
+  "slug": "nfl-car-pit-2026-12-27",
+  "category": "sports",
+  "mtype": "spread",
+  "tags": [],
+  "first_seen": 1798404395,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Panthers",
+   "Steelers"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7839899": {
+  "path": "data/precedents/cases/2026-12/7839899.json",
+  "q": "Spread: Buccaneers (-9.5)",
+  "event": "Buccaneers vs. Falcons",
+  "slug": "nfl-tb-atl-2026-12-27",
+  "category": "sports",
+  "mtype": "spread",
+  "tags": [],
+  "first_seen": 1798404589,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Buccaneers",
+   "Falcons"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7678725": {
+  "path": "data/precedents/cases/2026-12/7678725.json",
+  "q": "Will \"Werwulf\" Opening Weekend Box Office be between 20m and 24m?",
+  "event": "\"Werwulf\" Opening Weekend Box Office?",
+  "slug": "werwulf-opening-weekend-box-office",
+  "category": "movies",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798404782,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7839900": {
+  "path": "data/precedents/cases/2026-12/7839900.json",
+  "q": "Spread: Buccaneers (-10.5)",
+  "event": "Buccaneers vs. Falcons",
+  "slug": "nfl-tb-atl-2026-12-27",
+  "category": "sports",
+  "mtype": "spread",
+  "tags": [],
+  "first_seen": 1798404782,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Buccaneers",
+   "Falcons"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7840080": {
+  "path": "data/precedents/cases/2026-12/7840080.json",
+  "q": "Buccaneers vs. Falcons: O/U 36.5",
+  "event": "Buccaneers vs. Falcons",
+  "slug": "nfl-tb-atl-2026-12-27",
+  "category": "sports",
+  "mtype": "total",
+  "tags": [],
+  "first_seen": 1798405180,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Over",
+   "Under"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7839618": {
+  "path": "data/precedents/cases/2026-12/7839618.json",
+  "q": "Spread: Panthers (-7.5)",
+  "event": "Panthers vs. Steelers",
+  "slug": "nfl-car-pit-2026-12-27",
+  "category": "sports",
+  "mtype": "spread",
+  "tags": [],
+  "first_seen": 1798405180,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Panthers",
+   "Steelers"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }
