@@ -54,6 +54,27 @@
      "body": "“The-numbers” and box office mojo JUST RELEASED their numbers. 20m beybe"
     }
    ]
+  },
+  {
+   "ts": 1798498840,
+   "reason": "close",
+   "items": [
+    {
+     "at": "2026-12-28T00:28",
+     "name": "0x0EE7465716B61f4f899c0d4657Fe",
+     "body": "Every news, film and entertainment platform already posting “20m domestic weekend” woooot woooot"
+    },
+    {
+     "at": "2026-12-28T00:04",
+     "name": "0x0EE7465716B61f4f899c0d4657Fe",
+     "body": "Again, both the-numbers and boxoffice mojo already posted it made 20m domestically opening weekend. “Higher bracket wins”"
+    },
+    {
+     "at": "2026-12-27T22:39",
+     "name": "0x0EE7465716B61f4f899c0d4657Fe",
+     "body": "“The-numbers” and box office mojo JUST RELEASED their numbers. 20m beybe"
+    }
+   ]
   }
  ],
  "scanner_flags": [
@@ -61,8 +82,25 @@
  ],
  "max_disputes": 0,
  "price_at_first_dispute": null,
- "final": null,
+ "final": {
+  "winner": "Yes",
+  "prices": [
+   1.0,
+   0.0
+  ],
+  "closed_time": "2026-12-28 22:57:41.846905+00",
+  "resolved_by": "0x0A0a0A0A8B00C51b7D810501b03F230028C04a87",
+  "auto": true,
+  "disputes": 0,
+  "dvm": false,
+  "hours_end_to_close": 35.0,
+  "last_open_prices": [
+   0.9,
+   0.1
+  ]
+ },
  "tags": [],
  "count_v": 2,
- "comments_tried": 1798397975
+ "comments_tried": 1798397975,
+ "checked": 1798498840
 }
