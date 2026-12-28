@@ -6487,5 +6487,67 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "7179131": {
+  "path": "data/precedents/cases/2026-12/7179131.json",
+  "q": "Will \"Jumanji: Open World\" score at least 45 on the Rotten Tomatoes Tomatometer?",
+  "event": "\"Jumanji: Open World\" Rotten Tomatoes Score?",
+  "slug": "jumanji-open-world-rotten-tomatoes-score-20261228",
+  "category": "movies",
+  "mtype": "other",
+  "tags": [
+   "last_open_market"
+  ],
+  "first_seen": 1798488221,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7928615": {
+  "path": "data/precedents/cases/2026-12/7928615.json",
+  "q": "Will 18+ ships transit the Strait of Hormuz week of December 21?",
+  "event": "Ship traffic through the Strait of Hormuz week of December 21?",
+  "slug": "ship-traffic-through-the-strait-of-hormuz-week-of-december-21",
+  "category": "economy",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798488221,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8050169": {
+  "path": "data/precedents/cases/2026-12/8050169.json",
+  "q": "Will the highest temperature in Los Angeles be between 70°F and 71°F on December 28?",
+  "event": "Highest temperature in Los Angeles on December 28?",
+  "slug": "highest-temperature-in-los-angeles-on-december-28-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798490973,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }
