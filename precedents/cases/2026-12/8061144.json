@@ -1,0 +1,63 @@
+{
+ "id": "8061144",
+ "condition_id": "0x010d9378bfbccfe325d6c59ed0aaee4664000000000000000000000000000000",
+ "question": "Pacers vs. Nuggets: O/U 227.5",
+ "event": "Pacers vs. Nuggets",
+ "slug": "nba-ind-den-2026-12-27",
+ "url": "https://polymarket.com/event/nba-ind-den-2026-12-27",
+ "category": "sports",
+ "event_tags": [
+  "sports",
+  "nba",
+  "games",
+  "basketball"
+ ],
+ "market_type": "total",
+ "outcomes": [
+  "Over",
+  "Under"
+ ],
+ "rules": "In the upcoming NBA game between Pacers and Nuggets, originally scheduled for Sunday, December 27, 2026 at 8:00 PM ET (as of creation of the first market related to the event):\n\nThis market will resolve to \"Over\" if the Pacers and Nuggets combine to score 228 or more points in this game.\n\nIf the combined total is less than 228, this market will resolve to \"Under\".\n\nIf this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand. Otherwise, the following no-result provisions apply. If the game is canceled, does not start by Tuesday, December 29, 2026, 11:59 PM ET, or is abandoned with no official result by that time, this market will resolve 50-50.",
+ "resolution_source": "https://www.nba.com/",
+ "event_start": "2026-12-28T01:00:00Z",
+ "event_end": "2026-12-28T03:24:46.736828Z",
+ "first_seen": 1798428323,
+ "timeline": [
+  {
+   "ts": 1798428323,
+   "status": "proposed",
+   "disputes": 0,
+   "prices": [
+    0.95,
+    0.05
+   ],
+   "score": "102-125"
+  },
+  {
+   "ts": 1798428527,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.0005,
+    0.9995
+   ],
+   "score": "102-125"
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "WRONG_PROPOSAL"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": [],
+ "count_v": 2,
+ "comments_tried": 1798428323,
+ "dossiers": [
+  {
+   "ts": 1798428329,
+   "text": "ДОСЬЕ\nPacers vs. Nuggets: O/U 227.5\nPacers vs. Nuggets · цена 0.95\nhttps://polymarket.com/event/nba-ind-den-2026-12-27\n\nПРАВИЛА\n— источник: If this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand.\n— 50-50 / цена: If the game is canceled, does not start by Tuesday, December 29, 2026, 11:59 PM ET, or is abandoned with no official result by that time, th\n\nСТАТУС UMA\n— сейчас proposed; предложений 1, диспутов 0\n\nСОБЫТИЕ\n— закрыт: Jamal Murray: Points O/U 26.5 → Yes\n— закрыт: Nikola Jokić: Points O/U 9.5 → Yes\n— закрыт: Nikola Jokić: Points O/U 14.5 → Yes\n— закрыт: Nikola Jokić: Points O/U 19.5 → Yes\n— закрыт: Nikola Jokić: Assists O/U 8.5 → Yes\n— закрыт: Nikola Jokić: Rebounds O/U 1.5 → Yes\n— открыт: Pacers vs. Nuggets (0.0005), статус -\n— открыт: Spread: Nuggets (-9.5) (0.9995), статус -\n— открыт: Pacers vs. Nuggets: O/U 231.5 (0.3895), статус -\n— открыт: Spread: Nuggets (-8.5) (0.995), статус -\n\nДЕНЬГИ ЗА СУТКИ\n— сделок за 24ч: 50\n— Over: LesterDiamond 150 шт по 0.899–0.899 ($135)\n— Over: Crevanor 251 шт по 0.281–0.730 ($113); в событии: Pacers vs. Nuggets: O/U 225.5 Over 4,047 по 0.133, Spread: Nuggets (-9.5) Nuggets 1,580 по 0.740, Spread: Nuggets (-7.5) Nuggets 680 по 0.776, Spread: Nuggets (-6.5) Nuggets 621 по 0.791\n— Over: Flaznorp 233 шт по 0.210–0.640 ($63)\n— Under: dhfgdg 745 шт по 0.790–0.790 ($589); в событии: Pacers vs. Nuggets: O/U 227.5 Under 745 по 0.790, Pacers vs. Nuggets: 1H O/U 113.5 Over 16 по 0.550 (закрыт)\n— Under: picopalquelee 455 шт по 0.989–0.989 ($450); в событии: Pacers vs. Nuggets: O/U 227.5 Under 455 по 0.989\n— Under: e2021dc 250 шт по 0.999–0.999 ($250)\n\nОБСУЖДЕНИЕ\n— комментариев нет (или отключены)\n\nПРОВЕРИТЬ РУКАМИ\n— открыть источник и сверить значение: https://www.nba.com/\n— Discord UMA: доводы сторон, если дело у голосования"
+  }
+ ]
+}
