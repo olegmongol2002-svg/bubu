@@ -1,0 +1,63 @@
+{
+ "id": "8073116",
+ "condition_id": "0x0159febde2f750caa1dd53d6424dc5d7bc000000000000000000000000000000",
+ "question": "Pistons Team Total: O/U 107.5",
+ "event": "Trail Blazers vs. Pistons",
+ "slug": "nba-por-det-2026-12-27",
+ "url": "https://polymarket.com/event/nba-por-det-2026-12-27",
+ "category": "sports",
+ "event_tags": [
+  "sports",
+  "nba",
+  "games",
+  "basketball"
+ ],
+ "market_type": "total",
+ "outcomes": [
+  "Over",
+  "Under"
+ ],
+ "rules": "In the upcoming NBA game between Trail Blazers and Pistons, originally scheduled for Sunday, December 27, 2026 at 7:00 PM ET (as of creation of the first market related to the event):\n\nThis market will resolve to \"Over\" if the Pistons score 108 or more points in this game.\n\nIf the Pistons score less than 108 points in this game, this market will resolve to \"Under\".\n\nOnly points scored by the Pistons count toward this market.\n\nThe entire game including all overtime periods will be considered.\n\nIf this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand. Otherwise, the following no-result provisions apply. If the game is canceled, does not start by Tuesday, December 29, 2026, 11:59 PM ET, or is abandoned with no official result by that time, this market will resolve 50-50.",
+ "resolution_source": "https://www.nba.com/",
+ "event_start": "2026-12-28T00:00:00Z",
+ "event_end": "2026-12-28T02:30:45.087223Z",
+ "first_seen": 1798425108,
+ "timeline": [
+  {
+   "ts": 1798425108,
+   "status": "proposed",
+   "disputes": 0,
+   "prices": [
+    0.51,
+    0.49
+   ],
+   "score": "97-104"
+  },
+  {
+   "ts": 1798425320,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.005,
+    0.995
+   ],
+   "score": "97-104"
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "WRONG_PROPOSAL"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": [],
+ "count_v": 2,
+ "comments_tried": 1798425108,
+ "dossiers": [
+  {
+   "ts": 1798425123,
+   "text": "ДОСЬЕ\nPistons Team Total: O/U 107.5\nTrail Blazers vs. Pistons · цена 0.51\nhttps://polymarket.com/event/nba-por-det-2026-12-27\n\nПРАВИЛА\n— источник: If this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand.\n— 50-50 / цена: If the game is canceled, does not start by Tuesday, December 29, 2026, 11:59 PM ET, or is abandoned with no official result by that time, th\n\nСТАТУС UMA\n— сейчас proposed; предложений 1, диспутов 0\n\nСОБЫТИЕ\n— закрыт: Paul Reed: Points O/U 9.5 → Yes\n— закрыт: Paul Reed: Rebounds O/U 1.5 → Yes\n— закрыт: Paul Reed: Rebounds O/U 3.5 → Yes\n— закрыт: Paul Reed: Rebounds O/U 5.5 → Yes\n— закрыт: Paul Reed: Rebounds O/U 7.5 → Yes\n— закрыт: Deni Avdija: Assists O/U 1.5 → Yes\n— открыт: Trail Blazers vs. Pistons (0.0025), статус -\n— открыт: Spread: Pistons (-4.5) (0.89), статус -\n— открыт: Trail Blazers vs. Pistons: O/U 215.5 (0.3655), статус -\n— открыт: Spread: Pistons (-3.5) (0.929), статус -\n\nДЕНЬГИ ЗА СУТКИ\n— сделок за 24ч: 1\n— крупных покупок (от $50) нет\n\nОБСУЖДЕНИЕ\n— комментариев нет (или отключены)\n\nПРОВЕРИТЬ РУКАМИ\n— открыть источник и сверить значение: https://www.nba.com/\n— Discord UMA: доводы сторон, если дело у голосования"
+  }
+ ]
+}

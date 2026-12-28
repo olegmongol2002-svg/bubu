@@ -5652,8 +5652,8 @@
   "tags": [],
   "first_seen": 1798406157,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Yes",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -5735,12 +5735,112 @@
   "tags": [],
   "first_seen": 1798412337,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
    "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8061192": {
+  "path": "data/precedents/cases/2026-12/8061192.json",
+  "q": "Spread: Pistons (-7.5)",
+  "event": "Trail Blazers vs. Pistons",
+  "slug": "nba-por-det-2026-12-27",
+  "category": "sports",
+  "mtype": "spread",
+  "tags": [],
+  "first_seen": 1798425108,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Pistons",
+   "Trail Blazers"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8061336": {
+  "path": "data/precedents/cases/2026-12/8061336.json",
+  "q": "Trail Blazers vs. Pistons: O/U 201.5",
+  "event": "Trail Blazers vs. Pistons",
+  "slug": "nba-por-det-2026-12-27",
+  "category": "sports",
+  "mtype": "total",
+  "tags": [],
+  "first_seen": 1798425108,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Over",
+   "Under"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8073116": {
+  "path": "data/precedents/cases/2026-12/8073116.json",
+  "q": "Pistons Team Total: O/U 107.5",
+  "event": "Trail Blazers vs. Pistons",
+  "slug": "nba-por-det-2026-12-27",
+  "category": "sports",
+  "mtype": "total",
+  "tags": [],
+  "first_seen": 1798425108,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Over",
+   "Under"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8073574": {
+  "path": "data/precedents/cases/2026-12/8073574.json",
+  "q": "Pistons Team Total: O/U 105.5",
+  "event": "Trail Blazers vs. Pistons",
+  "slug": "nba-por-det-2026-12-27",
+  "category": "sports",
+  "mtype": "total",
+  "tags": [],
+  "first_seen": 1798425108,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Over",
+   "Under"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8074362": {
+  "path": "data/precedents/cases/2026-12/8074362.json",
+  "q": "Trail Blazers Team Total: O/U 98.5",
+  "event": "Trail Blazers vs. Pistons",
+  "slug": "nba-por-det-2026-12-27",
+  "category": "sports",
+  "mtype": "total",
+  "tags": [],
+  "first_seen": 1798425108,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Over",
+   "Under"
   ],
   "uma_vote": null,
   "seed": false

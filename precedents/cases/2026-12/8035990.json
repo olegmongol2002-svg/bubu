@@ -35,7 +35,19 @@
    "score": "1-3"
   }
  ],
- "comments": [],
+ "comments": [
+  {
+   "ts": 1798424299,
+   "reason": "disputes=0",
+   "items": [
+    {
+     "at": "2026-12-28T00:44",
+     "name": "Join-WhaleWatch-704",
+     "body": "162,67 USD on No — Flaznorp on Hull City AFC 0 - 0 Leeds United FC. Get more details 👀"
+    }
+   ]
+  }
+ ],
  "scanner_flags": [
   "LAST_OPEN"
  ],
