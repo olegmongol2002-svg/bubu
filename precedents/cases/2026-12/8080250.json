@@ -1,0 +1,57 @@
+{
+ "id": "8080250",
+ "condition_id": "0x01b8b42d6b613b76af1398b503987c44f3000000000000000000000000000000",
+ "question": "Hrabskyi Andrii vs. Levshyn Anatolii",
+ "event": "Hrabskyi Andrii vs. Levshyn Anatolii",
+ "slug": "setkameua-hrabsky-anatol-2026-12-28",
+ "url": "https://polymarket.com/event/setkameua-hrabsky-anatol-2026-12-28",
+ "category": "sports",
+ "event_tags": [
+  "sports",
+  "games",
+  "table-tennis",
+  "setka",
+  "setkameua"
+ ],
+ "market_type": "moneyline",
+ "outcomes": [
+  "Hrabskyi Andrii",
+  "Levshyn Anatolii"
+ ],
+ "rules": "This market refers to the Setka Cup Ukraine Men match between Hrabskyi Andrii and Levshyn Anatolii, originally scheduled for Monday, December 28, 2026 at 10:30 AM ET (as of creation of the first market related to the event).\n\nThis market will resolve to \"Hrabskyi Andrii\" if Hrabskyi Andrii wins the match.\n\nThis market will resolve to \"Levshyn Anatolii\" if Levshyn Anatolii wins the match.\n\nIf a player retires, is defaulted or is disqualified after the match begins, this market will resolve to the official winner of the match.\n\nIf a player withdraws or does not appear before the match begins, including a walkover, this market will resolve to the last fair market price, even if the opponent is officially credited with a walkover.\n\nIf the match is canceled, delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, or is abandoned and not resumed within 48 hours of the originally scheduled date and time, this market will resolve to the last fair market price, unless an official result has been declared.\n\nIf the match begins but is not completed within 48 hours of the originally scheduled date and time and an official result is declared, this market will resolve to the official winner of the match; otherwise this market will resolve to the last fair market price.\n\nThe primary resolution source for this market will be official information from the Setka Cup, including setkacup.com. A consensus of credible reporting may also be used.\n\nRecognizable abbreviations, alternate or erroneous spellings, sponsor names, regional identifiers, and minor formatting differences in a team's or player's name will not affect resolution, provided the intended team or player can be clearly and uniquely identified as a participant in the listed fixture or competition. If a listed name has no reasonable connection to any participant, or could reasonably refer to more than one participant such that the intended team or player cannot be determined, this market will resolve as it would if the listed fixture had been canceled entirely; a listed participant who cannot be identified does not count as inactive or absent.",
+ "resolution_source": "https://setkacup.com",
+ "event_start": "2026-12-28T15:30:00Z",
+ "event_end": "2027-01-04T15:30:00Z",
+ "first_seen": 1798484061,
+ "timeline": [
+  {
+   "ts": 1798484061,
+   "status": "disputed",
+   "disputes": 1,
+   "prices": [
+    0.0055,
+    0.9945
+   ],
+   "score": null
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "DISPUTED"
+ ],
+ "max_disputes": 1,
+ "price_at_first_dispute": [
+  0.0055,
+  0.9945
+ ],
+ "final": null,
+ "tags": [],
+ "count_v": 2,
+ "comments_tried": 1798484061,
+ "dossiers": [
+  {
+   "ts": 1798484106,
+   "text": "ДОСЬЕ\nHrabskyi Andrii vs. Levshyn Anatolii\nHrabskyi Andrii vs. Levshyn Anatolii · цена 0.0055\nhttps://polymarket.com/event/setkameua-hrabsky-anatol-2026-12-28\n\nПРАВИЛА\n— источник: The primary resolution source for this market will be official information from the Setka Cup, including setkacup.com.\n— момент: If the match is canceled, delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, or is abandoned and not resumed within 48 hours of the originally scheduled date and time, this m\n— 50-50 / цена: If a player withdraws or does not appear before the match begins, including a walkover, this market will resolve to the last fair market pri / If the match begins but is not completed within 48 hours of the originally scheduled date and time and an official re\n— форфейт: If a player retires, is defaulted or is disqualified after the match begins, this market will resolve to the official winner of the match.\n\nСТАТУС UMA\n— сейчас disputed; предложений 1, диспутов 1\n\nДЕНЬГИ ЗА СУТКИ\n— сделок за 24ч: 10\n— Levshyn Anatolii: gletcher 101 шт по 0.990–0.990 ($100); в событии: Hrabskyi Andrii vs. Levshyn Anatolii Levshyn Anatolii 101 по 0.990\n— Levshyn Anatolii: 0xd0d5…c8cf 89 шт по 0.710–0.710 ($63); в событии: Hrabskyi Andrii vs. Levshyn Anatolii Levshyn Anatolii 89 по 0.710\n\nОНЧЕЙН\n— 28.12 15:50 UTC 0x21b1…c40e предлагал «Levshyn Anatolii», оспорил 0x6ae0…99ca\n— нового предложения пока нет\n— спорщик 0x6ae0…99ca: контракт, транзакций 41; пополняли долларами всего: 0xd2ce…5391 $8,050, 0xd2ce…5391 $8,050, 0xf70d…dbef $100\n\nОБСУЖДЕНИЕ\n— комментариев нет (или отключены)\n\nПРОВЕРИТЬ РУКАМИ\n— открыть источник и сверить значение: https://setkacup.com\n— Discord UMA: доводы сторон, если дело у голосования"
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "id": "8078855",
+ "condition_id": "0x01f77c3bedce1a0efe0a16995328276287000000000000000000000000000000",
+ "question": "M25 Marrakech: Gabriele Pennaforti vs Mehdi Cherkaoui",
+ "event": "M25 Marrakech: Gabriele Pennaforti vs Mehdi Cherkaoui",
+ "slug": "itf-pennaf1-cherka1-2026-12-28",
+ "url": "https://polymarket.com/event/itf-pennaf1-cherka1-2026-12-28",
+ "category": "sports",
+ "event_tags": [
+  "tennis",
+  "sports",
+  "games"
+ ],
+ "market_type": "moneyline",
+ "outcomes": [
+  "Gabriele Pennaforti",
+  "Mehdi Cherkaoui"
+ ],
+ "rules": "This market refers to the tennis match between Gabriele Pennaforti and Mehdi Cherkaoui in the M25 Marrakech, Qualifying, originally scheduled for December 28, 2026 at 7:00AM ET.\n\nThis market will resolve to \"Gabriele Pennaforti\" if Gabriele Pennaforti is the official winner of the match against Mehdi Cherkaoui.\n\nThis market will resolve to \"Mehdi Cherkaoui\" if Mehdi Cherkaoui is the official winner of the match against Gabriele Pennaforti.\n\nIf the match does not begin due to a walkover, withdrawal, or cancellation, this market will resolve to the last fair market price.\n\nIf a player retires or is disqualified during the match, this market will resolve to the official winner of the match.\n\nIf the match is delayed, postponed, suspended or otherwise rescheduled to a date and time not within two weeks of the originally scheduled date and time, this market will resolve to the last fair market price.\n\nThe primary resolution source for this market will be official information from the International Tennis Federation (ITF). A consensus of credible reporting may also be used.\n\nRecognizable abbreviations, alternate or erroneous spellings, sponsor names, regional identifiers, and minor formatting differences in a team's or player's name will not affect resolution, provided the intended team or player can be clearly and uniquely identified as a participant in the listed fixture or competition. If a listed name has no reasonable connection to any participant, or could reasonably refer to more than one participant such that the intended team or player cannot be determined, this market will resolve as it would if the listed fixture had been canceled entirely; a listed participant who cannot be identified does not count as inactive or absent.",
+ "resolution_source": "https://www.itftennis.com/en/tournament-calendar/",
+ "event_start": "2026-12-28T16:23:58.447Z",
+ "event_end": "2026-12-28T17:08:40.010547Z",
+ "first_seen": 1798484061,
+ "timeline": [
+  {
+   "ts": 1798484061,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.0,
+    1.0
+   ],
+   "score": "6-3, 6-3"
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "WRONG_RESOLVED"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": {
+  "winner": "Mehdi Cherkaoui",
+  "prices": [
+   0.0,
+   1.0
+  ],
+  "closed_time": "2026-12-28 17:14:44.365101+00",
+  "resolved_by": "0x0A0a0A0A8B00C51b7D810501b03F230028C04a87",
+  "auto": true,
+  "disputes": 0,
+  "dvm": false,
+  "hours_end_to_close": 0.1,
+  "last_open_prices": [
+   0.0,
+   1.0
+  ]
+ },
+ "tags": [],
+ "count_v": 2,
+ "comments_tried": 1798484061
+}

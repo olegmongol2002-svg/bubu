@@ -52,6 +52,16 @@
     0.815
    ],
    "score": "000-000|0-2|Bo3"
+  },
+  {
+   "ts": 1798484061,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.3,
+    0.7
+   ],
+   "score": "000-000|0-2|Bo3"
   }
  ],
  "comments": [
@@ -90,6 +100,32 @@
      "body": "Bro Monaspa = V team simultaneously, we are betting our 50$ free money from paycheck to paycheck while they double dip the pro circuit for what? Match fixing and bullshit? & what about this platform? hide comments of criticism, have corruption sitting on your board for legislative positioning"
     }
    ]
+  },
+  {
+   "ts": 1798484061,
+   "reason": "close",
+   "items": [
+    {
+     "at": "2026-12-27T16:47",
+     "name": "goofygrouse4233",
+     "body": "🌟 Pandilo's Brothers disqualified from EPC Season 5.\nFollowing a confirmed case of match-fixing, the tournament administration has decided to disqualify 🧩 Pandilo's Brothers for an integrity violation.\nOne of the incidents that prompted the investigation was the team's decision to call GG at the 30-minute mark of Game 1 against 🧩 Troll Division while holding a net worth advantage\nThe series on December 27 was stopped after Game 1 and was not completed. 🧩 Pandilo's Brothers receive a technical lo"
+    },
+    {
+     "at": "2026-12-27T16:51",
+     "name": "0x5739430b779726cd090F57906350",
+     "body": "troll d. crearly throwing the game  LOL"
+    },
+    {
+     "at": "2026-12-27T16:46",
+     "name": "er1cTrumpIsAB0ardM3mberAtP0ly",
+     "body": "match fixing & corrupt platform, corrupt politicians , corrupt dota players, corrupt companies, search the song \"Deep Fake\""
+    },
+    {
+     "at": "2026-12-27T16:03",
+     "name": "er1cTrumpIsAB0ardM3mberAtP0ly",
+     "body": "Bro Monaspa = V team simultaneously, we are betting our 50$ free money from paycheck to paycheck while they double dip the pro circuit for what? Match fixing and bullshit? & what about this platform? hide comments of criticism, have corruption sitting on your board for legislative positioning"
+    }
+   ]
   }
  ],
  "scanner_flags": [
@@ -97,7 +133,23 @@
  ],
  "max_disputes": 0,
  "price_at_first_dispute": null,
- "final": null,
+ "final": {
+  "winner": "0.3/0.7",
+  "prices": [
+   0.3,
+   0.7
+  ],
+  "closed_time": "2026-12-28 16:25:32.148322+00",
+  "resolved_by": "0x0A0a0A0A8B00C51b7D810501b03F230028C04a87",
+  "auto": true,
+  "disputes": 0,
+  "dvm": false,
+  "hours_end_to_close": 19.2,
+  "last_open_prices": [
+   0.3,
+   0.7
+  ]
+ },
  "tags": [],
  "count_v": 2
 }

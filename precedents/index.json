@@ -3554,8 +3554,8 @@
   "tags": [],
   "first_seen": 1798199418,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -3574,8 +3574,8 @@
   "tags": [],
   "first_seen": 1798202461,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Yes",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -4668,8 +4668,8 @@
   "tags": [],
   "first_seen": 1798389415,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "0.35/0.65",
   "price_at_first_dispute": null,
   "outcomes": [
    "Pandilo Brothers",
@@ -5692,8 +5692,8 @@
   "tags": [],
   "first_seen": 1798407158,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "0.3/0.7",
   "price_at_first_dispute": null,
   "outcomes": [
    "Pandilo Brothers",
@@ -6114,6 +6114,369 @@
   "mtype": "other",
   "tags": [],
   "first_seen": 1798464671,
+  "disputes": 0,
+  "closed": true,
+  "winner": "No",
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7928662": {
+  "path": "data/precedents/cases/2026-12/7928662.json",
+  "q": "Will 5+ ships transit the Strait of Hormuz on any day week of December 21?",
+  "event": "Peak daily ship traffic through the Strait of Hormuz week of December 21?",
+  "slug": "peak-daily-ship-traffic-through-the-strait-of-hormuz-week-of-december-21",
+  "category": "economy",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798484061,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8047056": {
+  "path": "data/precedents/cases/2026-12/8047056.json",
+  "q": "Will the highest temperature in Warsaw be 5°C on December 28?",
+  "event": "Highest temperature in Warsaw on December 28?",
+  "slug": "highest-temperature-in-warsaw-on-december-28-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798484061,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8080250": {
+  "path": "data/precedents/cases/2026-12/8080250.json",
+  "q": "Hrabskyi Andrii vs. Levshyn Anatolii",
+  "event": "Hrabskyi Andrii vs. Levshyn Anatolii",
+  "slug": "setkameua-hrabsky-anatol-2026-12-28",
+  "category": "sports",
+  "mtype": "moneyline",
+  "tags": [],
+  "first_seen": 1798484061,
+  "disputes": 1,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.0055,
+   0.9945
+  ],
+  "outcomes": [
+   "Hrabskyi Andrii",
+   "Levshyn Anatolii"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8078855": {
+  "path": "data/precedents/cases/2026-12/8078855.json",
+  "q": "M25 Marrakech: Gabriele Pennaforti vs Mehdi Cherkaoui",
+  "event": "M25 Marrakech: Gabriele Pennaforti vs Mehdi Cherkaoui",
+  "slug": "itf-pennaf1-cherka1-2026-12-28",
+  "category": "sports",
+  "mtype": "moneyline",
+  "tags": [],
+  "first_seen": 1798484061,
+  "disputes": 0,
+  "closed": true,
+  "winner": "Mehdi Cherkaoui",
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Gabriele Pennaforti",
+   "Mehdi Cherkaoui"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8050170": {
+  "path": "data/precedents/cases/2026-12/8050170.json",
+  "q": "Will the highest temperature in Los Angeles be between 72°F and 73°F on December 28?",
+  "event": "Highest temperature in Los Angeles on December 28?",
+  "slug": "highest-temperature-in-los-angeles-on-december-28-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798484301,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8048494": {
+  "path": "data/precedents/cases/2026-12/8048494.json",
+  "q": "Will the highest temperature in Austin be between 64°F and 65°F on December 28?",
+  "event": "Highest temperature in Austin on December 28?",
+  "slug": "highest-temperature-in-austin-on-december-28-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798484496,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8048506": {
+  "path": "data/precedents/cases/2026-12/8048506.json",
+  "q": "Will the highest temperature in Houston be between 64°F and 65°F on December 28?",
+  "event": "Highest temperature in Houston on December 28?",
+  "slug": "highest-temperature-in-houston-on-december-28-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798484496,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8050168": {
+  "path": "data/precedents/cases/2026-12/8050168.json",
+  "q": "Will the highest temperature in Los Angeles be between 68°F and 69°F on December 28?",
+  "event": "Highest temperature in Los Angeles on December 28?",
+  "slug": "highest-temperature-in-los-angeles-on-december-28-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798484496,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8048451": {
+  "path": "data/precedents/cases/2026-12/8048451.json",
+  "q": "Will the highest temperature in Dallas be between 60°F and 61°F on December 28?",
+  "event": "Highest temperature in Dallas on December 28?",
+  "slug": "highest-temperature-in-dallas-on-december-28-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798484884,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8048468": {
+  "path": "data/precedents/cases/2026-12/8048468.json",
+  "q": "Will the highest temperature in Miami be between 66°F and 67°F on December 28?",
+  "event": "Highest temperature in Miami on December 28?",
+  "slug": "highest-temperature-in-miami-on-december-28-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798484884,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8050152": {
+  "path": "data/precedents/cases/2026-12/8050152.json",
+  "q": "Will the highest temperature in Seattle be between 56°F and 57°F on December 28?",
+  "event": "Highest temperature in Seattle on December 28?",
+  "slug": "highest-temperature-in-seattle-on-december-28-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798484884,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8048438": {
+  "path": "data/precedents/cases/2026-12/8048438.json",
+  "q": "Will the highest temperature in New York City be between 46°F and 47°F on December 28?",
+  "event": "Highest temperature in NYC on December 28?",
+  "slug": "highest-temperature-in-nyc-on-december-28-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798485079,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8048505": {
+  "path": "data/precedents/cases/2026-12/8048505.json",
+  "q": "Will the highest temperature in Houston be between 62°F and 63°F on December 28?",
+  "event": "Highest temperature in Houston on December 28?",
+  "slug": "highest-temperature-in-houston-on-december-28-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798485274,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8048439": {
+  "path": "data/precedents/cases/2026-12/8048439.json",
+  "q": "Will the highest temperature in New York City be between 48°F and 49°F on December 28?",
+  "event": "Highest temperature in NYC on December 28?",
+  "slug": "highest-temperature-in-nyc-on-december-28-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798485467,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8050160": {
+  "path": "data/precedents/cases/2026-12/8050160.json",
+  "q": "Will the highest temperature in Denver be between 50°F and 51°F on December 28?",
+  "event": "Highest temperature in Denver on December 28?",
+  "slug": "highest-temperature-in-denver-on-december-28-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798485467,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8050185": {
+  "path": "data/precedents/cases/2026-12/8050185.json",
+  "q": "Will the highest temperature in San Francisco be between 56°F and 57°F on December 28?",
+  "event": "Highest temperature in San Francisco on December 28?",
+  "slug": "highest-temperature-in-san-francisco-on-december-28-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798485467,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8048469": {
+  "path": "data/precedents/cases/2026-12/8048469.json",
+  "q": "Will the highest temperature in Miami be between 68°F and 69°F on December 28?",
+  "event": "Highest temperature in Miami on December 28?",
+  "slug": "highest-temperature-in-miami-on-december-28-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798485662,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8050158": {
+  "path": "data/precedents/cases/2026-12/8050158.json",
+  "q": "Will the highest temperature in Denver be between 46°F and 47°F on December 28?",
+  "event": "Highest temperature in Denver on December 28?",
+  "slug": "highest-temperature-in-denver-on-december-28-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798485662,
   "disputes": 0,
   "closed": false,
   "winner": null,
