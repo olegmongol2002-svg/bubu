@@ -42,6 +42,26 @@
     0.67
    ],
    "score": "000-000|0-2|Bo3"
+  },
+  {
+   "ts": 1798455277,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.33,
+    0.67
+   ],
+   "score": "000-000|0-2|Bo3"
+  },
+  {
+   "ts": 1798455475,
+   "status": "resolved",
+   "disputes": 0,
+   "prices": [
+    0.33,
+    0.67
+   ],
+   "score": "000-000|0-2|Bo3"
   }
  ],
  "comments": [

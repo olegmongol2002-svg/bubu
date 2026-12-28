@@ -6004,5 +6004,65 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "7928617": {
+  "path": "data/precedents/cases/2026-12/7928617.json",
+  "q": "Will 22+ ships transit the Strait of Hormuz week of December 21?",
+  "event": "Ship traffic through the Strait of Hormuz week of December 21?",
+  "slug": "ship-traffic-through-the-strait-of-hormuz-week-of-december-21",
+  "category": "economy",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798455674,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7928626": {
+  "path": "data/precedents/cases/2026-12/7928626.json",
+  "q": "Will 195+ ships transit the Bab el-Mandeb Strait week of December 21?",
+  "event": "Ship traffic through the Bab el-Mandeb Strait week of December 21?",
+  "slug": "ship-traffic-through-the-bab-el-mandeb-strait-week-of-december-21",
+  "category": "economy",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798455674,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7928635": {
+  "path": "data/precedents/cases/2026-12/7928635.json",
+  "q": "Will 195+ ships transit the Panama Canal week of December 21?",
+  "event": "Ship traffic through the Panama Canal week of December 21?",
+  "slug": "ship-traffic-through-the-panama-canal-week-of-december-21",
+  "category": "economy",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798455674,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }
