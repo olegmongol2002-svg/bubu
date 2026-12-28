@@ -5150,8 +5150,8 @@
   "tags": [],
   "first_seen": 1798396614,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -5854,6 +5854,146 @@
   "mtype": "total",
   "tags": [],
   "first_seen": 1798428323,
+  "disputes": 0,
+  "closed": true,
+  "winner": "Under",
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Over",
+   "Under"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8061156": {
+  "path": "data/precedents/cases/2026-12/8061156.json",
+  "q": "Spread: 76ers (-2.5)",
+  "event": "76ers vs. Clippers",
+  "slug": "nba-phi-lac-2026-12-27",
+  "category": "sports",
+  "mtype": "spread",
+  "tags": [],
+  "first_seen": 1798432096,
+  "disputes": 0,
+  "closed": true,
+  "winner": "Clippers",
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "76ers",
+   "Clippers"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8061237": {
+  "path": "data/precedents/cases/2026-12/8061237.json",
+  "q": "Spread: Lakers (-9.5)",
+  "event": "Grizzlies vs. Lakers",
+  "slug": "nba-mem-lal-2026-12-27",
+  "category": "sports",
+  "mtype": "spread",
+  "tags": [],
+  "first_seen": 1798432096,
+  "disputes": 0,
+  "closed": true,
+  "winner": "Lakers",
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Lakers",
+   "Grizzlies"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8061257": {
+  "path": "data/precedents/cases/2026-12/8061257.json",
+  "q": "Spread: Lakers (-10.5)",
+  "event": "Grizzlies vs. Lakers",
+  "slug": "nba-mem-lal-2026-12-27",
+  "category": "sports",
+  "mtype": "spread",
+  "tags": [],
+  "first_seen": 1798432096,
+  "disputes": 0,
+  "closed": true,
+  "winner": "Lakers",
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Lakers",
+   "Grizzlies"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8061277": {
+  "path": "data/precedents/cases/2026-12/8061277.json",
+  "q": "Spread: Lakers (-11.5)",
+  "event": "Grizzlies vs. Lakers",
+  "slug": "nba-mem-lal-2026-12-27",
+  "category": "sports",
+  "mtype": "spread",
+  "tags": [],
+  "first_seen": 1798432096,
+  "disputes": 0,
+  "closed": true,
+  "winner": "Lakers",
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Lakers",
+   "Grizzlies"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8061341": {
+  "path": "data/precedents/cases/2026-12/8061341.json",
+  "q": "Grizzlies vs. Lakers: O/U 208.5",
+  "event": "Grizzlies vs. Lakers",
+  "slug": "nba-mem-lal-2026-12-27",
+  "category": "sports",
+  "mtype": "total",
+  "tags": [],
+  "first_seen": 1798432096,
+  "disputes": 0,
+  "closed": true,
+  "winner": "Under",
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Over",
+   "Under"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8073133": {
+  "path": "data/precedents/cases/2026-12/8073133.json",
+  "q": "Lakers Team Total: O/U 109.5",
+  "event": "Grizzlies vs. Lakers",
+  "slug": "nba-mem-lal-2026-12-27",
+  "category": "sports",
+  "mtype": "total",
+  "tags": [],
+  "first_seen": 1798432096,
+  "disputes": 0,
+  "closed": true,
+  "winner": "Over",
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Over",
+   "Under"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8074511": {
+  "path": "data/precedents/cases/2026-12/8074511.json",
+  "q": "Grizzlies Team Total: O/U 98.5",
+  "event": "Grizzlies vs. Lakers",
+  "slug": "nba-mem-lal-2026-12-27",
+  "category": "sports",
+  "mtype": "total",
+  "tags": [],
+  "first_seen": 1798432096,
   "disputes": 0,
   "closed": true,
   "winner": "Under",

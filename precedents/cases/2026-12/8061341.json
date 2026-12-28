@@ -1,0 +1,79 @@
+{
+ "id": "8061341",
+ "condition_id": "0x01fc1c954b366d813c7b3815b4aa271f3a000000000000000000000000000000",
+ "question": "Grizzlies vs. Lakers: O/U 208.5",
+ "event": "Grizzlies vs. Lakers",
+ "slug": "nba-mem-lal-2026-12-27",
+ "url": "https://polymarket.com/event/nba-mem-lal-2026-12-27",
+ "category": "sports",
+ "event_tags": [
+  "sports",
+  "nba",
+  "games",
+  "basketball"
+ ],
+ "market_type": "total",
+ "outcomes": [
+  "Over",
+  "Under"
+ ],
+ "rules": "In the upcoming NBA game between Grizzlies and Lakers, originally scheduled for Sunday, December 27, 2026 at 9:00 PM ET (as of creation of the first market related to the event):\n\nThis market will resolve to \"Over\" if the Grizzlies and Lakers combine to score 209 or more points in this game.\n\nIf the combined total is less than 209, this market will resolve to \"Under\".\n\nIf this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand. Otherwise, the following no-result provisions apply. If the game is canceled, does not start by Tuesday, December 29, 2026, 11:59 PM ET, or is abandoned with no official result by that time, this market will resolve 50-50.",
+ "resolution_source": "https://www.nba.com/",
+ "event_start": "2026-12-28T02:00:00Z",
+ "event_end": "2026-12-28T04:27:48.61613Z",
+ "first_seen": 1798432096,
+ "timeline": [
+  {
+   "ts": 1798432096,
+   "status": "proposed",
+   "disputes": 0,
+   "prices": [
+    0.68,
+    0.32
+   ],
+   "score": "98-110"
+  },
+  {
+   "ts": 1798432305,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.0005,
+    0.9995
+   ],
+   "score": "98-110"
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "WRONG_PROPOSAL"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": {
+  "winner": "Under",
+  "prices": [
+   0.0,
+   1.0
+  ],
+  "closed_time": "2026-12-28 04:49:11.568028+00",
+  "resolved_by": "0x0A0a0A0A8B00C51b7D810501b03F230028C04a87",
+  "auto": true,
+  "disputes": 0,
+  "dvm": false,
+  "hours_end_to_close": 0.4,
+  "last_open_prices": [
+   0.0005,
+   0.9995
+  ]
+ },
+ "tags": [],
+ "count_v": 2,
+ "comments_tried": 1798433468,
+ "dossiers": [
+  {
+   "ts": 1798432107,
+   "text": "ДОСЬЕ\nGrizzlies vs. Lakers: O/U 208.5\nGrizzlies vs. Lakers · цена 0.68\nhttps://polymarket.com/event/nba-mem-lal-2026-12-27\n\nПРАВИЛА\n— источник: If this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand.\n— 50-50 / цена: If the game is canceled, does not start by Tuesday, December 29, 2026, 11:59 PM ET, or is abandoned with no official result by that time, th\n\nСТАТУС UMA\n— сейчас proposed; предложений 1, диспутов 0\n\nСОБЫТИЕ\n— закрыт: Austin Reaves: Points O/U 28.5 → Yes\n— закрыт: Austin Reaves: Points O/U 9.5 → Yes\n— закрыт: Austin Reaves: Points O/U 14.5 → Yes\n— закрыт: Austin Reaves: Assists O/U 6.5 → Yes\n— закрыт: Austin Reaves: Points O/U 19.5 → Yes\n— закрыт: Austin Reaves: Points O/U 24.5 → Yes\n— открыт: Grizzlies vs. Lakers (0.0015), статус -\n— открыт: Spread: Lakers (-5.5) (0.935), статус -\n— открыт: Grizzlies vs. Lakers: O/U 222.5 (0.012), статус -\n— открыт: Spread: Lakers (-4.5) (0.9695), статус -\n\nДЕНЬГИ ЗА СУТКИ\n— сделок за 24ч: 87\n— Over: cuddlyferret6195 1,493 шт по 0.350–0.360 ($527); в событии: Grizzlies vs. Lakers: O/U 206.5 Over 2,714 по 0.470, Grizzlies vs. Lakers: O/U 208.5 Over 1,493 по 0.353, Grizzlies vs. Lakers: 1Q O/U 56.5 Over 107 по 0.520 (закрыт), Grizzlies vs. Lakers: 3Q O/U 56.5 Over 1,622 по 0.437 (закрыт)\n— Over: Flaznorp 565 шт по 0.300–0.720 ($312); в событии: Grizzlies vs. Lakers Lakers 8,435 по 0.965, Spread: Lakers (-1.5) Lakers 5,602 по 0.523, Spread: Grizzlies (-4.5) Lakers 5,408 по 0.597, Grizzlies vs. Lakers: O/U 218.5 Under 4,097 по 0.539\n— Over: winnerwinnerchickendin 260 шт по 0.780–0.780 ($203)\n— Under: 0xb14d…5b38 7,849 шт по 0.389–0.409 ($3,154); в событии: Grizzlies vs. Lakers: O/U 210.5 Under 9,822 по 0.477, Grizzlies vs. Lakers: O/U 208.5 Under 7,849 по 0.402, Grizzlies vs. Lakers: O/U 212.5 Under 4,674 по 0.560\n— Under: asdfasfqqq 2,550 шт по 0.550–0.550 ($1,403); в событии: Grizzlies vs. Lakers: O/U 208.5 Under 2,550 по 0.550\n— Under: filipredress 2,235 шт по 0.447–0.447 ($1,000)\n\nОБСУЖДЕНИЕ\n— комментариев нет (или отключены)\n\nПРОВЕРИТЬ РУКАМИ\n— открыть источник и сверить значение: https://www.nba.com/\n— Discord UMA: доводы сторон, если дело у голосования"
+  }
+ ]
+}
