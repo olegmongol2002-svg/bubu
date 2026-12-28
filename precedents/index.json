@@ -6549,5 +6549,90 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "8050151": {
+  "path": "data/precedents/cases/2026-12/8050151.json",
+  "q": "Will the highest temperature in Seattle be between 54°F and 55°F on December 28?",
+  "event": "Highest temperature in Seattle on December 28?",
+  "slug": "highest-temperature-in-seattle-on-december-28-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798492748,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8050184": {
+  "path": "data/precedents/cases/2026-12/8050184.json",
+  "q": "Will the highest temperature in San Francisco be between 54°F and 55°F on December 28?",
+  "event": "Highest temperature in San Francisco on December 28?",
+  "slug": "highest-temperature-in-san-francisco-on-december-28-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798492748,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "678447": {
+  "path": "data/precedents/cases/2026-12/678447.json",
+  "q": "Will Avengers: Doomsday have the best domestic opening weekend in 2026?",
+  "event": "Which movie has biggest opening weekend in 2026?",
+  "slug": "which-movie-has-biggest-opening-weekend-in-2026",
+  "category": "movies",
+  "mtype": "other",
+  "tags": [
+   "by_date"
+  ],
+  "first_seen": 1798492949,
+  "disputes": 1,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.9985,
+   0.0015
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7928667": {
+  "path": "data/precedents/cases/2026-12/7928667.json",
+  "q": "Will 7+ ships transit the Strait of Hormuz on any day week of December 21?",
+  "event": "Peak daily ship traffic through the Strait of Hormuz week of December 21?",
+  "slug": "peak-daily-ship-traffic-through-the-strait-of-hormuz-week-of-december-21",
+  "category": "economy",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798495693,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }

@@ -1,0 +1,51 @@
+{
+ "id": "678447",
+ "condition_id": "0x14d327328063504ab74b2ab11fe68ad305525fafc70effcd5ba5c5c688971988",
+ "question": "Will Avengers: Doomsday have the best domestic opening weekend in 2026?",
+ "event": "Which movie has biggest opening weekend in 2026?",
+ "slug": "which-movie-has-biggest-opening-weekend-in-2026",
+ "url": "https://polymarket.com/event/which-movie-has-biggest-opening-weekend-in-2026",
+ "category": "movies",
+ "event_tags": [
+  "the-odyssey",
+  "movies",
+  "pop-culture",
+  "spider-man",
+  "avengers-doomsday"
+ ],
+ "market_type": "other",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "This market will resolve according to the title of the movie with the highest domestic 3-day opening weekend gross among all movies in 2026.\n\nThis market will resolve as soon as the relevant final (i.e., not studio estimates) 3-day opening weekend figures are available, and no later than January 31, 2027, 11:59 PM ET. For each movie, the primary resolution source is the opening weekend figure in the \"Weekend Box Office Performance\" table on that movie's The Numbers page, accessible via https://www.the-numbers.com/movies/year/2026. If The Numbers does not have a final figure for a movie by January 31, 2027, 11:59 PM ET, that movie's \"Weekend\" figure for its first 3-day weekend on the \"Domestic Weekend\" tab of its Box Office Mojo (https://www.boxofficemojo.com/) release page will be used.\n\nMovies will be ranked by domestic 3-day opening weekend gross. If two or more movies are tied, ties will be broken by alphabetical order of the movies' titles. This market will resolve to the movie in 1st place after applying this ranking.\n\nThis market will resolve according to the figures for each movie's 3-day opening weekend (Friday, Saturday, Sunday), regardless of whether the movie has a 4 or 5-day opening weekend, and regardless of whether domestic refers to only the USA, or to USA and Canada, etc.\n\nA listed movie may resolve to \"No\" as soon as finalized figures show it cannot finish in 1st place.\n\nIf neither source has a final figure for a movie by January 31, 2027, 11:59 PM ET, that movie's figure will be the one The Numbers reports at that time, or, if The Numbers reports none, the one Box Office Mojo reports at that time. A movie for which neither source reports any figure by January 31, 2027, 11:59 PM ET will not be considered.",
+ "resolution_source": "https://www.the-numbers.com/movies/year/2026",
+ "event_start": null,
+ "event_end": "2027-02-01T04:59:00Z",
+ "first_seen": 1798492949,
+ "timeline": [
+  {
+   "ts": 1798492949,
+   "status": "disputed",
+   "disputes": 1,
+   "prices": [
+    0.9985,
+    0.0015
+   ],
+   "score": null
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [],
+ "max_disputes": 1,
+ "price_at_first_dispute": [
+  0.9985,
+  0.0015
+ ],
+ "final": null,
+ "tags": [
+  "by_date"
+ ],
+ "count_v": 2,
+ "comments_tried": 1798492949
+}
