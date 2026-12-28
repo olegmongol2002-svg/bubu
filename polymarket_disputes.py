@@ -791,7 +791,11 @@ def analyze_event(e, a, now, state=None):
                 and want <= a.correction_price and vol24 >= a.correction_vol24
             warn = (f"⚠️ возможна поправка счёта: рынок в споре и уверенно против "
                     f"(объём ${vol24:,.0f} за 24ч) — сверь официальный протокол. ") if correction else ""
-            if status in ("proposed", "disputed") and want < 0.5:
+            # У новых рынков из блокчейна известно, что именно предложили. Если это верный исход, то цена
+            # просто не успела обновиться после матча (Pistons–Blazers: 5 ложных сигналов через 15 с после конца).
+            cur = (m.get("_oracle") or {}).get("current") or {}
+            right = cur.get("price") is not None and OR.outcome(cur["price"], cur.get("names") or {}) == exp_name
+            if status in ("proposed", "disputed") and want < 0.5 and not right:
                 out.append(finding("WRONG_PROPOSAL", e, m,
                                    f"{warn}статус {status}, цена против счёта: по {e.get('score')} должно быть "
                                    f"{exp_name}, рынок даёт {exp_name} {want:.3f}", edge=round(1 - want, 3),
