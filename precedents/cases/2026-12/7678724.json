@@ -81,9 +81,36 @@
     0.42
    ],
    "score": null
+  },
+  {
+   "ts": 1798415725,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.415,
+    0.585
+   ],
+   "score": null
   }
  ],
- "comments": [],
+ "comments": [
+  {
+   "ts": 1798416519,
+   "reason": "disputes=0",
+   "items": [
+    {
+     "at": "2026-12-28T00:04",
+     "name": "0x0EE7465716B61f4f899c0d4657Fe",
+     "body": "Again, both the-numbers and boxoffice mojo already posted it made 20m domestically opening weekend. “Higher bracket wins”"
+    },
+    {
+     "at": "2026-12-27T22:39",
+     "name": "0x0EE7465716B61f4f899c0d4657Fe",
+     "body": "“The-numbers” and box office mojo JUST RELEASED their numbers. 20m beybe"
+    }
+   ]
+  }
+ ],
  "scanner_flags": [
   "CONTESTED"
  ],

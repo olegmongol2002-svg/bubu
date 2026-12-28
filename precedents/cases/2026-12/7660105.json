@@ -33,7 +33,19 @@
    "score": null
   }
  ],
- "comments": [],
+ "comments": [
+  {
+   "ts": 1798416119,
+   "reason": "disputes=0",
+   "items": [
+    {
+     "at": "2026-12-27T22:39",
+     "name": "0x0EE7465716B61f4f899c0d4657Fe",
+     "body": "“The-numbers” and box office mojo JUST RELEASED their numbers. 20m beybe"
+    }
+   ]
+  }
+ ],
  "scanner_flags": [
   "CONTESTED"
  ],

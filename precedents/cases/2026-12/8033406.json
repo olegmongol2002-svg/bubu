@@ -64,6 +64,26 @@
     0.595
    ],
    "score": null
+  },
+  {
+   "ts": 1798413542,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.3,
+    0.7
+   ],
+   "score": null
+  },
+  {
+   "ts": 1798414132,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.095,
+    0.905
+   ],
+   "score": null
   }
  ],
  "comments": [],
@@ -75,5 +95,5 @@
  "final": null,
  "tags": [],
  "count_v": 2,
- "comments_tried": 1798394471
+ "comments_tried": 1798416119
 }
