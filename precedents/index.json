@@ -7209,5 +7209,165 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "8066491": {
+  "path": "data/precedents/cases/2026-12/8066491.json",
+  "q": "Will the highest temperature in Amsterdam be 10°C on December 29?",
+  "event": "Highest temperature in Amsterdam on December 29?",
+  "slug": "highest-temperature-in-amsterdam-on-december-29-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798569831,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8068305": {
+  "path": "data/precedents/cases/2026-12/8068305.json",
+  "q": "Will the highest temperature in Atlanta be between 48°F and 49°F on December 29?",
+  "event": "Highest temperature in Atlanta on December 29?",
+  "slug": "highest-temperature-in-atlanta-on-december-29-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798569831,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8068311": {
+  "path": "data/precedents/cases/2026-12/8068311.json",
+  "q": "Will the highest temperature in Miami be 63°F or below on December 29?",
+  "event": "Highest temperature in Miami on December 29?",
+  "slug": "highest-temperature-in-miami-on-december-29-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798569831,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8068327": {
+  "path": "data/precedents/cases/2026-12/8068327.json",
+  "q": "Will the highest temperature in Chicago be between 42°F and 43°F on December 29?",
+  "event": "Highest temperature in Chicago on December 29?",
+  "slug": "highest-temperature-in-chicago-on-december-29-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798569831,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8069899": {
+  "path": "data/precedents/cases/2026-12/8069899.json",
+  "q": "Will the highest temperature in Los Angeles be between 62°F and 63°F on December 29?",
+  "event": "Highest temperature in Los Angeles on December 29?",
+  "slug": "highest-temperature-in-los-angeles-on-december-29-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798569831,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8069900": {
+  "path": "data/precedents/cases/2026-12/8069900.json",
+  "q": "Will the highest temperature in Los Angeles be between 64°F and 65°F on December 29?",
+  "event": "Highest temperature in Los Angeles on December 29?",
+  "slug": "highest-temperature-in-los-angeles-on-december-29-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798570427,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8068369": {
+  "path": "data/precedents/cases/2026-12/8068369.json",
+  "q": "Will the lowest temperature in Miami be between 54°F and 55°F on December 29?",
+  "event": "Lowest temperature in Miami on December 29?",
+  "slug": "lowest-temperature-in-miami-on-december-29-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798572193,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8069912": {
+  "path": "data/precedents/cases/2026-12/8069912.json",
+  "q": "Will the highest temperature in San Francisco be between 58°F and 59°F on December 29?",
+  "event": "Highest temperature in San Francisco on December 29?",
+  "slug": "highest-temperature-in-san-francisco-on-december-29-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798573541,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }
