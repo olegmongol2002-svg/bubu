@@ -1,0 +1,105 @@
+{
+ "id": "8112069",
+ "condition_id": "0x01c2f8ba3f5697ef951946e06036f216c8000000000000000000000000000000",
+ "question": "Ethereum above 1,500 on December 29, 10AM ET?",
+ "event": "Ethereum above ___ on December 29, 10AM ET?",
+ "slug": "ethereum-above-on-december-29-2026-10am-et",
+ "url": "https://polymarket.com/event/ethereum-above-on-december-29-2026-10am-et",
+ "category": "crypto",
+ "event_tags": [
+  "ethereum",
+  "1H",
+  "multi-strikes",
+  "crypto",
+  "crypto-prices",
+  "recurring",
+  "hide-from-new"
+ ],
+ "market_type": "other",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "This market will resolve to \"Yes\" if the \"Close\" price for the ETH/USDT 1 hour candle that ends on the time and date specified in the title is higher than the price specified in the title. Otherwise, this market will resolve to \"No\".\n\nThe resolution source for this market is Binance, specifically the ETH/USDT \"Close\" prices currently available at https://www.binance.com/en/trade/ETH_USDT with \"1h\" and \"Candles\" selected on the top bar.\n\nPlease note that this market is about the price according to Binance ETH/USDT, not according to other exchanges or trading pairs.\n\nPrice precision is determined by the number of decimal places in the source.",
+ "resolution_source": "https://www.binance.com/en/trade/ETH_USDT",
+ "event_start": "2026-12-29T15:00:00Z",
+ "event_end": "2026-12-29T15:00:00Z",
+ "first_seen": 1798556434,
+ "timeline": [
+  {
+   "ts": 1798556434,
+   "status": "disputed",
+   "disputes": 1,
+   "prices": [
+    0.9995,
+    0.0005
+   ],
+   "score": null
+  },
+  {
+   "ts": 1798556637,
+   "status": "proposed",
+   "disputes": 1,
+   "prices": [
+    0.9995,
+    0.0005
+   ],
+   "score": null
+  },
+  {
+   "ts": 1798557248,
+   "status": "resolved",
+   "disputes": 1,
+   "prices": [
+    0.9995,
+    0.0005
+   ],
+   "score": null
+  },
+  {
+   "ts": 1798557447,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    1.0,
+    0.0
+   ],
+   "score": null
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "DISPUTED"
+ ],
+ "max_disputes": 1,
+ "price_at_first_dispute": [
+  0.9995,
+  0.0005
+ ],
+ "final": {
+  "winner": "Yes",
+  "prices": [
+   1.0,
+   0.0
+  ],
+  "closed_time": "2026-12-29 15:16:43.76319+00",
+  "resolved_by": "0x0A0a0A0A8B00C51b7D810501b03F230028C04a87",
+  "auto": true,
+  "disputes": 1,
+  "dvm": false,
+  "hours_end_to_close": 0.3,
+  "last_open_prices": [
+   1.0,
+   0.0
+  ]
+ },
+ "tags": [],
+ "count_v": 2,
+ "comments_tried": 1798557447,
+ "dossiers": [
+  {
+   "ts": 1798556438,
+   "text": "ДОСЬЕ\nEthereum above 1,500 on December 29, 10AM ET?\nEthereum above ___ on December 29, 10AM ET? · цена 0.9995\nhttps://polymarket.com/event/ethereum-above-on-december-29-2026-10am-et\n\nПРАВИЛА\n— источник: The resolution source for this market is Binance, specifically the ETH/USDT \"Close\" prices currently available at https://www.binance.com/en/trade/ETH_USDT with \"1h\" and \"Candles\" selected on the top bar.\n\nСТАТУС UMA\n— сейчас disputed; предложений 1, диспутов 1\n\nСОБЫТИЕ\n— открыт: Ethereum above 1,630 on December 29, 10AM ET? (0.0005), статус -\n— открыт: Ethereum above 1,620 on December 29, 10AM ET? (0.01), статус -\n— открыт: Ethereum above 1,610 on December 29, 10AM ET? (0.01), статус -\n— открыт: Ethereum above 1,600 on December 29, 10AM ET? (0.01), статус -\n\nДЕНЬГИ ЗА СУТКИ\n— сделок за 24ч: 1\n— крупных покупок (от $50) нет\n\nОНЧЕЙН\n— 29.12 14:59 UTC 0x85ca…59ae предлагал «Yes», оспорил 0x9bfa…cefb\n— нового предложения пока нет\n— спорщик 0x9bfa…cefb: обычный кошелёк, транзакций 24302\n\nОБСУЖДЕНИЕ\n— комментариев нет (или отключены)\n\nПРОВЕРИТЬ РУКАМИ\n— открыть источник и сверить значение: https://www.binance.com/en/trade/ETH_USDT\n— Discord UMA: доводы сторон, если дело у голосования"
+  }
+ ]
+}

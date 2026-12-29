@@ -6846,5 +6846,28 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "8112069": {
+  "path": "data/precedents/cases/2026-12/8112069.json",
+  "q": "Ethereum above 1,500 on December 29, 10AM ET?",
+  "event": "Ethereum above ___ on December 29, 10AM ET?",
+  "slug": "ethereum-above-on-december-29-2026-10am-et",
+  "category": "crypto",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798556434,
+  "disputes": 1,
+  "closed": true,
+  "winner": "Yes",
+  "price_at_first_dispute": [
+   0.9995,
+   0.0005
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }
