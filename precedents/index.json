@@ -7369,5 +7369,65 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "8068295": {
+  "path": "data/precedents/cases/2026-12/8068295.json",
+  "q": "Will the highest temperature in Dallas be between 58°F and 59°F on December 29?",
+  "event": "Highest temperature in Dallas on December 29?",
+  "slug": "highest-temperature-in-dallas-on-december-29-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798575885,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8069910": {
+  "path": "data/precedents/cases/2026-12/8069910.json",
+  "q": "Will the highest temperature in San Francisco be between 54°F and 55°F on December 29?",
+  "event": "Highest temperature in San Francisco on December 29?",
+  "slug": "highest-temperature-in-san-francisco-on-december-29-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798576465,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8068370": {
+  "path": "data/precedents/cases/2026-12/8068370.json",
+  "q": "Will the lowest temperature in Miami be between 56°F and 57°F on December 29?",
+  "event": "Lowest temperature in Miami on December 29?",
+  "slug": "lowest-temperature-in-miami-on-december-29-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798576853,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }
