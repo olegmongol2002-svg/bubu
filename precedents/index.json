@@ -7109,5 +7109,105 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "8066492": {
+  "path": "data/precedents/cases/2026-12/8066492.json",
+  "q": "Will the highest temperature in Amsterdam be 11°C on December 29?",
+  "event": "Highest temperature in Amsterdam on December 29?",
+  "slug": "highest-temperature-in-amsterdam-on-december-29-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798567725,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8068313": {
+  "path": "data/precedents/cases/2026-12/8068313.json",
+  "q": "Will the highest temperature in Miami be between 66°F and 67°F on December 29?",
+  "event": "Highest temperature in Miami on December 29?",
+  "slug": "highest-temperature-in-miami-on-december-29-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798567725,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8068348": {
+  "path": "data/precedents/cases/2026-12/8068348.json",
+  "q": "Will the highest temperature in Houston be between 58°F and 59°F on December 29?",
+  "event": "Highest temperature in Houston on December 29?",
+  "slug": "highest-temperature-in-houston-on-december-29-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798567725,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8068336": {
+  "path": "data/precedents/cases/2026-12/8068336.json",
+  "q": "Will the highest temperature in Austin be between 56°F and 57°F on December 29?",
+  "event": "Highest temperature in Austin on December 29?",
+  "slug": "highest-temperature-in-austin-on-december-29-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798568112,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8069886": {
+  "path": "data/precedents/cases/2026-12/8069886.json",
+  "q": "Will the highest temperature in Denver be between 40°F and 41°F on December 29?",
+  "event": "Highest temperature in Denver on December 29?",
+  "slug": "highest-temperature-in-denver-on-december-29-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798568112,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }
