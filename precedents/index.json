@@ -6634,5 +6634,25 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "8048514": {
+  "path": "data/precedents/cases/2026-12/8048514.json",
+  "q": "Will the lowest temperature in New York City be between 40°F and 41°F on December 28?",
+  "event": "Lowest temperature in NYC on December 28?",
+  "slug": "lowest-temperature-in-nyc-on-december-28-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798504330,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }
