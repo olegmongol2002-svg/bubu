@@ -6218,8 +6218,8 @@
   "tags": [],
   "first_seen": 1798484301,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -6278,8 +6278,8 @@
   "tags": [],
   "first_seen": 1798484496,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -6338,8 +6338,8 @@
   "tags": [],
   "first_seen": 1798484884,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -6418,8 +6418,8 @@
   "tags": [],
   "first_seen": 1798485467,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -6438,8 +6438,8 @@
   "tags": [],
   "first_seen": 1798485467,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -6478,8 +6478,8 @@
   "tags": [],
   "first_seen": 1798485662,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -6540,8 +6540,8 @@
   "tags": [],
   "first_seen": 1798490973,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Yes",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -6560,8 +6560,8 @@
   "tags": [],
   "first_seen": 1798492748,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Yes",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -6580,8 +6580,8 @@
   "tags": [],
   "first_seen": 1798492748,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Yes",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -6780,6 +6780,49 @@
   "outcomes": [
    "Yes",
    "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8100004": {
+  "path": "data/precedents/cases/2026-12/8100004.json",
+  "q": "Zeniuk Dmytro vs. Bondarchuk Oleksandr",
+  "event": "Zeniuk Dmytro vs. Bondarchuk Oleksandr",
+  "slug": "setkameua-dm-bondarc-2026-12-29",
+  "category": "sports",
+  "mtype": "moneyline",
+  "tags": [],
+  "first_seen": 1798541116,
+  "disputes": 1,
+  "closed": true,
+  "winner": "Bondarchuk Oleksandr",
+  "price_at_first_dispute": [
+   0.0005,
+   0.9995
+  ],
+  "outcomes": [
+   "Zeniuk Dmytro",
+   "Bondarchuk Oleksandr"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7830281": {
+  "path": "data/precedents/cases/2026-12/7830281.json",
+  "q": "Drake Bulldogs vs. Indiana State Sycamores",
+  "event": "Drake Bulldogs vs. Indiana State Sycamores",
+  "slug": "cbb-drake-indst-2026-12-29",
+  "category": "sports",
+  "mtype": "moneyline",
+  "tags": [],
+  "first_seen": 1798542125,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Drake Bulldogs",
+   "Indiana State Sycamores"
   ],
   "uma_vote": null,
   "seed": false

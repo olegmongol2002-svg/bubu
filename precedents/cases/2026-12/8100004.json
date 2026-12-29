@@ -1,0 +1,93 @@
+{
+ "id": "8100004",
+ "condition_id": "0x01f96c5eb3fbcbd860a1b0f68886f06e77000000000000000000000000000000",
+ "question": "Zeniuk Dmytro vs. Bondarchuk Oleksandr",
+ "event": "Zeniuk Dmytro vs. Bondarchuk Oleksandr",
+ "slug": "setkameua-dm-bondarc-2026-12-29",
+ "url": "https://polymarket.com/event/setkameua-dm-bondarc-2026-12-29",
+ "category": "sports",
+ "event_tags": [
+  "sports",
+  "games",
+  "table-tennis",
+  "setka",
+  "setkameua"
+ ],
+ "market_type": "moneyline",
+ "outcomes": [
+  "Zeniuk Dmytro",
+  "Bondarchuk Oleksandr"
+ ],
+ "rules": "This market refers to the Setka Cup Ukraine Men match between Zeniuk Dmytro and Bondarchuk Oleksandr, originally scheduled for Tuesday, December 29, 2026 at 4:05 AM ET (as of creation of the first market related to the event).\n\nThis market will resolve to \"Zeniuk Dmytro\" if Zeniuk Dmytro wins the match.\n\nThis market will resolve to \"Bondarchuk Oleksandr\" if Bondarchuk Oleksandr wins the match.\n\nIf a player retires, is defaulted or is disqualified after the match begins, this market will resolve to the official winner of the match.\n\nIf a player withdraws or does not appear before the match begins, including a walkover, this market will resolve to the last fair market price, even if the opponent is officially credited with a walkover.\n\nIf the match is canceled, delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, or is abandoned and not resumed within 48 hours of the originally scheduled date and time, this market will resolve to the last fair market price, unless an official result has been declared.\n\nIf the match begins but is not completed within 48 hours of the originally scheduled date and time and an official result is declared, this market will resolve to the official winner of the match; otherwise this market will resolve to the last fair market price.\n\nThe primary resolution source for this market will be official information from the Setka Cup, including setkacup.com. A consensus of credible reporting may also be used.\n\nRecognizable abbreviations, alternate or erroneous spellings, sponsor names, regional identifiers, and minor formatting differences in a team's or player's name will not affect resolution, provided the intended team or player can be clearly and uniquely identified as a participant in the listed fixture or competition. If a listed name has no reasonable connection to any participant, or could reasonably refer to more than one participant such that the intended team or player cannot be determined, this market will resolve as it would if the listed fixture had been canceled entirely; a listed participant who cannot be identified does not count as inactive or absent.",
+ "resolution_source": "https://setkacup.com",
+ "event_start": "2026-12-29T09:05:00Z",
+ "event_end": "2027-01-05T09:05:00Z",
+ "first_seen": 1798541116,
+ "timeline": [
+  {
+   "ts": 1798541116,
+   "status": "proposed",
+   "disputes": 1,
+   "prices": [
+    0.0005,
+    0.9995
+   ],
+   "score": null
+  },
+  {
+   "ts": 1798544302,
+   "status": "resolved",
+   "disputes": 1,
+   "prices": [
+    0.0005,
+    0.9995
+   ],
+   "score": null
+  },
+  {
+   "ts": 1798544501,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.0,
+    1.0
+   ],
+   "score": null
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "DISPUTED"
+ ],
+ "max_disputes": 1,
+ "price_at_first_dispute": [
+  0.0005,
+  0.9995
+ ],
+ "final": {
+  "winner": "Bondarchuk Oleksandr",
+  "prices": [
+   0.0,
+   1.0
+  ],
+  "closed_time": "2026-12-29 11:40:34.916119+00",
+  "resolved_by": "0x0A0a0A0A8B00C51b7D810501b03F230028C04a87",
+  "auto": true,
+  "disputes": 1,
+  "dvm": false,
+  "hours_end_to_close": -165.4,
+  "last_open_prices": [
+   0.0,
+   1.0
+  ]
+ },
+ "tags": [],
+ "count_v": 2,
+ "comments_tried": 1798544501,
+ "dossiers": [
+  {
+   "ts": 1798541148,
+   "text": "ДОСЬЕ\nZeniuk Dmytro vs. Bondarchuk Oleksandr\nZeniuk Dmytro vs. Bondarchuk Oleksandr · цена 0.0005\nhttps://polymarket.com/event/setkameua-dm-bondarc-2026-12-29\n\nПРАВИЛА\n— источник: The primary resolution source for this market will be official information from the Setka Cup, including setkacup.com.\n— момент: If the match is canceled, delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, or is abandoned and not resumed within 48 hours of the originally scheduled date and time, this m\n— 50-50 / цена: If a player withdraws or does not appear before the match begins, including a walkover, this market will resolve to the last fair market pri / If the match begins but is not completed within 48 hours of the originally scheduled date and time and an official re\n— форфейт: If a player retires, is defaulted or is disqualified after the match begins, this market will resolve to the official winner of the match.\n\nСТАТУС UMA\n— сейчас proposed; предложений 2, диспутов 1\n\nДЕНЬГИ ЗА СУТКИ\n— сделок за 24ч нет\n\nОНЧЕЙН\n— 29.12 09:32 UTC 0x9051…4125 предлагал «Bondarchuk Oleksandr», оспорил 0xa0b6…3891\n— 29.12 09:35 UTC предложили «Bondarchuk Oleksandr», спор возможен до 29.12 11:35\n— спорщик 0xa0b6…3891: обычный кошелёк, транзакций 316801; пополняли долларами всего: 0xf70d…dbef $49,318, 0x875d…8eca $7,724, 0xf504…e222 $3,797\n\nОБСУЖДЕНИЕ\n— комментариев нет (или отключены)\n\nПРОВЕРИТЬ РУКАМИ\n— открыть источник и сверить значение: https://setkacup.com\n— Discord UMA: доводы сторон, если дело у голосования"
+  }
+ ]
+}
