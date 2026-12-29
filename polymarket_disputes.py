@@ -31,6 +31,7 @@ import os
 import re
 import sys
 import time
+import traceback
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -977,7 +978,7 @@ def add_unplayed(e, match, findings, min_profit=100):
         outs = jl(m.get("outcomes"))
         both = lambda x: f"{outs[0]} {x:.2f} / {outs[1]} {1 - x:.2f}"
         base = "итог 50-50" if rule == "50-50" else "до старта " + ", ".join(
-            [f"по сделкам {both(price)}"] * (price is not None) + [f"по соседним рынкам {both(near)}"] * (near is not None))
+            f"{src} {both(x)}" for src, x in (("по сделкам", price), ("по соседним рынкам", near)) if x is not None)
         name = re.sub(r"^.* - (?=(Map|Game) )", "", m.get("question") or "")[:60]
         lines.append(f"{name}: {base}; {outs[i]} продают от {asks[0][0]:.3f}, до {fair - FORFEIT_GAP:.2f} в стакане "
                      f"{sum(q for _, q in asks):.0f} шт на ${sum(p * q for p, q in asks):.0f}, прибыль ~${gain:.0f}")
@@ -1002,7 +1003,7 @@ def add_pandascore(events, findings, now, min_profit=100):
     for gid, match in data.items():
         e = evs[gid]
         if PS.unplayed(match) and any(PS.unplayed_rule(m) for m in e.get("markets") or [] if not m.get("closed")):
-            add_unplayed(e, match, findings, min_profit)
+            guard("FORFEIT", add_unplayed, e, match, findings, min_profit)
             for f in findings:
                 if f["event"] == e.get("title") and f["kind"] in PRECEDENT_KINDS:
                     m = next((m for m in e["markets"] if str(m.get("id")) == str(f.get("market_id"))), {})
@@ -1389,6 +1390,20 @@ def update_disputers(a, chain):
     return DR.stats(base)
 
 
+step_errors = {}  # шаг → последняя ошибка этого прохода
+
+
+def guard(name, fn, *args, default=None, **kw):
+    """Выполнить шаг так, чтобы один неудачный рынок не оставил без сигналов весь проход.
+    Об ошибке напишет health_check, подробности — в журнале."""
+    try:
+        return fn(*args, **kw)
+    except Exception as ex:  # noqa: BLE001
+        traceback.print_exc()
+        step_errors[name] = f"{type(ex).__name__}: {re.sub(r'https?://[^ ]+', '(адрес)', str(ex))[:150]}"
+        return default
+
+
 def scan(a, state=None):
     now = dt.datetime.now(dt.timezone.utc)
     events = []
@@ -1419,12 +1434,12 @@ def scan(a, state=None):
         OR.fill(events, chain)
     findings = []
     for e in events:
-        findings += analyze_event(e, a, now, chain)
-    add_pandascore(events, findings, now, a.forfeit_min_profit)
+        findings += guard("разбор рынков", analyze_event, e, a, now, chain, default=[])
+    guard("PandaScore", add_pandascore, events, findings, now, a.forfeit_min_profit)
     if a.watch:
-        findings += watch_wallets(a, now, chain)
+        findings += guard("кошельки", watch_wallets, a, now, chain, default=[])
     findings = dedupe(findings)
-    add_oracle(events, findings, chain, disputers=update_disputers(a, chain))
+    guard("оракул", add_oracle, events, findings, chain, disputers=update_disputers(a, chain))
     if a.kinds:
         findings = [f for f in findings if f["kind"] in a.kinds]
     findings.sort(key=lambda f: (PRIORITY[f["kind"]], -(f.get("edge") or 0), -(f.get("liquidity") or 0)))
@@ -1570,6 +1585,12 @@ def health_check(state, limit=10):
         if h[key] >= limit and not h.get(key + "_told"):
             h[key + "_told"] = telegram_send(f"сканер: {name} не отвечает {h[key]} проходов подряд, "
                                              f"пока не вижу: {what}. {html_escape(err)}")
+    told = h.setdefault("steps", {})  # об одной и той же ошибке пишем раз в сутки
+    for step, err in step_errors.items():
+        k = f"{step}: {err}"
+        if time.time() - told.get(k, 0) > 86400 and telegram_send(
+                html_escape(f"сканер: ошибка в шаге «{step}», остальное работает. {err}")):
+            told[k] = int(time.time())
 
 
 def group_disputed(new):
@@ -1787,9 +1808,9 @@ def main():
     state = load_state(a.state) if a.discover or a.telegram or a.dry_run else None
     events, findings = scan(a, state if a.telegram or a.dry_run else None)
     if a.precedents:
-        attach_precedents(a, events, findings, state)
+        guard("прецеденты", attach_precedents, a, events, findings, state)
     if a.discover:
-        hunters = discover(a, state, events, dt.datetime.now(dt.timezone.utc))
+        hunters = guard("поиск кошельков", discover, a, state, events, dt.datetime.now(dt.timezone.utc), default=[])
         findings += [f for f in hunters if not a.kinds or f["kind"] in a.kinds]
         if not (a.telegram or a.dry_run):
             save_state(a.state, state)
