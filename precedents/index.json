@@ -7429,5 +7429,65 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "8069879": {
+  "path": "data/precedents/cases/2026-12/8069879.json",
+  "q": "Will the highest temperature in Seattle be between 52°F and 53°F on December 29?",
+  "event": "Highest temperature in Seattle on December 29?",
+  "slug": "highest-temperature-in-seattle-on-december-29-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798578606,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8096745": {
+  "path": "data/precedents/cases/2026-12/8096745.json",
+  "q": "Drake Bulldogs vs. Indiana State Sycamores: O/U 140.5",
+  "event": "Drake Bulldogs vs. Indiana State Sycamores",
+  "slug": "cbb-drake-indst-2026-12-29",
+  "category": "sports",
+  "mtype": "total",
+  "tags": [],
+  "first_seen": 1798578992,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Over",
+   "Under"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8068359": {
+  "path": "data/precedents/cases/2026-12/8068359.json",
+  "q": "Will the lowest temperature in New York City be between 40°F and 41°F on December 29?",
+  "event": "Lowest temperature in NYC on December 29?",
+  "slug": "lowest-temperature-in-nyc-on-december-29-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798578992,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }

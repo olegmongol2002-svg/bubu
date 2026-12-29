@@ -1,0 +1,48 @@
+{
+ "id": "8096745",
+ "condition_id": "0x01a8d2bc9dcca418b22fdb03701e822ae4000000000000000000000000000000",
+ "question": "Drake Bulldogs vs. Indiana State Sycamores: O/U 140.5",
+ "event": "Drake Bulldogs vs. Indiana State Sycamores",
+ "slug": "cbb-drake-indst-2026-12-29",
+ "url": "https://polymarket.com/event/cbb-drake-indst-2026-12-29",
+ "category": "sports",
+ "event_tags": [
+  "sports",
+  "basketball",
+  "ncaa",
+  "games",
+  "ncaa-basketball"
+ ],
+ "market_type": "total",
+ "outcomes": [
+  "Over",
+  "Under"
+ ],
+ "rules": "In the upcoming CBB game between Drake Bulldogs and Indiana State Sycamores, originally scheduled for Tuesday, December 29, 2026 at 12:00 AM ET (as of creation of the first market related to the event):\n\nThis market will resolve to \"Over\" if the Drake Bulldogs and Indiana State Sycamores combine to score 141 or more points in this game.\n\nIf the combined total is less than 141, this market will resolve to \"Under\".\n\nThe result will be determined based on the final score including any overtime periods.\n\nIf this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand. Otherwise, the following no-result provisions apply. If the game is canceled, does not start by Thursday, December 31, 2026, 11:59 PM ET, or is abandoned with no official result by that time, this market will resolve 50-50.",
+ "resolution_source": "https://www.ncaa.com/",
+ "event_start": "2026-12-30T00:00:00Z",
+ "event_end": "2026-12-29T05:00:00Z",
+ "first_seen": 1798578992,
+ "timeline": [
+  {
+   "ts": 1798578992,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.535,
+    0.465
+   ],
+   "score": null
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "CONTESTED"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": [],
+ "count_v": 2,
+ "comments_tried": 1798578992
+}
