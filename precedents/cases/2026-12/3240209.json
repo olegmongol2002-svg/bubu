@@ -1,0 +1,48 @@
+{
+ "id": "3240209",
+ "condition_id": "0x31818e93771f806b9497494da300fa89beddb9551d716add431d9fc5ad0499d7",
+ "question": "St Andrews United FC vs. Jeanfield Swifts FC: Neither team to score first?",
+ "event": "St Andrews United FC vs. Jeanfield Swifts FC - First Team to Score",
+ "slug": "scoc-and-jsw-2026-08-08-first-to-score",
+ "url": "https://polymarket.com/event/scoc-and-jsw-2026-08-08-first-to-score",
+ "category": "sports",
+ "event_tags": [
+  "sports",
+  "games",
+  "soccer",
+  "soccer-scoc"
+ ],
+ "market_type": "moneyline",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "In the upcoming match between St Andrews United FC and Jeanfield Swifts FC, scheduled for August 8, 2026 at 10:00 AM ET: This market will resolve to \"St Andrews United FC\" if St Andrews United FC are the first to score within the first 90 minutes of regular play plus stoppage time. This market will resolve to \"Jeanfield Swifts FC\" if Jeanfield Swifts FC are the first to score within the first 90 minutes of regular play plus stoppage time. If neither team scores within the first 90 minutes of regular play plus stoppage time, this market will resolve \"Neither\". If the game is postponed, this market will remain open until the game has been completed. If the game is canceled entirely, with no make-up game, this market will resolve to \"Neither\". This market refers only to the outcome within the first 90 minutes of regular play plus stoppage time. Extra time and penalty shoot-outs are excluded. The primary resolution source for this market is the official statistics of the event as recognized by the governing body or event organizers. However, if the governing body or event organizers have not published final match statistics within 2 hours after the event's conclusion, a consensus of credible reporting may be used instead. All markets will settle based on the official final result as recognized by the governing body or event organizers. Revisions to officially declared final scores made after market resolution will not be accounted for in determining the outcome.",
+ "resolution_source": "https://www.scottishfa.co.uk/",
+ "event_start": "2026-08-08T14:00:00Z",
+ "event_end": "2026-08-08T14:00:00Z",
+ "first_seen": 1798519762,
+ "timeline": [
+  {
+   "ts": 1798519762,
+   "status": "disputed",
+   "disputes": 1,
+   "prices": [
+    0.5,
+    0.5
+   ],
+   "score": null
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [],
+ "max_disputes": 1,
+ "price_at_first_dispute": [
+  0.5,
+  0.5
+ ],
+ "final": null,
+ "tags": [],
+ "count_v": 2,
+ "comments_tried": 1798519762
+}

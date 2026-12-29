@@ -1,0 +1,50 @@
+{
+ "id": "7928632",
+ "condition_id": "0x01f683867aa65419a707ef13ff1e1d88e9000000000000000000000000000000",
+ "question": "Will 320+ ships transit the Suez Canal week of December 21?",
+ "event": "Ship traffic through the Suez Canal week of December 21?",
+ "slug": "ship-traffic-through-the-suez-canal-week-of-december-21",
+ "url": "https://polymarket.com/event/ship-traffic-through-the-suez-canal-week-of-december-21",
+ "category": "economy",
+ "event_tags": [
+  "suez",
+  "trade",
+  "tanker",
+  "economy",
+  "shipping",
+  "recurring",
+  "suez-canal"
+ ],
+ "market_type": "other",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "This market will resolve to “Yes” if the total number of transit calls through the Suez Canal from December 21, 2026 to December 27, 2026, according to IMF PortWatch, is at least the number specified in the title. Otherwise, this market will resolve to “No”.\n\nThe total is the sum of the daily figures for every date in the period. Daily figures are the total transit calls by container, dry bulk, roll-on/roll-off, general cargo, and tanker ships that IMF PortWatch publishes for each date.\n\nThis market will resolve once IMF PortWatch has published data for every date in the period. Revisions made after that point will not be considered, unless subject to the data integrity clause below. If any data is still unpublished 14 calendar days after the period’s final date, this market will resolve on the most recent data published at that time.\n\nIn the case that the Resolution Source publishes data, sufficient to settle a Market, that is clearly erroneous and the result of technical or operational error, or of unauthorized interference with the Resolution Source or its data, the Market may remain open for a period of up to seven (7) calendar days (ET) from the time of the original release, in anticipation of a correction by the Resolution Source. If the Resolution Source publishes a corrected value within that period, that value will be eligible for resolution. If no corrected value is published within that period, Polymarket will issue a Clarification to determine whether the originally published value may be eligible for resolution, or whether other action is required to preserve the orderly functioning of the Market.\n\nThe resolution source for this market will be IMF PortWatch, specifically the Transit Calls data published for the Suez Canal at https://portwatch.imf.org/pages/c57c79bf612b4372b08a9c6ea9c97ef0.",
+ "resolution_source": "https://portwatch.imf.org/pages/c57c79bf612b4372b08a9c6ea9c97ef0",
+ "event_start": null,
+ "event_end": "2026-12-28T04:59:00Z",
+ "first_seen": 1798520148,
+ "timeline": [
+  {
+   "ts": 1798520148,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.44,
+    0.56
+   ],
+   "score": null
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "CONTESTED"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": [],
+ "count_v": 2,
+ "comments_tried": 1798520148
+}

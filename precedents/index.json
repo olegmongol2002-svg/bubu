@@ -6694,5 +6694,94 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "3240190": {
+  "path": "data/precedents/cases/2026-12/3240190.json",
+  "q": "Exact Score: St Andrews United FC 0 - 0 Jeanfield Swifts FC?",
+  "event": "St Andrews United FC vs. Jeanfield Swifts FC - Exact Score",
+  "slug": "scoc-and-jsw-2026-08-08-exact-score",
+  "category": "sports",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798519762,
+  "disputes": 1,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.5,
+   0.5
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "3240209": {
+  "path": "data/precedents/cases/2026-12/3240209.json",
+  "q": "St Andrews United FC vs. Jeanfield Swifts FC: Neither team to score first?",
+  "event": "St Andrews United FC vs. Jeanfield Swifts FC - First Team to Score",
+  "slug": "scoc-and-jsw-2026-08-08-first-to-score",
+  "category": "sports",
+  "mtype": "moneyline",
+  "tags": [],
+  "first_seen": 1798519762,
+  "disputes": 1,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.5,
+   0.5
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "3240239": {
+  "path": "data/precedents/cases/2026-12/3240239.json",
+  "q": "Whitletts Victoria FC to win the second half?",
+  "event": "Whitletts Victoria FC vs. Sauchie Juniors FC - Second Half Result",
+  "slug": "scoc-wv-sau-2026-08-08-second-half-result",
+  "category": "sports",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798519762,
+  "disputes": 1,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.5,
+   0.5
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7928632": {
+  "path": "data/precedents/cases/2026-12/7928632.json",
+  "q": "Will 320+ ships transit the Suez Canal week of December 21?",
+  "event": "Ship traffic through the Suez Canal week of December 21?",
+  "slug": "ship-traffic-through-the-suez-canal-week-of-december-21",
+  "category": "economy",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798520148,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }

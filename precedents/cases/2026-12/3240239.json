@@ -1,0 +1,48 @@
+{
+ "id": "3240239",
+ "condition_id": "0x5c717f31c2906734e02dd0dfb957b5db173ece94bf9b01245a81225dd1816152",
+ "question": "Whitletts Victoria FC to win the second half?",
+ "event": "Whitletts Victoria FC vs. Sauchie Juniors FC - Second Half Result",
+ "slug": "scoc-wv-sau-2026-08-08-second-half-result",
+ "url": "https://polymarket.com/event/scoc-wv-sau-2026-08-08-second-half-result",
+ "category": "sports",
+ "event_tags": [
+  "sports",
+  "games",
+  "soccer",
+  "soccer-scoc"
+ ],
+ "market_type": "other",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "In the upcoming Scottish Cup game between Whitletts Victoria FC and Sauchie Juniors FC, scheduled for August 8, 2026 at 10:00 AM ET: This market will resolve to \"Whitletts Victoria FC\" if Whitletts Victoria FC score more goals than Sauchie Juniors FC in the second half of regular play plus second-half stoppage time. This market will resolve to \"Draw\" if Whitletts Victoria FC and Sauchie Juniors FC score the same number of goals in the second half of regular play plus second-half stoppage time. This market will resolve to \"Sauchie Juniors FC\" if Sauchie Juniors FC score more goals than Whitletts Victoria FC in the second half of regular play plus second-half stoppage time. If the game is postponed, this market will remain open until the game has been completed. If the game is canceled entirely, with no make-up game, this market will resolve to \"Draw\". This market refers only to the outcome within the second half of regular play plus second-half stoppage time. First-half goals, extra time, and penalty shoot-outs are excluded. The primary resolution source for this market is the official statistics of the event as recognized by the governing body or event organizers. However, if the governing body or event organizers have not published final match statistics within 24 hours after the event's conclusion, a consensus of credible reporting may be used instead. All markets will settle based on the official final result as recognized by the governing body or event organizers. Revisions to officially declared final scores made after market resolution will not be accounted for in determining the outcome.",
+ "resolution_source": "https://www.scottishfa.co.uk/",
+ "event_start": "2026-08-08T14:00:00Z",
+ "event_end": "2026-08-08T14:00:00Z",
+ "first_seen": 1798519762,
+ "timeline": [
+  {
+   "ts": 1798519762,
+   "status": "disputed",
+   "disputes": 1,
+   "prices": [
+    0.5,
+    0.5
+   ],
+   "score": null
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [],
+ "max_disputes": 1,
+ "price_at_first_dispute": [
+  0.5,
+  0.5
+ ],
+ "final": null,
+ "tags": [],
+ "count_v": 2,
+ "comments_tried": 1798519762
+}

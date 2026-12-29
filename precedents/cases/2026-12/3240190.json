@@ -1,0 +1,48 @@
+{
+ "id": "3240190",
+ "condition_id": "0x245951f76849a7c866e6b727f7aaee503de3f8073f27671122042dacb0862dd2",
+ "question": "Exact Score: St Andrews United FC 0 - 0 Jeanfield Swifts FC?",
+ "event": "St Andrews United FC vs. Jeanfield Swifts FC - Exact Score",
+ "slug": "scoc-and-jsw-2026-08-08-exact-score",
+ "url": "https://polymarket.com/event/scoc-and-jsw-2026-08-08-exact-score",
+ "category": "sports",
+ "event_tags": [
+  "sports",
+  "games",
+  "soccer",
+  "soccer-scoc"
+ ],
+ "market_type": "other",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "In the upcoming Scottish Cup game between St Andrews United FC and Jeanfield Swifts FC, scheduled for August 8, 2026 at 10:00 AM ET: This market will resolve based on the final score of the St Andrews United FC vs. Jeanfield Swifts FC match originally scheduled for August 8, 2026 at 10:00 AM ET, considering only the result at the end of 90 minutes of regulation plus stoppage time; extra time and penalty shoot-outs are excluded. If the actual score is not one of the explicitly listed outcomes, the market resolves to \"Any Other Score.\" If the match is postponed, the market will remain open until it is completed; if it is canceled with no make-up game, the market resolves to \"0-0.\" The primary resolution source for this market is the official statistics of the event as recognized by the governing body or event organizers. However, if the governing body or event organizers have not published final match statistics within 2 hours after the event's conclusion, a consensus of credible reporting may be used instead. All markets will settle based on the official final result as recognized by the governing body or event organizers. Revisions to officially declared final scores made after market resolution will not be accounted for in determining the outcome.",
+ "resolution_source": "https://www.scottishfa.co.uk/",
+ "event_start": "2026-08-08T14:00:00Z",
+ "event_end": "2026-08-08T14:00:00Z",
+ "first_seen": 1798519762,
+ "timeline": [
+  {
+   "ts": 1798519762,
+   "status": "disputed",
+   "disputes": 1,
+   "prices": [
+    0.5,
+    0.5
+   ],
+   "score": null
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [],
+ "max_disputes": 1,
+ "price_at_first_dispute": [
+  0.5,
+  0.5
+ ],
+ "final": null,
+ "tags": [],
+ "count_v": 2,
+ "comments_tried": 1798519762
+}
