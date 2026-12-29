@@ -92,11 +92,7 @@ def update(state):
         head = int(rpc("eth_blockNumber", []), 16)
         start = st["block"] - 60 if st.get("block") else head - int(LOOKBACK_DAYS * 86400 / BLOCK_SEC)
 
-        def part(b):
-            return rpc("eth_getLogs", [{"address": REPORTER, "topics": [[FIRST, SECOND]], "fromBlock": hex(b),
-                                        "toBlock": hex(min(b + STEP - 1, head))}])
-        with ThreadPoolExecutor(6) as ex:
-            logs = [lg for p in ex.map(part, range(start, head + 1, STEP)) for lg in p]
+        logs = dispute_events(start, head)
         fresh = [lg for lg in logs
                  if not any(d["tx"] == lg["transactionHash"] for d in known.get(lg["topics"][1].lower(), []))]
         with ThreadPoolExecutor(6) as ex:
@@ -117,15 +113,38 @@ def update(state):
         return 0
 
 
-def _dispute_in(lg):
+def dispute_events(start, head):
+    """События OOReporter о первом и втором диспуте в блоках start…head."""
+    def part(b):
+        return rpc("eth_getLogs", [{"address": REPORTER, "topics": [[FIRST, SECOND]], "fromBlock": hex(b),
+                                    "toBlock": hex(min(b + STEP - 1, head))}])
+    with ThreadPoolExecutor(6) as ex:
+        return [lg for p in ex.map(part, range(start, head + 1, STEP)) for lg in p]
+
+
+def dispute_log(rc, lg):
     """Событие DisputePrice, относящееся к этому запросу. В одной транзакции диспутов бывает несколько:
     своё стоит в логе перед событием OOReporter, поэтому берём ближайшее предыдущее."""
-    rc = rpc("eth_getTransactionReceipt", [lg["transactionHash"]])
     ours = [x for x in rc["logs"] if x["address"].lower() == ORACLE and x["topics"][0] == DISPUTE
             and _addr(x["topics"][1]) == REPORTER and int(x["logIndex"], 16) < int(lg["logIndex"], 16)]
-    if not ours:
+    return max(ours, key=lambda x: int(x["logIndex"], 16)) if ours else None
+
+
+def disputed_request(best):
+    """Состояние в оракуле того запроса, который оспорили (после диспута у рынка заводится новый)."""
+    w = _words(best["data"])
+    rules = _bytes_at(w, 2)
+    data = rules.hex()
+    args = (_pad(int(REPORTER, 16)) + w[0] + w[1] + _pad(128) + _pad(len(rules))
+            + data + "0" * (-len(data) % 64))
+    return _words(rpc("eth_call", [{"to": ORACLE, "data": ORACLE_GET + args}, "latest"]))
+
+
+def _dispute_in(lg):
+    rc = rpc("eth_getTransactionReceipt", [lg["transactionHash"]])
+    best = dispute_log(rc, lg)
+    if not best:
         return None
-    best = max(ours, key=lambda x: int(x["logIndex"], 16))
     ts = int(rpc("eth_getBlockByNumber", [rc["blockNumber"], False])["timestamp"], 16)
     return {"tx": lg["transactionHash"], "ts": ts, "price": _int(_words(best["data"])[3]) / 1e18,
             "by": _addr(best["topics"][2]), "disputer": _addr(best["topics"][3])}

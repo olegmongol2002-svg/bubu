@@ -36,6 +36,7 @@ import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
+import disputers as DR
 import oracle as OR
 import pandascore as PS
 from precedents import count_runs
@@ -1354,7 +1355,7 @@ def dedupe(findings):
 ORACLE_KINDS = ("DISPUTED", "WRONG_PROPOSAL", "FORFEIT", "SCORE_MISMATCH", "LAST_OPEN", "CHEAP_WINNER")
 
 
-def add_oracle(events, findings, state, limit=40):
+def add_oracle(events, findings, state, limit=40, disputers=None):
     """Дописать в сигналы, какой исход предложен и что уже оспорили."""
     by_id = {str(m.get("id")): m for e in events for m in e.get("markets") or []}
     todo = [(f, by_id[str(f["market_id"])]) for f in findings
@@ -1364,8 +1365,28 @@ def add_oracle(events, findings, state, limit=40):
         list(ex.map(lambda m: OR.apply(m, state), ms))
     for f, m in todo:
         lines = OR.history(m)
+        if disputers and lines:
+            lines += DR.lines(m["_oracle"], disputers)
         if lines:
             f["msg"] = f["msg"].rstrip(" .") + ". Оракул: " + "; ".join(lines)
+
+
+def update_disputers(a, chain):
+    """Дописать базу спорщиков и вернуть статистику по кошелькам. Сбой здесь не должен мешать сигналам."""
+    if not a.disputers:
+        return None
+    try:
+        base = DR.load(a.disputers)
+    except Exception as ex:  # noqa: BLE001 — битый файл не перезаписываем
+        print(f"база спорщиков не читается: {str(ex)[:120]}", file=sys.stderr)
+        return None
+    try:
+        if DR.sync(base, (chain.get("oracle") or {}).get("disputes") or {}, get,
+                   chain.setdefault("disputers_checked", {})) and not a.dry_run:
+            DR.save(a.disputers, base)
+    except Exception as ex:  # noqa: BLE001
+        print(f"база спорщиков: {str(ex)[:120]}", file=sys.stderr)
+    return DR.stats(base)
 
 
 def scan(a, state=None):
@@ -1403,7 +1424,7 @@ def scan(a, state=None):
     if a.watch:
         findings += watch_wallets(a, now, chain)
     findings = dedupe(findings)
-    add_oracle(events, findings, chain)
+    add_oracle(events, findings, chain, disputers=update_disputers(a, chain))
     if a.kinds:
         findings = [f for f in findings if f["kind"] in a.kinds]
     findings.sort(key=lambda f: (PRIORITY[f["kind"]], -(f.get("edge") or 0), -(f.get("liquidity") or 0)))
@@ -1739,6 +1760,8 @@ def main():
                     default=["CLOSED", "WALLET", "HUNTER", "WRONG_PROPOSAL", "CHEAP_WINNER", "FORFEIT",
                              "SCORE_MISMATCH", "LAST_OPEN", "DISPUTED", "LADDER"],
                     help="типы для уведомлений (по умолч. все, кроме CONTESTED и WRONG_RESOLVED)")
+    ap.add_argument("--disputers", metavar="FILE",
+                    help="база спорщиков (см. disputers.py): пополнять и дописывать в сигналы, кто спорит")
     ap.add_argument("--precedents", metavar="DIR",
                     help="вести базу прецедентов спорных резолвов в DIR (см. precedents.py) и "
                          "дописывать в алерты похожие прошлые кейсы")

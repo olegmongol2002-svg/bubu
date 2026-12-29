@@ -55,9 +55,22 @@
  "scanner_flags": [],
  "max_disputes": 0,
  "price_at_first_dispute": null,
- "final": null,
+ "final": {
+  "winner": "0.46/0.54",
+  "prices": [
+   0.46,
+   0.54
+  ],
+  "closed_time": "2026-12-28 16:25:32.367934+00",
+  "resolved_by": "0x0A0a0A0A8B00C51b7D810501b03F230028C04a87",
+  "auto": true,
+  "disputes": 0,
+  "dvm": false,
+  "hours_end_to_close": 19.2,
+  "last_open_prices": null
+ },
  "seed": true,
- "notes": "Карту 1 Troll Division выиграли в игре (соперник сдался через gg), карту 2 отдали форфейтом (PandaScore: 10 сек), серия 2:0. Затем организатор EPC объявил о дисквалификации Pandilo Brothers за договорной матч (в посте: integrity violation), счёт записан как 2:0 (DQ). Пост передан пользователем, ссылки нет; в чате Polymarket текст появился в 16:47 UTC, через 12 минут после форфейта. По правилам при integrity violation = последняя справедливая цена, а не Under. Under между картами ср. 0.75, последняя до форфейта 0.73. Kalshi свой тотал закрыл на Under уже в 16:47 UTC. В блокчейне: LFMP принято без спора в 18:12 UTC.",
+ "notes": "Карту 1 Troll Division выиграли в игре (соперник сдался через gg), карту 2 отдали форфейтом (PandaScore: 10 сек), серия 2:0. Затем организатор EPC объявил о дисквалификации Pandilo Brothers за договорной матч (в посте: integrity violation), счёт записан как 2:0 (DQ). Пост передан пользователем, ссылки нет; в чате Polymarket текст появился в 16:47 UTC, через 12 минут после форфейта. По правилам при integrity violation = последняя справедливая цена, а не Under. Under между картами ср. 0.75, последняя до форфейта 0.73. Kalshi свой тотал закрыл на Under уже в 16:47 UTC. В блокчейне: LFMP принято без спора в 18:12 UTC. Итог: закрыт 28.12 16:25 UTC, Under 0.54.",
  "uma_vote": null,
  "manual_tags": [
   "forfeit",
