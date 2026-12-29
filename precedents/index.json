@@ -7489,5 +7489,47 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "8080076": {
+  "path": "data/precedents/cases/2026-12/8080076.json",
+  "q": "Dominic Solanke: Anytime Goalscorer",
+  "event": "Tottenham Hotspur FC vs. Brighton & Hove Albion FC - Player Props",
+  "slug": "epl-tot-bri-2026-12-29-player-props",
+  "category": "sports",
+  "mtype": "other",
+  "tags": [
+   "last_open_market"
+  ],
+  "first_seen": 1798584267,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8068358": {
+  "path": "data/precedents/cases/2026-12/8068358.json",
+  "q": "Will the lowest temperature in New York City be between 38°F and 39°F on December 29?",
+  "event": "Lowest temperature in NYC on December 29?",
+  "slug": "lowest-temperature-in-nyc-on-december-29-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798585252,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }
