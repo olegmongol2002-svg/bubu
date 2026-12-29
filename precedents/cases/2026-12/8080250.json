@@ -33,6 +33,36 @@
     0.9945
    ],
    "score": null
+  },
+  {
+   "ts": 1798510748,
+   "status": "proposed",
+   "disputes": 1,
+   "prices": [
+    0.001,
+    0.999
+   ],
+   "score": null
+  },
+  {
+   "ts": 1798513314,
+   "status": "resolved",
+   "disputes": 1,
+   "prices": [
+    0.0005,
+    0.9995
+   ],
+   "score": null
+  },
+  {
+   "ts": 1798513509,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.0,
+    1.0
+   ],
+   "score": null
   }
  ],
  "comments": [],
@@ -44,10 +74,26 @@
   0.0055,
   0.9945
  ],
- "final": null,
+ "final": {
+  "winner": "Levshyn Anatolii",
+  "prices": [
+   0.0,
+   1.0
+  ],
+  "closed_time": "2026-12-29 03:04:36.043886+00",
+  "resolved_by": "0x0A0a0A0A8B00C51b7D810501b03F230028C04a87",
+  "auto": true,
+  "disputes": 1,
+  "dvm": false,
+  "hours_end_to_close": -156.4,
+  "last_open_prices": [
+   0.0,
+   1.0
+  ]
+ },
  "tags": [],
  "count_v": 2,
- "comments_tried": 1798484061,
+ "comments_tried": 1798513509,
  "dossiers": [
   {
    "ts": 1798484106,

@@ -6175,8 +6175,8 @@
   "tags": [],
   "first_seen": 1798484061,
   "disputes": 1,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Levshyn Anatolii",
   "price_at_first_dispute": [
    0.0055,
    0.9945
@@ -6651,6 +6651,26 @@
   "outcomes": [
    "Yes",
    "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7808446": {
+  "path": "data/precedents/cases/2026-12/7808446.json",
+  "q": "VU of Lynchburg Dragons vs. USC Upstate Spartans",
+  "event": "VU of Lynchburg Dragons vs. USC Upstate Spartans",
+  "slug": "cbb-vulyn-scup-2026-12-28",
+  "category": "sports",
+  "mtype": "moneyline",
+  "tags": [],
+  "first_seen": 1798510748,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "VU of Lynchburg Dragons",
+   "USC Upstate Spartans"
   ],
   "uma_vote": null,
   "seed": false
