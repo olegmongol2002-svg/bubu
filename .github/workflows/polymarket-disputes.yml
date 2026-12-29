@@ -105,7 +105,7 @@ jobs:
             echo "::group::scan $(date -u +%H:%M:%S)"
             if python3 polymarket_disputes.py --telegram --state disputes-state.json \
               --alert-kinds "$KINDS" --log-kinds WALLET,HUNTER --log-file "data/wallets/$(date -u +%Y-%m).jsonl" \
-              --precedents data/precedents --dossier "${watch_args[@]}" ${{ vars.PM_EXTRA_ARGS }}
+              --precedents data/precedents --disputers data/disputers.json --dossier "${watch_args[@]}" ${{ vars.PM_EXTRA_ARGS }}
             then
               [ "$fails" -lt 5 ] || tell "сканер снова работает"
               fails=0
