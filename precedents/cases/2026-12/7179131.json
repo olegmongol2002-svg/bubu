@@ -94,6 +94,27 @@
      "body": "The score is Irrelevant"
     }
    ]
+  },
+  {
+   "ts": 1798549605,
+   "reason": "close",
+   "items": [
+    {
+     "at": "2026-12-25T22:22",
+     "name": "0x0EE7465716B61f4f899c0d4657Fe",
+     "body": "Rotten tomatoes as of dec 26,2026 — rock solid 80!!! Ending in a few days i cant even see it go higher more"
+    },
+    {
+     "at": "2026-12-21T12:25",
+     "name": "Emerald-",
+     "body": "If Yes on 45+, any score above 45 or equal to will win"
+    },
+    {
+     "at": "2026-11-24T15:02",
+     "name": "tiongbu",
+     "body": "The score is Irrelevant"
+    }
+   ]
   }
  ],
  "scanner_flags": [
@@ -101,7 +122,23 @@
  ],
  "max_disputes": 0,
  "price_at_first_dispute": null,
- "final": null,
+ "final": {
+  "winner": "No",
+  "prices": [
+   0.0,
+   1.0
+  ],
+  "closed_time": "2026-12-29 13:05:40.540072+00",
+  "resolved_by": "0x65070BE91477460D8A7AeEb94ef92fe056C2f2A7",
+  "auto": true,
+  "disputes": 0,
+  "dvm": false,
+  "hours_end_to_close": 22.1,
+  "last_open_prices": [
+   0.05,
+   0.95
+  ]
+ },
  "tags": [
   "last_open_market"
  ],
@@ -111,5 +148,6 @@
    "ts": 1798488226,
    "text": "ДОСЬЕ\nWill \"Jumanji: Open World\" score at least 45 on the Rotten Tomatoes Tomatometer?\n\"Jumanji: Open World\" Rotten Tomatoes Score? · цена 0.25\nhttps://polymarket.com/event/jumanji-open-world-rotten-tomatoes-score-20261228\n\nПРАВИЛА\n— источник: If, for any reason, the resolution data is unavailable at this market's specified end time, the resolution source will be checked until the relevant data is available.\n\nСТАТУС UMA\n— сейчас proposed; предложений 1, диспутов 0; залог $500, награда $5\n\nСОБЫТИЕ\n— закрыт: Will \"Jumanji: Open World\" score at least 50 on the Rotten Tomatoes To → No\n— закрыт: Will \"Jumanji: Open World\" score at least 55 on the Rotten Tomatoes To → No\n— закрыт: Will \"Jumanji: Open World\" score at least 60 on the Rotten Tomatoes To → No\n— закрыт: Will \"Jumanji: Open World\" score at least 65 on the Rotten Tomatoes To → No\n— закрыт: Will \"Jumanji: Open World\" score at least 70 on the Rotten Tomatoes To → No\n— закрыт: Will \"Jumanji: Open World\" score at least 75 on the Rotten Tomatoes To → No\n\nДЕНЬГИ ЗА СУТКИ\n— сделок за 24ч: 17\n— No: 0x66E7ce01C6831B8A2503 190 шт по 0.700–0.840 ($151)\n— No: Gaditima 104 шт по 0.847–0.847 ($88)\n\nОБСУЖДЕНИЕ\n— 12-25T22:22 0x0EE7465716B61f: Rotten tomatoes as of dec 26,2026 — rock solid 80!!! Ending in a few days i cant even see it go higher more\n— 12-21T12:25 Emerald-: If Yes on 45+, any score above 45 or equal to will win\n— 11-24T15:02 tiongbu: The score is Irrelevant\n\nПРЕЦЕДЕНТЫ\n— China Open, Qualification: Jiaqi Wang vs Zhuoxuan  · China Open, Qualification: Jiaqi Wang vs Zhuo → 50-50 (диспутов 3)\n— LoL: KaBuM! Ilha das Lendas vs Golden Lions (BO5)  · LoL: KaBuM! Ilha das Lendas vs Golden Lions - → 50-50 (диспутов 2)\n— Counter-Strike: EXODIA vs Yawara Esports (BO3) - E · Counter-Strike: EXODIA vs Yawara Esports (BO3 → 50-50 (диспутов 2)\n\nПРОВЕРИТЬ РУКАМИ\n— Discord UMA: доводы сторон, если дело у голосования"
   }
- ]
+ ],
+ "checked": 1798549605
 }

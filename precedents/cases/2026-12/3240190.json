@@ -41,9 +41,25 @@
   0.5,
   0.5
  ],
- "final": null,
+ "final": {
+  "winner": "Yes",
+  "prices": [
+   1.0,
+   0.0
+  ],
+  "closed_time": "2026-12-29 13:36:40.060156+00",
+  "resolved_by": "0x69c47De9D4D3Dad79590d61b9e05918E03775f24",
+  "auto": true,
+  "disputes": 1,
+  "dvm": false,
+  "hours_end_to_close": 3431.6,
+  "last_open_prices": [
+   0.5,
+   0.5
+  ]
+ },
  "tags": [],
  "count_v": 2,
  "comments_tried": 1798519762,
- "checked": 1798541116
+ "checked": 1798551415
 }
