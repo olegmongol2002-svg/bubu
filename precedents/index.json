@@ -6674,5 +6674,25 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "7928619": {
+  "path": "data/precedents/cases/2026-12/7928619.json",
+  "q": "Will 26+ ships transit the Strait of Hormuz week of December 21?",
+  "event": "Ship traffic through the Strait of Hormuz week of December 21?",
+  "slug": "ship-traffic-through-the-strait-of-hormuz-week-of-december-21",
+  "category": "economy",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798517429,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }
