@@ -105,15 +105,18 @@ jobs:
             echo "::group::scan $(date -u +%H:%M:%S)"
             if python3 polymarket_disputes.py --telegram --state disputes-state.json \
               --alert-kinds "$KINDS" --log-kinds WALLET,HUNTER --log-file "data/wallets/$(date -u +%Y-%m).jsonl" \
-              --precedents data/precedents --disputers data/disputers.json --dossier "${watch_args[@]}" ${{ vars.PM_EXTRA_ARGS }}
+              --precedents data/precedents --disputers data/disputers.json --dossier "${watch_args[@]}" ${{ vars.PM_EXTRA_ARGS }} 2>scan-err.txt
             then
               [ "$fails" -lt 5 ] || tell "сканер снова работает"
               fails=0
             else
               echo "проход упал, пробую дальше"
               fails=$((fails + 1))
-              [ "$fails" -ne 5 ] || tell "сканер: 5 проходов подряд упали, алерты пока не приходят"
+              # последняя строка ошибки, без адресов: в них бывают ключи
+              why=$(grep -v '^ *$' scan-err.txt | tail -n 1 | sed -E 's#(https?|wss?)://[^ ]+#(адрес)#g' | cut -c1-200)
+              [ "$fails" -ne 5 ] || tell "сканер: 5 проходов подряд упали, алерты пока не приходят. причина: ${why:-неизвестна}"
             fi
+            cat scan-err.txt >&2
             echo "::endgroup::"
             pass=$((pass + 1))
             [ $((pass % 20)) -ne 0 ] || push_data  # примерно раз в час
