@@ -8164,5 +8164,45 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "8087158": {
+  "path": "data/precedents/cases/2026-12/8087158.json",
+  "q": "Will the highest temperature in Atlanta be between 52°F and 53°F on December 30?",
+  "event": "Highest temperature in Atlanta on December 30?",
+  "slug": "highest-temperature-in-atlanta-on-december-30-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798658048,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8088253": {
+  "path": "data/precedents/cases/2026-12/8088253.json",
+  "q": "Will the highest temperature in Denver be between 56°F and 57°F on December 30?",
+  "event": "Highest temperature in Denver on December 30?",
+  "slug": "highest-temperature-in-denver-on-december-30-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798658239,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }
