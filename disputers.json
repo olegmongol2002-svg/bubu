@@ -1746,13 +1746,8 @@
   "disputer": "0x525f90365e3835b845d7f275dc657fa593fe038a",
   "price": 1.0,
   "proposed": "Yes",
-  "names": {
-   "0": "No",
-   "1": "Yes",
-   "0.5": "50-50"
-  },
-  "result": null,
-  "final": null
+  "result": "early",
+  "final": "«ещё рано решать»"
  },
  "0x306fae5b1e6496fdfed22878017af439a8c8c3866002df417ea68dd2c9f10b41:01f5d061": {
   "ts": 1798601946,
@@ -1763,13 +1758,8 @@
   "disputer": "0x525f90365e3835b845d7f275dc657fa593fe038a",
   "price": 1.0,
   "proposed": "Yes",
-  "names": {
-   "0": "No",
-   "1": "Yes",
-   "0.5": "50-50"
-  },
-  "result": null,
-  "final": null
+  "result": "early",
+  "final": "«ещё рано решать»"
  },
  "0x66a6615b7a2bbda5c45f484c9cc8f323e2ad6b52a414fb6f57121fad0e58ee43:01d70e06": {
   "ts": 1798611951,
@@ -1780,12 +1770,7 @@
   "disputer": "0x3d88132537119d74e8a3573387b3a45c0c2df6c8",
   "price": 0.0,
   "proposed": "No",
-  "names": {
-   "0": "No",
-   "1": "Yes",
-   "0.5": "50-50"
-  },
-  "result": null,
-  "final": null
+  "result": "upheld",
+  "final": "No"
  }
 }
