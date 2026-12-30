@@ -1,0 +1,63 @@
+{
+ "id": "8108048",
+ "condition_id": "0x01d70e066c7f3a42c12154ee84f3f27783000000000000000000000000000000",
+ "question": "Amen Thompson: Points O/U 14.5",
+ "event": "Rockets vs. Lakers",
+ "slug": "nba-hou-lal-2026-12-29",
+ "url": "https://polymarket.com/event/nba-hou-lal-2026-12-29",
+ "category": "sports",
+ "event_tags": [
+  "sports",
+  "nba",
+  "games",
+  "basketball"
+ ],
+ "market_type": "total",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "In the upcoming NBA game between Rockets and Lakers, originally scheduled for Tuesday, December 29, 2026 at 10:30 PM ET (as of creation of the first market related to the event):\n\nThis market will resolve to \"Yes\" if Amen Thompson scores more than 14.5 points during the game.\n\nThis market will resolve to \"No\" if Amen Thompson scores 14.5 points or fewer during the game.\n\nThe entire game including all overtime periods will be considered.\n\nIf this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand. Otherwise, the following no-result provisions apply. If the game is canceled, does not start by Thursday, December 31, 2026, 11:59 PM ET, or is abandoned with no official result by that time, this market will resolve 50-50.\n\nIf the player is listed as inactive or otherwise does not take the court at any point, the market will resolve \"No\".\n\nThe resolution source will be the earlier of (1) Amen Thompson scoring more than 17.5 points during the game, based on the official NBA.com box score, and (2) the first official game book released by the NBA after the game concludes. Stat corrections after resolution is triggered will not count.",
+ "resolution_source": "https://www.nba.com/",
+ "event_start": "2026-12-30T03:30:00Z",
+ "event_end": "2026-12-30T06:11:02.137965Z",
+ "first_seen": 1798616987,
+ "timeline": [
+  {
+   "ts": 1798616987,
+   "status": "proposed",
+   "disputes": 1,
+   "prices": [
+    0.0305,
+    0.9695
+   ],
+   "score": "113-131"
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "LAST_OPEN",
+  "DISPUTED"
+ ],
+ "max_disputes": 1,
+ "price_at_first_dispute": [
+  0.0305,
+  0.9695
+ ],
+ "final": null,
+ "tags": [
+  "last_open_market"
+ ],
+ "count_v": 2,
+ "comments_tried": 1798616987,
+ "dossiers": [
+  {
+   "ts": 1798617013,
+   "text": "ДОСЬЕ\nAmen Thompson: Points O/U 14.5\nRockets vs. Lakers · цена 0.0305\nhttps://polymarket.com/event/nba-hou-lal-2026-12-29\n\nПРАВИЛА\n— источник: If this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand.\n— 50-50 / цена: If the game is canceled, does not start by Thursday, December 31, 2026, 11:59 PM ET, or is abandoned with no official result by that time, t\n— ошибки: Stat corrections after resolution is triggered will not count.\n\nСТАТУС UMA\n— сейчас proposed; предложений 2, диспутов 1\n\nСОБЫТИЕ\n— закрыт: Rockets vs. Lakers → Lakers\n— закрыт: Spread: Rockets (-1.5) → Lakers\n— закрыт: Rockets vs. Lakers: O/U 225.5 → Over\n— закрыт: Spread: Rockets (-2.5) → Lakers\n— закрыт: Rockets vs. Lakers: O/U 223.5 → Over\n— закрыт: Spread: Rockets (-3.5) → Lakers\n— открыт: Alperen Sengün: Points O/U 29.5 (0.9055), статус -\n\nДЕНЬГИ ЗА СУТКИ\n— сделок за 24ч: 33\n— Yes: LFGM. 2,141 шт по 0.009–0.248 ($335); в событии: Amen Thompson: Points O/U 14.5 Yes 2,141 по 0.156, Spread: Rockets (-4.5) Rockets 84 по 0.410 (закрыт), Austin Reaves: Points O/U 24.5 Yes 5 по 0.440 (закрыт)\n— Yes: Crevanor 282 шт по 0.425–0.640 ($142); в событии: Amen Thompson: Points O/U 14.5 No 1,804 по 0.230, Amen Thompson: Points O/U 14.5 Yes 282 по 0.502\n— No: 0x802EB 1,269 шт по 0.450–0.960 ($933); в событии: Amen Thompson: Points O/U 14.5 No 1,269 по 0.735\n— No: Crevanor 1,804 шт по 0.230–0.230 ($416); в событии: Amen Thompson: Points O/U 14.5 No 1,804 по 0.230, Amen Thompson: Points O/U 14.5 Yes 282 по 0.502\n— No: jojopiojop 154 шт по 0.430–0.614 ($91)\n\nОНЧЕЙН\n— 30.12 06:25 UTC 0x9c1f…0c09 предлагал «No», оспорил 0x3d88…f6c8\n— 30.12 06:28 UTC предложили «No», спор возможен до 30.12 06:43 (срок вышел, ещё не закрыт)\n— спорщик 0x3d88…f6c8: обычный кошелёк, транзакций 10 — свежий\n\nОБСУЖДЕНИЕ\n— комментариев нет (или отключены)\n\nПРЕЦЕДЕНТЫ\n— China Open, Qualification: Jiaqi Wang vs Zhuoxuan  · China Open, Qualification: Jiaqi Wang vs Zhuo → 50-50 (диспутов 3)\n— Fairleigh Dickinson Knights vs. Villanova Wildcats · Fairleigh Dickinson Knights vs. Villanova Wil → Over (без диспутов)\n— Raptors vs. Magic · Ja'Kobe Walter: Steals O/U 0.5 → No (без диспутов)\n\nПРОВЕРИТЬ РУКАМИ\n— открыть источник и сверить значение: https://www.nba.com/\n— Discord UMA: доводы сторон, если дело у голосования"
+  },
+  {
+   "ts": 1798617016,
+   "text": "ДОСЬЕ\nAmen Thompson: Points O/U 14.5\nRockets vs. Lakers · цена 0.0305\nhttps://polymarket.com/event/nba-hou-lal-2026-12-29\n\nПРАВИЛА\n— источник: If this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand.\n— 50-50 / цена: If the game is canceled, does not start by Thursday, December 31, 2026, 11:59 PM ET, or is abandoned with no official result by that time, t\n— ошибки: Stat corrections after resolution is triggered will not count.\n\nСТАТУС UMA\n— сейчас proposed; предложений 2, диспутов 1\n\nСОБЫТИЕ\n— закрыт: Rockets vs. Lakers → Lakers\n— закрыт: Spread: Rockets (-1.5) → Lakers\n— закрыт: Rockets vs. Lakers: O/U 225.5 → Over\n— закрыт: Spread: Rockets (-2.5) → Lakers\n— закрыт: Rockets vs. Lakers: O/U 223.5 → Over\n— закрыт: Spread: Rockets (-3.5) → Lakers\n— открыт: Alperen Sengün: Points O/U 29.5 (0.9055), статус -\n\nДЕНЬГИ ЗА СУТКИ\n— сделок за 24ч: 33\n— Yes: LFGM. 2,141 шт по 0.009–0.248 ($335); в событии: Amen Thompson: Points O/U 14.5 Yes 2,141 по 0.156, Spread: Rockets (-4.5) Rockets 84 по 0.410 (закрыт), Austin Reaves: Points O/U 24.5 Yes 5 по 0.440 (закрыт)\n— Yes: Crevanor 282 шт по 0.425–0.640 ($142); в событии: Amen Thompson: Points O/U 14.5 No 1,804 по 0.230, Amen Thompson: Points O/U 14.5 Yes 282 по 0.502\n— No: 0x802EB 1,269 шт по 0.450–0.960 ($933); в событии: Amen Thompson: Points O/U 14.5 No 1,269 по 0.735\n— No: Crevanor 1,804 шт по 0.230–0.230 ($416); в событии: Amen Thompson: Points O/U 14.5 No 1,804 по 0.230, Amen Thompson: Points O/U 14.5 Yes 282 по 0.502\n— No: jojopiojop 154 шт по 0.430–0.614 ($91)\n\nОНЧЕЙН\n— 30.12 06:25 UTC 0x9c1f…0c09 предлагал «No», оспорил 0x3d88…f6c8\n— 30.12 06:28 UTC предложили «No», спор возможен до 30.12 06:43 (срок вышел, ещё не закрыт)\n— спорщик 0x3d88…f6c8: обычный кошелёк, транзакций 10 — свежий\n\nОБСУЖДЕНИЕ\n— комментариев нет (или отключены)\n\nПРЕЦЕДЕНТЫ\n— China Open, Qualification: Jiaqi Wang vs Zhuoxuan  · China Open, Qualification: Jiaqi Wang vs Zhuo → 50-50 (диспутов 3)\n— Fairleigh Dickinson Knights vs. Villanova Wildcats · Fairleigh Dickinson Knights vs. Villanova Wil → Over (без диспутов)\n— Raptors vs. Magic · Ja'Kobe Walter: Steals O/U 0.5 → No (без диспутов)\n\nПРОВЕРИТЬ РУКАМИ\n— открыть источник и сверить значение: https://www.nba.com/\n— Discord UMA: доводы сторон, если дело у голосования"
+  }
+ ]
+}

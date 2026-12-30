@@ -1780,5 +1780,22 @@
   },
   "result": null,
   "final": null
+ },
+ "0x66a6615b7a2bbda5c45f484c9cc8f323e2ad6b52a414fb6f57121fad0e58ee43:01d70e06": {
+  "ts": 1798611951,
+  "cid": "0x01d70e066c7f3a42c12154ee84f3f27783000000000000000000000000000000",
+  "slug": "nba-hou-lal-2026-12-29",
+  "question": "Amen Thompson: Points O/U 14.5",
+  "by": "0x9c1f9b97cd995a9c0cf0ffe20f4d2f5e9c830c09",
+  "disputer": "0x3d88132537119d74e8a3573387b3a45c0c2df6c8",
+  "price": 0.0,
+  "proposed": "No",
+  "names": {
+   "0": "No",
+   "1": "Yes",
+   "0.5": "50-50"
+  },
+  "result": null,
+  "final": null
  }
 }
