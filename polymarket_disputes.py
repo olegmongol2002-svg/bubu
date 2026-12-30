@@ -40,6 +40,7 @@ from concurrent.futures import ThreadPoolExecutor
 import disputers as DR
 import oracle as OR
 import pandascore as PS
+import paper
 from precedents import count_runs
 
 API = "https://gamma-api.polymarket.com"
@@ -818,7 +819,7 @@ def analyze_event(e, a, now, state=None):
                             "CHEAP_WINNER", e, m,
                             f"{warn}по счёту {e.get('score')} выигрывает {exp_name}; в книге {shares:,.0f} шт по {rng} "
                             f"(${cost:,.0f} → прибыль ~${profit:,.0f})",
-                            edge=round(1 - lo, 3), ask=lo, profit=round(profit, 2),
+                            edge=round(1 - lo, 3), ask=lo, profit=round(profit, 2), pick=exp,
                             suspect_correction=correction))
         if disputes >= 1 and status != "resolved":
             out.append(finding("DISPUTED", e, m,
@@ -1781,6 +1782,7 @@ def main():
                     default=["CLOSED", "WALLET", "HUNTER", "WRONG_PROPOSAL", "CHEAP_WINNER", "FORFEIT",
                              "SCORE_MISMATCH", "LAST_OPEN", "DISPUTED", "LADDER"],
                     help="типы для уведомлений (по умолч. все, кроме CONTESTED и WRONG_RESOLVED)")
+    ap.add_argument("--paper", metavar="FILE", help="бумажный журнал покупок по CHEAP_WINNER (см. paper.py)")
     ap.add_argument("--disputers", metavar="FILE",
                     help="база спорщиков (см. disputers.py): пополнять и дописывать в сигналы, кто спорит")
     ap.add_argument("--precedents", metavar="DIR",
@@ -1816,6 +1818,8 @@ def main():
             save_state(a.state, state)
     if a.telegram or a.dry_run:
         ctx = {str(m.get("id")): (e, m) for e in events for m in e.get("markets") or []}
+        if a.paper:
+            guard("бумажный журнал", paper.update, a.paper, findings, ctx, get, book_asks, a.max_ask, state, a.dry_run)
         run_alerts(findings, a, state, ctx)
         return
     if a.json:
