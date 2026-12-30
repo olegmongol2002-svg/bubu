@@ -32,6 +32,16 @@
     0.9695
    ],
    "score": "113-131"
+  },
+  {
+   "ts": 1798646318,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.0,
+    1.0
+   ],
+   "score": "113-131"
   }
  ],
  "comments": [],
@@ -44,12 +54,28 @@
   0.0305,
   0.9695
  ],
- "final": null,
+ "final": {
+  "winner": "No",
+  "prices": [
+   0.0,
+   1.0
+  ],
+  "closed_time": "2026-12-30 13:40:47.717141+00",
+  "resolved_by": "0x0A0a0A0A8B00C51b7D810501b03F230028C04a87",
+  "auto": true,
+  "disputes": 1,
+  "dvm": false,
+  "hours_end_to_close": 7.5,
+  "last_open_prices": [
+   0.0,
+   1.0
+  ]
+ },
  "tags": [
   "last_open_market"
  ],
  "count_v": 2,
- "comments_tried": 1798616987,
+ "comments_tried": 1798646318,
  "dossiers": [
   {
    "ts": 1798617013,

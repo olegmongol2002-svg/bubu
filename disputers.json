@@ -1722,13 +1722,8 @@
   "disputer": "0xa0b6210f5b522b97bbce9b8e617627105c0e3891",
   "price": 0.0,
   "proposed": "Bondarchuk Oleksandr",
-  "names": {
-   "0": "Bondarchuk Oleksandr",
-   "1": "Zeniuk Dmytro",
-   "0.5": "LFMP"
-  },
-  "result": null,
-  "final": null
+  "result": "early",
+  "final": "«ещё рано решать»"
  },
  "0x36c31f4253586ce11fe67138e649253f0c079985176f1b994dff54ab97e49e01:01c2f8ba": {
   "ts": 1798556399,
@@ -1739,13 +1734,8 @@
   "disputer": "0x9bfa0e145da9328dedaf087f0207611466cccefb",
   "price": 1.0,
   "proposed": "Yes",
-  "names": {
-   "0": "No",
-   "1": "Yes",
-   "0.5": "50-50"
-  },
-  "result": null,
-  "final": null
+  "result": "early",
+  "final": "«ещё рано решать»"
  },
  "0x022ba0d72f4d5d1af043670ee61972119b1206bcff2d67c72f0bad7382dbfa2b:01504158": {
   "ts": 1798601847,
