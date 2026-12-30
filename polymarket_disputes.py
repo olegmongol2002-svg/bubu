@@ -690,7 +690,39 @@ def absent_player(e, m):
                and 0.01 <= (market_state(x)[0] or 0) <= 0.99 for x in e.get("markets") or [])
 
 
-def last_open(e, now, min_hours=1.0, min_vol=500, share=0.7):
+GOAL_PROP = re.compile(r": (?:Anytime Goalscorer|(\d+)\+ goals)$")
+FAIR_GAP = 0.10  # итог отличался от последней сделки до матча максимум на 0.13, обычно меньше
+
+
+def dull_goal_prop(e, m, state):
+    """Рынок на гол игрока, который не начинал матч: оракулу предложена последняя справедливая цена, никто не спорит,
+    и купить заметно дешевле неё нельзя. Такой алерт приходил почти после каждого матча АПЛ и ничего не давал.
+
+    Цену берём из сделок до матча. Если их не было, известен только потолок: по 15–30.12.2026 Yes на «Anytime»
+    закрывали не дороже 0.36 (43 рынка), на «2+ goals» не дороже 0.07 (20), поэтому судим лишь о дешёвом No."""
+    kind = GOAL_PROP.search((m.get("question") or "").strip())
+    if not kind or not NOT_STARTED.search(re.sub(r"\s+", " ", m.get("description") or "")):
+        return False
+    OR.apply(m, state)
+    o = m.get("_oracle") or {}
+    cur = o.get("current") or {}
+    if o.get("disputes") or cur.get("price") is None or cur.get("disputer") \
+            or OR.outcome(cur["price"], cur.get("names") or {}) != OR.FAIR:
+        return False
+    books = [book_asks(m, i, 1) for i in (0, 1)]
+    if None in books:
+        return False  # стакан не ответил: лучше лишний алерт
+    try:
+        ref = price_before(m, parse_time(e.get("startTime")).timestamp())[0]
+    except Exception:  # noqa: BLE001
+        return False
+    yes, no = (b[0][0] if b else 1 for b in books)
+    if ref is None:
+        return no > 1 - (0.08 if kind.group(1) else 0.36) - 0.04
+    return yes > ref - FAIR_GAP and no > 1 - ref - FAIR_GAP
+
+
+def last_open(e, now, min_hours=1.0, min_vol=500, share=0.7, state=None):
     """Матч кончился, почти все его рынки закрыты, а 1-3 висят с живой ценой.
 
     По истории сен-дек 2026 так выглядели все крупные спорные случаи в киберспорте (regain, yngods,
@@ -718,6 +750,9 @@ def last_open(e, now, min_hours=1.0, min_vol=500, share=0.7):
     hours = (now - since).total_seconds() / 3600
     over = e.get("ended") or e.get("finishedTimestamp") or any(m.get("sportsMarketType") == "moneyline" for _, m in done)
     if hours < (min_hours if over else 3):  # конец матча неизвестен (ITF) — ждём дольше, вдруг ещё играют
+        return None
+    hang = [m for m in hang if not dull_goal_prop(e, m, state)]
+    if not hang:
         return None
     # сначала главное: победитель, тоталы, форы, карты; пропсы без торгов не интересны
     order = {"moneyline": 0, "totals": 1, "map_handicap": 1, "child_moneyline": 2}
@@ -848,7 +883,7 @@ def analyze_event(e, a, now, state=None):
                                f"(напр. «{m0.get('question')}» {fnum(jl(m0.get('outcomePrices'))[0]):.2f}) — "
                                f"проверь матч и правила, возможен спорный резолв"))
 
-    hanging = last_open(e, now)
+    hanging = last_open(e, now, state=state)
     if hanging:
         hang, hours, top = hanging
         m0 = max(hang, key=lambda m: fnum(m.get("volumeNum") or m.get("volume")) or 0)

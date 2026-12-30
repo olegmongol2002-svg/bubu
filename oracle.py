@@ -30,6 +30,7 @@ STEP = 999              # публичный узел отдаёт логи не
 BLOCK_SEC = 1.5
 LOOKBACK_DAYS = 7
 KEEP_DAYS = 45
+FAIR = "последняя справедливая цена"
 
 last_error = None
 
@@ -190,7 +191,7 @@ def outcome(price, names):
         return "«ещё рано решать»"
     n = names.get(f"{price:g}")
     if n and n.upper() == "LFMP":
-        return "последняя справедливая цена"
+        return FAIR
     return n or f"{price:g}"
 
 
