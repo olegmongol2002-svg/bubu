@@ -7571,5 +7571,25 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "8106348": {
+  "path": "data/precedents/cases/2026-12/8106348.json",
+  "q": "Fairleigh Dickinson Knights vs. Villanova Wildcats: O/U 136.5",
+  "event": "Fairleigh Dickinson Knights vs. Villanova Wildcats",
+  "slug": "cbb-fairdk-vill-2026-12-29",
+  "category": "sports",
+  "mtype": "total",
+  "tags": [],
+  "first_seen": 1798597367,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Over",
+   "Under"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }

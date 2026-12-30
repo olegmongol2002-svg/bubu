@@ -93,6 +93,166 @@
     0.54
    ],
    "score": "36-36"
+  },
+  {
+   "ts": 1798594111,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.58,
+    0.42
+   ],
+   "score": "39-36"
+  },
+  {
+   "ts": 1798594300,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.635,
+    0.365
+   ],
+   "score": "42-38"
+  },
+  {
+   "ts": 1798594491,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.59,
+    0.41
+   ],
+   "score": "42-42"
+  },
+  {
+   "ts": 1798594871,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.45,
+    0.55
+   ],
+   "score": "42-42"
+  },
+  {
+   "ts": 1798595061,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.615,
+    0.385
+   ],
+   "score": "44-42"
+  },
+  {
+   "ts": 1798595259,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.615,
+    0.385
+   ],
+   "score": "44-44"
+  },
+  {
+   "ts": 1798595448,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.78,
+    0.22
+   ],
+   "score": "46-44"
+  },
+  {
+   "ts": 1798595638,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.725,
+    0.275
+   ],
+   "score": "46-46"
+  },
+  {
+   "ts": 1798595829,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.43,
+    0.57
+   ],
+   "score": "46-46"
+  },
+  {
+   "ts": 1798596025,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.675,
+    0.325
+   ],
+   "score": "54-51"
+  },
+  {
+   "ts": 1798596216,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.88,
+    0.12
+   ],
+   "score": "56-51"
+  },
+  {
+   "ts": 1798596597,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.955,
+    0.045
+   ],
+   "score": "57-53"
+  },
+  {
+   "ts": 1798596787,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.815,
+    0.185
+   ],
+   "score": "57-55"
+  },
+  {
+   "ts": 1798596977,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.96,
+    0.04
+   ],
+   "score": "59-55"
+  },
+  {
+   "ts": 1798597177,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.98,
+    0.02
+   ],
+   "score": "62-58"
+  },
+  {
+   "ts": 1798597367,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.995,
+    0.005
+   ],
+   "score": "64-58"
   }
  ],
  "comments": [],

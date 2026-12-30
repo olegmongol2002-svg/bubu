@@ -1,0 +1,48 @@
+{
+ "id": "8106348",
+ "condition_id": "0x01a2f84d223c62f2be27f0f6bf54acacce000000000000000000000000000000",
+ "question": "Fairleigh Dickinson Knights vs. Villanova Wildcats: O/U 136.5",
+ "event": "Fairleigh Dickinson Knights vs. Villanova Wildcats",
+ "slug": "cbb-fairdk-vill-2026-12-29",
+ "url": "https://polymarket.com/event/cbb-fairdk-vill-2026-12-29",
+ "category": "sports",
+ "event_tags": [
+  "sports",
+  "basketball",
+  "ncaa",
+  "games",
+  "ncaa-basketball"
+ ],
+ "market_type": "total",
+ "outcomes": [
+  "Over",
+  "Under"
+ ],
+ "rules": "In the upcoming CBB game between Fairleigh Dickinson Knights and Villanova Wildcats, originally scheduled for Tuesday, December 29, 2026 at 7:00 PM ET (as of creation of the first market related to the event):\n\nThis market will resolve to \"Over\" if the Fairleigh Dickinson Knights and Villanova Wildcats combine to score 137 or more points in this game.\n\nIf the combined total is less than 137, this market will resolve to \"Under\".\n\nThe result will be determined based on the final score including any overtime periods.\n\nIf this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand. Otherwise, the following no-result provisions apply. If the game is canceled, does not start by Thursday, December 31, 2026, 11:59 PM ET, or is abandoned with no official result by that time, this market will resolve 50-50.",
+ "resolution_source": "https://www.ncaa.com/",
+ "event_start": "2026-12-30T00:00:00Z",
+ "event_end": "2026-12-30T02:06:17.656587Z",
+ "first_seen": 1798597367,
+ "timeline": [
+  {
+   "ts": 1798597367,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.265,
+    0.735
+   ],
+   "score": "59-78"
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "CHEAP_WINNER"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": [],
+ "count_v": 2,
+ "comments_tried": 1798597367
+}
