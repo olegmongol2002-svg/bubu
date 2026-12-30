@@ -1,0 +1,56 @@
+{
+ "id": "8096394",
+ "condition_id": "0x0143d4a9efbda270c64b5a4971f40a037f000000000000000000000000000000",
+ "question": "Matheus Cunha: Anytime Goalscorer",
+ "event": "Manchester United FC vs. Sunderland AFC - Player Props",
+ "slug": "epl-mun-sun-2026-12-30-player-props",
+ "url": "https://polymarket.com/event/epl-mun-sun-2026-12-30-player-props",
+ "category": "sports",
+ "event_tags": [
+  "sports",
+  "games",
+  "soccer",
+  "premier-league",
+  "EPL"
+ ],
+ "market_type": "other",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "In the upcoming Premier League match between Manchester United FC and Sunderland AFC, originally scheduled for Wednesday, December 30, 2026 at 2:30 PM ET (as of creation of the first market related to the event): This market will resolve to \"Yes\" if Matheus Cunha is credited with a goal in the official match statistics, or on the official live match centre at the time resolution is triggered under the accelerated resolution terms. Otherwise, this market will resolve to \"No\". Extra time is included if played. Penalty shootouts are not included if played. Own goals do not count. If Matheus Cunha does not start the match, this market will resolve to the last fair market price. Accelerated resolution: This market may resolve to \"Yes\" before the match has concluded once Matheus Cunha has been credited with 2 or more goals on the official Premier League live match centre (https://www.premierleague.com/) and the most recent of those goals has stood past the next kick-off. The goal credit shown on the live match centre at the time resolution is triggered will be used; goals later re-credited to another player or ruled own goals, including changes made by a goal accreditation panel, will not be accounted for. This market may only resolve to \"No\" once the match has concluded. An outcome triggered under the accelerated resolution terms above counts as unconditionally determined under its rules, and the no-result provisions below do not apply to it. If this market's outcome was unconditionally determined under its rules by the listed resolution sources before play stopped, that outcome will stand. Otherwise, the following no-result provisions apply. If the match is canceled, delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, or is abandoned and not resumed within 48 hours of the originally scheduled date and time, this market will resolve to the last fair market price. Recognizable abbreviations, alternate or erroneous spellings, sponsor names, regional identifiers, and minor formatting differences in a team's or player's name will not affect resolution, provided the intended team or player can be clearly and uniquely identified as a participant in the listed fixture or competition. If a listed name has no reasonable connection to any participant, or could reasonably refer to more than one participant such that the intended team or player cannot be determined, this market will resolve as it would if the listed fixture had been canceled entirely; a listed participant who cannot be identified does not count as inactive or absent. The primary resolution source for this market will be official match information from Premier League (https://www.premierleague.com/), including its live match centre during the match. If the governing body or event organizers have not published final statistics within two hours of the event's conclusion, data from Flashscore may be used; if Flashscore data is unavailable, data from Sofascore may be used; if neither is available, a consensus of credible reporting may be used. Revisions to official final scores or statistics made after resolution is triggered will not be accounted for in determining the outcome. If no acceptable data is available within 24 hours of the event's conclusion, this market will resolve to the last fair market price, unless resolution was already triggered under the accelerated resolution terms above.",
+ "resolution_source": "https://www.premierleague.com/",
+ "event_start": "2026-12-30T19:30:00Z",
+ "event_end": "2026-12-30T21:23:53.814056Z",
+ "first_seen": 1798671120,
+ "timeline": [
+  {
+   "ts": 1798671120,
+   "status": "proposed",
+   "disputes": 0,
+   "prices": [
+    0.28,
+    0.72
+   ],
+   "score": "2-0"
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "LAST_OPEN"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": [
+  "last_open_market"
+ ],
+ "count_v": 2,
+ "comments_tried": 1798671120,
+ "dossiers": [
+  {
+   "ts": 1798671126,
+   "text": "ДОСЬЕ\nMatheus Cunha: Anytime Goalscorer\nManchester United FC vs. Sunderland AFC - Player Props · цена 0.28\nhttps://polymarket.com/event/epl-mun-sun-2026-12-30-player-props\n\nПРАВИЛА\n— источник: If this market's outcome was unconditionally determined under its rules by the listed resolution sources before play stopped, that outcome will stand.\n— момент: In the upcoming Premier League match between Manchester United FC and Sunderland AFC, originally scheduled for Wednesday, December 30, 2026 at 2:30 PM ET (as of creation of the first market related to the event): This market will resolve to \"Yes\" if Matheus Cu\n— 50-50 / цена: If Matheus Cunha does not start the match, this market will resolve to the last fair market price. / If no acceptable data is available within 24 hours of the event's conclusion, this market will resolve to the last fair market price, unless\n— ошибки: Revisions to official final scores or statistics made after resolution is triggered will not be accounted for in determining the outcome.\n\nСТАТУС UMA\n— сейчас proposed; предложений 1, диспутов 0\n\nСОБЫТИЕ\n— закрыт: Bruno Fernandes: Anytime Goalscorer → Yes\n— закрыт: Jules Ahoka: Anytime Goalscorer → No\n— закрыт: Bruno Fernandes: 2+ goals → No\n— закрыт: Bruno Fernandes: 3+ goals → No\n— закрыт: Jules Ahoka: 2+ goals → No\n— закрыт: Jules Ahoka: 3+ goals → No\n— открыт: Matheus Cunha: 2+ goals (0.11), статус -\n— открыт: Matheus Cunha: 3+ goals (0.045), статус -\n\nДЕНЬГИ ЗА СУТКИ\n— сделок за 24ч: 13\n— No: journeymanfinalboss 1,581 шт по 0.760–0.779 ($1,229); в событии: Matheus Cunha: Anytime Goalscorer No 1,581 по 0.777\n— No: 0xc4e3ea8dcca99540b49e 234 шт по 0.770–0.770 ($180); в событии: Matheus Cunha: Anytime Goalscorer No 234 по 0.770\n— No: zaeda 105 шт по 0.750–0.750 ($79)\n\nОБСУЖДЕНИЕ\n— комментариев нет (или отключены)\n\nПРЕЦЕДЕНТЫ\n— China Open, Qualification: Jiaqi Wang vs Zhuoxuan  · China Open, Qualification: Jiaqi Wang vs Zhuo → 50-50 (диспутов 3)\n— Tottenham Hotspur FC vs. Brighton & Hove Albion FC · Dominic Solanke: Anytime Goalscorer → 0.24/0.76 (без диспутов)\n— Manchester United FC vs. Nottingham Forest FC - Pl · Matheus Cunha: Anytime Goalscorer → 0.3/0.7 (без диспутов)\n\nПРОВЕРИТЬ РУКАМИ\n— открыть источник и сверить значение: https://www.premierleague.com/\n— Discord UMA: доводы сторон, если дело у голосования"
+  }
+ ]
+}

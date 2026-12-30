@@ -8204,5 +8204,49 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "8096394": {
+  "path": "data/precedents/cases/2026-12/8096394.json",
+  "q": "Matheus Cunha: Anytime Goalscorer",
+  "event": "Manchester United FC vs. Sunderland AFC - Player Props",
+  "slug": "epl-mun-sun-2026-12-30-player-props",
+  "category": "sports",
+  "mtype": "other",
+  "tags": [
+   "last_open_market"
+  ],
+  "first_seen": 1798671120,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8096403": {
+  "path": "data/precedents/cases/2026-12/8096403.json",
+  "q": "Marcus Tavernier: Anytime Goalscorer",
+  "event": "Crystal Palace FC vs. AFC Bournemouth - Player Props",
+  "slug": "epl-cry-bou-2026-12-30-player-props",
+  "category": "sports",
+  "mtype": "other",
+  "tags": [
+   "last_open_market"
+  ],
+  "first_seen": 1798671120,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }
