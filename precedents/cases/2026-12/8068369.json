@@ -164,6 +164,36 @@
     0.789
    ],
    "score": null
+  },
+  {
+   "ts": 1798590858,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.3135,
+    0.6865
+   ],
+   "score": null
+  },
+  {
+   "ts": 1798592199,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.465,
+    0.535
+   ],
+   "score": null
+  },
+  {
+   "ts": 1798592770,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.3435,
+    0.6565
+   ],
+   "score": null
   }
  ],
  "comments": [],
@@ -175,5 +205,5 @@
  "final": null,
  "tags": [],
  "count_v": 2,
- "comments_tried": 1798572193
+ "comments_tried": 1798593919
 }

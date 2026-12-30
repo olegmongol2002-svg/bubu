@@ -1,0 +1,108 @@
+{
+ "id": "7830496",
+ "condition_id": "0x01e3281fc651038fec80abd47df5f00c79000000000000000000000000000000",
+ "question": "Tarleton State Texans vs. North Florida Ospreys (W)",
+ "event": "Tarleton State Texans vs. North Florida Ospreys (W)",
+ "slug": "cwbb-tarl-nfl-2026-12-29",
+ "url": "https://polymarket.com/event/cwbb-tarl-nfl-2026-12-29",
+ "category": "sports",
+ "event_tags": [
+  "sports",
+  "basketball",
+  "games",
+  "ncaa",
+  "cwbb"
+ ],
+ "market_type": "moneyline",
+ "outcomes": [
+  "Tarleton State Texans",
+  "North Florida Ospreys"
+ ],
+ "rules": "In the upcoming CWBB game between Tarleton State Texans and North Florida Ospreys, originally scheduled for Tuesday, December 29, 2026 at 2:00 PM ET (as of creation of the first market related to the event):\n\nIf this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand. Otherwise, the following no-result provisions apply. If the game is canceled, does not start by Thursday, December 31, 2026, 11:59 PM ET, or is abandoned with no official result by that time, this market will resolve 50-50.",
+ "resolution_source": "https://www.ncaa.com/",
+ "event_start": "2026-12-29T19:00:00Z",
+ "event_end": "2026-12-29T19:00:00Z",
+ "first_seen": 1798592579,
+ "timeline": [
+  {
+   "ts": 1798592579,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.46,
+    0.54
+   ],
+   "score": "23-23"
+  },
+  {
+   "ts": 1798592770,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.335,
+    0.665
+   ],
+   "score": "26-29"
+  },
+  {
+   "ts": 1798592961,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.315,
+    0.685
+   ],
+   "score": "28-31"
+  },
+  {
+   "ts": 1798593349,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.295,
+    0.705
+   ],
+   "score": "28-34"
+  },
+  {
+   "ts": 1798593539,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.29,
+    0.71
+   ],
+   "score": "33-36"
+  },
+  {
+   "ts": 1798593729,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.29,
+    0.71
+   ],
+   "score": "34-36"
+  },
+  {
+   "ts": 1798593919,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.46,
+    0.54
+   ],
+   "score": "36-36"
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "CONTESTED"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": [],
+ "count_v": 2,
+ "comments_tried": 1798592579
+}

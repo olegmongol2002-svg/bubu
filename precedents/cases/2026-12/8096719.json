@@ -1,0 +1,178 @@
+{
+ "id": "8096719",
+ "condition_id": "0x018d89a4a24ee2d8f863f6971fe78118f8000000000000000000000000000000",
+ "question": "Spread: Drake Bulldogs (-4.5)",
+ "event": "Drake Bulldogs vs. Indiana State Sycamores",
+ "slug": "cbb-drake-indst-2026-12-29",
+ "url": "https://polymarket.com/event/cbb-drake-indst-2026-12-29",
+ "category": "sports",
+ "event_tags": [
+  "sports",
+  "basketball",
+  "ncaa",
+  "games",
+  "ncaa-basketball"
+ ],
+ "market_type": "spread",
+ "outcomes": [
+  "Drake Bulldogs",
+  "Indiana State Sycamores"
+ ],
+ "rules": "In the upcoming CBB game between Drake Bulldogs and Indiana State Sycamores, originally scheduled for Tuesday, December 29, 2026 at 12:00 AM ET (as of creation of the first market related to the event):\n\nThis market will resolve to \"Drake Bulldogs\" if the Drake Bulldogs win the game by 5 or more points.\n\nOtherwise, this market will resolve to \"Indiana State Sycamores\". \n\nThe result will be determined based on the final score including any overtime periods.\n\nIf this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand. Otherwise, the following no-result provisions apply. If the game is canceled, does not start by Thursday, December 31, 2026, 11:59 PM ET, or is abandoned with no official result by that time, this market will resolve 50-50.",
+ "resolution_source": "https://www.ncaa.com/",
+ "event_start": "2026-12-30T00:00:00Z",
+ "event_end": "2026-12-29T05:00:00Z",
+ "first_seen": 1798590287,
+ "timeline": [
+  {
+   "ts": 1798590287,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.355,
+    0.645
+   ],
+   "score": "15-19"
+  },
+  {
+   "ts": 1798590477,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.38,
+    0.62
+   ],
+   "score": "22-23"
+  },
+  {
+   "ts": 1798590858,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.325,
+    0.675
+   ],
+   "score": "24-27"
+  },
+  {
+   "ts": 1798591239,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.375,
+    0.625
+   ],
+   "score": "26-27"
+  },
+  {
+   "ts": 1798591435,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.35,
+    0.65
+   ],
+   "score": "26-29"
+  },
+  {
+   "ts": 1798592389,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.31,
+    0.69
+   ],
+   "score": "29-31"
+  },
+  {
+   "ts": 1798592579,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.32,
+    0.68
+   ],
+   "score": "31-33"
+  },
+  {
+   "ts": 1798592770,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.355,
+    0.645
+   ],
+   "score": "34-35"
+  },
+  {
+   "ts": 1798592961,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.36,
+    0.64
+   ],
+   "score": "34-38"
+  },
+  {
+   "ts": 1798593151,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.345,
+    0.655
+   ],
+   "score": "40-40"
+  },
+  {
+   "ts": 1798593349,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.215,
+    0.785
+   ],
+   "score": "44-44"
+  },
+  {
+   "ts": 1798593539,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.235,
+    0.765
+   ],
+   "score": "44-47"
+  },
+  {
+   "ts": 1798593729,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.2,
+    0.8
+   ],
+   "score": "46-47"
+  },
+  {
+   "ts": 1798593919,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.28,
+    0.72
+   ],
+   "score": "48-49"
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "CONTESTED"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": [],
+ "count_v": 2,
+ "comments_tried": 1798590287
+}
