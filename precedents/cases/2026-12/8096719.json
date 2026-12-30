@@ -271,8 +271,24 @@
  ],
  "max_disputes": 0,
  "price_at_first_dispute": null,
- "final": null,
+ "final": {
+  "winner": "Indiana State Sycamores",
+  "prices": [
+   0.0,
+   1.0
+  ],
+  "closed_time": "2026-12-30 04:02:35.763875+00",
+  "resolved_by": "0x0A0a0A0A8B00C51b7D810501b03F230028C04a87",
+  "auto": true,
+  "disputes": 0,
+  "dvm": false,
+  "hours_end_to_close": 23.0,
+  "last_open_prices": [
+   0.0095,
+   0.9905
+  ]
+ },
  "tags": [],
  "count_v": 2,
- "comments_tried": 1798590287
+ "comments_tried": 1798603514
 }

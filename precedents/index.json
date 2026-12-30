@@ -6817,8 +6817,8 @@
   "tags": [],
   "first_seen": 1798542125,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Indiana State Sycamores",
   "price_at_first_dispute": null,
   "outcomes": [
    "Drake Bulldogs",
@@ -7460,8 +7460,8 @@
   "tags": [],
   "first_seen": 1798578992,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Under",
   "price_at_first_dispute": null,
   "outcomes": [
    "Over",
@@ -7542,8 +7542,8 @@
   "tags": [],
   "first_seen": 1798590287,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Indiana State Sycamores",
   "price_at_first_dispute": null,
   "outcomes": [
    "Drake Bulldogs",
@@ -7562,8 +7562,8 @@
   "tags": [],
   "first_seen": 1798592579,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Tarleton State Texans",
   "price_at_first_dispute": null,
   "outcomes": [
    "Tarleton State Texans",
@@ -7588,6 +7588,52 @@
   "outcomes": [
    "Over",
    "Under"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8107153": {
+  "path": "data/precedents/cases/2026-12/8107153.json",
+  "q": "Tobias Harris: Points O/U 9.5",
+  "event": "Spurs vs. Grizzlies",
+  "slug": "nba-sas-mem-2026-12-29",
+  "category": "sports",
+  "mtype": "total",
+  "tags": [],
+  "first_seen": 1798601970,
+  "disputes": 1,
+  "closed": true,
+  "winner": "Yes",
+  "price_at_first_dispute": [
+   0.9995,
+   0.0005
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8107210": {
+  "path": "data/precedents/cases/2026-12/8107210.json",
+  "q": "Jaylen Wells: Rebounds O/U 5.5",
+  "event": "Spurs vs. Grizzlies",
+  "slug": "nba-sas-mem-2026-12-29",
+  "category": "sports",
+  "mtype": "total",
+  "tags": [],
+  "first_seen": 1798601970,
+  "disputes": 1,
+  "closed": true,
+  "winner": "Yes",
+  "price_at_first_dispute": [
+   0.999,
+   0.001
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
   ],
   "uma_vote": null,
   "seed": false

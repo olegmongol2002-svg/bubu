@@ -1746,5 +1746,39 @@
   },
   "result": null,
   "final": null
+ },
+ "0x022ba0d72f4d5d1af043670ee61972119b1206bcff2d67c72f0bad7382dbfa2b:01504158": {
+  "ts": 1798601847,
+  "cid": "0x01504158b0dd65e1d67e4f2c974a45dc63000000000000000000000000000000",
+  "slug": "nba-sas-mem-2026-12-29",
+  "question": "Jaylen Wells: Rebounds O/U 5.5",
+  "by": "0x8f972eb384edb30f59e8bec157b12a146ff63228",
+  "disputer": "0x525f90365e3835b845d7f275dc657fa593fe038a",
+  "price": 1.0,
+  "proposed": "Yes",
+  "names": {
+   "0": "No",
+   "1": "Yes",
+   "0.5": "50-50"
+  },
+  "result": null,
+  "final": null
+ },
+ "0x306fae5b1e6496fdfed22878017af439a8c8c3866002df417ea68dd2c9f10b41:01f5d061": {
+  "ts": 1798601946,
+  "cid": "0x01f5d061cdde19b46779eb1af332c5cd53000000000000000000000000000000",
+  "slug": "nba-sas-mem-2026-12-29",
+  "question": "Tobias Harris: Points O/U 9.5",
+  "by": "0x84221480e6135eed2bd628bf610142b399cfb394",
+  "disputer": "0x525f90365e3835b845d7f275dc657fa593fe038a",
+  "price": 1.0,
+  "proposed": "Yes",
+  "names": {
+   "0": "No",
+   "1": "Yes",
+   "0.5": "50-50"
+  },
+  "result": null,
+  "final": null
  }
 }

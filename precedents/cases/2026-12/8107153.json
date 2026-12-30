@@ -1,0 +1,102 @@
+{
+ "id": "8107153",
+ "condition_id": "0x01f5d061cdde19b46779eb1af332c5cd53000000000000000000000000000000",
+ "question": "Tobias Harris: Points O/U 9.5",
+ "event": "Spurs vs. Grizzlies",
+ "slug": "nba-sas-mem-2026-12-29",
+ "url": "https://polymarket.com/event/nba-sas-mem-2026-12-29",
+ "category": "sports",
+ "event_tags": [
+  "sports",
+  "nba",
+  "games",
+  "basketball"
+ ],
+ "market_type": "total",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "In the upcoming NBA game between Spurs and Grizzlies, originally scheduled for Tuesday, December 29, 2026 at 8:00 PM ET (as of creation of the first market related to the event):\n\nThis market will resolve to \"Yes\" if Tobias Harris scores more than 9.5 points during the game.\n\nThis market will resolve to \"No\" if Tobias Harris scores 9.5 points or fewer during the game.\n\nThe entire game including all overtime periods will be considered.\n\nIf this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand. Otherwise, the following no-result provisions apply. If the game is canceled, does not start by Thursday, December 31, 2026, 11:59 PM ET, or is abandoned with no official result by that time, this market will resolve 50-50.\n\nIf the player is listed as inactive or otherwise does not take the court at any point, the market will resolve \"No\".\n\nThe resolution source will be the earlier of (1) Tobias Harris scoring more than 12.5 points during the game, based on the official NBA.com box score, and (2) the first official game book released by the NBA after the game concludes. Stat corrections after resolution is triggered will not count.",
+ "resolution_source": "https://www.nba.com/",
+ "event_start": "2026-12-30T01:00:00Z",
+ "event_end": "2026-12-30T03:26:38.410116Z",
+ "first_seen": 1798601970,
+ "timeline": [
+  {
+   "ts": 1798601970,
+   "status": "disputed",
+   "disputes": 1,
+   "prices": [
+    0.9995,
+    0.0005
+   ],
+   "score": "123-104"
+  },
+  {
+   "ts": 1798602547,
+   "status": "proposed",
+   "disputes": 1,
+   "prices": [
+    0.9975,
+    0.0025
+   ],
+   "score": "123-104"
+  },
+  {
+   "ts": 1798603514,
+   "status": "resolved",
+   "disputes": 1,
+   "prices": [
+    0.9975,
+    0.0025
+   ],
+   "score": "123-104"
+  },
+  {
+   "ts": 1798603896,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    1.0,
+    0.0
+   ],
+   "score": "123-104"
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "DISPUTED"
+ ],
+ "max_disputes": 1,
+ "price_at_first_dispute": [
+  0.9995,
+  0.0005
+ ],
+ "final": {
+  "winner": "Yes",
+  "prices": [
+   1.0,
+   0.0
+  ],
+  "closed_time": "2026-12-30 04:09:50.738292+00",
+  "resolved_by": "0x0A0a0A0A8B00C51b7D810501b03F230028C04a87",
+  "auto": true,
+  "disputes": 1,
+  "dvm": false,
+  "hours_end_to_close": 0.7,
+  "last_open_prices": [
+   1.0,
+   0.0
+  ]
+ },
+ "tags": [],
+ "count_v": 2,
+ "comments_tried": 1798603896,
+ "dossiers": [
+  {
+   "ts": 1798601973,
+   "text": "ДОСЬЕ\nTobias Harris: Points O/U 9.5\nSpurs vs. Grizzlies · цена 0.9995\nhttps://polymarket.com/event/nba-sas-mem-2026-12-29\n\nПРАВИЛА\n— источник: If this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand.\n— 50-50 / цена: If the game is canceled, does not start by Thursday, December 31, 2026, 11:59 PM ET, or is abandoned with no official result by that time, t\n— ошибки: Stat corrections after resolution is triggered will not count.\n\nСТАТУС UMA\n— сейчас disputed; предложений 1, диспутов 1\n\nСОБЫТИЕ\n— закрыт: Spurs vs. Grizzlies: O/U 201.5 → Over\n— закрыт: Spurs vs. Grizzlies: O/U 199.5 → Over\n— закрыт: Spurs vs. Grizzlies: O/U 197.5 → Over\n— закрыт: Spurs vs. Grizzlies: O/U 195.5 → Over\n— закрыт: Spurs vs. Grizzlies: O/U 193.5 → Over\n— закрыт: Spurs vs. Grizzlies: O/U 191.5 → Over\n— открыт: Spurs vs. Grizzlies (0.9995), статус -\n— открыт: Spread: Spurs (-5.5) (0.9995), статус -\n— открыт: Spurs vs. Grizzlies: O/U 217.5 (0.9995), статус -\n— открыт: Spread: Spurs (-6.5) (0.9995), статус -\n\nДЕНЬГИ ЗА СУТКИ\n— сделок за 24ч: 2\n— крупных покупок (от $50) нет\n\nОНЧЕЙН\n— 30.12 03:39 UTC 0x8422…b394 предлагал «Yes», оспорил 0x525f…038a\n— нового предложения пока нет\n— спорщик 0x525f…038a: обычный кошелёк, транзакций 46; пополняли долларами всего: 0xe31e…8708 $2,547, 0x98e0…e44d $417, 0xa02f…9f64 $94\n\nОБСУЖДЕНИЕ\n— комментариев нет (или отключены)\n\nПРОВЕРИТЬ РУКАМИ\n— открыть источник и сверить значение: https://www.nba.com/\n— Discord UMA: доводы сторон, если дело у голосования"
+  }
+ ]
+}
