@@ -53,16 +53,61 @@
     0.095
    ],
    "score": "59-78"
+  },
+  {
+   "ts": 1798606795,
+   "status": "proposed",
+   "disputes": 0,
+   "prices": [
+    0.9,
+    0.1
+   ],
+   "score": "59-78"
+  },
+  {
+   "ts": 1798606989,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.995,
+    0.005
+   ],
+   "score": "59-78"
   }
  ],
  "comments": [],
  "scanner_flags": [
-  "CHEAP_WINNER"
+  "CHEAP_WINNER",
+  "LAST_OPEN"
  ],
  "max_disputes": 0,
  "price_at_first_dispute": null,
- "final": null,
- "tags": [],
+ "final": {
+  "winner": "Over",
+  "prices": [
+   1.0,
+   0.0
+  ],
+  "closed_time": "2026-12-30 05:06:30.301662+00",
+  "resolved_by": "0x0A0a0A0A8B00C51b7D810501b03F230028C04a87",
+  "auto": true,
+  "disputes": 0,
+  "dvm": false,
+  "hours_end_to_close": 3.0,
+  "last_open_prices": [
+   0.995,
+   0.005
+  ]
+ },
+ "tags": [
+  "last_open_market"
+ ],
  "count_v": 2,
- "comments_tried": 1798597367
+ "comments_tried": 1798607371,
+ "dossiers": [
+  {
+   "ts": 1798606798,
+   "text": "ДОСЬЕ\nFairleigh Dickinson Knights vs. Villanova Wildcats: O/U 136.5\nFairleigh Dickinson Knights vs. Villanova Wildcats · цена 0.9\nhttps://polymarket.com/event/cbb-fairdk-vill-2026-12-29\n\nПРАВИЛА\n— источник: If this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand.\n— 50-50 / цена: If the game is canceled, does not start by Thursday, December 31, 2026, 11:59 PM ET, or is abandoned with no official result by that time, t\n\nСТАТУС UMA\n— сейчас proposed; предложений 1, диспутов 0\n\nСОБЫТИЕ\n— закрыт: Fairleigh Dickinson Knights vs. Villanova Wildcats → Villanova Wildcats\n— закрыт: Spread: Villanova Wildcats (-26.5) → Fairleigh Dickinson Knights\n— закрыт: Spread: Villanova Wildcats (-28.5) → Fairleigh Dickinson Knights\n— закрыт: Spread: Villanova Wildcats (-24.5) → Fairleigh Dickinson Knights\n— закрыт: Spread: Villanova Wildcats (-30.5) → Fairleigh Dickinson Knights\n— закрыт: Spread: Villanova Wildcats (-22.5) → Fairleigh Dickinson Knights\n— открыт: Spread: Villanova Wildcats (-20.5) (0.0005), статус -\n— открыт: Spread: Villanova Wildcats (-18.5) (0.9975), статус -\n— открыт: Spread: Villanova Wildcats (-16.5) (0.9995), статус -\n— открыт: Spread: Villanova Wildcats (-14.5) (0.9995), статус -\n\nДЕНЬГИ ЗА СУТКИ\n— сделок за 24ч: 19\n— Over: wackysnail8242 728 шт по 0.530–0.530 ($386); в событии: Fairleigh Dickinson Knights vs. Villanov Over 728 по 0.530\n— Over: dddddddddd23 220 шт по 0.530–0.530 ($116); в событии: Fairleigh Dickinson Knights vs. Villanov Over 220 по 0.530\n— Over: 0xfe6765b219280F43E5d0 170 шт по 0.530–0.530 ($90)\n— Under: Flaznorp 1,240 шт по 0.470–0.530 ($621)\n\nОБСУЖДЕНИЕ\n— комментариев нет (или отключены)\n\nПРЕЦЕДЕНТЫ\n— China Open, Qualification: Jiaqi Wang vs Zhuoxuan  · China Open, Qualification: Jiaqi Wang vs Zhuo → 50-50 (диспутов 3)\n— Raptors vs. Magic · Ja'Kobe Walter: Steals O/U 0.5 → No (без диспутов)\n— Newcastle United FC vs. Manchester City FC - Total · Newcastle United FC vs. Manchester City FC: 1 → Under (без диспутов)\n\nПРОВЕРИТЬ РУКАМИ\n— открыть источник и сверить значение: https://www.ncaa.com/\n— официальный протокол NCAA (live-страница, не серверный HTML): поправки счёта\n— Discord UMA: доводы сторон, если дело у голосования"
+  }
+ ]
 }

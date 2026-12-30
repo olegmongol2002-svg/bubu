@@ -7579,11 +7579,13 @@
   "slug": "cbb-fairdk-vill-2026-12-29",
   "category": "sports",
   "mtype": "total",
-  "tags": [],
+  "tags": [
+   "last_open_market"
+  ],
   "first_seen": 1798597367,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Over",
   "price_at_first_dispute": null,
   "outcomes": [
    "Over",
