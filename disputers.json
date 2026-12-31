@@ -1796,5 +1796,21 @@
   },
   "result": null,
   "final": null
+ },
+ "0xbd83f807b3f1442b2d75b457d6c6e0ea16588df31c039530f12c561d780ba816:02750264": {
+  "ts": 1798707520,
+  "cid": "0x02750264f61844601c24b981629f76e772000b00000000000000000000000000",
+  "slug": "highest-temperature-in-san-francisco-on-december-30-2026",
+  "question": "Will the highest temperature in San Francisco be 47°F or below on December 30?",
+  "by": "0x300ba70527310b7db27c68649618e1e1e6a3f274",
+  "disputer": "0x20b6b938c4f3ae2c5d66bd88d0e915977d14bd13",
+  "price": 0.0,
+  "proposed": "No",
+  "names": {
+   "0": "No",
+   "1": "Yes"
+  },
+  "result": null,
+  "final": null
  }
 }

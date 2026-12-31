@@ -7795,8 +7795,8 @@
   "tags": [],
   "first_seen": 1798654006,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -7855,8 +7855,8 @@
   "tags": [],
   "first_seen": 1798654006,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Yes",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -8095,8 +8095,8 @@
   "tags": [],
   "first_seen": 1798655355,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -8195,8 +8195,8 @@
   "tags": [],
   "first_seen": 1798658239,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -8499,6 +8499,29 @@
   "outcomes": [
    "Boy",
    "Girl"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8088269": {
+  "path": "data/precedents/cases/2026-12/8088269.json",
+  "q": "Will the highest temperature in San Francisco be 47°F or below on December 30?",
+  "event": "Highest temperature in San Francisco on December 30?",
+  "slug": "highest-temperature-in-san-francisco-on-december-30-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798707664,
+  "disputes": 1,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.0005,
+   0.9995
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
   ],
   "uma_vote": null,
   "seed": false
