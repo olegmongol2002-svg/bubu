@@ -7650,8 +7650,8 @@
   "tags": [],
   "first_seen": 1798610452,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Akron Zips",
   "price_at_first_dispute": null,
   "outcomes": [
    "Akron Zips",
@@ -8259,8 +8259,8 @@
   "tags": [],
   "first_seen": 1798672129,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Under",
   "price_at_first_dispute": null,
   "outcomes": [
    "Over",
@@ -8279,8 +8279,8 @@
   "tags": [],
   "first_seen": 1798672324,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Over",
   "price_at_first_dispute": null,
   "outcomes": [
    "Over",
@@ -8299,8 +8299,8 @@
   "tags": [],
   "first_seen": 1798676070,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Akron Zips",
   "price_at_first_dispute": null,
   "outcomes": [
    "Massachusetts Minutemen",
@@ -8319,8 +8319,8 @@
   "tags": [],
   "first_seen": 1798678624,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Over",
   "price_at_first_dispute": null,
   "outcomes": [
    "Over",
@@ -8339,8 +8339,8 @@
   "tags": [],
   "first_seen": 1798678821,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Akron Zips",
   "price_at_first_dispute": null,
   "outcomes": [
    "Akron Zips",
@@ -8359,12 +8359,35 @@
   "tags": [],
   "first_seen": 1798679016,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Under",
   "price_at_first_dispute": null,
   "outcomes": [
    "Over",
    "Under"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7488575": {
+  "path": "data/precedents/cases/2026-12/7488575.json",
+  "q": "US x Iran effective ceasefire continues through December 31, 2026?",
+  "event": "US-Iran effective ceasefire continues through...?",
+  "slug": "us-iran-effective-ceasefire-continues-throughptptpt-20261130",
+  "category": "politics",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798685285,
+  "disputes": 9,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.0755,
+   0.9245
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
   ],
   "uma_vote": null,
   "seed": false
