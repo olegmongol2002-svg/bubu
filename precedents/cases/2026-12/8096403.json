@@ -47,7 +47,8 @@
  ],
  "comments": [],
  "scanner_flags": [
-  "LAST_OPEN"
+  "LAST_OPEN",
+  "CONTESTED"
  ],
  "max_disputes": 0,
  "price_at_first_dispute": null,
