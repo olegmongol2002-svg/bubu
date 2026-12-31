@@ -7755,8 +7755,8 @@
   "tags": [],
   "first_seen": 1798653812,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -7915,8 +7915,8 @@
   "tags": [],
   "first_seen": 1798654209,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Yes",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -8015,8 +8015,8 @@
   "tags": [],
   "first_seen": 1798654591,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Yes",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -8135,8 +8135,8 @@
   "tags": [],
   "first_seen": 1798656128,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Yes",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -8175,8 +8175,8 @@
   "tags": [],
   "first_seen": 1798658048,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -8459,6 +8459,46 @@
   "outcomes": [
    "Suns",
    "76ers"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "6070879": {
+  "path": "data/precedents/cases/2026-12/6070879.json",
+  "q": "Will the 30-year Treasury yield hit 5.50% before 2027?",
+  "event": "How high will 30-year Treasury yield go before 2027?",
+  "slug": "how-high-will-30-year-treasury-yield-go-before-2027",
+  "category": "economy",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798696995,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "4603097": {
+  "path": "data/precedents/cases/2026-12/4603097.json",
+  "q": "Anne Hathaway baby: Boy or Girl?",
+  "event": "Anne Hathaway baby: Boy or Girl?",
+  "slug": "anne-hathaway-baby-boy-or-girl",
+  "category": "baby",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798696995,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Boy",
+   "Girl"
   ],
   "uma_vote": null,
   "seed": false

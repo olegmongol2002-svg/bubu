@@ -1,0 +1,57 @@
+{
+ "id": "6070879",
+ "condition_id": "0x56470b680e8a61b00f5a688cfede0525969568f0f56a3cfd4002d7b4dad06296",
+ "question": "Will the 30-year Treasury yield hit 5.50% before 2027?",
+ "event": "How high will 30-year Treasury yield go before 2027?",
+ "slug": "how-high-will-30-year-treasury-yield-go-before-2027",
+ "url": "https://polymarket.com/event/how-high-will-30-year-treasury-yield-go-before-2027",
+ "category": "economy",
+ "event_tags": [
+  "economy",
+  "finance",
+  "fed-rates",
+  "treasuries"
+ ],
+ "market_type": "other",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "This market will resolve to \"Yes\" if the Treasury 30-year yield reaches or is higher than the listed value for any date from market creation to December 31, 2026. Otherwise this market will resolve to \"No\".\n\nThis market will resolve as soon as the Treasury 30-year yield reaches or is higher than the listed value, or once data is available for December 31, 2026. If no qualifying value is published and data is not available for December 31, 2026 by January 14, 2027, 11:59 PM ET, this market will resolve to \"No\".\n\nThe resolution source for this market is the Department of the treasury, specifically the data listed under \"Daily Treasury Par Yield Curve Rates\" for the column \"30 Yr\" (see: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026).",
+ "resolution_source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value=2026",
+ "event_start": null,
+ "event_end": "2026-12-31T00:00:00Z",
+ "first_seen": 1798696995,
+ "timeline": [
+  {
+   "ts": 1798696995,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.6825,
+    0.3175
+   ],
+   "score": null
+  },
+  {
+   "ts": 1798698991,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.5725,
+    0.4275
+   ],
+   "score": null
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "CONTESTED"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": [],
+ "count_v": 2,
+ "comments_tried": 1798696995
+}

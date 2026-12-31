@@ -1,0 +1,78 @@
+{
+ "id": "4603097",
+ "condition_id": "0xc90d3199365d32b821b57eea4bf096d1250db4f1d64e1f0920e405ad2fd148e7",
+ "question": "Anne Hathaway baby: Boy or Girl?",
+ "event": "Anne Hathaway baby: Boy or Girl?",
+ "slug": "anne-hathaway-baby-boy-or-girl",
+ "url": "https://polymarket.com/event/anne-hathaway-baby-boy-or-girl",
+ "category": "baby",
+ "event_tags": [
+  "baby",
+  "pop-culture",
+  "pregnancy",
+  "celebrities"
+ ],
+ "market_type": "other",
+ "outcomes": [
+  "Boy",
+  "Girl"
+ ],
+ "rules": "Anne Hathaway and Adam Shulman announced on June 19, 2026 that they are expecting a third child.\n\nThis market will resolve to \"Boy\" if Anne Hathaway or Adam Shulman announce their next child is a boy. This market will resolve to \"Girl\" if Anne Hathaway or Adam Shulman announce their next child is a girl.\n\nIf the sex of the child is not known or announced by December 31, 2026, 11:59 PM ET, this market will resolve to 50-50.\n\nThis market will resolve based on statements from Anne Hathaway, Adam Shulman, or their legal or social media representatives. ",
+ "resolution_source": "",
+ "event_start": null,
+ "event_end": "2026-12-31T00:00:00Z",
+ "first_seen": 1798696995,
+ "timeline": [
+  {
+   "ts": 1798696995,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.455,
+    0.545
+   ],
+   "score": null
+  }
+ ],
+ "comments": [
+  {
+   "ts": 1798696995,
+   "reason": "disputes=0",
+   "items": [
+    {
+     "at": "2026-12-09T19:58",
+     "name": "0x83db0e8DAe8676b0aFbB65bB1f01",
+     "body": "It’s a girl"
+    },
+    {
+     "at": "2026-09-28T14:33",
+     "name": "ithinkthisisgod",
+     "body": "what if she identifes the baby as a cat"
+    },
+    {
+     "at": "2026-09-30T16:57",
+     "name": "KimchiCapital",
+     "body": "your first question was better"
+    },
+    {
+     "at": "2026-09-16T22:32",
+     "name": "vinii",
+     "body": "Are you gonna ask the baby?"
+    },
+    {
+     "at": "2026-09-16T17:47",
+     "name": "forkenjoyer",
+     "body": "On a serious note, 105 to 107 boys born for every 100 girls so the odds are more 51% for a boy and 49% for a girl."
+    }
+   ]
+  }
+ ],
+ "scanner_flags": [
+  "CONTESTED"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": [],
+ "count_v": 2
+}
