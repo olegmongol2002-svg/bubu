@@ -8473,8 +8473,8 @@
   "tags": [],
   "first_seen": 1798696995,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Yes",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -8699,8 +8699,8 @@
   "tags": [],
   "first_seen": 1798744926,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -8878,6 +8878,48 @@
   "mtype": "other",
   "tags": [],
   "first_seen": 1798752227,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8153011": {
+  "path": "data/precedents/cases/2026-12/8153011.json",
+  "q": "Grant Williams: Rebounds O/U 1.5",
+  "event": "Spurs vs. Hornets",
+  "slug": "nba-sas-cha-2026-12-31",
+  "category": "sports",
+  "mtype": "total",
+  "tags": [
+   "last_open_market"
+  ],
+  "first_seen": 1798753961,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8109042": {
+  "path": "data/precedents/cases/2026-12/8109042.json",
+  "q": "Will the lowest temperature in New York City be between 34°F and 35°F on December 31?",
+  "event": "Lowest temperature in NYC on December 31?",
+  "slug": "lowest-temperature-in-nyc-on-december-31-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798756072,
   "disputes": 0,
   "closed": false,
   "winner": null,

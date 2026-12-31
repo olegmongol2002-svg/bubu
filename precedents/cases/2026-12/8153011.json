@@ -1,0 +1,75 @@
+{
+ "id": "8153011",
+ "condition_id": "0x0161dc52cc6f0eb4b86b6a97efa7960af2000000000000000000000000000000",
+ "question": "Grant Williams: Rebounds O/U 1.5",
+ "event": "Spurs vs. Hornets",
+ "slug": "nba-sas-cha-2026-12-31",
+ "url": "https://polymarket.com/event/nba-sas-cha-2026-12-31",
+ "category": "sports",
+ "event_tags": [
+  "sports",
+  "nba",
+  "games",
+  "basketball"
+ ],
+ "market_type": "total",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "This market refers to the NBA game between Spurs and Hornets, originally scheduled for Thursday, December 31, 2026 at 1:00 PM ET (as of creation of the first market related to the event).\n\nThis market will resolve to \"Yes\" if Grant Williams records more than 1.5 total rebounds in this game. This market will resolve to \"No\" if Grant Williams records 1.5 total rebounds or fewer. Total rebounds are counted only if credited to Grant Williams in the official NBA.com box score at the conclusion of the game, or in the official NBA.com box score at the time resolution is triggered under the accelerated resolution terms. If Grant Williams's rebound total according to the official NBA.com box score is within 1 rebound of 1.5, total rebounds are instead counted only if credited in the official NBA game book available 30 minutes after the game concludes, or in the official NBA.com box score 30 minutes after the game concludes if no official game book is available at that time.\n\nOvertime is included if played.\n\nIf Grant Williams does not take the court for any amount of playing time in this game, this market will resolve to the last fair market price.\n\nAccelerated resolution: This market may resolve to \"Yes\" before the game has concluded once Grant Williams has recorded more than 3.5 total rebounds according to the official NBA.com box score. The count shown at the time resolution is triggered will be used; stat corrections made after resolution is triggered will not be accounted for. This market may only resolve to \"No\" once the game has concluded.\n\nIf the game is canceled, delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, or is abandoned and not resumed within 48 hours of the originally scheduled date and time, this market will resolve to the last fair market price, unless this market's outcome could already be unconditionally determined based on play already completed.\n\nIf the game begins but is not completed within 48 hours of the originally scheduled date and time and this market's outcome can be unconditionally determined based on play already completed, this market will resolve accordingly; otherwise this market will resolve to the last fair market price, even if an official result is declared. An outcome triggered under the accelerated resolution terms above counts as already determined at the time play ended.\n\nThe primary resolution source for this market will be official information from the NBA, including the official NBA.com box score and the official NBA game book, used as described above. A consensus of credible reporting may also be used.\n\nRecognizable abbreviations, alternate or erroneous spellings, sponsor names, regional identifiers, and minor formatting differences in a team's or player's name will not affect resolution, provided the intended team or player can be clearly and uniquely identified as a participant in the listed fixture or competition. If a listed name has no reasonable connection to any participant, or could reasonably refer to more than one participant such that the intended team or player cannot be determined, this market will resolve as it would if the listed fixture had been canceled entirely; a listed participant who cannot be identified does not count as inactive or absent.",
+ "resolution_source": "https://www.nba.com/",
+ "event_start": "2026-12-31T18:00:00Z",
+ "event_end": "2026-12-31T20:28:35.893547Z",
+ "first_seen": 1798753961,
+ "timeline": [
+  {
+   "ts": 1798753961,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.535,
+    0.465
+   ],
+   "score": "115-93"
+  },
+  {
+   "ts": 1798755674,
+   "status": "proposed",
+   "disputes": 0,
+   "prices": [
+    0.535,
+    0.465
+   ],
+   "score": "115-93"
+  },
+  {
+   "ts": 1798756644,
+   "status": "resolved",
+   "disputes": 0,
+   "prices": [
+    0.535,
+    0.465
+   ],
+   "score": "115-93"
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "LAST_OPEN"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": [
+  "last_open_market"
+ ],
+ "count_v": 2,
+ "comments_tried": 1798753961,
+ "dossiers": [
+  {
+   "ts": 1798753964,
+   "text": "ДОСЬЕ\nGrant Williams: Rebounds O/U 1.5\nSpurs vs. Hornets · цена 0.535\nhttps://polymarket.com/event/nba-sas-cha-2026-12-31\n\nПРАВИЛА\n— источник: If Grant Williams's rebound total according to the official NBA.com box score is within 1 rebound of 1.5, total rebounds are instead counted only if credited in the official NBA game book available 30 minutes after the game concludes, or in the official NBA.co\n— момент: Total rebounds are counted only if credited to Grant Williams in the official NBA.com box score at the conclusion of the game, or in the official NBA.com box score at the time resolution is triggered under the accelerated resolution terms.\n— 50-50 / цена: If Grant Williams does not take the court for any amount of playing time in this game, this market will resolve to the last fair market pric / If the game begins but is not completed within 48 hours of the originally scheduled date and time and this market's o\n— ошибки: The count shown at the time resolution is triggered will be used; stat corrections made after resolution is triggered will not be accounted for.\n\nСТАТУС UMA\n— сейчас -; предложений 0, диспутов 0\n\nСОБЫТИЕ\n— закрыт: Spurs vs. Hornets → Spurs\n— закрыт: Spread: Spurs (-8.5) → Spurs\n— закрыт: Spurs vs. Hornets: O/U 211.5 → Under\n— закрыт: Victor Wembanyama: Points O/U 29.5 → Yes\n— закрыт: Dylan Harper: Points O/U 19.5 → No\n— закрыт: Spread: Spurs (-9.5) → Spurs\n— открыт: Grant Williams: Points O/U 4.5 (0.53), статус -\n— открыт: Grant Williams: Points O/U 9.5 (0.505), статус -\n— открыт: Grant Williams: Points O/U 14.5 (0.495), статус -\n— открыт: Grant Williams: Rebounds O/U 3.5 (0.52), статус -\n\nДЕНЬГИ ЗА СУТКИ\n— сделок за 24ч: 15\n— No: acorp 1,143 шт по 0.840–0.850 ($971); в событии: Grant Williams: Rebounds O/U 1.5 No 1,143 по 0.849, Grant Williams: Points O/U 4.5 No 61 по 0.848\n— No: value15 525 шт по 0.795–0.830 ($434); в событии: Grant Williams: Rebounds O/U 1.5 No 525 по 0.827, Grant Williams: Points O/U 4.5 No 400 по 0.820, Grant Williams: Rebounds O/U 3.5 Yes 91 по 0.401, Spurs vs. Hornets: O/U 195.5 Under 100 по 0.260 (закрыт)\n— No: Nick0x 299 шт по 0.970–0.970 ($290)\n\nОБСУЖДЕНИЕ\n— комментариев нет (или отключены)\n\nПРЕЦЕДЕНТЫ\n— China Open, Qualification: Jiaqi Wang vs Zhuoxuan  · China Open, Qualification: Jiaqi Wang vs Zhuo → 50-50 (диспутов 3)\n— Rockets vs. Lakers · Amen Thompson: Points O/U 14.5 → No (диспутов 1)\n— Fairleigh Dickinson Knights vs. Villanova Wildcats · Fairleigh Dickinson Knights vs. Villanova Wil → Over (без диспутов)\n\nПРОВЕРИТЬ РУКАМИ\n— открыть источник и сверить значение: https://www.nba.com/\n— Discord UMA: доводы сторон, если дело у голосования"
+  }
+ ]
+}
