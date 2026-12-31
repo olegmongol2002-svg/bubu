@@ -1,0 +1,68 @@
+{
+ "id": "8130575",
+ "condition_id": "0x013f4ff1db07e3dc7f9cc525d9f510d246000000000000000000000000000000",
+ "question": "Spread: Akron Zips (-6.5)",
+ "event": "Akron Zips vs. Massachusetts Minutemen",
+ "slug": "cbb-akron-umass-2026-12-29",
+ "url": "https://polymarket.com/event/cbb-akron-umass-2026-12-29",
+ "category": "sports",
+ "event_tags": [
+  "sports",
+  "basketball",
+  "ncaa",
+  "games",
+  "ncaa-basketball"
+ ],
+ "market_type": "spread",
+ "outcomes": [
+  "Akron Zips",
+  "Massachusetts Minutemen"
+ ],
+ "rules": "In the upcoming CBB game between Akron Zips and Massachusetts Minutemen, originally scheduled for Tuesday, December 29, 2026 at 7:00 PM ET (as of creation of the first market related to the event):\n\nThis market will resolve to \"Akron Zips\" if the Akron Zips win the game by 7 or more points.\n\nOtherwise, this market will resolve to \"Massachusetts Minutemen\". \n\nThe result will be determined based on the final score including any overtime periods.\n\nIf this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand. Otherwise, the following no-result provisions apply. If the game is canceled, does not start by Thursday, December 31, 2026, 11:59 PM ET, or is abandoned with no official result by that time, this market will resolve 50-50.",
+ "resolution_source": "https://www.ncaa.com/",
+ "event_start": "2026-12-30T23:00:00Z",
+ "event_end": "2026-12-30T00:00:00Z",
+ "first_seen": 1798678821,
+ "timeline": [
+  {
+   "ts": 1798678821,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.435,
+    0.565
+   ],
+   "score": "75-70"
+  },
+  {
+   "ts": 1798679016,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.62,
+    0.38
+   ],
+   "score": "77-70"
+  },
+  {
+   "ts": 1798679211,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.97,
+    0.03
+   ],
+   "score": "81-70"
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "CONTESTED"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": [],
+ "count_v": 2,
+ "comments_tried": 1798678821
+}

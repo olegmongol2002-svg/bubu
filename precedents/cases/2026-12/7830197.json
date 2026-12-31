@@ -163,6 +163,176 @@
     0.625
    ],
    "score": "36-42"
+  },
+  {
+   "ts": 1798675863,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.41,
+    0.59
+   ],
+   "score": "41-43"
+  },
+  {
+   "ts": 1798676070,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.485,
+    0.515
+   ],
+   "score": "41-45"
+  },
+  {
+   "ts": 1798676265,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.36,
+    0.64
+   ],
+   "score": "43-47"
+  },
+  {
+   "ts": 1798676461,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.335,
+    0.665
+   ],
+   "score": "45-51"
+  },
+  {
+   "ts": 1798676656,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.335,
+    0.665
+   ],
+   "score": "48-55"
+  },
+  {
+   "ts": 1798676850,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.255,
+    0.745
+   ],
+   "score": "52-58"
+  },
+  {
+   "ts": 1798677047,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.295,
+    0.705
+   ],
+   "score": "52-60"
+  },
+  {
+   "ts": 1798677246,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.21,
+    0.79
+   ],
+   "score": "53-60"
+  },
+  {
+   "ts": 1798677641,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.43,
+    0.57
+   ],
+   "score": "59-60"
+  },
+  {
+   "ts": 1798677834,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.565,
+    0.435
+   ],
+   "score": "64-60"
+  },
+  {
+   "ts": 1798678040,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.735,
+    0.265
+   ],
+   "score": "66-62"
+  },
+  {
+   "ts": 1798678235,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.68,
+    0.32
+   ],
+   "score": "68-64"
+  },
+  {
+   "ts": 1798678429,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.895,
+    0.105
+   ],
+   "score": "71-66"
+  },
+  {
+   "ts": 1798678624,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.965,
+    0.035
+   ],
+   "score": "73-67"
+  },
+  {
+   "ts": 1798678821,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.958,
+    0.042
+   ],
+   "score": "75-70"
+  },
+  {
+   "ts": 1798679016,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.979,
+    0.021
+   ],
+   "score": "77-70"
+  },
+  {
+   "ts": 1798679211,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.9995,
+    0.0005
+   ],
+   "score": "81-70"
   }
  ],
  "comments": [],

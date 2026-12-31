@@ -1676,13 +1676,8 @@
   "disputer": "0x8e0e95504db4f909324b30ce2b1001120d9153db",
   "price": 0.0,
   "proposed": "Troll Division",
-  "names": {
-   "0": "Troll Division",
-   "1": "Pandilo Brothers",
-   "0.5": "LFMP"
-  },
-  "result": null,
-  "final": null
+  "result": "upheld",
+  "final": "Troll Division"
  },
  "0x8a979f70aa95f076735642f3d694eecf8562da16e3086b872df277aa11ecddc9:01138d91": {
   "ts": 1798391702,
@@ -1693,13 +1688,8 @@
   "disputer": "0xa097aaddd28178edf9181d68e9d1bf4de760f04b",
   "price": 0.5,
   "proposed": "последняя справедливая цена",
-  "names": {
-   "0": "Troll Division",
-   "1": "Pandilo Brothers",
-   "0.5": "LFMP"
-  },
-  "result": null,
-  "final": null
+  "result": "changed",
+  "final": "Troll Division"
  },
  "0xa18e4d5d2141efa3216b850df7d17e91724e11d45cbf52e3ac2a043e6b9cf848:01b8b42d": {
   "ts": 1798473055,

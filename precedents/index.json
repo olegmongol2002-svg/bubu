@@ -5712,8 +5712,8 @@
   "tags": [],
   "first_seen": 1798409544,
   "disputes": 2,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Troll Division",
   "price_at_first_dispute": [
    0.2825,
    0.7175
@@ -8278,6 +8278,86 @@
   "mtype": "total",
   "tags": [],
   "first_seen": 1798672324,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Over",
+   "Under"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8130577": {
+  "path": "data/precedents/cases/2026-12/8130577.json",
+  "q": "Spread: Massachusetts Minutemen (-1.5)",
+  "event": "Akron Zips vs. Massachusetts Minutemen",
+  "slug": "cbb-akron-umass-2026-12-29",
+  "category": "sports",
+  "mtype": "spread",
+  "tags": [],
+  "first_seen": 1798676070,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Massachusetts Minutemen",
+   "Akron Zips"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8131540": {
+  "path": "data/precedents/cases/2026-12/8131540.json",
+  "q": "Akron Zips vs. Massachusetts Minutemen: O/U 149.5",
+  "event": "Akron Zips vs. Massachusetts Minutemen",
+  "slug": "cbb-akron-umass-2026-12-29",
+  "category": "sports",
+  "mtype": "total",
+  "tags": [],
+  "first_seen": 1798678624,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Over",
+   "Under"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8130575": {
+  "path": "data/precedents/cases/2026-12/8130575.json",
+  "q": "Spread: Akron Zips (-6.5)",
+  "event": "Akron Zips vs. Massachusetts Minutemen",
+  "slug": "cbb-akron-umass-2026-12-29",
+  "category": "sports",
+  "mtype": "spread",
+  "tags": [],
+  "first_seen": 1798678821,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Akron Zips",
+   "Massachusetts Minutemen"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8133044": {
+  "path": "data/precedents/cases/2026-12/8133044.json",
+  "q": "Akron Zips vs. Massachusetts Minutemen: O/U 151.5",
+  "event": "Akron Zips vs. Massachusetts Minutemen",
+  "slug": "cbb-akron-umass-2026-12-29",
+  "category": "sports",
+  "mtype": "total",
+  "tags": [],
+  "first_seen": 1798679016,
   "disputes": 0,
   "closed": false,
   "winner": null,

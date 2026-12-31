@@ -52,6 +52,16 @@
     0.9995
    ],
    "score": "000-000|0-2|Bo3"
+  },
+  {
+   "ts": 1798677246,
+   "status": "resolved",
+   "disputes": 2,
+   "prices": [
+    0.0005,
+    0.9995
+   ],
+   "score": "000-000|0-2|Bo3"
   }
  ],
  "comments": [
@@ -90,6 +100,47 @@
      "body": "Bro Monaspa = V team simultaneously, we are betting our 50$ free money from paycheck to paycheck while they double dip the pro circuit for what? Match fixing and bullshit? & what about this platform? hide comments of criticism, have corruption sitting on your board for legislative positioning"
     }
    ]
+  },
+  {
+   "ts": 1798677443,
+   "reason": "close",
+   "items": [
+    {
+     "at": "2026-12-29T13:40",
+     "name": "nadluck",
+     "body": "man barely any esports games"
+    },
+    {
+     "at": "2026-12-29T11:11",
+     "name": "er1cTrumpIsAB0ardM3mberAtP0ly",
+     "body": "Troll Division needs to be investigated"
+    },
+    {
+     "at": "2026-12-29T11:00",
+     "name": "er1cTrumpIsAB0ardM3mberAtP0ly",
+     "body": "Troll division you guys are terrible for throwing that , you tell me that troll division isn't a part of match fixing with essentially every game they play having pauses, huge swings and what looks like a script to help the Digital books"
+    },
+    {
+     "at": "2026-12-27T16:47",
+     "name": "goofygrouse4233",
+     "body": "🌟 Pandilo's Brothers disqualified from EPC Season 5.\nFollowing a confirmed case of match-fixing, the tournament administration has decided to disqualify 🧩 Pandilo's Brothers for an integrity violation.\nOne of the incidents that prompted the investigation was the team's decision to call GG at the 30-minute mark of Game 1 against 🧩 Troll Division while holding a net worth advantage\nThe series on December 27 was stopped after Game 1 and was not completed. 🧩 Pandilo's Brothers receive a technical lo"
+    },
+    {
+     "at": "2026-12-27T16:51",
+     "name": "0x5739430b779726cd090F57906350",
+     "body": "troll d. crearly throwing the game  LOL"
+    },
+    {
+     "at": "2026-12-27T16:46",
+     "name": "er1cTrumpIsAB0ardM3mberAtP0ly",
+     "body": "match fixing & corrupt platform, corrupt politicians , corrupt dota players, corrupt companies, search the song \"Deep Fake\""
+    },
+    {
+     "at": "2026-12-27T16:03",
+     "name": "er1cTrumpIsAB0ardM3mberAtP0ly",
+     "body": "Bro Monaspa = V team simultaneously, we are betting our 50$ free money from paycheck to paycheck while they double dip the pro circuit for what? Match fixing and bullshit? & what about this platform? hide comments of criticism, have corruption sitting on your board for legislative positioning"
+    }
+   ]
   }
  ],
  "scanner_flags": [
@@ -100,7 +151,23 @@
   0.2825,
   0.7175
  ],
- "final": null,
+ "final": {
+  "winner": "Troll Division",
+  "prices": [
+   0.0,
+   1.0
+  ],
+  "closed_time": "2026-12-31 00:35:47.727738+00",
+  "resolved_by": "0x0A0a0A0A8B00C51b7D810501b03F230028C04a87",
+  "auto": true,
+  "disputes": 2,
+  "dvm": true,
+  "hours_end_to_close": 75.3,
+  "last_open_prices": [
+   0.0005,
+   0.9995
+  ]
+ },
  "tags": [],
  "count_v": 2,
  "dossiers": [
@@ -108,5 +175,6 @@
    "ts": 1798409552,
    "text": "ДОСЬЕ\nDota 2: Pandilo Brothers vs Troll Division - Game 1 Winner\nDota 2: Pandilo Brothers vs Troll Division (BO3) - Esports Pro Circuit  Decider Stage B · цена 0.2825\nhttps://polymarket.com/event/dota2-pandil-trolld-2026-12-27\n\nПРАВИЛА\n— источник: The primary resolution source for this market will be official information from https://www.dotabuff.com.\n— момент: However, if, within two hours after the conclusion of the match and before this market is resolved, the tournament administrator announces a result, disqualification, void, award, or other ruling that contradicts https://www.dotabuff.com, the tournament admini\n— 50-50 / цена: If Game 1 begins but is not completed, and one team wins Game 1 due to the opponent’s forfeiture, disqualification, or walkover, this market / If Game 1 is delayed, suspended or otherwise rescheduled after it begins and is not resumed and completed on or befor\n— форфейт: A forfeiture during the pick and ban phase counts as a forfeiture before Game 1 begins.\n\nСТАТУС UMA\n— сейчас disputed; предложений 2, диспутов 2 — дело у голосования UMA (DVM) или пойдёт туда\n\nКАРТЫ (PANDASCORE)\n— карта 1 Troll Division, 31 мин; карта 2 ФОРФЕЙТ → Troll Division, 10 сек\n\nСОБЫТИЕ\n— открыт: Dota 2: Pandilo Brothers vs Troll Division - Game 2 Winner (0.33), статус resolved\n— открыт: Dota 2: Pandilo Brothers vs Troll Division (BO3) - Esports Pro Circuit (0.15), статус resolved\n— открыт: Games Total: O/U 2.5 (0.475), статус -\n\nДЕНЬГИ ЗА СУТКИ\n— сделок за 24ч: 400\n— Pandilo Brothers: 0xce9bbd843e6ed420eb93 7,737 шт по 0.239–0.239 ($1,848); в событии: Dota 2: Pandilo Brothers vs Troll Divisi Pandilo Brothers 8,776 по 0.240, Dota 2: Pandilo Brothers vs Troll Divisi Pandilo Brothers 9,339 по 0.242\n— Pandilo Brothers: bloodeagle 8,691 шт по 0.099–0.142 ($1,101); в событии: Dota 2: Pandilo Brothers vs Troll Divisi Pandilo Brothers 7,248 по 0.109\n— Pandilo Brothers: pensildeda 1,567 шт по 0.254–0.254 ($398)\n— Troll Division: BMM-1 10,504 шт по 0.952–0.952 ($10,000); в событии: Dota 2: Pandilo Brothers vs Troll Divisi Troll Division 10,504 по 0.952\n— Troll Division: mpcw9600 8,788 шт по 0.988–0.999 ($8,770); в событии: Dota 2: Pandilo Brothers vs Troll Divisi Troll Division 16,318 по 0.997\n— Troll Division: 0x382943E80e4d9F9Fc1BF 7,720 шт по 0.959–0.999 ($7,626)\n\nОНЧЕЙН\n— 27.12 16:59 UTC 0xa097…f04b предлагал «Troll Division», оспорил 0x8e0e…53db\n— 27.12 17:15 UTC 0x8e0e…53db предлагал «последняя справедливая цена», оспорил 0xa097…f04b\n— теперь голосование UMA\n— спорщик 0x8e0e…53db: обычный кошелёк, транзакций 109651; пополняли долларами всего: 0xee7a…4055 $1,085,311, 0xe780…e245 $197,436, 0x1111…2a65 $167,677\n— спорщик 0xa097…f04b: контракт, транзакций 28\n\nОБСУЖДЕНИЕ\n— 12-27T18:21 Join-WhaleWatch-: ciberbot holds 1171,73 USD on Game 1 Winner outcome Troll Division.\n— 12-27T17:13 RR9955: Troll Division should win\n— 12-27T16:47 goofygrouse4233: 🌟 Pandilo's Brothers disqualified from EPC Season 5.\nFollowing a confirmed case of match-fixing, the tournament administration has decided to disqualify 🧩 Pandi\n— 12-27T16:51 0x5739430b779726: troll d. crearly throwing the game  LOL\n— 12-27T16:46 er1cTrumpIsAB0ar: match fixing & corrupt platform, corrupt politicians , corrupt dota players, corrupt companies, search the song \"Deep Fake\"\n\nПРЕЦЕДЕНТЫ\n— LoL: KaBuM! Ilha das Lendas vs Golden Lions (BO5)  · LoL: KaBuM! Ilha das Lendas vs Golden Lions - → 50-50 (диспутов 2)\n— Dota 2: potn9ki vs oveA (BO3) - Esports Pro Circui · Dota 2: potn9ki vs oveA - Game 2 Winner → potn9ki (диспутов 2)\n— Counter-Strike: METANOIA WOLVES vs largadosypelado · Map Handicap: LDP (-1.5) vs METANOIA WOLVES ( → largadosypelados (диспутов 2)\n\nПРОВЕРИТЬ РУКАМИ\n— открыть источник и сверить значение: https://www.dotabuff.com\n— Liquipedia/HLTV: была ли карта сыграна, примечания о форфейте/техничке\n— Discord UMA: доводы сторон, если дело у голосования"
   }
- ]
+ ],
+ "checked": 1798677443
 }
