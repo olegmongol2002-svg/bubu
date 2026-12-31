@@ -3168,8 +3168,8 @@
   "tags": [],
   "first_seen": 1798137794,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Yes",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -8542,6 +8542,26 @@
    0.0005,
    0.9995
   ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "6071562": {
+  "path": "data/precedents/cases/2026-12/6071562.json",
+  "q": "Will the 5-year Treasury yield hit 5.00% before 2027?",
+  "event": "How high will 5-year Treasury yield go before 2027?",
+  "slug": "how-high-will-5-year-treasury-yield-go-before-2027",
+  "category": "economy",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798727137,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
    "No"

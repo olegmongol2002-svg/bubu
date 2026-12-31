@@ -117,6 +117,142 @@
      "body": "This clarification makes no sense and should be disputed.\n\n1. The official resolution source (routine METAR from Jinnah International Airport, OPKC, on NOAA / Aviation Weather / Wunderground) officially published 27°C at 1300Z and has NOT issued any correction or SPECI retraction.\n2. Calling a +3°C step (24°C → 27°C) \"clearly erroneous\" has zero factual proof. In the last 6 months alone (June–Dec 2026), OPKC official METAR history shows 65 jumps of +3°C or more between consecutive observations —"
     }
    ]
+  },
+  {
+   "ts": 1798725959,
+   "reason": "close",
+   "items": [
+    {
+     "at": "2026-12-31T13:50",
+     "name": "moodywombat8939",
+     "body": "Polymarket has now finalized this market without providing a substantive response to the formal complaints and documented evidence submitted before the deadline.\n\nThe 27°C reading was excluded, while Milan's comparable isolated temperature spike was accepted under the same rules. An external research organization, Vultax, examined the case and raised legitimate questions about the evidentiary basis for this inconsistent treatment.\n\nConcerns regarding potentially suspicious trading activity befor"
+    },
+    {
+     "at": "2026-12-31T04:55",
+     "name": "moodywombat8939",
+     "body": "With only a few hours remaining before the December 31 deadline, let us not lose sight of the documented facts.\n\nKarachi's official routine METAR reported 27°C. Milan recorded a +6°C spike on the same day and was resolved at 7°C under the same rules, while Karachi's +3°C spike was excluded.\n\nVultax conducted an external investigation covering one year of historical METAR data, comparative market resolutions and blockchain transactions. Its findings raise serious questions about the evidentiary b"
+    },
+    {
+     "at": "2026-12-31T09:10",
+     "name": "1DVSBSTD",
+     "body": "I get it, you fight for 5k. Truth is what happened in Milan happens from time to time and is well documented climatological phenomenon and it was even predicted it will happen on that day. Whatever \"comparative market resolutions and blockchain transactions\" is, the only relevant thing  for the case of Karachi might be \"one year of historical METAR data\". So where is it? I wanna know how often it happned in Karachi for temperature to rise by 3C from 17:30 to 18:00 just do drop by 6C in another 3"
+    },
+    {
+     "at": "2026-12-30T10:32",
+     "name": "COINMING-TW",
+     "body": "1. This event's outcome will determine whether Polymarket is a prediction site or a scam site that can change rules on the fly. 2. The main point is to provide a basis for judging that 27 degrees is obviously wrong, such as a clear mathematical formula, rather than just letting users raise doubts and then Polymarket arbitrarily taking one side without any basis. 3. Not just this market, other temperature markets in the future should also follow this mathematical judgment formula. No rules, no or"
+    },
+    {
+     "at": "2026-12-30T01:16",
+     "name": "GNAI",
+     "body": "“We've noted your request regarding Event ID 1600416 (Karachi December 24 – OPKC 27°C). We'll include this information and your request for review by the relevant Market Integrity/Resolution team.”\nWe shall all create a ticket via Polymarket help center. Here is mine: Customer Ticket 6h #175816257 • In progress"
+    },
+    {
+     "at": "2026-12-30T05:01",
+     "name": "moodywombat8939",
+     "body": "I have also submitted a formal complaint, which has been forwarded to the appropriate Polymarket team.\n\nAdditionally, I submitted an external research report prepared by Vultax, supported by one year of historical METAR data, comparative market resolutions, and blockchain transaction records.\n\nThe research confirms the materially different treatment of Karachi and Milan under the same resolution provision and raises important questions regarding the evidentiary basis for excluding Karachi's 27°C"
+    },
+    {
+     "at": "2026-12-28T10:42",
+     "name": "moodywombat8939",
+     "body": "The historical precedents are precisely why Polymarket must explain its decision. Our review of 30 consecutive days in Karachi identified 24 temperature increases of at least 3°C and four isolated daily maximum readings that were accepted as winning outcomes.\n\nMore importantly, Milan recorded an isolated 6°C increase on December 24 and resolved to 7°C YES, while Karachi's 3°C increase was excluded on the very same day.\n\nWhat objective and verifiable standard justifies this difference in treatmen"
+    },
+    {
+     "at": "2026-12-28T12:09",
+     "name": "moodywombat8939",
+     "body": "Exactly. Trust takes years to build but can be destroyed by a single inconsistent decision. The Milan precedent and Karachi's historical METAR records deserve a serious, transparent response. Polymarket still has an opportunity to reconsider its decision, uphold its published rules, and demonstrate that fairness and impartiality are more than just promises."
+    },
+    {
+     "at": "2026-12-26T16:50",
+     "name": "moodywombat8939",
+     "body": "We have not given up, and we have not forgotten. We continue to monitor this market closely, preserve evidence, and examine the trading activity surrounding the clarification.\n\nOur position remains unchanged: the exclusion of the officially reported 27°C reading must be reconsidered, particularly given the inconsistent treatment of comparable METAR observations in other markets.\n\nPolymarket's continued silence only increases concerns about transparency, accountability, and market integrity. Trad"
+    },
+    {
+     "at": "2026-12-25T13:46",
+     "name": "GNAI",
+     "body": "[1/6] SUMMARY — KARACHI (OPKC) DEC 24 ON-CHAIN MARKET INTEGRITY REVIEW\n\nRequesting an official Market Integrity review of pre-Clarification trading on Karachi Dec 24 (Event ID 1600416) prior to on-chain OracleAggregator RuleAdded execution at 15:33:04-15:33:16 UTC (Polygon Blocks 99613904-99613912).\n\nKey Finding — 64.5% Profit Concentration:\n- Across all 210 wallets active between 13:00:00 UTC (OPKC 241300Z 27C release) and 15:33:04 UTC, total positive pre-Clarification PnL across 63 winning wal"
+    },
+    {
+     "at": "2026-12-25T13:40",
+     "name": "GNAI",
+     "body": "[6/6] ON-CHAIN ATTRIBUTION BOUNDARY & COMPLIANCE REVIEW REQUESTS\n\nTo remain strictly factual:\nOn-chain audit shows NO direct wallet, gas, or token link between 0x47069688Cd38270b55571FA713e69C547F16419E (Owner EOA 0x82C5503A3664030209a00D742523df11bdc812C0) and Polymarket's admin Kernel v3 Smart Account 0xAC9930b2AE455a671b62dE86876A7e8587825294 (KMS ECDSA signer 0x89c3578c81dec137b1c793aa608541484f0ac3c4). Phase 1 buying at 13:14:15Z also preceded 241330Z (21C), consistent with an initial contr"
+    },
+    {
+     "at": "2026-12-25T15:04",
+     "name": "moodywombat8939",
+     "body": "This investigation raises serious market integrity concerns that Polymarket cannot reasonably ignore.\n\nThe reported concentration of 64.5% of pre-clarification profits in a three-day-old wallet, combined with aggressive purchases shortly before the on-chain clarification, makes the inconsistent treatment of Karachi and Milan even more concerning."
+    },
+    {
+     "at": "2026-12-25T13:40",
+     "name": "GNAI",
+     "body": "[5b/6] SAME-DAY MILAN (LIMC) +6C SPIKE CONTRAST: 4-MINUTE $0.10 PROBE & EXIT\n\nFive hours later on the SAME day (2026-12-24 20:50Z), Milan Malpensa (LIMC) printed a TWICE-AS-LARGE +6C nighttime METAR spike (1950Z 00C -> 2020Z 01C -> 2050Z 07C -> 2120Z 03C).\nDespite holding >$4,000 PUSD cash, 0x47069688Cd38270b55571FA713e69C547F16419E did NOT bet on an Erroneous Data intervention in Milan. It placed two 5-cent ($0.05) test buys and exited 4m30s later:\n- 20:58:54Z BUY 4.59 sh Milan 5C Yes ($0.0459)"
+    },
+    {
+     "at": "2026-12-25T11:59",
+     "name": "moodywombat8939",
+     "body": "[6/6] This is not merely a dispute between 25°C and 27°C holders. It is a question of transparency, accountability and market integrity. Polymarket should provide an objective explanation distinguishing Karachi from Milan, investigate any potentially improper trading activity and reconsider the clarification before December 31. I encourage all participants concerned about fair market resolution to submit their own evidence-based requests for review. Consistency should be a requirement, not an op"
+    },
+    {
+     "at": "2026-12-25T11:58",
+     "name": "moodywombat8939",
+     "body": "[4/6] Vultax Research examined 2,543 Polymarket temperature events across 48 airports. Of these, 2,542 matched the results derived from airport reports, and 591 were decided by a single observation. The Chicago exception involved internally contradictory temperatures and physically implausible atmospheric pressure. What comparable technical evidence publicly justifies Karachi's exclusion? A single decisive observation is not inherently evidence of an error."
+    },
+    {
+     "at": "2026-12-25T11:57",
+     "name": "moodywombat8939",
+     "body": "[2/6] Both the Aviation Weather Center and Weather Underground, the weather sources identified in the original market rules, publicly reported 27°C for Karachi. Participants relied on sources selected by Polymarket itself. An exceptional decision to disregard a published observation requires a clear, verifiable justification. Simply describing a reading as inconsistent with neighboring observations does not explain why comparable fluctuations were accepted in other markets."
+    },
+    {
+     "at": "2026-12-25T11:56",
+     "name": "moodywombat8939",
+     "body": "[1/6] On December 24, Milan recorded an isolated nighttime temperature increase from 1°C to 7°C, followed by a drop to 3°C, and resolved to 7°C. Meanwhile, Karachi's increase from 24°C to 27°C was excluded as erroneous. What objective criterion justifies this difference? If surrounding observations are sufficient to invalidate Karachi's reading, why was the same standard not applied to Milan? Market rules must be applied consistently, regardless of which outcome benefits."
+    },
+    {
+     "at": "2026-12-25T04:34",
+     "name": "win20260726",
+     "body": "The 1300Z OPKC METAR on Dec 24 read 27°C (1230Z: 24°C, 1330Z: 21°C), with no COR/CCA flag and no correction ever published by the Resolution Source. Single-report spikes of the same shape appear repeatedly in other markets and were all counted toward resolution:\n• Milan (LIMC) on Dec 24 jumped 1→7→3°C at 2050Z with no correction, and the \"7°C\" tier won.\n• Cape Town (FACT) on Dec 10 jumped 34→36→29°C at 1500Z with no correction, and \"36°C or higher\" won.\n• São Paulo jumped 24→26→22°C, and \"26°C\" "
+    },
+    {
+     "at": "2026-12-25T03:35",
+     "name": "0xAc9F406C5c703BeB25CA43331857",
+     "body": "Everyone who got burned by this Karachi Clarification — go to Polymarket's official Discord polymarket -> #market-resolution) and demand a review BEFORE Dec 31!\n\nPoint them directly to Milan Dec 24 (SAME DAY, SAME RULES):\nhttps://polymarket.com/event/highest-temperature-in-milan-on-december-24-2026\n\nMilan (LIMC) had an isolated +6°C spike at 10 PM at night (`0°C → 1°C → 7°C → 3°C → 2°C → 1°C`) and Polymarket resolved it to 7°C YES with ZERO clarification. Yet Karachi's +3°C reading (`24°C → 27°C"
+    },
+    {
+     "at": "2026-12-25T03:20",
+     "name": "0xAc9F406C5c703BeB25CA43331857",
+     "body": "Look at Milan Dec 24 — SAME DAY, SAME RULES:\nhttps://polymarket.com/event/highest-temperature-in-milan-on-december-24-2026\n\nMilan (LIMC) had an isolated +6°C jump at 10 PM at night (`0°C → 1°C → 7°C → 3°C → 2°C → 1°C`) and Polymarket resolved it to 7°C YES with ZERO clarification!\n\nMeanwhile Karachi had only a +3°C jump (`24°C → 27°C → 21°C`, which happens 65 times in 6 months at OPKC) and mods randomly called it \"Erroneous Data\". Pure double standard. Dispute this."
+    },
+    {
+     "at": "2026-12-25T01:39",
+     "name": "GNAI",
+     "body": "[3/4] Global Precedent Across 2,543 Markets: Vultax Research audited all 2,543 settled Polymarket temperature markets across 48 airports (Nov 14 - Dec 17, 2026, Note 2026-056). 2,542 of 2,543 (99.96%) settled strictly per routine METARs, and 591 winners (23.2%) rested on a SINGLE report (such as Taipei RCSS Dec 19 22->23->21C; Shenzhen ZGSZ Dec 22 16->17->16C). Even Paris LFPG Apr 6 and 15 (+3 to 4C suspected heated-sensor spikes) settled on-chain as printed with zero rollback. US NWS CLI highs/"
+    },
+    {
+     "at": "2026-12-25T01:39",
+     "name": "GNAI",
+     "body": "[1/4] Formal Procedural Challenge: OPKC 241300Z (27C) is a valid, unamended routine METAR on the official Aviation Weather Center API: METAR OPKC 241300Z 06003KT 6000 NSC 27/M05 Q1016 NOSIG. It has NO SPECI prefix and NO COR retraction through the Dec 25 cutoff (241900Z). Every field matches adjacent Karachi frames (241230Z 24/M06 Q1016 and 241330Z 21/M05 Q1016: identical NE wind 060 at 2-3kt, 6000m vis, NSC, -5C dewpoint M05, and Q1016 pressure across 7 straight reports). Zero packet corruption"
+    },
+    {
+     "at": "2026-12-24T22:10",
+     "name": "moodywombat8939",
+     "body": "Weather Underground, the secondary resolution source explicitly listed in this market’s rules, also shows a maximum temperature of 27°C for December 24 at OPKC.\n\nBoth publicly available sources report 27°C. Traders made financial decisions in good faith based on these records before the clarification was issued.\n\nRegardless of whether the reading is ultimately confirmed as erroneous, affected traders deserve verifiable evidence, a transparent investigation, and fair consideration of their financ"
+    },
+    {
+     "at": "2026-12-24T17:49",
+     "name": "i-pushed-env-to-github",
+     "body": ">Per the Erroneous Data provision, the 27°C reading in the 1300Z routine METAR for Jinnah International Airport (OPKC) on December 24, 2026 will not qualify toward this market’s resolution, as it is clearly erroneous and the result of technical or operational error. \n\nclearly for who???"
+    },
+    {
+     "at": "2026-12-24T16:47",
+     "name": "moodywombat8939",
+     "body": "The original rules require evidence of a technical or operational error. An unusual temperature fluctuation alone does not establish such an error.\n\nHas the official reporting authority confirmed that the 27°C reading was incorrect? If not, what verifiable evidence justifies excluding a qualifying routine METAR?\n\nPolymarket should respect its original resolution criteria and provide a transparent explanation for this decision."
+    },
+    {
+     "at": "2026-12-24T16:41",
+     "name": "0xAc9F406C5c703BeB25CA43331857",
+     "body": "This clarification makes no sense and should be disputed.\n\n1. The official resolution source (routine METAR from Jinnah International Airport, OPKC, on NOAA / Aviation Weather / Wunderground) officially published 27°C at 1300Z and has NOT issued any correction or SPECI retraction.\n2. Calling a +3°C step (24°C → 27°C) \"clearly erroneous\" has zero factual proof. In the last 6 months alone (June–Dec 2026), OPKC official METAR history shows 65 jumps of +3°C or more between consecutive observations —"
+    }
+   ]
   }
  ],
  "scanner_flags": [
@@ -124,8 +260,24 @@
  ],
  "max_disputes": 0,
  "price_at_first_dispute": null,
- "final": null,
+ "final": {
+  "winner": "Yes",
+  "prices": [
+   1.0,
+   0.0
+  ],
+  "closed_time": "2026-12-31 13:31:40.760179+00",
+  "resolved_by": "0x0A0a0A0A8B00C51b7D810501b03F230028C04a87",
+  "auto": true,
+  "disputes": 0,
+  "dvm": false,
+  "hours_end_to_close": 169.5,
+  "last_open_prices": [
+   0.94,
+   0.06
+  ]
+ },
  "tags": [],
  "count_v": 2,
- "checked": 1798722245
+ "checked": 1798725959
 }
