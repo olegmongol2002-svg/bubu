@@ -8217,8 +8217,8 @@
   ],
   "first_seen": 1798671120,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "0.3/0.7",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -8239,8 +8239,8 @@
   ],
   "first_seen": 1798671120,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "0.28/0.72",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -8388,6 +8388,77 @@
   "outcomes": [
    "Yes",
    "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "6999516": {
+  "path": "data/precedents/cases/2026-12/6999516.json",
+  "q": "Will 4 Jensen Huang affairs be reported by December 31?",
+  "event": "How many Jensen Huang affairs will be reported by December 31?",
+  "slug": "how-many-jensen-huang-affairs-will-be-reported-by-december-31",
+  "category": "tech",
+  "mtype": "other",
+  "tags": [
+   "by_date"
+  ],
+  "first_seen": 1798690075,
+  "disputes": 2,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.675,
+   0.325
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8135380": {
+  "path": "data/precedents/cases/2026-12/8135380.json",
+  "q": "Spread: Suns (-8.5)",
+  "event": "76ers vs. Suns",
+  "slug": "nba-phi-phx-2026-12-30",
+  "category": "sports",
+  "mtype": "spread",
+  "tags": [],
+  "first_seen": 1798692049,
+  "disputes": 1,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.0005,
+   0.9995
+  ],
+  "outcomes": [
+   "Suns",
+   "76ers"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8135392": {
+  "path": "data/precedents/cases/2026-12/8135392.json",
+  "q": "Spread: Suns (-10.5)",
+  "event": "76ers vs. Suns",
+  "slug": "nba-phi-phx-2026-12-30",
+  "category": "sports",
+  "mtype": "spread",
+  "tags": [],
+  "first_seen": 1798692049,
+  "disputes": 1,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.0005,
+   0.9995
+  ],
+  "outcomes": [
+   "Suns",
+   "76ers"
   ],
   "uma_vote": null,
   "seed": false

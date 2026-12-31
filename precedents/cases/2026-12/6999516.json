@@ -1,0 +1,802 @@
+{
+ "id": "6999516",
+ "condition_id": "0x0695207408de90e810b4fcf691fecaf894e2dadbfed6454d5ce517d0cb6e185b",
+ "question": "Will 4 Jensen Huang affairs be reported by December 31?",
+ "event": "How many Jensen Huang affairs will be reported by December 31?",
+ "slug": "how-many-jensen-huang-affairs-will-be-reported-by-december-31",
+ "url": "https://polymarket.com/event/how-many-jensen-huang-affairs-will-be-reported-by-december-31",
+ "category": "tech",
+ "event_tags": [
+  "ai",
+  "tech",
+  "nvidia",
+  "pop-culture",
+  "finance",
+  "celebrities",
+  "jensen-huang",
+  "nvidia-earnings"
+ ],
+ "market_type": "other",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "On November 8, 2026, Jensen Huang acknowledged in a message to NVIDIA employees that he had been unfaithful to his wife; news reports have identified the woman involved as Alice Huang. On November 11, 2026, The New York Times reported that Huang had also had an affair with Kimberly Powell, NVIDIA’s vice president of healthcare; Huang, Powell and NVIDIA have not confirmed that report. On November 12, 2026, Reuters reported that Huang had an intimate relationship with a second NVIDIA employee, whom it did not name.\n\nThis market will resolve according to the number of people with whom Jensen Huang has been reported to have had an affair as of December 31, 2026, 11:59 PM ET. The count starts at three (Alice Huang, Kimberly Powell and the NVIDIA employee reported by Reuters) and increases by one for each additional person who is the subject of a qualifying report published by a qualifying outlet between market creation and December 31, 2026, 11:59 PM ET.\n\nAn affair refers to a romantic or sexual relationship outside Jensen Huang’s marriage. The affair itself may have taken place at any time during his marriage; only the timing of the report matters.\n\nThe qualifying outlets are The New York Times, The Wall Street Journal, The Washington Post, Financial Times, Reuters, the Associated Press, CNN, Bloomberg, ABC News, CBS News, NBC News and Fox News. Only news articles published on an outlet’s own platform qualify; editorials, opinion pieces, columns, broadcast or video segments, podcasts, social media posts and sponsored content will not qualify.\n\nA report will qualify if it meets any of the following:\n1. presents the affair as fact;\n2. reports the affair based on the outlet’s own sourcing, such as people familiar with the matter, documents or recordings (as in The New York Times’ November 11, 2026 report on Kimberly Powell);\n3. reports an alleged affair between Jensen Huang and a specific person other than Alice Huang, Kimberly Powell, the employee reported by Reuters or anyone else already counted, regardless of whether the outlet presents the allegation as credible; or\n4. reports that Jensen Huang, directly or through his official or legal representatives, has acknowledged such an affair.\n\nReports under 1 or 2 qualify whether or not the person involved is named, provided they clearly distinguish that person from Alice Huang, Kimberly Powell, the unnamed NVIDIA employee reported by Reuters and anyone else already counted. A report does so if it, or other reporting from a qualifying outlet, makes clear that the person is not someone already counted (e.g., by describing them as a third NVIDIA employee with whom Huang had a relationship, or as someone who has never worked at NVIDIA). A report confirming that Huang had affairs with at least a stated number of people will set the count to that number if it is higher than the count otherwise established.\n\nIf it is unclear whether a person in a report is someone already counted, that person will be treated as already counted, and this market will resolve to the lower number.\n\nThe following will not add to the count:\n(i) reports that name or otherwise identify the NVIDIA employee reported by Reuters or anyone else already counted;\n(ii) reports about any person, named or unnamed, that do not make clear, on their own or together with other reporting from a qualifying outlet, that the person is not someone already counted;\n(iii) general references to Huang’s infidelity (e.g., “Huang has been unfaithful for a while”); and\n(iv) allegations about an unnamed person that the outlet only relays from others, such as social media posts or other outlets’ reporting.\n\nA report under 4 qualifies only if it reports an acknowledgment, including one in private testimony that has been made public, that names a person who is distinguished from those already counted as described above, or makes clear that Huang was unfaithful with more people than the count otherwise established (for example, by acknowledging affairs with four or more people). Reports of acknowledgments that are not explicit and unambiguous, or that are clearly sarcastic, made in jest or immediately clarified as not being genuine, will not qualify.\n\nAlice Huang, Kimberly Powell and the NVIDIA employee reported by Reuters count toward the total even though they were reported before market creation. Any additional person counts only if a qualifying report about them is first published between market creation and December 31, 2026, 11:59 PM ET. Reports that only reference or link to articles published before market creation will not qualify unless they themselves meet the requirements above, and an article first published before market creation will qualify only if a later update first makes it meet those requirements, in which case the time of the update governs.\n\nThe resolution source for this market will be reporting from the qualifying outlets; for acknowledgments, official information from Jensen Huang or his official or legal representatives may also be used.",
+ "resolution_source": "",
+ "event_start": null,
+ "event_end": "2027-01-01T04:59:00Z",
+ "first_seen": 1798690075,
+ "timeline": [
+  {
+   "ts": 1798690075,
+   "status": "disputed",
+   "disputes": 1,
+   "prices": [
+    0.675,
+    0.325
+   ],
+   "score": null
+  },
+  {
+   "ts": 1798691656,
+   "status": "disputed",
+   "disputes": 2,
+   "prices": [
+    0.675,
+    0.325
+   ],
+   "score": null
+  }
+ ],
+ "comments": [
+  {
+   "ts": 1798690075,
+   "reason": "disputes=1",
+   "items": [
+    {
+     "at": "2026-12-31T04:06",
+     "name": "James-Talarico",
+     "body": "told u guys, the scammer rex416 just proposed"
+    },
+    {
+     "at": "2026-12-31T04:01",
+     "name": "ekstasis",
+     "body": "jensen huang ofcorse have 4 wifes."
+    },
+    {
+     "at": "2026-12-31T04:01",
+     "name": "sc0ttyb3ss3nt",
+     "body": "3 + 2 = 5 thank me later"
+    },
+    {
+     "at": "2026-12-31T03:55",
+     "name": "Rex416",
+     "body": "5+ affairs\n\nThere are at least five separately reported women:\n\nAlice Huang — one of the two original affairs.\nKimberly Powell — the second original affair, involving his direct report at Nvidia.\nAnother Nvidia employee — Reuters independently confirmed this as a separate relationship through two sources. Reuters explicitly states it is not naming the woman and that attempts to reach her were unsuccessful. (Reuters, November 12)\n\nA Taiwanese woman — Reuters subsequently reported that Huang ackno"
+    },
+    {
+     "at": "2026-12-31T03:47",
+     "name": "Monlig",
+     "body": "买4的狗大户在哪啊，赶紧出来主持公道啊"
+    },
+    {
+     "at": "2026-12-31T03:46",
+     "name": "wkbxl",
+     "body": "谁这么有钱，70概率直接开提议？"
+    },
+    {
+     "at": "2026-12-30T22:50",
+     "name": "Join-WhaleWatch-3219",
+     "body": "Filed under overlooked positions - grumpymacaw9062 is up 75,29% on their Yes bet on 4. 10207,45 USD became 17892,44 USD."
+    },
+    {
+     "at": "2026-12-30T19:16",
+     "name": "yummyheron2767",
+     "body": "who will loose his money ?"
+    },
+    {
+     "at": "2026-12-30T20:03",
+     "name": "yummyheron2767",
+     "body": "Grammar noted. I'll take the financial advice once your PnL turns green."
+    },
+    {
+     "at": "2026-12-30T20:56",
+     "name": "yummyheron2767",
+     "body": ""
+    },
+    {
+     "at": "2026-12-30T21:34",
+     "name": "0x6B11FB81561815995a6D8Ed3B90d",
+     "body": "Eh, why be a c*nt? I was being a c*nt. I'm sorry, there are enough c*nts here already."
+    },
+    {
+     "at": "2026-12-30T21:42",
+     "name": "yummyheron2767",
+     "body": "No worries, good luck my friend."
+    },
+    {
+     "at": "2026-12-30T15:24",
+     "name": "James-Talarico",
+     "body": "Be careful. A well known scammer Rex416 holds many 4 No shares"
+    },
+    {
+     "at": "2026-12-30T15:40",
+     "name": "0x6B11FB81561815995a6D8Ed3B90d",
+     "body": "Genuinely curious: what separates a \"well known scammer\" from a \"loud-mouth idiot with a PnL chart like a rollercoaster\"?"
+    },
+    {
+     "at": "2026-12-30T16:19",
+     "name": "James-Talarico",
+     "body": "he's a stupid scammer with negative PNL, but still a scammer"
+    },
+    {
+     "at": "2026-12-30T13:15",
+     "name": "Goku666",
+     "body": "This so easy 40 hours left and if in these hours a journalist is really about to pick and investigation and complete it it has to be insider trading no way the 4th affair will made public with the Cuba stuff going on in the US"
+    },
+    {
+     "at": "2026-12-30T02:45",
+     "name": "youyou11222",
+     "body": "At least four people were announced in November, and two additional foreign nationals—whose identities had not been previously disclosed—were announced in December; that brings the total to at least six people."
+    },
+    {
+     "at": "2026-12-30T10:19",
+     "name": "0x6B11FB81561815995a6D8Ed3B90d",
+     "body": "can you people really not read?"
+    },
+    {
+     "at": "2026-12-30T19:58",
+     "name": "yebok52",
+     "body": "can u say their name, can u say anything about their, its simple- answer is no"
+    },
+    {
+     "at": "2026-12-30T01:27",
+     "name": "alpoge",
+     "body": "What No side is missing: \"If it is unclear whether a person in a report is someone already counted, that person will be treated as already counted, and this market will resolve to the lower number.\""
+    },
+    {
+     "at": "2026-12-30T14:01",
+     "name": "Monlig",
+     "body": "hey levent are you dating with wang hong"
+    },
+    {
+     "at": "2026-12-30T01:21",
+     "name": "paddaa",
+     "body": "can only confirm 4 women right now"
+    },
+    {
+     "at": "2026-12-30T00:31",
+     "name": "Hhgcfdd",
+     "body": "If you feel that the market has reached the required 5 participants as stipulated by the rules, you can now propose a solution involving 4 participants. The market rules are very strict."
+    },
+    {
+     "at": "2026-12-29T23:57",
+     "name": "kefirsky",
+     "body": "For the slowest homies:\nAssessment of every material report \nDate\t       Outlet         \t                                Effect on count          \tRunning total\nNov 8\t        Alice Huang reports\t                              +1\t                    1\nNov 11\t        NYT – Kimberly Powell\t                          +1\t                    2\nNov 12      \tReuters – second Nvidia employee\t      +1                  \t3\nNov 23    \tWSJ – additional affairs                     \t+1\t                    4\nDec 3"
+    },
+    {
+     "at": "2026-12-30T09:42",
+     "name": "kefirsky",
+     "body": "and why slovenian and taiwanese doesn't count? One, cause they are reported by CNBC, and two, because they are not clearly distinguished from either 'second Nvidia employe' nor from 'additional affairs'"
+    },
+    {
+     "at": "2026-12-29T19:54",
+     "name": "sc0ttyb3ss3nt",
+     "body": "5"
+    },
+    {
+     "at": "2026-12-29T20:06",
+     "name": "yebok52",
+     "body": "Why?"
+    },
+    {
+     "at": "2026-12-29T20:10",
+     "name": "Rex416",
+     "body": "3 + 2 =5"
+    },
+    {
+     "at": "2026-12-28T22:12",
+     "name": "intothenewworld",
+     "body": "3 days left"
+    },
+    {
+     "at": "2026-12-27T12:30",
+     "name": "kefirsky",
+     "body": "Can someone explain to me like i'm 5, how these people expect to manipulate the market from 4 affairs into 7 affairs? There are like 5 people who have massive positions on 4 NO and 7 YES at the same time. Am i missing something guys?"
+    },
+    {
+     "at": "2026-12-27T14:50",
+     "name": "BarronTrumpRealOne",
+     "body": "You must be new here, it doesn't matter what the truth is, if one of whales decides that its 7 then its 7, don't follow the news just follow where the big money is going"
+    },
+    {
+     "at": "2026-12-27T21:29",
+     "name": "0xFreeMoney",
+     "body": "no it doesn't work like that. If there is nothing new, Poly will likely clarify Yes for 4 affairs"
+    },
+    {
+     "at": "2026-12-27T21:31",
+     "name": "0xFreeMoney",
+     "body": "it's pocket money for these whales"
+    },
+    {
+     "at": "2026-12-28T20:53",
+     "name": "Rex416",
+     "body": ""
+    },
+    {
+     "at": "2026-12-27T06:47",
+     "name": "Derrabi",
+     "body": ""
+    },
+    {
+     "at": "2026-12-26T18:11",
+     "name": "3trade",
+     "body": "only 4"
+    },
+    {
+     "at": "2026-12-25T11:48",
+     "name": "WillBeQuant",
+     "body": ""
+    },
+    {
+     "at": "2026-12-24T20:43",
+     "name": "Rex416",
+     "body": "Who is ready for 4 to go to 0."
+    },
+    {
+     "at": "2026-12-25T08:43",
+     "name": "NotLucky.",
+     "body": ""
+    },
+    {
+     "at": "2026-12-25T09:45",
+     "name": "manlets",
+     "body": ""
+    },
+    {
+     "at": "2026-12-24T19:22",
+     "name": "intothenewworld",
+     "body": ""
+    },
+    {
+     "at": "2026-12-24T17:08",
+     "name": "DonationsReceiver",
+     "body": "why nothing was proposed after the last article?"
+    },
+    {
+     "at": "2026-12-24T14:24",
+     "name": "NotLucky.",
+     "body": ""
+    },
+    {
+     "at": "2026-12-24T07:18",
+     "name": "James-Talarico",
+     "body": "Be careful, a well known scammer Rex416 is coming"
+    },
+    {
+     "at": "2026-12-28T00:51",
+     "name": "Rex416",
+     "body": "How is your little WeChat"
+    },
+    {
+     "at": "2026-12-24T01:01",
+     "name": "Relaccsed",
+     "body": "crine"
+    },
+    {
+     "at": "2026-12-23T17:51",
+     "name": "NotLucky.",
+     "body": ""
+    },
+    {
+     "at": "2026-12-23T15:39",
+     "name": "Derrabi",
+     "body": ""
+    },
+    {
+     "at": "2026-12-23T14:09",
+     "name": "tyreseminimum",
+     "body": ""
+    },
+    {
+     "at": "2026-12-23T07:59",
+     "name": "NotLucky.",
+     "body": ""
+    },
+    {
+     "at": "2026-12-23T07:02",
+     "name": "SecondChanceAtLife",
+     "body": "he is cheat 100 time minimum"
+    },
+    {
+     "at": "2026-12-23T09:56",
+     "name": "manlets",
+     "body": "I am speak English good"
+    },
+    {
+     "at": "2026-12-22T06:52",
+     "name": "Omri15",
+     "body": "9 days..."
+    },
+    {
+     "at": "2026-12-22T21:51",
+     "name": "Probs",
+     "body": "After Christmas, chances of more news should drop drastically"
+    },
+    {
+     "at": "2026-12-26T06:05",
+     "name": "Rex416",
+     "body": "Feel bad for you"
+    },
+    {
+     "at": "2026-12-21T15:43",
+     "name": "NotLucky.",
+     "body": ""
+    },
+    {
+     "at": "2026-12-20T21:12",
+     "name": "manlets",
+     "body": "7+ in 10 days? Ain’t no way bruh. In my opinion NO should be at like 98c"
+    },
+    {
+     "at": "2026-12-21T03:33",
+     "name": "Probs",
+     "body": "The chance of any more news coming out is low, like 30%. Even 4 should be trading at 70% rn imo"
+    },
+    {
+     "at": "2026-12-21T14:48",
+     "name": "manlets",
+     "body": "I agree"
+    },
+    {
+     "at": "2026-12-20T09:45",
+     "name": "FollowmyX",
+     "body": "Wait so is the current number 4?"
+    },
+    {
+     "at": "2026-12-20T10:39",
+     "name": "Omri15",
+     "body": "Yes"
+    },
+    {
+     "at": "2026-12-19T04:24",
+     "name": "Juaniu",
+     "body": "If he claimed on the first day that he’d cheated with four people, and then said on the second day that he’d cheated with a foreigner, that couldn’t possibly add up to five people, could it?"
+    },
+    {
+     "at": "2026-12-19T04:19",
+     "name": "Juaniu",
+     "body": "The Wall Street Journal reported that Huang disclosed “additional affairs beyond the two that had been widely reported” to NVIDIA’s board—a detail confirming that he had affairs with at least four individuals. Two sources familiar with the testimony revealed to Reuters that, during a closed-door congressional hearing last week, NVIDIA CEO Jensen Huang admitted to having multiple extramarital affairs with foreign nationals.\nCiting individuals familiar with the hearing, The New York Times reported"
+    },
+    {
+     "at": "2026-12-19T04:19",
+     "name": "Juaniu",
+     "body": "These two news items belong to different categories—one concerns an increase in a numerical figure, while the other involves the addition of two foreigners. Why, then, would option 4 see such a sharp drop?"
+    },
+    {
+     "at": "2026-12-19T06:10",
+     "name": "Probs",
+     "body": "I believe the market is trying to price in the risk of more news coming out. As it stands the count is at 4"
+    },
+    {
+     "at": "2026-12-19T11:33",
+     "name": "NotLucky.",
+     "body": "👍🏻"
+    },
+    {
+     "at": "2026-12-18T22:46",
+     "name": "Cow-Says-Mooo-Gonna-Make-It",
+     "body": "I read the comments and see people discussing b1tches, disputing b1tches, and clarifying b1tches. This is wrong."
+    },
+    {
+     "at": "2026-12-18T04:17",
+     "name": "Probs",
+     "body": "14 days left tick tock"
+    },
+    {
+     "at": "2026-12-18T19:20",
+     "name": "Probs",
+     "body": "WTF why is 5 rising???"
+    }
+   ]
+  },
+  {
+   "ts": 1798691656,
+   "reason": "disputes=2",
+   "items": [
+    {
+     "at": "2026-12-31T04:15",
+     "name": "forty-two",
+     "body": "怎么每次都有人先我一步质疑，这该死的网络。 你们这些买4否的这么有自信 接着提议啊 我等着第二次质疑呢  gogogo"
+    },
+    {
+     "at": "2026-12-31T04:20",
+     "name": "WarriorPooh",
+     "body": "Bro look at my pnl, im about to wipe you"
+    },
+    {
+     "at": "2026-12-31T04:23",
+     "name": "forty-two",
+     "body": "你买了这么多否 赶快提议吧 也不差这点钱 我们赶快结束这件事"
+    },
+    {
+     "at": "2026-12-31T04:28",
+     "name": "Monlig",
+     "body": "did anything happen between Dec 17 and Dec 31? why didn't you propose NO on Dec 17 to get your reward shinies earlier?"
+    },
+    {
+     "at": "2026-12-31T04:29",
+     "name": "Monlig",
+     "body": "老哥好样的，市场都看在眼里呢，即使他们提议4NO 4YES的概率也没下过60，赶紧把这些4NO的狗大户的保证金吃了"
+    },
+    {
+     "at": "2026-12-31T04:32",
+     "name": "forty-two",
+     "body": "好了 现在等最终审核吧 我这钱包老是不弹出付款窗口 麻烦"
+    },
+    {
+     "at": "2026-12-31T04:09",
+     "name": "WarriorPooh",
+     "body": "This should resolve to 5.\nThe count starts at three: Alice Huang, Kimberly Powell and the Nvidia employee reported by Reuters.\nIn December, the New York Times reported that Huang told the House Intelligence Committee about sexual encounters with at least two more foreign nationals, including a woman in Taiwan. CNBC and MS NOW also reported additional women, one from Taiwan and one from Slovenia.\nThese are not people already counted. The reporting describes them as additional to the relationships"
+    },
+    {
+     "at": "2026-12-31T04:30",
+     "name": "aljarreau",
+     "body": "why do you conclude that \"additional\" refers to Huang, Powell AND the (unknown) NVIDIA employee? \nWhy doesnt it just refer to the two fully known affairs, Huang + Powell? \nWhy does \"foreign national\" and \"NVIDIA employee\" auto-exclude each other?"
+    },
+    {
+     "at": "2026-12-31T04:08",
+     "name": "sc0ttyb3ss3nt",
+     "body": "1. The count starts at 3: Alice Huang, Kimberly Powell, and the NVIDIA employee reported by Reuters on Nov 12"
+    },
+    {
+     "at": "2026-12-31T04:08",
+     "name": "sc0ttyb3ss3nt",
+     "body": "2. Then Polymarket set the count to 4 on the WSJ report with a clarification:\n\"additional affairs beyond the two that had been widely reported.\"\nThe Reuters employee wasn't widely reported, so the count stopped at 4."
+    },
+    {
+     "at": "2026-12-31T04:09",
+     "name": "sc0ttyb3ss3nt",
+     "body": "3. Then CNN reported on Dec 16 that Huang admitted to \"previously unreported sexual encounters with additional women of foreign nationalities.\"\nedition . cnn . com/2026/12/16/politics/jensen-huang-affairs-congress-testimony"
+    },
+    {
+     "at": "2026-12-31T04:09",
+     "name": "sc0ttyb3ss3nt",
+     "body": "4. The Reuters employee's relationship WAS reported, a month earlier. So neither foreign woman can be her. Fox News agrees with that: Huang \"disclosed two additional affairs with foreign nationals.\"\nwww . foxnews . com/live-news/ai-news-models-safety-openai-anthropic-12-15-26"
+    },
+    {
+     "at": "2026-12-31T04:10",
+     "name": "sc0ttyb3ss3nt",
+     "body": "5. Reuters knows who the second employee is. In its Nov 12 story, Reuters wrote: \"Reuters is not naming the second employee. Attempts to reach the woman were not successful.\" You can only choose not to name someone, and try to contact her, if you know who she is.\nwww . reuters . com/technology/former-nvidia-ceo-huang-had-relationship-with-second-employee-sources-say-2026-11-12/"
+    },
+    {
+     "at": "2026-12-31T04:12",
+     "name": "sc0ttyb3ss3nt",
+     "body": "6. The foreign women are a different story: the NYT says the US government doesn't know who they are. When Reuters later reported the foreign women, it mentioned its own employee story separately and never linked the two. And Nvidia's board was investigating \"relationships with NVIDIA employees.\" A woman Reuters knows by name cannot be one of the women nobody can identify. So they are different women."
+    },
+    {
+     "at": "2026-12-31T04:06",
+     "name": "James-Talarico",
+     "body": "told u guys, the scammer rex416 just proposed"
+    },
+    {
+     "at": "2026-12-31T04:01",
+     "name": "ekstasis",
+     "body": "jensen huang ofcorse have 4 wifes."
+    },
+    {
+     "at": "2026-12-31T04:01",
+     "name": "sc0ttyb3ss3nt",
+     "body": "3 + 2 = 5 thank me later"
+    },
+    {
+     "at": "2026-12-31T03:55",
+     "name": "Rex416",
+     "body": "5+ affairs\n\nThere are at least five separately reported women:\n\nAlice Huang — one of the two original affairs.\nKimberly Powell — the second original affair, involving his direct report at Nvidia.\nAnother Nvidia employee — Reuters independently confirmed this as a separate relationship through two sources. Reuters explicitly states it is not naming the woman and that attempts to reach her were unsuccessful. (Reuters, November 12)\n\nA Taiwanese woman — Reuters subsequently reported that Huang ackno"
+    },
+    {
+     "at": "2026-12-31T03:47",
+     "name": "Monlig",
+     "body": "买4的狗大户在哪啊，赶紧出来主持公道啊"
+    },
+    {
+     "at": "2026-12-31T03:46",
+     "name": "wkbxl",
+     "body": "谁这么有钱，70概率直接开提议？"
+    },
+    {
+     "at": "2026-12-30T22:50",
+     "name": "Join-WhaleWatch-3219",
+     "body": "Filed under overlooked positions - grumpymacaw9062 is up 75,29% on their Yes bet on 4. 10207,45 USD became 17892,44 USD."
+    },
+    {
+     "at": "2026-12-30T19:16",
+     "name": "yummyheron2767",
+     "body": "who will loose his money ?"
+    },
+    {
+     "at": "2026-12-30T20:03",
+     "name": "yummyheron2767",
+     "body": "Grammar noted. I'll take the financial advice once your PnL turns green."
+    },
+    {
+     "at": "2026-12-30T20:56",
+     "name": "yummyheron2767",
+     "body": ""
+    },
+    {
+     "at": "2026-12-30T21:34",
+     "name": "0x6B11FB81561815995a6D8Ed3B90d",
+     "body": "Eh, why be a c*nt? I was being a c*nt. I'm sorry, there are enough c*nts here already."
+    },
+    {
+     "at": "2026-12-30T21:42",
+     "name": "yummyheron2767",
+     "body": "No worries, good luck my friend."
+    },
+    {
+     "at": "2026-12-30T15:24",
+     "name": "James-Talarico",
+     "body": "Be careful. A well known scammer Rex416 holds many 4 No shares"
+    },
+    {
+     "at": "2026-12-30T15:40",
+     "name": "0x6B11FB81561815995a6D8Ed3B90d",
+     "body": "Genuinely curious: what separates a \"well known scammer\" from a \"loud-mouth idiot with a PnL chart like a rollercoaster\"?"
+    },
+    {
+     "at": "2026-12-30T16:19",
+     "name": "James-Talarico",
+     "body": "he's a stupid scammer with negative PNL, but still a scammer"
+    },
+    {
+     "at": "2026-12-30T13:15",
+     "name": "Goku666",
+     "body": "This so easy 40 hours left and if in these hours a journalist is really about to pick and investigation and complete it it has to be insider trading no way the 4th affair will made public with the Cuba stuff going on in the US"
+    },
+    {
+     "at": "2026-12-30T02:45",
+     "name": "youyou11222",
+     "body": "At least four people were announced in November, and two additional foreign nationals—whose identities had not been previously disclosed—were announced in December; that brings the total to at least six people."
+    },
+    {
+     "at": "2026-12-30T10:19",
+     "name": "0x6B11FB81561815995a6D8Ed3B90d",
+     "body": "can you people really not read?"
+    },
+    {
+     "at": "2026-12-30T19:58",
+     "name": "yebok52",
+     "body": "can u say their name, can u say anything about their, its simple- answer is no"
+    },
+    {
+     "at": "2026-12-30T01:27",
+     "name": "alpoge",
+     "body": "What No side is missing: \"If it is unclear whether a person in a report is someone already counted, that person will be treated as already counted, and this market will resolve to the lower number.\""
+    },
+    {
+     "at": "2026-12-30T14:01",
+     "name": "Monlig",
+     "body": "hey levent are you dating with wang hong"
+    },
+    {
+     "at": "2026-12-30T01:21",
+     "name": "paddaa",
+     "body": "can only confirm 4 women right now"
+    },
+    {
+     "at": "2026-12-30T00:31",
+     "name": "Hhgcfdd",
+     "body": "If you feel that the market has reached the required 5 participants as stipulated by the rules, you can now propose a solution involving 4 participants. The market rules are very strict."
+    },
+    {
+     "at": "2026-12-29T23:57",
+     "name": "kefirsky",
+     "body": "For the slowest homies:\nAssessment of every material report \nDate\t       Outlet         \t                                Effect on count          \tRunning total\nNov 8\t        Alice Huang reports\t                              +1\t                    1\nNov 11\t        NYT – Kimberly Powell\t                          +1\t                    2\nNov 12      \tReuters – second Nvidia employee\t      +1                  \t3\nNov 23    \tWSJ – additional affairs                     \t+1\t                    4\nDec 3"
+    },
+    {
+     "at": "2026-12-30T09:42",
+     "name": "kefirsky",
+     "body": "and why slovenian and taiwanese doesn't count? One, cause they are reported by CNBC, and two, because they are not clearly distinguished from either 'second Nvidia employe' nor from 'additional affairs'"
+    },
+    {
+     "at": "2026-12-29T19:54",
+     "name": "sc0ttyb3ss3nt",
+     "body": "5"
+    },
+    {
+     "at": "2026-12-29T20:06",
+     "name": "yebok52",
+     "body": "Why?"
+    },
+    {
+     "at": "2026-12-29T20:10",
+     "name": "Rex416",
+     "body": "3 + 2 =5"
+    },
+    {
+     "at": "2026-12-28T22:12",
+     "name": "intothenewworld",
+     "body": "3 days left"
+    },
+    {
+     "at": "2026-12-27T12:30",
+     "name": "kefirsky",
+     "body": "Can someone explain to me like i'm 5, how these people expect to manipulate the market from 4 affairs into 7 affairs? There are like 5 people who have massive positions on 4 NO and 7 YES at the same time. Am i missing something guys?"
+    },
+    {
+     "at": "2026-12-27T14:50",
+     "name": "BarronTrumpRealOne",
+     "body": "You must be new here, it doesn't matter what the truth is, if one of whales decides that its 7 then its 7, don't follow the news just follow where the big money is going"
+    },
+    {
+     "at": "2026-12-27T21:29",
+     "name": "0xFreeMoney",
+     "body": "no it doesn't work like that. If there is nothing new, Poly will likely clarify Yes for 4 affairs"
+    },
+    {
+     "at": "2026-12-27T21:31",
+     "name": "0xFreeMoney",
+     "body": "it's pocket money for these whales"
+    },
+    {
+     "at": "2026-12-28T20:53",
+     "name": "Rex416",
+     "body": ""
+    },
+    {
+     "at": "2026-12-27T06:47",
+     "name": "Derrabi",
+     "body": ""
+    },
+    {
+     "at": "2026-12-26T18:11",
+     "name": "3trade",
+     "body": "only 4"
+    },
+    {
+     "at": "2026-12-25T11:48",
+     "name": "WillBeQuant",
+     "body": ""
+    },
+    {
+     "at": "2026-12-24T20:43",
+     "name": "Rex416",
+     "body": "Who is ready for 4 to go to 0."
+    },
+    {
+     "at": "2026-12-25T08:43",
+     "name": "NotLucky.",
+     "body": ""
+    },
+    {
+     "at": "2026-12-25T09:45",
+     "name": "manlets",
+     "body": ""
+    },
+    {
+     "at": "2026-12-24T19:22",
+     "name": "intothenewworld",
+     "body": ""
+    },
+    {
+     "at": "2026-12-24T17:08",
+     "name": "DonationsReceiver",
+     "body": "why nothing was proposed after the last article?"
+    },
+    {
+     "at": "2026-12-24T14:24",
+     "name": "NotLucky.",
+     "body": ""
+    },
+    {
+     "at": "2026-12-24T07:18",
+     "name": "James-Talarico",
+     "body": "Be careful, a well known scammer Rex416 is coming"
+    },
+    {
+     "at": "2026-12-28T00:51",
+     "name": "Rex416",
+     "body": "How is your little WeChat"
+    },
+    {
+     "at": "2026-12-24T01:01",
+     "name": "Relaccsed",
+     "body": "crine"
+    },
+    {
+     "at": "2026-12-23T17:51",
+     "name": "NotLucky.",
+     "body": ""
+    },
+    {
+     "at": "2026-12-23T15:39",
+     "name": "Derrabi",
+     "body": ""
+    },
+    {
+     "at": "2026-12-23T14:09",
+     "name": "tyreseminimum",
+     "body": ""
+    },
+    {
+     "at": "2026-12-23T07:59",
+     "name": "NotLucky.",
+     "body": ""
+    },
+    {
+     "at": "2026-12-23T07:02",
+     "name": "SecondChanceAtLife",
+     "body": "he is cheat 100 time minimum"
+    },
+    {
+     "at": "2026-12-23T09:56",
+     "name": "manlets",
+     "body": "I am speak English good"
+    },
+    {
+     "at": "2026-12-22T06:52",
+     "name": "Omri15",
+     "body": "9 days..."
+    },
+    {
+     "at": "2026-12-22T21:51",
+     "name": "Probs",
+     "body": "After Christmas, chances of more news should drop drastically"
+    },
+    {
+     "at": "2026-12-26T06:05",
+     "name": "Rex416",
+     "body": "Feel bad for you"
+    },
+    {
+     "at": "2026-12-21T15:43",
+     "name": "NotLucky.",
+     "body": ""
+    },
+    {
+     "at": "2026-12-20T21:12",
+     "name": "manlets",
+     "body": "7+ in 10 days? Ain’t no way bruh. In my opinion NO should be at like 98c"
+    },
+    {
+     "at": "2026-12-21T03:33",
+     "name": "Probs",
+     "body": "The chance of any more news coming out is low, like 30%. Even 4 should be trading at 70% rn imo"
+    },
+    {
+     "at": "2026-12-21T14:48",
+     "name": "manlets",
+     "body": "I agree"
+    },
+    {
+     "at": "2026-12-20T09:45",
+     "name": "FollowmyX",
+     "body": "Wait so is the current number 4?"
+    },
+    {
+     "at": "2026-12-20T10:39",
+     "name": "Omri15",
+     "body": "Yes"
+    },
+    {
+     "at": "2026-12-19T04:24",
+     "name": "Juaniu",
+     "body": "If he claimed on the first day that he’d cheated with four people, and then said on the second day that he’d cheated with a foreigner, that couldn’t possibly add up to five people, could it?"
+    }
+   ]
+  }
+ ],
+ "scanner_flags": [],
+ "max_disputes": 2,
+ "price_at_first_dispute": [
+  0.675,
+  0.325
+ ],
+ "final": null,
+ "tags": [
+  "by_date"
+ ],
+ "count_v": 2,
+ "checked": 1798691245
+}

@@ -1762,5 +1762,39 @@
   "proposed": "No",
   "result": "upheld",
   "final": "No"
+ },
+ "0xbb0fea4e639d5531e5f199948d56755d44a1fc76f4b24d8cade8dbd7ccf00b82:01aeb30b": {
+  "ts": 1798691988,
+  "cid": "0x01aeb30b292fac19b965ff1b873ad58999000000000000000000000000000000",
+  "slug": "nba-phi-phx-2026-12-30",
+  "question": "Spread: Suns (-10.5)",
+  "by": "0x5c8562f239ec74ddb73f61d69616ff69e943ebb5",
+  "disputer": "0x904268d31eaeefeffe756966b1bd3bece507145b",
+  "price": 0.0,
+  "proposed": "76ers",
+  "names": {
+   "0": "76ers",
+   "1": "Suns",
+   "0.5": "50-50"
+  },
+  "result": null,
+  "final": null
+ },
+ "0x76037ab410aa01e39a2f7557dd08bca62dcf4e4d7dfe024fde6d3af5324a4505:0126ecdd": {
+  "ts": 1798691997,
+  "cid": "0x0126ecdd10f3c70a137929164b9df48b0a000000000000000000000000000000",
+  "slug": "nba-phi-phx-2026-12-30",
+  "question": "Spread: Suns (-8.5)",
+  "by": "0x7f212bbd46886ea87d20400553a461a651356df2",
+  "disputer": "0x904268d31eaeefeffe756966b1bd3bece507145b",
+  "price": 0.0,
+  "proposed": "76ers",
+  "names": {
+   "0": "76ers",
+   "1": "Suns",
+   "0.5": "50-50"
+  },
+  "result": null,
+  "final": null
  }
 }

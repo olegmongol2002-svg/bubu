@@ -1,0 +1,56 @@
+{
+ "id": "8135392",
+ "condition_id": "0x01aeb30b292fac19b965ff1b873ad58999000000000000000000000000000000",
+ "question": "Spread: Suns (-10.5)",
+ "event": "76ers vs. Suns",
+ "slug": "nba-phi-phx-2026-12-30",
+ "url": "https://polymarket.com/event/nba-phi-phx-2026-12-30",
+ "category": "sports",
+ "event_tags": [
+  "sports",
+  "nba",
+  "games",
+  "basketball"
+ ],
+ "market_type": "spread",
+ "outcomes": [
+  "Suns",
+  "76ers"
+ ],
+ "rules": "In the upcoming NBA game between 76ers and Suns, originally scheduled for Wednesday, December 30, 2026 at 9:00 PM ET (as of creation of the first market related to the event):\n\nThis market will resolve to \"Suns\" if the Suns win the game by 11 or more points.\n\nOtherwise, this market will resolve to \"76ers\". If the game ends in a tie, this market will resolve to \"76ers\".\n\nIf this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand. Otherwise, the following no-result provisions apply. If the game is canceled, does not start by Friday, January 1, 2027, 11:59 PM ET, or is abandoned with no official result by that time, this market will resolve 50-50.",
+ "resolution_source": "https://www.nba.com/",
+ "event_start": "2026-12-31T02:00:00Z",
+ "event_end": "2026-12-31T04:35:10.297808Z",
+ "first_seen": 1798692049,
+ "timeline": [
+  {
+   "ts": 1798692049,
+   "status": "disputed",
+   "disputes": 1,
+   "prices": [
+    0.0005,
+    0.9995
+   ],
+   "score": "117-123"
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "DISPUTED"
+ ],
+ "max_disputes": 1,
+ "price_at_first_dispute": [
+  0.0005,
+  0.9995
+ ],
+ "final": null,
+ "tags": [],
+ "count_v": 2,
+ "comments_tried": 1798692049,
+ "dossiers": [
+  {
+   "ts": 1798692056,
+   "text": "ДОСЬЕ\nSpread: Suns (-10.5)\n76ers vs. Suns · цена 0.0005\nhttps://polymarket.com/event/nba-phi-phx-2026-12-30\n\nПРАВИЛА\n— источник: If this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand.\n— 50-50 / цена: If the game is canceled, does not start by Friday, January 1, 2027, 11:59 PM ET, or is abandoned with no official result by that time, this \n\nСТАТУС UMA\n— сейчас disputed; предложений 1, диспутов 1\n\nСОБЫТИЕ\n— закрыт: 76ers vs. Suns: O/U 211.5 → Over\n— закрыт: 76ers vs. Suns: O/U 209.5 → Over\n— закрыт: 76ers vs. Suns: O/U 207.5 → Over\n— закрыт: 76ers vs. Suns: O/U 205.5 → Over\n— закрыт: 76ers vs. Suns: O/U 203.5 → Over\n— закрыт: 76ers vs. Suns: O/U 201.5 → Over\n— открыт: 76ers vs. Suns (0.0005), статус -\n— открыт: Spread: Suns (-4.5) (0.995), статус -\n— открыт: 76ers vs. Suns: O/U 219.5 (0.9995), статус -\n— открыт: Spread: Suns (-3.5) (0.9995), статус -\n\nДЕНЬГИ ЗА СУТКИ\n— сделок за 24ч: 47\n— Suns: jzko22 878 шт по 0.443–0.443 ($389); в событии: Spread: Suns (-3.5) Suns 85 по 0.558, Spread: Suns (-6.5) 76ers 30 по 0.360, Spread: Suns (-10.5) Suns 878 по 0.443, 76ers vs. Suns 76ers 153 по 0.300\n— Suns: leaguemom 891 шт по 0.300–0.300 ($267); в событии: Spread: Suns (-12.5) Suns 480 по 0.250, Spread: Suns (-8.5) Suns 261 по 0.460\n— Suns: mafiosa 656 шт по 0.040–0.460 ($142)\n— 76ers: Crevanor 3,198 шт по 0.850–0.910 ($2,814); в событии: 76ers vs. Suns Suns 43,222 по 0.639, Spread: 76ers (-1.5) Suns 5,403 по 0.606, Spread: Suns (-10.5) 76ers 3,198 по 0.880, Spread: 76ers (-3.5) Suns 2,295 по 0.703\n— 76ers: mafiosa 3,634 шт по 0.570–0.950 ($2,268); в событии: Spread: Suns (-5.5) Suns 3,489 по 0.154, 76ers vs. Suns: O/U 239.5 Over 556 по 0.333, Spread: Suns (-1.5) Suns 530 по 0.671, Spread: 76ers (-3.5) Suns 212 по 0.904\n— 76ers: thief. 1,030 шт по 0.874–0.874 ($900)\n\nОНЧЕЙН\n— 31.12 04:39 UTC 0x5c85…ebb5 предлагал «76ers», оспорил 0x9042…145b\n— нового предложения пока нет\n— спорщик 0x9042…145b: обычный кошелёк, транзакций 28\n\nОБСУЖДЕНИЕ\n— комментариев нет (или отключены)\n\nПРОВЕРИТЬ РУКАМИ\n— открыть источник и сверить значение: https://www.nba.com/\n— Discord UMA: доводы сторон, если дело у голосования"
+  }
+ ]
+}
