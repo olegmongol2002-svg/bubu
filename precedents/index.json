@@ -7975,8 +7975,8 @@
   "tags": [],
   "first_seen": 1798654400,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Yes",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -8512,6 +8512,29 @@
   "mtype": "other",
   "tags": [],
   "first_seen": 1798707664,
+  "disputes": 1,
+  "closed": true,
+  "winner": "No",
+  "price_at_first_dispute": [
+   0.0005,
+   0.9995
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "1321572": {
+  "path": "data/precedents/cases/2026-12/1321572.json",
+  "q": "Will Perplexity AI have the highest IPO Market Cap 2026?",
+  "event": "Largest IPO by market cap in 2026?",
+  "slug": "largest-ipo-by-market-cap-in-2026-287",
+  "category": "ipo",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798719137,
   "disputes": 1,
   "closed": false,
   "winner": null,
