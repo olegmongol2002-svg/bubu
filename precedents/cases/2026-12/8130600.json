@@ -1,0 +1,168 @@
+{
+ "id": "8130600",
+ "condition_id": "0x01414d3bacf94407798b33d57e042ee500000000000000000000000000000000",
+ "question": "Akron Zips vs. Massachusetts Minutemen: O/U 150.5",
+ "event": "Akron Zips vs. Massachusetts Minutemen",
+ "slug": "cbb-akron-umass-2026-12-29",
+ "url": "https://polymarket.com/event/cbb-akron-umass-2026-12-29",
+ "category": "sports",
+ "event_tags": [
+  "sports",
+  "basketball",
+  "ncaa",
+  "games",
+  "ncaa-basketball"
+ ],
+ "market_type": "total",
+ "outcomes": [
+  "Over",
+  "Under"
+ ],
+ "rules": "In the upcoming CBB game between Akron Zips and Massachusetts Minutemen, originally scheduled for Tuesday, December 29, 2026 at 7:00 PM ET (as of creation of the first market related to the event):\n\nThis market will resolve to \"Over\" if the Akron Zips and Massachusetts Minutemen combine to score 151 or more points in this game.\n\nIf the combined total is less than 151, this market will resolve to \"Under\".\n\nThe result will be determined based on the final score including any overtime periods.\n\nIf this market's outcome was definitively determined under its rules by the listed resolution sources before abandonment, that outcome will stand. Otherwise, the following no-result provisions apply. If the game is canceled, does not start by Thursday, December 31, 2026, 11:59 PM ET, or is abandoned with no official result by that time, this market will resolve 50-50.",
+ "resolution_source": "https://www.ncaa.com/",
+ "event_start": "2026-12-30T23:00:00Z",
+ "event_end": "2026-12-30T00:00:00Z",
+ "first_seen": 1798672324,
+ "timeline": [
+  {
+   "ts": 1798672324,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.67,
+    0.33
+   ],
+   "score": "4-9"
+  },
+  {
+   "ts": 1798672520,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.595,
+    0.405
+   ],
+   "score": "6-14"
+  },
+  {
+   "ts": 1798672912,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.48,
+    0.52
+   ],
+   "score": "6-16"
+  },
+  {
+   "ts": 1798673108,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.515,
+    0.485
+   ],
+   "score": "10-20"
+  },
+  {
+   "ts": 1798673304,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.46,
+    0.54
+   ],
+   "score": "10-24"
+  },
+  {
+   "ts": 1798673499,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.415,
+    0.585
+   ],
+   "score": "12-24"
+  },
+  {
+   "ts": 1798673694,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.515,
+    0.485
+   ],
+   "score": "15-28"
+  },
+  {
+   "ts": 1798673889,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.565,
+    0.435
+   ],
+   "score": "20-31"
+  },
+  {
+   "ts": 1798674097,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.48,
+    0.52
+   ],
+   "score": "22-33"
+  },
+  {
+   "ts": 1798674293,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.58,
+    0.42
+   ],
+   "score": "30-35"
+  },
+  {
+   "ts": 1798674683,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.475,
+    0.525
+   ],
+   "score": "30-35"
+  },
+  {
+   "ts": 1798675468,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.47,
+    0.53
+   ],
+   "score": "32-36"
+  },
+  {
+   "ts": 1798675664,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.36,
+    0.64
+   ],
+   "score": "36-42"
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "CONTESTED"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": [],
+ "count_v": 2,
+ "comments_tried": 1798672324
+}

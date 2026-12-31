@@ -54,7 +54,19 @@
    "score": "000-000|0-0|Bo3"
   }
  ],
- "comments": [],
+ "comments": [
+  {
+   "ts": 1798673304,
+   "reason": "disputes=0",
+   "items": [
+    {
+     "at": "2026-12-30T19:25",
+     "name": "guo2005",
+     "body": "Do not place any bets on United21 matches; the odds on TheChampionGG shifted instantly from around 20 to 80.？？？wtf"
+    }
+   ]
+  }
+ ],
  "scanner_flags": [
   "FORFEIT"
  ],

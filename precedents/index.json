@@ -8248,5 +8248,45 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "8130604": {
+  "path": "data/precedents/cases/2026-12/8130604.json",
+  "q": "Akron Zips vs. Massachusetts Minutemen: O/U 154.5",
+  "event": "Akron Zips vs. Massachusetts Minutemen",
+  "slug": "cbb-akron-umass-2026-12-29",
+  "category": "sports",
+  "mtype": "total",
+  "tags": [],
+  "first_seen": 1798672129,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Over",
+   "Under"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8130600": {
+  "path": "data/precedents/cases/2026-12/8130600.json",
+  "q": "Akron Zips vs. Massachusetts Minutemen: O/U 150.5",
+  "event": "Akron Zips vs. Massachusetts Minutemen",
+  "slug": "cbb-akron-umass-2026-12-29",
+  "category": "sports",
+  "mtype": "total",
+  "tags": [],
+  "first_seen": 1798672324,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Over",
+   "Under"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }

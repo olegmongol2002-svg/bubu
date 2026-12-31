@@ -33,6 +33,136 @@
     0.355
    ],
    "score": null
+  },
+  {
+   "ts": 1798671917,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.605,
+    0.395
+   ],
+   "score": "4-3"
+  },
+  {
+   "ts": 1798672129,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.495,
+    0.505
+   ],
+   "score": "4-9"
+  },
+  {
+   "ts": 1798672520,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.415,
+    0.585
+   ],
+   "score": "6-14"
+  },
+  {
+   "ts": 1798672912,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.375,
+    0.625
+   ],
+   "score": "6-16"
+  },
+  {
+   "ts": 1798673108,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.32,
+    0.68
+   ],
+   "score": "10-20"
+  },
+  {
+   "ts": 1798673304,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.29,
+    0.71
+   ],
+   "score": "10-24"
+  },
+  {
+   "ts": 1798673499,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.235,
+    0.765
+   ],
+   "score": "12-24"
+  },
+  {
+   "ts": 1798673694,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.23,
+    0.77
+   ],
+   "score": "15-28"
+  },
+  {
+   "ts": 1798673889,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.18,
+    0.82
+   ],
+   "score": "20-31"
+  },
+  {
+   "ts": 1798674097,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.235,
+    0.765
+   ],
+   "score": "22-33"
+  },
+  {
+   "ts": 1798674293,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.335,
+    0.665
+   ],
+   "score": "30-35"
+  },
+  {
+   "ts": 1798675468,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.485,
+    0.515
+   ],
+   "score": "32-36"
+  },
+  {
+   "ts": 1798675664,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.375,
+    0.625
+   ],
+   "score": "36-42"
   }
  ],
  "comments": [],
@@ -44,5 +174,5 @@
  "final": null,
  "tags": [],
  "count_v": 2,
- "comments_tried": 1798653812
+ "comments_tried": 1798675468
 }
