@@ -8708,5 +8708,165 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "8109182": {
+  "path": "data/precedents/cases/2026-12/8109182.json",
+  "q": "Will the highest temperature in Chicago be between 42°F and 43°F on December 31?",
+  "event": "Highest temperature in Chicago on December 31?",
+  "slug": "highest-temperature-in-chicago-on-december-31-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798746072,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8109194": {
+  "path": "data/precedents/cases/2026-12/8109194.json",
+  "q": "Will the highest temperature in Austin be between 72°F and 73°F on December 31?",
+  "event": "Highest temperature in Austin on December 31?",
+  "slug": "highest-temperature-in-austin-on-december-31-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798746072,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8110059": {
+  "path": "data/precedents/cases/2026-12/8110059.json",
+  "q": "Will the highest temperature in Seattle be between 48°F and 49°F on December 31?",
+  "event": "Highest temperature in Seattle on December 31?",
+  "slug": "highest-temperature-in-seattle-on-december-31-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798746072,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8109193": {
+  "path": "data/precedents/cases/2026-12/8109193.json",
+  "q": "Will the highest temperature in Austin be between 70°F and 71°F on December 31?",
+  "event": "Highest temperature in Austin on December 31?",
+  "slug": "highest-temperature-in-austin-on-december-31-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798746467,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8109149": {
+  "path": "data/precedents/cases/2026-12/8109149.json",
+  "q": "Will the highest temperature in Dallas be between 66°F and 67°F on December 31?",
+  "event": "Highest temperature in Dallas on December 31?",
+  "slug": "highest-temperature-in-dallas-on-december-31-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798747422,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8109148": {
+  "path": "data/precedents/cases/2026-12/8109148.json",
+  "q": "Will the highest temperature in Dallas be between 64°F and 65°F on December 31?",
+  "event": "Highest temperature in Dallas on December 31?",
+  "slug": "highest-temperature-in-dallas-on-december-31-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798747612,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8109160": {
+  "path": "data/precedents/cases/2026-12/8109160.json",
+  "q": "Will the highest temperature in Atlanta be between 50°F and 51°F on December 31?",
+  "event": "Highest temperature in Atlanta on December 31?",
+  "slug": "highest-temperature-in-atlanta-on-december-31-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798748199,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8109141": {
+  "path": "data/precedents/cases/2026-12/8109141.json",
+  "q": "Will the highest temperature in New York City be between 46°F and 47°F on December 31?",
+  "event": "Highest temperature in NYC on December 31?",
+  "slug": "highest-temperature-in-nyc-on-december-31-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798749721,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }
