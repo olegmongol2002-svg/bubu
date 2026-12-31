@@ -539,8 +539,8 @@
   ],
   "first_seen": 1797701491,
   "disputes": 4,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": [
    0.018,
    0.982
@@ -564,8 +564,8 @@
   ],
   "first_seen": 1797701491,
   "disputes": 4,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": [
    0.0145,
    0.9855
@@ -8558,6 +8558,146 @@
   "mtype": "other",
   "tags": [],
   "first_seen": 1798727137,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8109195": {
+  "path": "data/precedents/cases/2026-12/8109195.json",
+  "q": "Will the highest temperature in Austin be between 74°F and 75°F on December 31?",
+  "event": "Highest temperature in Austin on December 31?",
+  "slug": "highest-temperature-in-austin-on-december-31-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798742206,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8110058": {
+  "path": "data/precedents/cases/2026-12/8110058.json",
+  "q": "Will the highest temperature in Seattle be between 46°F and 47°F on December 31?",
+  "event": "Highest temperature in Seattle on December 31?",
+  "slug": "highest-temperature-in-seattle-on-december-31-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798742206,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8110071": {
+  "path": "data/precedents/cases/2026-12/8110071.json",
+  "q": "Will the highest temperature in Denver be between 62°F and 63°F on December 31?",
+  "event": "Highest temperature in Denver on December 31?",
+  "slug": "highest-temperature-in-denver-on-december-31-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798742206,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8110079": {
+  "path": "data/precedents/cases/2026-12/8110079.json",
+  "q": "Will the highest temperature in Los Angeles be between 62°F and 63°F on December 31?",
+  "event": "Highest temperature in Los Angeles on December 31?",
+  "slug": "highest-temperature-in-los-angeles-on-december-31-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798742206,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8110092": {
+  "path": "data/precedents/cases/2026-12/8110092.json",
+  "q": "Will the highest temperature in San Francisco be between 56°F and 57°F on December 31?",
+  "event": "Highest temperature in San Francisco on December 31?",
+  "slug": "highest-temperature-in-san-francisco-on-december-31-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798742206,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8109173": {
+  "path": "data/precedents/cases/2026-12/8109173.json",
+  "q": "Will the highest temperature in Miami be between 72°F and 73°F on December 31?",
+  "event": "Highest temperature in Miami on December 31?",
+  "slug": "highest-temperature-in-miami-on-december-31-2026",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798742425,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "6070880": {
+  "path": "data/precedents/cases/2026-12/6070880.json",
+  "q": "Will the 30-year Treasury yield hit 5.60% before 2027?",
+  "event": "How high will 30-year Treasury yield go before 2027?",
+  "slug": "how-high-will-30-year-treasury-yield-go-before-2027",
+  "category": "economy",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798744926,
   "disputes": 0,
   "closed": false,
   "winner": null,
