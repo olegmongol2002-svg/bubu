@@ -9981,5 +9981,125 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "8136678": {
+  "path": "data/precedents/cases/2027-01/8136678.json",
+  "q": "Will the highest temperature in Dallas be between 78°F and 79°F on January 1?",
+  "event": "Highest temperature in Dallas on January 1?",
+  "slug": "highest-temperature-in-dallas-on-january-1-2027",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798829236,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8136665": {
+  "path": "data/precedents/cases/2027-01/8136665.json",
+  "q": "Will the highest temperature in New York City be between 44°F and 45°F on January 1?",
+  "event": "Highest temperature in NYC on January 1?",
+  "slug": "highest-temperature-in-nyc-on-january-1-2027",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798830232,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8136686": {
+  "path": "data/precedents/cases/2027-01/8136686.json",
+  "q": "Will the highest temperature in Atlanta be between 54°F and 55°F on January 1?",
+  "event": "Highest temperature in Atlanta on January 1?",
+  "slug": "highest-temperature-in-atlanta-on-january-1-2027",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798830814,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8135106": {
+  "path": "data/precedents/cases/2027-01/8135106.json",
+  "q": "Will the lowest temperature in Paris be 3°C on January 1?",
+  "event": "Lowest temperature in Paris on January 1?",
+  "slug": "lowest-temperature-in-paris-on-january-1-2027",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798831202,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8137679": {
+  "path": "data/precedents/cases/2027-01/8137679.json",
+  "q": "Will the highest temperature in Denver be between 60°F and 61°F on January 1?",
+  "event": "Highest temperature in Denver on January 1?",
+  "slug": "highest-temperature-in-denver-on-january-1-2027",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798831202,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8137680": {
+  "path": "data/precedents/cases/2027-01/8137680.json",
+  "q": "Will the highest temperature in Denver be between 62°F and 63°F on January 1?",
+  "event": "Highest temperature in Denver on January 1?",
+  "slug": "highest-temperature-in-denver-on-january-1-2027",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798832974,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }
