@@ -905,8 +905,8 @@
   ],
   "first_seen": 1797701491,
   "disputes": 11,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": [
    0.062,
    0.938
@@ -9609,6 +9609,28 @@
   "mtype": "other",
   "tags": [],
   "first_seen": 1798801334,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "5324613": {
+  "path": "data/precedents/cases/2027-01/5324613.json",
+  "q": "Friedrich Merz out as Chancellor of Germany before June 30, 2027?",
+  "event": "Friedrich Merz out as Chancellor of Germany by...?",
+  "slug": "friedrich-merz-out-as-chancellor-of-germany-before-2027",
+  "category": "politics",
+  "mtype": "other",
+  "tags": [
+   "appearance"
+  ],
+  "first_seen": 1798804098,
   "disputes": 0,
   "closed": false,
   "winner": null,
