@@ -8975,5 +8975,27 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "8158708": {
+  "path": "data/precedents/cases/2027-01/8158708.json",
+  "q": "De'Andre Hunter: Points O/U 12.5",
+  "event": "Nets vs. Kings",
+  "slug": "nba-bkn-sac-2026-12-31",
+  "category": "sports",
+  "mtype": "total",
+  "tags": [
+   "last_open_market"
+  ],
+  "first_seen": 1798771704,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }

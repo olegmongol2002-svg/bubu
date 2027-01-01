@@ -1,0 +1,55 @@
+{
+ "id": "8158708",
+ "condition_id": "0x01c319c0bf6df8dfec850011df9fdcf77a000000000000000000000000000000",
+ "question": "De'Andre Hunter: Points O/U 12.5",
+ "event": "Nets vs. Kings",
+ "slug": "nba-bkn-sac-2026-12-31",
+ "url": "https://polymarket.com/event/nba-bkn-sac-2026-12-31",
+ "category": "sports",
+ "event_tags": [
+  "sports",
+  "nba",
+  "games",
+  "basketball"
+ ],
+ "market_type": "total",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "This market refers to the NBA game between Nets and Kings, originally scheduled for Thursday, December 31, 2026 at 6:00 PM ET (as of creation of the first market related to the event).\n\nThis market will resolve to \"Yes\" if De'Andre Hunter records more than 12.5 points in this game. This market will resolve to \"No\" if De'Andre Hunter records 12.5 points or fewer. Points are counted only if credited to De'Andre Hunter in the official NBA.com box score at the conclusion of the game, or in the official NBA.com box score at the time resolution is triggered under the accelerated resolution terms. If De'Andre Hunter's point total according to the official NBA.com box score is within 3 points of 12.5, points are instead counted only if credited in the official NBA game book available 15 minutes after the game concludes, or in the official NBA.com box score 15 minutes after the game concludes if no official game book is available at that time.\n\nOvertime is included if played.\n\nIf De'Andre Hunter does not take the court for any amount of playing time in this game, this market will resolve to the last fair market price.\n\nAccelerated resolution: This market may resolve to \"Yes\" before the game has concluded once De'Andre Hunter has recorded more than 15.5 points according to the official NBA.com box score. The count shown at the time resolution is triggered will be used; stat corrections made after resolution is triggered will not be accounted for. This market may only resolve to \"No\" once the game has concluded.\n\nIf the game is canceled, delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, or is abandoned and not resumed within 48 hours of the originally scheduled date and time, this market will resolve to the last fair market price, unless this market's outcome could already be unconditionally determined based on play already completed.\n\nIf the game begins but is not completed within 48 hours of the originally scheduled date and time and this market's outcome can be unconditionally determined based on play already completed, this market will resolve accordingly; otherwise this market will resolve to the last fair market price, even if an official result is declared. An outcome triggered under the accelerated resolution terms above counts as already determined at the time play ended.\n\nThe primary resolution source for this market will be official information from the NBA, including the official NBA.com box score and the official NBA game book, used as described above. A consensus of credible reporting may also be used.\n\nRecognizable abbreviations, alternate or erroneous spellings, sponsor names, regional identifiers, and minor formatting differences in a team's or player's name will not affect resolution, provided the intended team or player can be clearly and uniquely identified as a participant in the listed fixture or competition. If a listed name has no reasonable connection to any participant, or could reasonably refer to more than one participant such that the intended team or player cannot be determined, this market will resolve as it would if the listed fixture had been canceled entirely; a listed participant who cannot be identified does not count as inactive or absent.",
+ "resolution_source": "https://www.nba.com/",
+ "event_start": "2026-12-31T23:00:00Z",
+ "event_end": "2027-01-01T01:23:50.660426Z",
+ "first_seen": 1798771704,
+ "timeline": [
+  {
+   "ts": 1798771704,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.545,
+    0.455
+   ],
+   "score": "129-105"
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "LAST_OPEN"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": [
+  "last_open_market"
+ ],
+ "count_v": 2,
+ "comments_tried": 1798771704,
+ "dossiers": [
+  {
+   "ts": 1798771707,
+   "text": "ДОСЬЕ\nDe'Andre Hunter: Points O/U 12.5\nNets vs. Kings · цена 0.545\nhttps://polymarket.com/event/nba-bkn-sac-2026-12-31\n\nПРАВИЛА\n— источник: If De'Andre Hunter's point total according to the official NBA.com box score is within 3 points of 12.5, points are instead counted only if credited in the official NBA game book available 15 minutes after the game concludes, or in the official NBA.com box sco\n— момент: Points are counted only if credited to De'Andre Hunter in the official NBA.com box score at the conclusion of the game, or in the official NBA.com box score at the time resolution is triggered under the accelerated resolution terms.\n— 50-50 / цена: If De'Andre Hunter does not take the court for any amount of playing time in this game, this market will resolve to the last fair market pri / If the game begins but is not completed within 48 hours of the originally scheduled date and time and this market's o\n— ошибки: The count shown at the time resolution is triggered will be used; stat corrections made after resolution is triggered will not be accounted for.\n\nСТАТУС UMA\n— сейчас -; предложений 0, диспутов 0\n\nСОБЫТИЕ\n— закрыт: Nets vs. Kings → Nets\n— закрыт: Spread: Nets (-3.5) → Nets\n— закрыт: Nets vs. Kings: O/U 224.5 → Over\n— закрыт: Spread: Nets (-4.5) → Nets\n— закрыт: Nets vs. Kings: O/U 222.5 → Over\n— закрыт: Spread: Nets (-2.5) → Nets\n— открыт: Nets 1H Team Total: O/U 59.5 (0.9995), статус -\n— открыт: Nets vs. Kings: Team to Score First (0.5), статус -\n— открыт: Nets vs. Kings: Odd/Even Score (0.002), статус -\n— открыт: Nets vs. Kings: Overtime? (0.0025), статус -\n\nДЕНЬГИ ЗА СУТКИ\n— сделок за 24ч: 19\n— Yes: 0x7dF9e9fa 234 шт по 0.115–0.420 ($79); в событии: De'Andre Hunter: Rebounds O/U 4.5 Yes 750 по 0.111, De'Andre Hunter: Points O/U 12.5 Yes 454 по 0.203\n— No: Nick0x 500 шт по 0.980–0.980 ($490); в событии: De'Andre Hunter: Points O/U 12.5 No 500 по 0.980, De'Andre Hunter: Rebounds O/U 4.5 No 8 по 0.980\n— No: betabot 365 шт по 0.947–0.947 ($346); в событии: De'Andre Hunter: Rebounds O/U 4.5 No 494 по 0.960, De'Andre Hunter: Points O/U 12.5 No 365 по 0.947\n— No: mosknfi 319 шт по 0.940–0.940 ($300)\n\nОБСУЖДЕНИЕ\n— комментариев нет (или отключены)\n\nПРЕЦЕДЕНТЫ\n— China Open, Qualification: Jiaqi Wang vs Zhuoxuan  · China Open, Qualification: Jiaqi Wang vs Zhuo → 50-50 (диспутов 3)\n— Spurs vs. Hornets · Grant Williams: Rebounds O/U 1.5 → 0.75/0.25 (без диспутов)\n— Rockets vs. Lakers · Amen Thompson: Points O/U 14.5 → No (диспутов 1)\n\nПРОВЕРИТЬ РУКАМИ\n— открыть источник и сверить значение: https://www.nba.com/\n— Discord UMA: доводы сторон, если дело у голосования"
+  }
+ ]
+}
