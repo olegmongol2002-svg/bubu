@@ -42,6 +42,26 @@
     0.445
    ],
    "score": "129-105"
+  },
+  {
+   "ts": 1798807074,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.51,
+    0.49
+   ],
+   "score": "129-105"
+  },
+  {
+   "ts": 1798807270,
+   "status": "proposed",
+   "disputes": 0,
+   "prices": [
+    0.555,
+    0.445
+   ],
+   "score": "129-105"
   }
  ],
  "comments": [],

@@ -154,6 +154,112 @@
      "body": "SHUT UP BITCH"
     }
    ]
+  },
+  {
+   "ts": 1798810032,
+   "reason": "close",
+   "items": [
+    {
+     "at": "2026-05-11T15:05",
+     "name": "Mosurt6",
+     "body": "trump, choose good"
+    },
+    {
+     "at": "2026-01-09T14:56",
+     "name": "LorraineIvan",
+     "body": "Even if a bill drops in August, it probably won't kick in until the 2027 tax year."
+    },
+    {
+     "at": "2025-11-25T15:06",
+     "name": "0xaddF37D8DE9d236a811231ED2472",
+     "body": "private one link"
+    },
+    {
+     "at": "2025-11-25T15:06",
+     "name": "0xaddF37D8DE9d236a811231ED2472",
+     "body": "ty g"
+    },
+    {
+     "at": "2025-11-24T22:06",
+     "name": "0x9A635e54141F8288A06Ecf5Fd673",
+     "body": "what’s the private one called"
+    },
+    {
+     "at": "2025-11-24T21:57",
+     "name": "0xA6CfD21B709E0718bD21581d0932",
+     "body": "media won't let you question it because they own it"
+    },
+    {
+     "at": "2025-11-24T21:57",
+     "name": "0x0AA8C5476973c936E4a8F34096b7",
+     "body": "blast those scheming yarmulke wearing rats"
+    },
+    {
+     "at": "2025-11-24T21:47",
+     "name": "0xaA2f4A2d522753909Fb6E4c719ad",
+     "body": "does anyone have a new dashboard pls"
+    },
+    {
+     "at": "2025-11-24T21:47",
+     "name": "0xaA2f4A2d522753909Fb6E4c719ad",
+     "body": "thanks"
+    },
+    {
+     "at": "2025-11-24T21:31",
+     "name": "0x5bB502396345f690C88e87cBeC48",
+     "body": "dashboard?? any updated one?"
+    },
+    {
+     "at": "2025-11-24T21:31",
+     "name": "0x5bB502396345f690C88e87cBeC48",
+     "body": "u real"
+    },
+    {
+     "at": "2025-11-24T19:44",
+     "name": "0x34645f8742112d231a4b74515d20",
+     "body": "yo whos update proc"
+    },
+    {
+     "at": "2025-11-24T19:44",
+     "name": "0x233CAa2BDCbf7E74fB4527c8939c",
+     "body": "ye its that pornhu​​b​​​.​​c​o​​m​​ guy"
+    },
+    {
+     "at": "2025-11-15T16:31",
+     "name": "0xF2653602Cc5b94c002cB75109005",
+     "body": "Update Proc is a bose Z S p"
+    },
+    {
+     "at": "2025-11-15T16:29",
+     "name": "0x093A39820d8D8A0557D2A1a2BDF9",
+     "body": "Update Proc is a bose e r S"
+    },
+    {
+     "at": "2025-11-15T16:26",
+     "name": "0xbb1969eF1aAda3Ab0940612B2Ef6",
+     "body": "UpdateProc is a bose"
+    },
+    {
+     "at": "2025-11-15T15:57",
+     "name": "0xd665612DDAab0D1450569F6754a1",
+     "body": "i swear this will moon"
+    },
+    {
+     "at": "2025-11-15T15:28",
+     "name": "0x74267311679bC90bA01739132463",
+     "body": "hi"
+    },
+    {
+     "at": "2025-05-30T05:06",
+     "name": "GenaTheBondKilIer",
+     "body": "That would be so stupid, like eliminate it for everything or nothing. If someone invest in the real economy and he gets out with benefits this person needs to pay taxes, but if some retarded invest in the latest crypto scam and somehow he gets out in time, he doens't need to pay them? NOT FAIR FUCK CRYPTOTARDS"
+    },
+    {
+     "at": "2025-07-21T19:14",
+     "name": "GenaTheBondKilIer",
+     "body": "SHUT UP BITCH"
+    }
+   ]
   }
  ],
  "scanner_flags": [
@@ -164,7 +270,23 @@
   0.0045,
   0.9955
  ],
- "final": null,
+ "final": {
+  "winner": "No",
+  "prices": [
+   0.0,
+   1.0
+  ],
+  "closed_time": "2027-01-01 13:24:10.812033+00",
+  "resolved_by": "0x65070BE91477460D8A7AeEb94ef92fe056C2f2A7",
+  "auto": true,
+  "disputes": 1,
+  "dvm": false,
+  "hours_end_to_close": 8.4,
+  "last_open_prices": [
+   0.002,
+   0.998
+  ]
+ },
  "tags": [],
  "count_v": 2,
  "dossiers": [
@@ -172,5 +294,6 @@
    "ts": 1798779788,
    "text": "ДОСЬЕ\nTrump eliminates capital gains tax on crypto before 2027?\nTrump eliminates capital gains tax on crypto by ___? · цена 0.002\nhttps://polymarket.com/event/trump-eliminates-capital-gains-tax-on-crypto-in-2025\n\nПРАВИЛА\n— источник: The primary resolution source for this market will be official information from the US federal government, however a consensus of credible reporting will also be used.\n\nСТАТУС UMA\n— сейчас disputed; предложений 1, диспутов 1; залог $500, награда $5\n\nСОБЫТИЕ\n— закрыт: Trump eliminates capital gains tax on crypto in 2025? → No\n\nДЕНЬГИ ЗА СУТКИ\n— сделок за 24ч нет\n\nОНЧЕЙН\n— диспутов через адаптер за 3 дн. не найдено (ранние могли быть раньше окна)\n\nОБСУЖДЕНИЕ\n— 05-11T15:05 Mosurt6: trump, choose good\n— 01-09T14:56 LorraineIvan: Even if a bill drops in August, it probably won't kick in until the 2027 tax year.\n— 11-25T15:06 0xaddF37D8DE9d23: private one link\n— 11-25T15:06 0xaddF37D8DE9d23: ty g\n— 11-24T22:06 0x9A635e54141F82: what’s the private one called\n\nПРОВЕРИТЬ РУКАМИ\n— Discord UMA: доводы сторон, если дело у голосования"
   }
- ]
+ ],
+ "checked": 1798810032
 }
