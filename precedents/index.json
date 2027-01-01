@@ -10121,5 +10121,150 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "8037388": {
+  "path": "data/precedents/cases/2027-01/8037388.json",
+  "q": "Will Swindon Town FC vs. Crawley Town FC end in a draw?",
+  "event": "Swindon Town FC vs. Crawley Town FC",
+  "slug": "el2-swi-cra-2027-01-01",
+  "category": "sports",
+  "mtype": "moneyline",
+  "tags": [],
+  "first_seen": 1798837305,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8037414": {
+  "path": "data/precedents/cases/2027-01/8037414.json",
+  "q": "Will Colchester United FC win on 2027-01-01?",
+  "event": "Colchester United FC vs. Rotherham United FC",
+  "slug": "el2-col-rot-2027-01-01",
+  "category": "sports",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798837305,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8087889": {
+  "path": "data/precedents/cases/2027-01/8087889.json",
+  "q": "Miguel Díaz-Canel out as leader of Cuba by January 31, 2027?",
+  "event": "Miguel Díaz-Canel out as leader of Cuba by...?",
+  "slug": "miguel-daz-canel-out-as-leader-of-cuba-by-june-30",
+  "category": "politics",
+  "mtype": "other",
+  "tags": [
+   "appearance",
+   "by_date"
+  ],
+  "first_seen": 1798837499,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7895648": {
+  "path": "data/precedents/cases/2027-01/7895648.json",
+  "q": "Drake Bulldogs vs. Murray State Racers",
+  "event": "Drake Bulldogs vs. Murray State Racers",
+  "slug": "cbb-drake-murst-2027-01-01",
+  "category": "sports",
+  "mtype": "moneyline",
+  "tags": [],
+  "first_seen": 1798837692,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Drake Bulldogs",
+   "Murray State Racers"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8137701": {
+  "path": "data/precedents/cases/2027-01/8137701.json",
+  "q": "Will the highest temperature in San Francisco be between 54°F and 55°F on January 1?",
+  "event": "Highest temperature in San Francisco on January 1?",
+  "slug": "highest-temperature-in-san-francisco-on-january-1-2027",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798838659,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "5994302": {
+  "path": "data/precedents/cases/2027-01/5994302.json",
+  "q": "Will Ukraine agree to cede territory to Russia by December 31, 2027?",
+  "event": "Will Ukraine agree to cede territory to Russia by...?",
+  "slug": "will-ukraine-agree-to-cede-territory-to-russia-before-2027",
+  "category": "politics",
+  "mtype": "other",
+  "tags": [
+   "by_date"
+  ],
+  "first_seen": 1798839264,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8012895": {
+  "path": "data/precedents/cases/2027-01/8012895.json",
+  "q": "Will MrBeast's next video get between 45 and 50 million views on day 1?",
+  "event": "# of views of next MrBeast video on day 1?",
+  "slug": "of-views-of-next-mrbeast-video-on-day-1-20261223",
+  "category": "views",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798840426,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }

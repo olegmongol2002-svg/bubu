@@ -1,0 +1,62 @@
+{
+ "id": "8087889",
+ "condition_id": "0x4780145bd8b579906f94c4e06cc40229bfdfb20761b332d32602b9bf018f18ff",
+ "question": "Miguel Díaz-Canel out as leader of Cuba by January 31, 2027?",
+ "event": "Miguel Díaz-Canel out as leader of Cuba by...?",
+ "slug": "miguel-daz-canel-out-as-leader-of-cuba-by-june-30",
+ "url": "https://polymarket.com/event/miguel-daz-canel-out-as-leader-of-cuba-by-june-30",
+ "category": "politics",
+ "event_tags": [
+  "cuba",
+  "politics",
+  "venezuela",
+  "geopolitics",
+  "trump"
+ ],
+ "market_type": "other",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "This market will resolve to “Yes” if Miguel Díaz-Canel ceases to be President of Cuba for any period of time between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to “No”.\n\nAn announcement of Miguel Díaz-Canel's resignation/removal before this market's end date will immediately resolve this market to \"Yes\", regardless of when the announced resignation/removal goes into effect.\n\nIf the specified individual is detained, effectively removed from the specified position, or otherwise permanently prevented from fulfilling the duties of the specified position within this market’s timeframe, it will qualify for a “Yes” resolution.\n\nThe resolution source for this market will be official information from Miguel Díaz-Canel and the government of Cuba; however, a consensus of credible reporting may also be used.",
+ "resolution_source": "",
+ "event_start": null,
+ "event_end": "2027-01-01T04:59:00Z",
+ "first_seen": 1798837499,
+ "timeline": [
+  {
+   "ts": 1798837499,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.185,
+    0.815
+   ],
+   "score": null
+  }
+ ],
+ "comments": [
+  {
+   "ts": 1798837499,
+   "reason": "disputes=0",
+   "items": [
+    {
+     "at": "2027-01-01T18:15",
+     "name": "lateswinglewis",
+     "body": "anyone see that reuters piece on us intel not finding the missiles trump cited? march just dropped nine cents across polysimplr hard to push a leader out when your own pretext wobbles"
+    }
+   ]
+  }
+ ],
+ "scanner_flags": [
+  "CONTESTED"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": [
+  "appearance",
+  "by_date"
+ ],
+ "count_v": 2
+}

@@ -1,0 +1,168 @@
+{
+ "id": "7895648",
+ "condition_id": "0x013b70dfb748e3df086e696aa12da09a6e000000000000000000000000000000",
+ "question": "Drake Bulldogs vs. Murray State Racers",
+ "event": "Drake Bulldogs vs. Murray State Racers",
+ "slug": "cbb-drake-murst-2027-01-01",
+ "url": "https://polymarket.com/event/cbb-drake-murst-2027-01-01",
+ "category": "sports",
+ "event_tags": [
+  "sports",
+  "basketball",
+  "ncaa",
+  "games",
+  "ncaa-basketball"
+ ],
+ "market_type": "moneyline",
+ "outcomes": [
+  "Drake Bulldogs",
+  "Murray State Racers"
+ ],
+ "rules": "This market refers to the men's college basketball game between Drake Bulldogs and Murray State Racers, originally scheduled for Friday, January 1, 2027 at 12:00 AM ET (as of creation of the first market related to the event).\n\nThis market will resolve to \"Drake Bulldogs\" if Drake Bulldogs wins the game.\n\nThis market will resolve to \"Murray State Racers\" if Murray State Racers wins the game.\n\nOvertime is included if played.\n\nIf the game ends in a tie and is officially recorded as a tie with no further play, this market will resolve 50-50.\n\nIf the game is canceled, delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, or is abandoned and not resumed within 48 hours of the originally scheduled date and time, this market will resolve to the last fair market price, unless an official result has been declared.\n\nIf the game begins but is not completed within 48 hours of the originally scheduled date and time and an official result is declared, this market will resolve to the official winner of the game; otherwise this market will resolve to the last fair market price.\n\nThe primary resolution source for this market will be the first official box score published by the NCAA or the participating schools after the game. Stat corrections made after that box score is published will not be accounted for. A consensus of credible reporting may also be used.\n\nRecognizable abbreviations, alternate or erroneous spellings, sponsor names, regional identifiers, and minor formatting differences in a team's or player's name will not affect resolution, provided the intended team or player can be clearly and uniquely identified as a participant in the listed fixture or competition. If a listed name has no reasonable connection to any participant, or could reasonably refer to more than one participant such that the intended team or player cannot be determined, this market will resolve as it would if the listed fixture had been canceled entirely; a listed participant who cannot be identified does not count as inactive or absent.",
+ "resolution_source": "https://www.ncaa.com/",
+ "event_start": "2027-01-01T21:00:00Z",
+ "event_end": "2027-01-01T05:00:00Z",
+ "first_seen": 1798837692,
+ "timeline": [
+  {
+   "ts": 1798837692,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.105,
+    0.895
+   ],
+   "score": "3-3"
+  },
+  {
+   "ts": 1798837886,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.055,
+    0.945
+   ],
+   "score": "5-10"
+  },
+  {
+   "ts": 1798838080,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.055,
+    0.945
+   ],
+   "score": "9-13"
+  },
+  {
+   "ts": 1798838273,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.075,
+    0.925
+   ],
+   "score": "11-13"
+  },
+  {
+   "ts": 1798838465,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.065,
+    0.935
+   ],
+   "score": "13-16"
+  },
+  {
+   "ts": 1798838659,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.055,
+    0.945
+   ],
+   "score": "15-19"
+  },
+  {
+   "ts": 1798838852,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.125,
+    0.875
+   ],
+   "score": "19-19"
+  },
+  {
+   "ts": 1798839264,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.125,
+    0.875
+   ],
+   "score": "24-25"
+  },
+  {
+   "ts": 1798839458,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.085,
+    0.915
+   ],
+   "score": "29-29"
+  },
+  {
+   "ts": 1798839846,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.125,
+    0.875
+   ],
+   "score": "40-36"
+  },
+  {
+   "ts": 1798840039,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.155,
+    0.845
+   ],
+   "score": "42-39"
+  },
+  {
+   "ts": 1798840232,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.135,
+    0.865
+   ],
+   "score": "42-41"
+  },
+  {
+   "ts": 1798840619,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.125,
+    0.875
+   ],
+   "score": "40-41"
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "CONTESTED"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": [],
+ "count_v": 2,
+ "comments_tried": 1798837692
+}
