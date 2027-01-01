@@ -786,8 +786,8 @@
   ],
   "first_seen": 1797701491,
   "disputes": 8,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": [
    0.1805,
    0.8195
@@ -8599,8 +8599,8 @@
   "tags": [],
   "first_seen": 1798742206,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -8619,8 +8619,8 @@
   "tags": [],
   "first_seen": 1798742206,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -8639,8 +8639,8 @@
   "tags": [],
   "first_seen": 1798742206,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -9152,8 +9152,8 @@
   ],
   "first_seen": 1798782391,
   "disputes": 8,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": [
    0.0005,
    0.9995
@@ -9230,6 +9230,131 @@
   "price_at_first_dispute": [
    0.125,
    0.875
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "1106055": {
+  "path": "data/precedents/cases/2027-01/1106055.json",
+  "q": "Over $200M raised on Coinbase in 2026?",
+  "event": "How much will Coinbase token sales raise in 2026?",
+  "slug": "how-much-will-coinbase-token-sales-raise-in-2026",
+  "category": "crypto",
+  "mtype": "other",
+  "tags": [
+   "by_date"
+  ],
+  "first_seen": 1798794941,
+  "disputes": 1,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.0005,
+   0.9995
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "1106056": {
+  "path": "data/precedents/cases/2027-01/1106056.json",
+  "q": "Over $400M raised on Coinbase in 2026?",
+  "event": "How much will Coinbase token sales raise in 2026?",
+  "slug": "how-much-will-coinbase-token-sales-raise-in-2026",
+  "category": "crypto",
+  "mtype": "other",
+  "tags": [
+   "by_date"
+  ],
+  "first_seen": 1798794941,
+  "disputes": 1,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.0225,
+   0.9775
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "1106057": {
+  "path": "data/precedents/cases/2027-01/1106057.json",
+  "q": "Over $600M raised on Coinbase in 2026?",
+  "event": "How much will Coinbase token sales raise in 2026?",
+  "slug": "how-much-will-coinbase-token-sales-raise-in-2026",
+  "category": "crypto",
+  "mtype": "other",
+  "tags": [
+   "by_date"
+  ],
+  "first_seen": 1798794941,
+  "disputes": 1,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.0145,
+   0.9855
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "1106058": {
+  "path": "data/precedents/cases/2027-01/1106058.json",
+  "q": "Over $800M raised on Coinbase in 2026?",
+  "event": "How much will Coinbase token sales raise in 2026?",
+  "slug": "how-much-will-coinbase-token-sales-raise-in-2026",
+  "category": "crypto",
+  "mtype": "other",
+  "tags": [
+   "by_date"
+  ],
+  "first_seen": 1798794941,
+  "disputes": 1,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.0005,
+   0.9995
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "1106059": {
+  "path": "data/precedents/cases/2027-01/1106059.json",
+  "q": "Over $1B raised on Coinbase in 2026?",
+  "event": "How much will Coinbase token sales raise in 2026?",
+  "slug": "how-much-will-coinbase-token-sales-raise-in-2026",
+  "category": "crypto",
+  "mtype": "other",
+  "tags": [
+   "by_date"
+  ],
+  "first_seen": 1798794941,
+  "disputes": 1,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.0055,
+   0.9945
   ],
   "outcomes": [
    "Yes",

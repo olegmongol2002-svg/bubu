@@ -1,0 +1,83 @@
+{
+ "id": "1106055",
+ "condition_id": "0xfc76ba149eb344e53b06707b5a4b89ab9df6de1263a6f5ecfa7f1a6722526e89",
+ "question": "Over $200M raised on Coinbase in 2026?",
+ "event": "How much will Coinbase token sales raise in 2026?",
+ "slug": "how-much-will-coinbase-token-sales-raise-in-2026",
+ "url": "https://polymarket.com/event/how-much-will-coinbase-token-sales-raise-in-2026",
+ "category": "crypto",
+ "event_tags": [
+  "crypto",
+  "token-sales",
+  "public-sales",
+  "coinbase"
+ ],
+ "market_type": "other",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "This market will resolve to “Yes” if the total amount raised by Coinbase token sales in 2026 exceeds the number specified in the title. Otherwise, it will resolve to “No.”\n\nThe resolution source will be official information published by Coinbase, the respective Coinbase token sale pages, or official communications from projects raising on Coinbase.",
+ "resolution_source": "",
+ "event_start": null,
+ "event_end": "2027-01-01T05:00:00Z",
+ "first_seen": 1798794941,
+ "timeline": [
+  {
+   "ts": 1798794941,
+   "status": "disputed",
+   "disputes": 1,
+   "prices": [
+    0.0005,
+    0.9995
+   ],
+   "score": null
+  }
+ ],
+ "comments": [
+  {
+   "ts": 1798794941,
+   "reason": "disputes=1",
+   "items": [
+    {
+     "at": "2026-08-27T17:55",
+     "name": "Noah.Robinson",
+     "body": "where is drop guys?"
+    },
+    {
+     "at": "2026-02-09T01:07",
+     "name": "0xLoneStar",
+     "body": "Outside of a Base token launch (which is a real risk) I don't think the sum of their raises even sniffs $200mm after what the market has done recently"
+    },
+    {
+     "at": "2026-02-11T08:02",
+     "name": "acutebear",
+     "body": "Parking money for an entie year though"
+    },
+    {
+     "at": "2026-02-14T04:46",
+     "name": "0xLoneStar",
+     "body": "at 10% odds I'm happy to do that"
+    },
+    {
+     "at": "2026-01-05T18:43",
+     "name": "Garcio",
+     "body": "The numbers will be big, but don't expect the 'Wild West' ICO days. Coinbase is enforcing a two-tier system: high-liquidity, institutional-backed 'Grade A' sales for the big players and a more restricted sandbox for everyone else. By the end of 2026"
+    }
+   ]
+  }
+ ],
+ "scanner_flags": [
+  "DISPUTED"
+ ],
+ "max_disputes": 1,
+ "price_at_first_dispute": [
+  0.0005,
+  0.9995
+ ],
+ "final": null,
+ "tags": [
+  "by_date"
+ ],
+ "count_v": 2
+}
