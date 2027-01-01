@@ -1,0 +1,60 @@
+{
+ "id": "1833504",
+ "condition_id": "0xc5c6b04f17dd3844b3abc609d0a9bcbf2f0fc377122ff73244695cf6966cca03",
+ "question": "Will Taylor Swift release \"Taylor Swift (Taylor's Version)\" in 2026?",
+ "event": "Will Taylor Swift release \"Taylor Swift (Taylor's Version)\" in 2026?",
+ "slug": "will-taylor-swift-release-taylor-swift-taylors-version-in-2026",
+ "url": "https://polymarket.com/event/will-taylor-swift-release-taylor-swift-taylors-version-in-2026",
+ "category": "celebrities",
+ "event_tags": [
+  "celebrities",
+  "taylor-swift",
+  "music",
+  "pop-culture"
+ ],
+ "market_type": "other",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "This market will resolve to \"Yes\" if Taylor Swift releases a re-recorded version of her debut album \"Taylor Swift\" by December 31, 2026, 11:59PM PT (Los Angeles time). Otherwise, this market will resolve to \"No\".\n\nOfficially released means that a newly released album is officially available for download or streaming (not including live events) by the resolution date.\n\nA qualifying album must either have some form of the designation \"Taylor's Version\" in the title or be acknowledged by Taylor Swift as a re-recording of the relevant album. \"Taylor's Version\" re-recordings of albums other than the album titled \"Taylor Swift\" will not qualify this market towards a \"Yes\" resolution.\n\nThe resolution source will be any official streaming or download site, e.g. Apple Music or Spotify.",
+ "resolution_source": "",
+ "event_start": null,
+ "event_end": "2027-01-01T07:59:00Z",
+ "first_seen": 1798782391,
+ "timeline": [
+  {
+   "ts": 1798782391,
+   "status": "disputed",
+   "disputes": 1,
+   "prices": [
+    0.0005,
+    0.9995
+   ],
+   "score": null
+  },
+  {
+   "ts": 1798782876,
+   "status": "disputed",
+   "disputes": 8,
+   "prices": [
+    0.0005,
+    0.9995
+   ],
+   "score": null
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [],
+ "max_disputes": 8,
+ "price_at_first_dispute": [
+  0.0005,
+  0.9995
+ ],
+ "final": null,
+ "tags": [
+  "by_date"
+ ],
+ "count_v": 2,
+ "comments_tried": 1798782876
+}

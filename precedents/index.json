@@ -9139,5 +9139,30 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "1833504": {
+  "path": "data/precedents/cases/2027-01/1833504.json",
+  "q": "Will Taylor Swift release \"Taylor Swift (Taylor's Version)\" in 2026?",
+  "event": "Will Taylor Swift release \"Taylor Swift (Taylor's Version)\" in 2026?",
+  "slug": "will-taylor-swift-release-taylor-swift-taylors-version-in-2026",
+  "category": "celebrities",
+  "mtype": "other",
+  "tags": [
+   "by_date"
+  ],
+  "first_seen": 1798782391,
+  "disputes": 8,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.0005,
+   0.9995
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }
