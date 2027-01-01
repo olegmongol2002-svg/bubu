@@ -8427,8 +8427,8 @@
   "tags": [],
   "first_seen": 1798692049,
   "disputes": 1,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "76ers",
   "price_at_first_dispute": [
    0.0005,
    0.9995
@@ -8450,8 +8450,8 @@
   "tags": [],
   "first_seen": 1798692049,
   "disputes": 1,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "76ers",
   "price_at_first_dispute": [
    0.0005,
    0.9995
@@ -8901,8 +8901,8 @@
   ],
   "first_seen": 1798753961,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "0.75/0.25",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -8947,6 +8947,28 @@
    0.68,
    0.32
   ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8044461": {
+  "path": "data/precedents/cases/2027-01/8044461.json",
+  "q": "Will South Korea ETF (EWY) hit (LOW) $122 Week of December 28 2026?",
+  "event": "What will South Korea ETF (EWY) hit Week of December 28 2026?",
+  "slug": "will-ewy-hit-week-of-december-28-2026",
+  "category": "finance",
+  "mtype": "other",
+  "tags": [
+   "last_open_market"
+  ],
+  "first_seen": 1798764020,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
    "No"

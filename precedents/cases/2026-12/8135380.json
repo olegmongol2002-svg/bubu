@@ -32,6 +32,36 @@
     0.9995
    ],
    "score": "117-123"
+  },
+  {
+   "ts": 1798763822,
+   "status": "proposed",
+   "disputes": 1,
+   "prices": [
+    0.0005,
+    0.9995
+   ],
+   "score": "117-123"
+  },
+  {
+   "ts": 1798764783,
+   "status": "resolved",
+   "disputes": 1,
+   "prices": [
+    0.0005,
+    0.9995
+   ],
+   "score": "117-123"
+  },
+  {
+   "ts": 1798765166,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.0,
+    1.0
+   ],
+   "score": "117-123"
   }
  ],
  "comments": [],
@@ -43,8 +73,24 @@
   0.0005,
   0.9995
  ],
- "final": null,
+ "final": {
+  "winner": "76ers",
+  "prices": [
+   0.0,
+   1.0
+  ],
+  "closed_time": "2027-01-01 00:57:33.726744+00",
+  "resolved_by": "0x0A0a0A0A8B00C51b7D810501b03F230028C04a87",
+  "auto": true,
+  "disputes": 1,
+  "dvm": false,
+  "hours_end_to_close": 20.4,
+  "last_open_prices": [
+   0.0,
+   1.0
+  ]
+ },
  "tags": [],
  "count_v": 2,
- "comments_tried": 1798742206
+ "comments_tried": 1798765166
 }

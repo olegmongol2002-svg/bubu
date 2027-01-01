@@ -1,0 +1,59 @@
+{
+ "id": "8044461",
+ "condition_id": "0x0170d77896b76914d85732e3b4c50bb9ef000000000000000000000000000000",
+ "question": "Will South Korea ETF (EWY) hit (LOW) $122 Week of December 28 2026?",
+ "event": "What will South Korea ETF (EWY) hit Week of December 28 2026?",
+ "slug": "will-ewy-hit-week-of-december-28-2026",
+ "url": "https://polymarket.com/event/will-ewy-hit-week-of-december-28-2026",
+ "category": "finance",
+ "event_tags": [
+  "finance",
+  "weekly",
+  "hit-price",
+  "hide-from-new",
+  "finance-updown",
+  "pyth-finance",
+  "stocks",
+  "equities"
+ ],
+ "market_type": "other",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "This market will resolve to \"Yes\" if, at any point after market creation and during the week of December 28 2026, any 1-minute candle for South Korea ETF (EWY) has a final \"High\" or \"Low\" price equal to or beyond (above for ↑ High Prices, below for ↓ Low Prices) the listed price. Otherwise, this market will resolve to \"No\".\n\nOnly prices achieved during the regular trading hours of the primary exchange on which the listed security trades (typically 9:30 AM – 4:00 PM ET) will be considered. Prices occurring during pre-market or after-hours trading will not qualify.\n\nPrices will be used exactly as published by Pyth, without rounding.\n\nIn the event of a stock split, reverse stock split, or similar corporate action affecting the listed company during the listed time frame, this market will resolve based on split-adjusted prices as displayed on Pyth.\n\nThe target price will be adjusted proportionally to reflect any stock splits. Resolution will be based on the historical price data as shown on Pyth after any adjustments have been applied.\n\nThe resolution source for this market is Pyth — specifically, the South Korea ETF (EWY) \"High\" and \"Low\" prices available at https://pythdata.app/explore/Equity.US.EWY%2FUSD, with the chart settings configured for 1-minute candles.\n\nHistorical 1-minute candles may be accessed by appending a Unix timestamp (seconds) to the Pyth chart URL using the \"t=\" parameter. Any timestamp within the listed market time frame may be used to view the relevant candle data (e.g., https://pythdata.app/explore/Equity.US.EWY%2FUSD?t=1773432000)\n\nIf the relevant Pyth data is unavailable due to a system outage, data failure, or other technical disruption that prevents verification of the required 1-minute candle data, the official daily high/low price published by the primary exchange on which the listed security trades will be used to determine whether the listed price was reached during the applicable trading session.",
+ "resolution_source": "https://pythdata.app/explore/Equity.US.EWY%2FUSD",
+ "event_start": "2026-12-25T23:02:17.165Z",
+ "event_end": "2026-12-31T21:00:00Z",
+ "first_seen": 1798764020,
+ "timeline": [
+  {
+   "ts": 1798764020,
+   "status": "proposed",
+   "disputes": 0,
+   "prices": [
+    0.3495,
+    0.6505
+   ],
+   "score": null
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "LAST_OPEN"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": [
+  "last_open_market"
+ ],
+ "count_v": 2,
+ "comments_tried": 1798764020,
+ "dossiers": [
+  {
+   "ts": 1798764023,
+   "text": "ДОСЬЕ\nWill South Korea ETF (EWY) hit (LOW) $122 Week of December 28 2026?\nWhat will South Korea ETF (EWY) hit Week of December 28 2026? · цена 0.3495\nhttps://polymarket.com/event/will-ewy-hit-week-of-december-28-2026\n\nПРАВИЛА\n— источник: The resolution source for this market is Pyth — specifically, the South Korea ETF (EWY) \"High\" and \"Low\" prices available at https://pythdata.app/explore/Equity.US.EWY%2FUSD, with the chart settings configured for 1-minute candles.\n\nСТАТУС UMA\n— сейчас proposed; предложений 1, диспутов 0\n\nСОБЫТИЕ\n— закрыт: Will South Korea ETF (EWY) hit (HIGH) $133 Week of December 28 2026? → No\n— закрыт: Will South Korea ETF (EWY) hit (HIGH) $132 Week of December 28 2026? → No\n— закрыт: Will South Korea ETF (EWY) hit (HIGH) $131 Week of December 28 2026? → No\n— закрыт: Will South Korea ETF (EWY) hit (HIGH) $130 Week of December 28 2026? → No\n— закрыт: Will South Korea ETF (EWY) hit (HIGH) $129 Week of December 28 2026? → No\n— закрыт: Will South Korea ETF (EWY) hit (HIGH) $128 Week of December 28 2026? → No\n\nДЕНЬГИ ЗА СУТКИ\n— сделок за 24ч: 33\n— No: 0x9eF5c4A7d6069B2DFC28 1,785 шт по 0.990–0.990 ($1,767); в событии: South Korea ETF (EWY) hit (LOW) $122 Wee No 1,785 по 0.990\n— No: PippiTrader 1,786 шт по 0.550–0.790 ($1,264)\n— No: heyguys01 100 шт по 0.658–0.658 ($66)\n\nОБСУЖДЕНИЕ\n— комментариев нет (или отключены)\n\nПРЕЦЕДЕНТЫ\n— China Open, Qualification: Jiaqi Wang vs Zhuoxuan  · China Open, Qualification: Jiaqi Wang vs Zhuo → 50-50 (диспутов 3)\n— LoL: KaBuM! Ilha das Lendas vs Golden Lions (BO5)  · LoL: KaBuM! Ilha das Lendas vs Golden Lions - → 50-50 (диспутов 2)\n— Counter-Strike: EXODIA vs Yawara Esports (BO3) - E · Counter-Strike: EXODIA vs Yawara Esports (BO3 → 50-50 (диспутов 2)\n\nПРОВЕРИТЬ РУКАМИ\n— открыть источник и сверить значение: https://pythdata.app/explore/Equity.US.EWY%2FUSD\n— Discord UMA: доводы сторон, если дело у голосования"
+  }
+ ]
+}
