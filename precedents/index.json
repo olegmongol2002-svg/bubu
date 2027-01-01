@@ -10052,8 +10052,8 @@
   "tags": [],
   "first_seen": 1798831202,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -10276,6 +10276,115 @@
   "mtype": "other",
   "tags": [],
   "first_seen": 1798841015,
+  "disputes": 1,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.3445,
+   0.6555
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8163668": {
+  "path": "data/precedents/cases/2027-01/8163668.json",
+  "q": "Will Apple purchase CXMT memory chips by March 31, 2027?",
+  "event": "Will Apple purchase CXMT memory chips by...?",
+  "slug": "will-apple-purchase-memory-cxmt-chips-in-2026-20260630171913147",
+  "category": "tech",
+  "mtype": "other",
+  "tags": [
+   "by_date"
+  ],
+  "first_seen": 1798843229,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8180161": {
+  "path": "data/precedents/cases/2027-01/8180161.json",
+  "q": "Drake Bulldogs vs. Murray State Racers: O/U 156.5",
+  "event": "Drake Bulldogs vs. Murray State Racers",
+  "slug": "cbb-drake-murst-2027-01-01",
+  "category": "sports",
+  "mtype": "total",
+  "tags": [],
+  "first_seen": 1798844276,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Over",
+   "Under"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8135091": {
+  "path": "data/precedents/cases/2027-01/8135091.json",
+  "q": "Will the lowest temperature in London be 1°C on January 1?",
+  "event": "Lowest temperature in London on January 1?",
+  "slug": "lowest-temperature-in-london-on-january-1-2027",
+  "category": "weather",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798844878,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8145072": {
+  "path": "data/precedents/cases/2027-01/8145072.json",
+  "q": "Thierno Barry: Anytime Goalscorer",
+  "event": "Leeds United FC vs. Everton FC - Player Props",
+  "slug": "epl-lee-eve-2027-01-01-player-props",
+  "category": "sports",
+  "mtype": "other",
+  "tags": [
+   "last_open_market"
+  ],
+  "first_seen": 1798845512,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "5994300": {
+  "path": "data/precedents/cases/2027-01/5994300.json",
+  "q": "Ukraine recognizes Russian sovereignty over its territory by December 31, 2027?",
+  "event": "Ukraine recognizes Russian sovereignty over its territory by...?",
+  "slug": "ukraine-recognizes-russian-sovereignty-over-ukrainian-territory-in-2025",
+  "category": "politics",
+  "mtype": "other",
+  "tags": [
+   "by_date"
+  ],
+  "first_seen": 1798846312,
   "disputes": 0,
   "closed": false,
   "winner": null,

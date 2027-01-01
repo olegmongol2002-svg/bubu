@@ -1,0 +1,56 @@
+{
+ "id": "8145072",
+ "condition_id": "0x010724e022a27523792674d383f47ad8b9000000000000000000000000000000",
+ "question": "Thierno Barry: Anytime Goalscorer",
+ "event": "Leeds United FC vs. Everton FC - Player Props",
+ "slug": "epl-lee-eve-2027-01-01-player-props",
+ "url": "https://polymarket.com/event/epl-lee-eve-2027-01-01-player-props",
+ "category": "sports",
+ "event_tags": [
+  "sports",
+  "games",
+  "soccer",
+  "premier-league",
+  "EPL"
+ ],
+ "market_type": "other",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "In the upcoming Premier League match between Leeds United FC and Everton FC, originally scheduled for Friday, January 1, 2027 at 3:00 PM ET (as of creation of the first market related to the event): This market will resolve to \"Yes\" if Thierno Barry is credited with a goal in the official match statistics, or on the official live match centre at the time resolution is triggered under the accelerated resolution terms. Otherwise, this market will resolve to \"No\". Extra time is included if played. Penalty shootouts are not included if played. Own goals do not count. If Thierno Barry does not start the match, this market will resolve to the last fair market price. Accelerated resolution: This market may resolve to \"Yes\" before the match has concluded once Thierno Barry has been credited with 2 or more goals on the official Premier League live match centre (https://www.premierleague.com/) and the most recent of those goals has stood past the next kick-off. The goal credit shown on the live match centre at the time resolution is triggered will be used; goals later re-credited to another player or ruled own goals, including changes made by a goal accreditation panel, will not be accounted for. This market may only resolve to \"No\" once the match has concluded. An outcome triggered under the accelerated resolution terms above counts as unconditionally determined under its rules, and the no-result provisions below do not apply to it. If this market's outcome was unconditionally determined under its rules by the listed resolution sources before play stopped, that outcome will stand. Otherwise, the following no-result provisions apply. If the match is canceled, delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, or is abandoned and not resumed within 48 hours of the originally scheduled date and time, this market will resolve to the last fair market price. Recognizable abbreviations, alternate or erroneous spellings, sponsor names, regional identifiers, and minor formatting differences in a team's or player's name will not affect resolution, provided the intended team or player can be clearly and uniquely identified as a participant in the listed fixture or competition. If a listed name has no reasonable connection to any participant, or could reasonably refer to more than one participant such that the intended team or player cannot be determined, this market will resolve as it would if the listed fixture had been canceled entirely; a listed participant who cannot be identified does not count as inactive or absent. The primary resolution source for this market will be official match information from Premier League (https://www.premierleague.com/), including its live match centre during the match. If the governing body or event organizers have not published final statistics within two hours of the event's conclusion, data from Flashscore may be used; if Flashscore data is unavailable, data from Sofascore may be used; if neither is available, a consensus of credible reporting may be used. Revisions to official final scores or statistics made after resolution is triggered will not be accounted for in determining the outcome. If no acceptable data is available within 24 hours of the event's conclusion, this market will resolve to the last fair market price, unless resolution was already triggered under the accelerated resolution terms above.",
+ "resolution_source": "https://www.premierleague.com/",
+ "event_start": "2027-01-01T20:00:00Z",
+ "event_end": "2027-01-01T21:56:25.60664Z",
+ "first_seen": 1798845512,
+ "timeline": [
+  {
+   "ts": 1798845512,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.26,
+    0.74
+   ],
+   "score": "3-1"
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "LAST_OPEN"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": [
+  "last_open_market"
+ ],
+ "count_v": 2,
+ "comments_tried": 1798845512,
+ "dossiers": [
+  {
+   "ts": 1798845516,
+   "text": "ДОСЬЕ\nThierno Barry: Anytime Goalscorer\nLeeds United FC vs. Everton FC - Player Props · цена 0.26\nhttps://polymarket.com/event/epl-lee-eve-2027-01-01-player-props\n\nПРАВИЛА\n— источник: If this market's outcome was unconditionally determined under its rules by the listed resolution sources before play stopped, that outcome will stand.\n— момент: In the upcoming Premier League match between Leeds United FC and Everton FC, originally scheduled for Friday, January 1, 2027 at 3:00 PM ET (as of creation of the first market related to the event): This market will resolve to \"Yes\" if Thierno Barry is credite\n— 50-50 / цена: If Thierno Barry does not start the match, this market will resolve to the last fair market price. / If no acceptable data is available within 24 hours of the event's conclusion, this market will resolve to the last fair market price, unless\n— ошибки: Revisions to official final scores or statistics made after resolution is triggered will not be accounted for in determining the outcome.\n\nСТАТУС UMA\n— сейчас -; предложений 0, диспутов 0\n\nСОБЫТИЕ\n— закрыт: Dominic Calvert-Lewin: Anytime Goalscorer → Yes\n— закрыт: Kiernan Dewsbury Hall: Anytime Goalscorer → No\n— закрыт: Dominic Calvert-Lewin: 2+ goals → No\n— закрыт: Dominic Calvert-Lewin: 3+ goals → No\n— закрыт: Kiernan Dewsbury Hall: 2+ goals → No\n— закрыт: Kiernan Dewsbury Hall: 3+ goals → No\n— открыт: Thierno Barry: 2+ goals (0.135), статус -\n— открыт: Thierno Barry: 3+ goals (0.017), статус -\n— открыт: Carlos Alcaraz: Anytime Goalscorer (0.505), статус -\n\nДЕНЬГИ ЗА СУТКИ\n— сделок за 24ч: 53\n— Yes: 44314evj5on5 211 шт по 0.350–0.860 ($85); в событии: Thierno Barry: Anytime Goalscorer Yes 169 по 0.399\n— No: KYS-Substantial-Servic 5,572 шт по 0.775–0.790 ($4,394); в событии: Thierno Barry: Anytime Goalscorer No 5,572 по 0.789\n— No: TENETINO 548 шт по 0.760–0.789 ($429); в событии: Thierno Barry: Anytime Goalscorer No 872 по 0.781\n\nОБСУЖДЕНИЕ\n— комментариев нет (или отключены)\n\nПРЕЦЕДЕНТЫ\n— China Open, Qualification: Jiaqi Wang vs Zhuoxuan  · China Open, Qualification: Jiaqi Wang vs Zhuo → 50-50 (диспутов 3)\n— Ravens vs. Bengals - Player Props · Mitch Tinsley: Anytime Touchdown → 0.06/0.94 (диспутов 1)\n— Manchester United FC vs. Sunderland AFC - Player P · Matheus Cunha: Anytime Goalscorer → 0.3/0.7 (без диспутов)\n\nПРОВЕРИТЬ РУКАМИ\n— открыть источник и сверить значение: https://www.premierleague.com/\n— Discord UMA: доводы сторон, если дело у голосования"
+  }
+ ]
+}

@@ -31,6 +31,56 @@
     0.896
    ],
    "score": null
+  },
+  {
+   "ts": 1798843229,
+   "status": "disputed",
+   "disputes": 1,
+   "prices": [
+    0.3445,
+    0.6555
+   ],
+   "score": null
+  },
+  {
+   "ts": 1798844276,
+   "status": "proposed",
+   "disputes": 1,
+   "prices": [
+    0.4245,
+    0.5755
+   ],
+   "score": null
+  },
+  {
+   "ts": 1798844479,
+   "status": "proposed",
+   "disputes": 1,
+   "prices": [
+    0.5575,
+    0.4425
+   ],
+   "score": null
+  },
+  {
+   "ts": 1798846114,
+   "status": "proposed",
+   "disputes": 1,
+   "prices": [
+    0.7155,
+    0.2845
+   ],
+   "score": null
+  },
+  {
+   "ts": 1798847141,
+   "status": "proposed",
+   "disputes": 1,
+   "prices": [
+    0.8215,
+    0.1785
+   ],
+   "score": null
   }
  ],
  "comments": [
@@ -74,14 +124,90 @@
      "body": "$POLY, of course :)"
     }
    ]
+  },
+  {
+   "ts": 1798843229,
+   "reason": "disputes=1",
+   "items": [
+    {
+     "at": "2027-01-01T22:30",
+     "name": "Hot-Skull",
+     "body": "well time to resolve yes"
+    },
+    {
+     "at": "2027-01-01T22:03",
+     "name": "Alphax",
+     "body": "be a man and dispute me scammer"
+    },
+    {
+     "at": "2027-01-01T22:21",
+     "name": "mtuoncfds",
+     "body": "Good luck."
+    },
+    {
+     "at": "2027-01-01T22:28",
+     "name": "ruenzori",
+     "body": "It's actively and publicly transferable and tradable. Good luck"
+    },
+    {
+     "at": "2027-01-01T20:50",
+     "name": "mtuoncfds",
+     "body": "There's one that meets the criteria FINDEXY."
+    },
+    {
+     "at": "2027-01-01T22:06",
+     "name": "Alphax",
+     "body": "good luck"
+    },
+    {
+     "at": "2027-01-01T22:22",
+     "name": "mtuoncfds",
+     "body": "It's actively and publicly transferable and tradable."
+    },
+    {
+     "at": "2026-04-25T18:19",
+     "name": "Wordsmith",
+     "body": "poly obviously"
+    },
+    {
+     "at": "2026-01-22T15:30",
+     "name": "Arb4arb4",
+     "body": "$poly"
+    },
+    {
+     "at": "2026-01-14T06:06",
+     "name": "0x5a36880e0Eb04BDD81bf95611EB9",
+     "body": "POLY is"
+    },
+    {
+     "at": "2026-01-14T06:06",
+     "name": "0x5a36880e0Eb04BDD81bf95611EB9",
+     "body": "$POLY will be 50B"
+    },
+    {
+     "at": "2026-01-06T10:44",
+     "name": "Wojtek",
+     "body": "$POLY, of course :)"
+    }
+   ]
   }
  ],
  "scanner_flags": [
-  "CONTESTED"
+  "CONTESTED",
+  "DISPUTED"
  ],
- "max_disputes": 0,
- "price_at_first_dispute": null,
+ "max_disputes": 1,
+ "price_at_first_dispute": [
+  0.3445,
+  0.6555
+ ],
  "final": null,
  "tags": [],
- "count_v": 2
+ "count_v": 2,
+ "dossiers": [
+  {
+   "ts": 1798843286,
+   "text": "ДОСЬЕ\nWill a coin launched in 2026 end the year above $20B FDV?\nWill a coin launched in 2026 end the year above $20B FDV? · цена 0.3445\nhttps://polymarket.com/event/will-a-coin-launched-in-2026-end-the-year-above-20b-fdv-398\n\nПРАВИЛА\n— источник: https://www.coingecko.com/en/coins/hyperliquid/historical_data\n\nСТАТУС UMA\n— сейчас disputed; предложений 1, диспутов 1; залог $500, награда $5\n\nДЕНЬГИ ЗА СУТКИ\n— сделок за 24ч: 383\n— Yes: Rex416 2,092 шт по 0.170–0.170 ($355); в событии: a coin launched in 2026 end the year abo Yes 2,092 по 0.170\n— Yes: spiffyvulture7793 1,032 шт по 0.088–0.277 ($251); в событии: a coin launched in 2026 end the year abo Yes 1,032 по 0.243\n— Yes: 0xd33d…8489 390 шт по 0.277–0.278 ($108)\n— No: m44 4,521 шт по 0.951–0.994 ($4,489); в событии: a coin launched in 2026 end the year abo No 5,379 по 0.993\n— No: sloppycat3287 3,416 шт по 0.995–0.995 ($3,399); в событии: a coin launched in 2026 end the year abo No 3,416 по 0.995\n— No: fancyseal4246 3,416 шт по 0.994–0.994 ($3,396)\n\nОНЧЕЙН\n— 01.01 22:22 UTC диспут: предлагал 0xe2a8…66d4 (цена 0), оспорил PaddyAlpha (0x9ad0…bf3d)\n— спорщик 0x9ad0…bf3d: контракт, транзакций 1; пополняли долларами всего: 0x1037…a0fe $50\n\nОБСУЖДЕНИЕ\n— 01-01T22:30 Hot-Skull: well time to resolve yes\n— 01-01T22:03 Alphax: be a man and dispute me scammer\n— 01-01T22:21 mtuoncfds: Good luck.\n— 01-01T22:28 ruenzori: It's actively and publicly transferable and tradable. Good luck\n— 01-01T20:50 mtuoncfds: There's one that meets the criteria FINDEXY.\n\nПРОВЕРИТЬ РУКАМИ\n— открыть источник и сверить значение: https://www.coingecko.com/en/coins/hyperliquid/historical_data\n— Discord UMA: доводы сторон, если дело у голосования"
+  }
+ ]
 }

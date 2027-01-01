@@ -74,6 +74,76 @@
     0.17
    ],
    "score": null
+  },
+  {
+   "ts": 1798843229,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.51,
+    0.49
+   ],
+   "score": null
+  },
+  {
+   "ts": 1798843484,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.41,
+    0.59
+   ],
+   "score": null
+  },
+  {
+   "ts": 1798844479,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.615,
+    0.385
+   ],
+   "score": null
+  },
+  {
+   "ts": 1798844878,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.505,
+    0.495
+   ],
+   "score": null
+  },
+  {
+   "ts": 1798846312,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.395,
+    0.605
+   ],
+   "score": null
+  },
+  {
+   "ts": 1798846908,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.155,
+    0.845
+   ],
+   "score": null
+  },
+  {
+   "ts": 1798847141,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.055,
+    0.945
+   ],
+   "score": null
   }
  ],
  "comments": [],

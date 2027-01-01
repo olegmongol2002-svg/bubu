@@ -1,0 +1,50 @@
+{
+ "id": "8163668",
+ "condition_id": "0x4982664ddf5aea5b55f77913a6a4574ecd671f4c0464556e5a8bf749564399de",
+ "question": "Will Apple purchase CXMT memory chips by March 31, 2027?",
+ "event": "Will Apple purchase CXMT memory chips by...?",
+ "slug": "will-apple-purchase-memory-cxmt-chips-in-2026-20260630171913147",
+ "url": "https://polymarket.com/event/will-apple-purchase-memory-cxmt-chips-in-2026-20260630171913147",
+ "category": "tech",
+ "event_tags": [
+  "tech",
+  "apple",
+  "china",
+  "trade-war",
+  "apple-event"
+ ],
+ "market_type": "other",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "According to the Financial Times, Apple has sought U.S. government approval to purchase memory chips from ChangXin Memory Technologies (CXMT). You can read more about that here: https://www.ft.com/content/d72a25e2-7bde-4aa9-bd8d-0c4f3d6cb2cb?syn-25a6b1a6=1.\n\nThis market will resolve to \"Yes\" if Apple or an official representative of the company announces that it will use, purchase, or source memory chips from CXMT by March 31, 2027 ET. Otherwise, this market will resolve to \"No\".\n\nA qualifying announcement made within this market’s timeframe will suffice for a \"Yes\" resolution regardless of whether or when CXMT subsequently supplies Apple.\n\nThis market will also resolve to \"Yes\" if it is otherwise confirmed that Apple purchased, agreed to purchase, entered into a supply agreement for, or began sourcing any products or components from CXMT by March 31, 2027, 11:59 PM ET.\n\nThe primary resolution source for this market will be official information from Apple and/or its official representative; however, a consensus of credible reporting will also be used.",
+ "resolution_source": "https://www.ft.com/content/d72a25e2-7bde-4aa9-bd8d-0c4f3d6cb2cb?syn-25a6b1a6=1",
+ "event_start": null,
+ "event_end": "2027-01-01T04:59:00Z",
+ "first_seen": 1798843229,
+ "timeline": [
+  {
+   "ts": 1798843229,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.115,
+    0.885
+   ],
+   "score": null
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "CONTESTED"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": [
+  "by_date"
+ ],
+ "count_v": 2,
+ "comments_tried": 1798843229
+}

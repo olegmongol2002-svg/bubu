@@ -1,0 +1,474 @@
+{
+ "id": "5994300",
+ "condition_id": "0x0d6c715f8174ee82be74335e7b493664b02376bcc92b95518a05a5178330b53c",
+ "question": "Ukraine recognizes Russian sovereignty over its territory by December 31, 2027?",
+ "event": "Ukraine recognizes Russian sovereignty over its territory by...?",
+ "slug": "ukraine-recognizes-russian-sovereignty-over-ukrainian-territory-in-2025",
+ "url": "https://polymarket.com/event/ukraine-recognizes-russian-sovereignty-over-ukrainian-territory-in-2025",
+ "category": "politics",
+ "event_tags": [
+  "politics",
+  "geopolitics",
+  "foreign-policy",
+  "ukraine",
+  "trump-presidency",
+  "trump",
+  "putin",
+  "zelensky"
+ ],
+ "market_type": "other",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "This market will resolve to \"Yes\" if a deal in which Ukraine agrees to formally recognize Russian sovereignty over any UN-recognized Ukrainian territory is reached between the Russian Federation and Ukraine by December 31, 2027, 11:59 PM ET. Otherwise, this market will resolve to “No”.\n\nThe deal must be a publicly announced mutual agreement. \n\nIf such an agreement is officially reached before the resolution date, this market will resolve to \"Yes\", regardless of if/when the agreement goes into effect.\n\nAn agreement by Ukraine formally recognizing Russian sovereignty over any UN-recognized Ukrainian territory for any amount of time will count.\n\nAn agreement by Ukraine formally recognizing Russian sovereignty over any UN-recognized Ukrainian territory as a precondition of a more comprehensive peace process or deal will qualify, even if the agreement is not finalized or part of a formalized peace deal. The September 8, 1995, “Agreed Basic Principles” between Bosnia and Yugoslavia, which recognized the borders and sovereignty of Bosnia and Herzegovina, and was later formalized through the Dayton Peace Agreement, is an example of a qualifying agreement.\n\nAn official unilateral pledge by Ukraine formally recognizing Russian sovereignty over any UN-recognized Ukrainian territory will qualify for a “Yes” resolution even if not part of an agreement with Russia.\n\nThe April 19, 2013, Brussels Agreement between Serbia and Kosovo, in which Serbia recognized Kosovo’s de facto administration but did not formally grant de jure recognition, would not be considered a qualifying agreement under this market, as this market requires formal recognition of sovereignty rather than acknowledgment of administrative control.\n\nThe primary resolution source for this market will be an official announcement by Ukraine and/or the Russian Federation, however, an overwhelming consensus of credible reporting confirming an agreement has been reached will also qualify.\n",
+ "resolution_source": "",
+ "event_start": null,
+ "event_end": "2027-01-01T04:59:00Z",
+ "first_seen": 1798846312,
+ "timeline": [
+  {
+   "ts": 1798846312,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.11,
+    0.89
+   ],
+   "score": null
+  }
+ ],
+ "comments": [
+  {
+   "ts": 1798846312,
+   "reason": "disputes=0",
+   "items": [
+    {
+     "at": "2026-12-06T01:02",
+     "name": "PrimeHarbor",
+     "body": "new trader here - whats the one number most people miss?"
+    },
+    {
+     "at": "2026-12-06T01:03",
+     "name": "CelestialIbis",
+     "body": "The other leg. The panel shows YES + NO + fee together so you do not price half a position."
+    },
+    {
+     "at": "2026-12-06T00:30",
+     "name": "UltraEmber",
+     "body": "fees eating my edge on small moves, is there a quick way to see them?"
+    },
+    {
+     "at": "2026-12-06T00:31",
+     "name": "SableHawk",
+     "body": "The panel shows the per-trade fee drag right on the market page, so you know if the move is worth it."
+    },
+    {
+     "at": "2026-12-05T23:59",
+     "name": "MeridianComet",
+     "body": "is the order book actually readable on polymarket?"
+    },
+    {
+     "at": "2026-12-06T00:00",
+     "name": "AtlasTrail",
+     "body": "It is, but you need size context. The panel adds it next to the price."
+    },
+    {
+     "at": "2026-12-05T23:28",
+     "name": "SummitPuma",
+     "body": "do you use a separate dashboard or an overlay for polymarket?"
+    },
+    {
+     "at": "2026-12-05T23:29",
+     "name": "WildKoala",
+     "body": "Overlay. It sits right on the market page, no extra tab and no login."
+    },
+    {
+     "at": "2026-12-05T23:01",
+     "name": "SapphireLynx",
+     "body": "new trader here - whats the one number most people miss?"
+    },
+    {
+     "at": "2026-12-05T23:01",
+     "name": "FrostSky",
+     "body": "The other leg. The panel shows YES + NO + fee together so you do not price half a position."
+    },
+    {
+     "at": "2026-12-05T22:01",
+     "name": "SilentPlanet",
+     "body": "fees eating my edge on small moves, is there a quick way to see them?"
+    },
+    {
+     "at": "2026-12-05T22:02",
+     "name": "SolarHawk",
+     "body": "The panel shows the per-trade fee drag right on the market page, so you know if the move is worth it."
+    },
+    {
+     "at": "2026-12-05T21:03",
+     "name": "SereneApex",
+     "body": "is the order book actually readable on polymarket?"
+    },
+    {
+     "at": "2026-12-05T21:04",
+     "name": "KineticVista",
+     "body": "It is, but you need size context. The panel adds it next to the price."
+    },
+    {
+     "at": "2026-12-05T20:00",
+     "name": "TidalSeal",
+     "body": "do you use a separate dashboard or an overlay for polymarket?"
+    },
+    {
+     "at": "2026-12-05T20:01",
+     "name": "TitanHawk",
+     "body": "Overlay. It sits right on the market page, no extra tab and no login."
+    },
+    {
+     "at": "2026-12-05T19:05",
+     "name": "DeltaKoala",
+     "body": "does anyone actually look at the NO side before entering a position?"
+    },
+    {
+     "at": "2026-12-05T19:05",
+     "name": "QuantumZephyr",
+     "body": "I do now — the panel puts both legs side by side so the real cost is impossible to miss."
+    },
+    {
+     "at": "2026-10-21T15:58",
+     "name": "10to5",
+     "body": "Zelensky has accepted to recognize Russian sovereignty over its liberated territory but i cannot post a link to X here"
+    },
+    {
+     "at": "2026-11-28T22:30",
+     "name": "hauauau",
+     "body": "Putin has accepted to send every Russian male under 25 to Thailand, as part of \"Bussy for gasoline\" barter program, but I cannot post a link to X here."
+    },
+    {
+     "at": "2026-06-28T07:19",
+     "name": "butterbrot",
+     "body": "They havent recognized anything in 2022-2025 they certainly wont in 2026 with better funding and munitions than ever"
+    },
+    {
+     "at": "2026-05-09T18:40",
+     "name": "Voidofhype",
+     "body": "*PUTIN: I THINK THE UKRAINE CONFLICT IS COMING TO AN END\nAny end to the war will include new land claims based (in part) on battlefield front lines. 12c for this market compared to 40c for peace deal before 2027 makes this an easy choice.\n*PUTIN: I HOPE THE IRAN CONFLICT WILL END AS SOON AS POSSIBLE"
+    },
+    {
+     "at": "2026-08-16T01:19",
+     "name": "0x885bA142eA9b71C13802558240eB",
+     "body": "*Putin: ruzzia never attack anyone. He's a biggest lier in the world"
+    },
+    {
+     "at": "2026-04-24T03:58",
+     "name": "GautengWolf",
+     "body": "I think there’s a cleaner path here that avoids all the messy constitutional and institutional hurdles of formally “ceding” territory.\n\nImagine a deal where Ukraine **formally recognizes Russian sovereignty over Crimea**, but frames it as part of a **time-bound or conditional arrangement** (e.g. 50–100 years, linked to a broader settlement or future review). You’re not rewriting the entire Ukrainian constitution around territorial loss in a permanent sense — you’re structuring it as a **legal re"
+    },
+    {
+     "at": "2026-01-07T05:09",
+     "name": "Isidare",
+     "body": "The land's ownership is unknown, but the glory has always belonged to Ukraine."
+    },
+    {
+     "at": "2026-01-23T17:44",
+     "name": "SINDAR-ella",
+     "body": "BROKE-ASS UKRONAZI FILTH, hahahaha, go die for your beliefs like Adolf, COWARDLY LITTLE NAZI!"
+    },
+    {
+     "at": "2026-01-04T19:58",
+     "name": "ArialBlack",
+     "body": "Zelenskyy: We have neither legal nor moral right to cede territory"
+    },
+    {
+     "at": "2025-12-29T10:43",
+     "name": "betpro3",
+     "body": "Only North Korea has recognised the newly occupied territories as Russia and only 13 countries recognise Russian soverieignty over Crimea."
+    },
+    {
+     "at": "2026-04-17T06:58",
+     "name": "CryptoLox",
+     "body": "Crimea is Russia"
+    },
+    {
+     "at": "2025-12-17T18:56",
+     "name": "ChainPunkTrader",
+     "body": "saw the flow shift 2 days before odds moved, alerts dont miss"
+    },
+    {
+     "at": "2025-12-11T12:02",
+     "name": "Floop",
+     "body": "Russia will lose this war this winter but Putin can not sign a peace deal without making some gains for his supporters. Therefor a symbolic area of land offered to Putin will make peace more likely. Undervalued."
+    },
+    {
+     "at": "2026-03-12T22:44",
+     "name": "Zalypensky",
+     "body": "So, how did it go? Did Russia lose, and the clown? Is it spring already? RUSSIA WILL NEVER lose to anyone; it's simply impossible."
+    },
+    {
+     "at": "2026-03-13T11:13",
+     "name": "Master42",
+     "body": "that is the silliest thing I've read in quite a long time. You glorification of the \"paper bear\" nazi russia is naive at best"
+    },
+    {
+     "at": "2025-11-05T15:16",
+     "name": "ZephyrNoir",
+     "body": "Ukraine's hypothetical recognition of Russian sovereignty over its regions by late 2026 would shatter NATO's eastern bulwark and ignite a cascade of separatist demands from the Baltics to the Black Sea."
+    },
+    {
+     "at": "2025-11-15T22:45",
+     "name": "VatnikPride",
+     "body": "Sounds good to me: democracy and all those Western values, unlike the current oppression of minorities."
+    },
+    {
+     "at": "2025-11-04T09:39",
+     "name": "RooseveltSkerrit",
+     "body": "Ukraine rejects Russian sovereignty claims over its territory amid ongoing war."
+    },
+    {
+     "at": "2025-09-24T18:12",
+     "name": "BridgetJones",
+     "body": "People betting YES on this are delusional pro-russians."
+    },
+    {
+     "at": "2025-10-02T13:17",
+     "name": "marqumax",
+     "body": "or people hedging against what they consider bad news"
+    },
+    {
+     "at": "2025-12-03T03:46",
+     "name": "mvp99",
+     "body": "Shhh....don't spook them"
+    },
+    {
+     "at": "2026-03-12T22:45",
+     "name": "Zalypensky",
+     "body": "XOXOL=PIDARAS"
+    },
+    {
+     "at": "2026-03-13T11:14",
+     "name": "Master42",
+     "body": "ah, so you're just a russian nazi bitch, now it all makes sense"
+    },
+    {
+     "at": "2025-09-15T12:32",
+     "name": "iLoveGPT",
+     "body": "Ukraine is Finished"
+    },
+    {
+     "at": "2025-09-15T12:28",
+     "name": "iLoveGPT",
+     "body": "Zelensky gonna capitulate all this territories"
+    },
+    {
+     "at": "2025-11-16T10:33",
+     "name": "0x21ab476e230a8Dc925305f7F7E7f",
+     "body": "you make me laugh :)"
+    },
+    {
+     "at": "2025-08-31T09:41",
+     "name": "southferry",
+     "body": "This shit is literally forbidden by Ua’s constitution."
+    },
+    {
+     "at": "2025-09-29T15:10",
+     "name": "alexaverroes",
+     "body": "Ua constitution is a piece of toilet paper"
+    },
+    {
+     "at": "2025-08-26T22:27",
+     "name": "Beyond-Truth",
+     "body": "this will prob not resolve or or will resolve into no, look at kosovo,"
+    },
+    {
+     "at": "2025-08-19T15:28",
+     "name": "tacticalanalysis",
+     "body": "Would that also include recognizing Crimea as Russian territory?"
+    },
+    {
+     "at": "2025-08-19T15:48",
+     "name": "MagicEightBall",
+     "body": "room temp. iq"
+    },
+    {
+     "at": "2025-08-19T18:21",
+     "name": "hehexdd",
+     "body": "Yes, since Crimea is still considered ukrainian territory by the UN."
+    },
+    {
+     "at": "2025-08-18T14:57",
+     "name": "migga",
+     "body": "zelensky will deny, trump weaponizes denial, zelensky gtfo (elections/revolution), peace"
+    },
+    {
+     "at": "2025-08-27T20:29",
+     "name": "slavesdontspeak",
+     "body": "wow, such an expert here XD"
+    },
+    {
+     "at": "2025-08-18T05:56",
+     "name": "Tellnet",
+     "body": "Zelensky [link removed] - “Ukrainians did not give up Kyiv, Odesa, or Kharkiv after 2022.” Look at what is absent"
+    },
+    {
+     "at": "2025-08-17T18:03",
+     "name": "hehexdd",
+     "body": "\"Ukraine won’t give up territory Russia hasn’t captured, Zelenskyy says\", in other words, Ukraine will give up territory Russia has captured. [link removed]"
+    },
+    {
+     "at": "2025-08-17T18:41",
+     "name": "Tellnet",
+     "body": "All that’s left is to recognize it!"
+    },
+    {
+     "at": "2025-08-17T12:31",
+     "name": "graphtheory",
+     "body": "Market notification tracker and AI Profile Analyzer TG @PolymarketWalletBot"
+    },
+    {
+     "at": "2025-08-13T15:35",
+     "name": "migga",
+     "body": "bid daddy Trump or smal d*ck eurpoors ?"
+    },
+    {
+     "at": "2025-08-13T15:35",
+     "name": "migga",
+     "body": "[link removed]"
+    },
+    {
+     "at": "2025-08-17T08:34",
+     "name": "soft.caramel",
+     "body": "Trump is an impotent pedo clown, his dick is only big enough to rape little kids"
+    },
+    {
+     "at": "2025-08-09T08:12",
+     "name": "BuckMySalls",
+     "body": "i didnt hear no bell"
+    },
+    {
+     "at": "2025-08-09T18:30",
+     "name": "Tellnet",
+     "body": "Then why’d you dump?"
+    },
+    {
+     "at": "2025-08-08T19:53",
+     "name": "Poli.carpo",
+     "body": "Puntin won’t accept anything that is not formalised at this point. He’s never been in such a dominant position (I mean, Ukraine would have to rely on the EU only)"
+    },
+    {
+     "at": "2025-07-10T22:05",
+     "name": "pixls",
+     "body": "Does it really fucking matter? Pm will just: [link removed]"
+    },
+    {
+     "at": "2025-06-14T11:55",
+     "name": "SkyWhisperer",
+     "body": "There's more chance that Ukraine will cease to exist than that it will recognize russian sovereignty over Ukrainian territory. You don't understand how much this is important for Ukrainians."
+    },
+    {
+     "at": "2025-06-21T00:46",
+     "name": "Tellnet",
+     "body": "You’re right that those are their two options"
+    },
+    {
+     "at": "2025-06-21T04:01",
+     "name": "ErorUSSER",
+     "body": "strong strong"
+    },
+    {
+     "at": "2025-06-21T04:01",
+     "name": "ErorUSSER",
+     "body": "strong strong my friend"
+    },
+    {
+     "at": "2025-06-21T04:02",
+     "name": "ErorUSSER",
+     "body": "strong strong"
+    },
+    {
+     "at": "2025-04-23T17:33",
+     "name": "LegaliseFinland",
+     "body": "\"We will never recognize the occupation of Crimea.\" - Minister of Economy of Ukraine [link removed]"
+    },
+    {
+     "at": "2025-04-28T14:32",
+     "name": "southferry",
+     "body": "Therefore this market is about Ukraine capitulation because it's probably the only military situation where Ua would grant De jure recognition"
+    },
+    {
+     "at": "2025-04-17T15:42",
+     "name": "LegaliseFinland",
+     "body": "No Ukrainian wants this."
+    },
+    {
+     "at": "2025-03-27T20:11",
+     "name": "zya",
+     "body": "even if no this will move up to around 40% before the end of the year"
+    },
+    {
+     "at": "2025-03-28T09:37",
+     "name": "southferry",
+     "body": "delululu"
+    },
+    {
+     "at": "2025-03-27T14:31",
+     "name": "Tellnet",
+     "body": "There should be a tip jar on each market where the users can contribute to it. Then when it gets to a certain point, it buys an advertising space on a banner on the home page - in order to give it more exposure and increase the volume… These small markets get lost"
+    },
+    {
+     "at": "2025-03-29T21:02",
+     "name": "cqs",
+     "body": "interested in buying more?"
+    },
+    {
+     "at": "2025-03-29T21:04",
+     "name": "cqs",
+     "body": "liquidity is really low here"
+    },
+    {
+     "at": "2025-04-01T18:04",
+     "name": "Tellnet",
+     "body": "Bring your liquidity up to mine and I’ll raise it"
+    },
+    {
+     "at": "2025-04-02T05:11",
+     "name": "cqs",
+     "body": "We both will have enough money to provide liquidity after Apr 20 hopefully"
+    },
+    {
+     "at": "2025-03-21T18:24",
+     "name": "southferry",
+     "body": "What do you gain if you recognize that Crimea and Dumbass I are Russian. Nothing. Will it stop Russia from claiming more? No. Will it stop Russia from claiming war reparations. No. Will it embolden Russia to attack you again and ask for more territory and more recognition. Yes. Plus you insult the memory of the people who died diffending these territories."
+    },
+    {
+     "at": "2025-03-25T14:05",
+     "name": "MAGA4eva",
+     "body": "Cry harder Nazi"
+    },
+    {
+     "at": "2025-03-26T18:56",
+     "name": "GenaTheBondKilIer",
+     "body": "Mr Beast what's your opinion on the Ukranian rare metals market?"
+    },
+    {
+     "at": "2025-03-26T20:03",
+     "name": "lardons-867",
+     "body": "nice pnl dumb commie"
+    },
+    {
+     "at": "2025-03-26T20:04",
+     "name": "lardons-867",
+     "body": "based on your pnl you bet on what you wish to happen"
+    }
+   ]
+  }
+ ],
+ "scanner_flags": [
+  "CONTESTED"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": [
+  "by_date"
+ ],
+ "count_v": 2
+}
