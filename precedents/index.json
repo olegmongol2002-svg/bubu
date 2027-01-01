@@ -9091,5 +9091,53 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "776464": {
+  "path": "data/precedents/cases/2027-01/776464.json",
+  "q": "Another S&P 500 Company buys Bitcoin by December 31, 2026?",
+  "event": "Another S&P 500 Company buys Bitcoin by ___?",
+  "slug": "another-sp-500-company-buys-bitcoin-by-november-30",
+  "category": "crypto",
+  "mtype": "other",
+  "tags": [
+   "by_date",
+   "last_open_market"
+  ],
+  "first_seen": 1798779559,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7467869": {
+  "path": "data/precedents/cases/2027-01/7467869.json",
+  "q": "Netanyahu-Eisenkot rotation deal signed by December 31?",
+  "event": "Netanyahu-Eisenkot rotation deal signed by...?",
+  "slug": "netanyahu-eisenkot-rotation-deal-signed-by",
+  "category": "politics",
+  "mtype": "other",
+  "tags": [
+   "by_date"
+  ],
+  "first_seen": 1798781795,
+  "disputes": 3,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.0005,
+   0.9995
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }

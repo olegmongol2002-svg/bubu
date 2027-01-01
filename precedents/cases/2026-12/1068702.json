@@ -146,12 +146,21 @@
    ]
   }
  ],
- "scanner_flags": [],
+ "scanner_flags": [
+  "DISPUTED"
+ ],
  "max_disputes": 1,
  "price_at_first_dispute": [
   0.0045,
   0.9955
  ],
  "final": null,
- "tags": []
+ "tags": [],
+ "count_v": 2,
+ "dossiers": [
+  {
+   "ts": 1798779788,
+   "text": "ДОСЬЕ\nTrump eliminates capital gains tax on crypto before 2027?\nTrump eliminates capital gains tax on crypto by ___? · цена 0.002\nhttps://polymarket.com/event/trump-eliminates-capital-gains-tax-on-crypto-in-2025\n\nПРАВИЛА\n— источник: The primary resolution source for this market will be official information from the US federal government, however a consensus of credible reporting will also be used.\n\nСТАТУС UMA\n— сейчас disputed; предложений 1, диспутов 1; залог $500, награда $5\n\nСОБЫТИЕ\n— закрыт: Trump eliminates capital gains tax on crypto in 2025? → No\n\nДЕНЬГИ ЗА СУТКИ\n— сделок за 24ч нет\n\nОНЧЕЙН\n— диспутов через адаптер за 3 дн. не найдено (ранние могли быть раньше окна)\n\nОБСУЖДЕНИЕ\n— 05-11T15:05 Mosurt6: trump, choose good\n— 01-09T14:56 LorraineIvan: Even if a bill drops in August, it probably won't kick in until the 2027 tax year.\n— 11-25T15:06 0xaddF37D8DE9d23: private one link\n— 11-25T15:06 0xaddF37D8DE9d23: ty g\n— 11-24T22:06 0x9A635e54141F82: what’s the private one called\n\nПРОВЕРИТЬ РУКАМИ\n— Discord UMA: доводы сторон, если дело у голосования"
+  }
+ ]
 }

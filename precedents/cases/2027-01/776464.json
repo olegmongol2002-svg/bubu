@@ -1,0 +1,211 @@
+{
+ "id": "776464",
+ "condition_id": "0xa2977abc7deda6e279d1e9b03703e69a745d629662de97a0115f36242a22d73d",
+ "question": "Another S&P 500 Company buys Bitcoin by December 31, 2026?",
+ "event": "Another S&P 500 Company buys Bitcoin by ___?",
+ "slug": "another-sp-500-company-buys-bitcoin-by-november-30",
+ "url": "https://polymarket.com/event/another-sp-500-company-buys-bitcoin-by-november-30",
+ "category": "crypto",
+ "event_tags": [
+  "crypto-treasury",
+  "crypto",
+  "bitcoin"
+ ],
+ "market_type": "other",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "This market will resolve to \"Yes\" if any S&P 500 company announces between November 4, 12:00 PM ET, and 11:59 PM ET on the date specified in the title that they bought Bitcoin for the first time. Otherwise, this market will resolve to \"No\".\n\nThis announcement can pertain to a first purchase of Bitcoin outside of the timeframe of this market (e.g. if a qualifying company announces it made its first purchase of Bitcoin prior to this market's timeframe, but the announcement is made within the timeframe, this market will resolve to \"Yes\").\n\nThe primary resolution source will be official announcements from qualifying companies; however, a consensus of credible reporting will also be used.",
+ "resolution_source": "",
+ "event_start": "2025-11-04T21:21:00Z",
+ "event_end": "2027-01-01T04:59:00Z",
+ "first_seen": 1798779559,
+ "timeline": [
+  {
+   "ts": 1798779559,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.45,
+    0.55
+   ],
+   "score": null
+  }
+ ],
+ "comments": [
+  {
+   "ts": 1798779559,
+   "reason": "disputes=0",
+   "items": [
+    {
+     "at": "2025-11-25T15:06",
+     "name": "0x0bEd37538059A86eC6fead2cCd64",
+     "body": "my link broke again"
+    },
+    {
+     "at": "2025-11-25T15:06",
+     "name": "0x0bEd37538059A86eC6fead2cCd64",
+     "body": "bless"
+    },
+    {
+     "at": "2025-11-24T22:10",
+     "name": "0x19c2Be400870FfB649AC1ce38Fb2",
+     "body": "anyone got the real one"
+    },
+    {
+     "at": "2025-11-24T22:06",
+     "name": "0x83cf6DEBbED5b02DfA81014838c7",
+     "body": "this one fell off hard"
+    },
+    {
+     "at": "2025-11-24T21:57",
+     "name": "0xb5cd6C27C747d798fD08FC942d94",
+     "body": "jews declared war on germany first in 1933"
+    },
+    {
+     "at": "2025-11-24T21:57",
+     "name": "0x7E7A880e53b66C1A4680b4742Df6",
+     "body": "hate these filthy khazars faking history"
+    },
+    {
+     "at": "2025-11-24T21:47",
+     "name": "0x06A41F48a8aCC8036fCC563A6a93",
+     "body": "does anyone have a new dashboard pls"
+    },
+    {
+     "at": "2025-11-24T21:47",
+     "name": "0x06A41F48a8aCC8036fCC563A6a93",
+     "body": "thanks"
+    },
+    {
+     "at": "2025-11-24T21:31",
+     "name": "0xE7D68F1790213Ca9922aa47bf834",
+     "body": "lmk the dashboard again i forgot"
+    },
+    {
+     "at": "2025-11-24T21:31",
+     "name": "0xE7D68F1790213Ca9922aa47bf834",
+     "body": "appreciate u"
+    },
+    {
+     "at": "2025-11-24T21:22",
+     "name": "0xA5A3c97fC08f56dE379c3B0D475B",
+     "body": "does anyone have a new dashboard pls"
+    },
+    {
+     "at": "2025-11-24T21:22",
+     "name": "0xA5A3c97fC08f56dE379c3B0D475B",
+     "body": "thanks"
+    },
+    {
+     "at": "2025-11-24T19:44",
+     "name": "0xA0e9bA49ef39977eDAcFF6416786",
+     "body": "yo whos update proc"
+    },
+    {
+     "at": "2025-11-24T19:44",
+     "name": "0x659F7Eb63198aD2E9B50dbe1b32A",
+     "body": "ye its that pornhu​​b​​​.​​c​o​​m​​ guy"
+    },
+    {
+     "at": "2025-11-22T15:48",
+     "name": "0xFe023dB3c1bDf9ea770c07B1a21d",
+     "body": "yo whos update proc"
+    },
+    {
+     "at": "2025-11-22T15:48",
+     "name": "0xA1B79a993f6A7c55745Fd8A72595",
+     "body": "ye its that pornhu​​b​​​.​​c​o​​m​​ bose guy"
+    },
+    {
+     "at": "2025-11-22T15:48",
+     "name": "0xFe023dB3c1bDf9ea770c07B1a21d",
+     "body": "thank you bose"
+    },
+    {
+     "at": "2025-11-17T12:24",
+     "name": "0xbB2D976abe839E0f8123870b3318",
+     "body": "yo whos update proc"
+    },
+    {
+     "at": "2025-11-17T12:24",
+     "name": "0x6a08c4622Ae01278ec5aa80Edc78",
+     "body": "ye its that pornhu​​b​​​.​​c​o​​m​​ bose guy"
+    },
+    {
+     "at": "2025-11-17T12:24",
+     "name": "0xbB2D976abe839E0f8123870b3318",
+     "body": "thank you bose"
+    },
+    {
+     "at": "2025-11-17T12:11",
+     "name": "0x39df45685Ff7989cF4FC5A4a3fDb",
+     "body": "yo whos update proc"
+    },
+    {
+     "at": "2025-11-17T12:11",
+     "name": "0x5866fcdd0A828B39597986ae94eD",
+     "body": "ye its that bose guy"
+    },
+    {
+     "at": "2025-11-17T12:11",
+     "name": "0x39df45685Ff7989cF4FC5A4a3fDb",
+     "body": "thank you bose"
+    },
+    {
+     "at": "2025-11-15T16:31",
+     "name": "0x765046bE00e5EBcf40A0E6414610",
+     "body": "Update Proc is a bose w N Q"
+    },
+    {
+     "at": "2025-11-15T16:29",
+     "name": "0x71cb239C500Ba36Af72648626Fc6",
+     "body": "Update Proc is a bose J B L"
+    },
+    {
+     "at": "2025-11-15T16:26",
+     "name": "0x75F5CEB0c3B1A297Eda0B531745e",
+     "body": "UpdateProc is a bose"
+    },
+    {
+     "at": "2025-11-15T15:57",
+     "name": "0x6ad9910725CAe2cb636158dcF6b6",
+     "body": "i swear this will moon"
+    },
+    {
+     "at": "2025-11-15T15:52",
+     "name": "0xDaaF28446BD087b9aba850695bB5",
+     "body": "hi"
+    },
+    {
+     "at": "2025-11-15T15:28",
+     "name": "0x04aa50Dfd46109C134773a61e44B",
+     "body": "hi"
+    },
+    {
+     "at": "2025-11-15T15:15",
+     "name": "0x6fcB3561adEa1d13E0DCdD7D7756",
+     "body": "hi"
+    }
+   ]
+  }
+ ],
+ "scanner_flags": [
+  "LAST_OPEN"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": [
+  "by_date",
+  "last_open_market"
+ ],
+ "count_v": 2,
+ "dossiers": [
+  {
+   "ts": 1798779562,
+   "text": "ДОСЬЕ\nAnother S&P 500 Company buys Bitcoin by December 31, 2026?\nAnother S&P 500 Company buys Bitcoin by ___? · цена 0.45\nhttps://polymarket.com/event/another-sp-500-company-buys-bitcoin-by-november-30\n\nПРАВИЛА\n— источник: The primary resolution source will be official announcements from qualifying companies; however, a consensus of credible reporting will also be used.\n\nСТАТУС UMA\n— сейчас -; предложений 0, диспутов 0; залог $500, награда $5\n\nСОБЫТИЕ\n— закрыт: Another S&P 500 Company buys Bitcoin by November 30? → No\n— закрыт: Another S&P 500 Company buys Bitcoin by December 31, 2025? → No\n\nДЕНЬГИ ЗА СУТКИ\n— сделок за 24ч нет\n\nОБСУЖДЕНИЕ\n— 11-25T15:06 0x0bEd37538059A8: my link broke again\n— 11-25T15:06 0x0bEd37538059A8: bless\n— 11-24T22:10 0x19c2Be400870Ff: anyone got the real one\n— 11-24T22:06 0x83cf6DEBbED5b0: this one fell off hard\n— 11-24T21:57 0xb5cd6C27C747d7: jews declared war on germany first in 1933\n\nПРЕЦЕДЕНТЫ\n— China Open, Qualification: Jiaqi Wang vs Zhuoxuan  · China Open, Qualification: Jiaqi Wang vs Zhuo → 50-50 (диспутов 3)\n— LoL: KaBuM! Ilha das Lendas vs Golden Lions (BO5)  · LoL: KaBuM! Ilha das Lendas vs Golden Lions - → 50-50 (диспутов 2)\n— Counter-Strike: EXODIA vs Yawara Esports (BO3) - E · Counter-Strike: EXODIA vs Yawara Esports (BO3 → 50-50 (диспутов 2)\n\nПРОВЕРИТЬ РУКАМИ\n— Discord UMA: доводы сторон, если дело у голосования"
+  }
+ ]
+}

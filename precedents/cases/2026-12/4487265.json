@@ -40,7 +40,9 @@
   }
  ],
  "comments": [],
- "scanner_flags": [],
+ "scanner_flags": [
+  "DISPUTED"
+ ],
  "max_disputes": 2,
  "price_at_first_dispute": [
   0.048,

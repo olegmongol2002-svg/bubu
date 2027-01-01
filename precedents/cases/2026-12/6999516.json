@@ -156,6 +156,16 @@
     0.005
    ],
    "score": null
+  },
+  {
+   "ts": 1798779784,
+   "status": "proposed",
+   "disputes": 2,
+   "prices": [
+    0.997,
+    0.003
+   ],
+   "score": null
   }
  ],
  "comments": [
@@ -897,7 +907,9 @@
    ]
   }
  ],
- "scanner_flags": [],
+ "scanner_flags": [
+  "DISPUTED"
+ ],
  "max_disputes": 2,
  "price_at_first_dispute": [
   0.675,
@@ -908,5 +920,11 @@
   "by_date"
  ],
  "count_v": 2,
- "checked": 1798691245
+ "checked": 1798691245,
+ "dossiers": [
+  {
+   "ts": 1798779580,
+   "text": "ДОСЬЕ\nWill 4 Jensen Huang affairs be reported by December 31?\nHow many Jensen Huang affairs will be reported by December 31? · цена 0.9965\nhttps://polymarket.com/event/how-many-jensen-huang-affairs-will-be-reported-by-december-31\n\nПРАВИЛА\n— источник: This market will resolve according to the number of people with whom Jensen Huang has been reported to have had an affair as of December 31, 2026, 11:59 PM ET.\n\nСТАТУС UMA\n— сейчас disputed; предложений 2, диспутов 2 — дело у голосования UMA (DVM) или пойдёт туда; залог $500, награда $5\n\nСОБЫТИЕ\n— корзина (neg-risk): закрыто 1 из 4 соседних, Yes: 0, No: 1; открыто ещё 3\n\nДЕНЬГИ ЗА СУТКИ\n— сделок за 24ч: 400\n— Yes: CaJull 27,077 шт по 0.991–0.995 ($26,869); в событии: 4 Jensen Huang affairs be reported by De Yes 27,087 по 0.992\n— Yes: doofyermine3362 13,226 шт по 0.995–0.995 ($13,157); в событии: 4 Jensen Huang affairs be reported by De Yes 4,278 по 0.993, 6 Jensen Huang affairs be reported by De Yes 7,550 по 0.008\n— Yes: mopeyhyena7148 7,652 шт по 0.993–0.993 ($7,598)\n— No: pup1 3,222 шт по 0.264–0.264 ($850); в событии: 4 Jensen Huang affairs be reported by De No 9,231 по 0.259\n— No: aenews2 3,097 шт по 0.238–0.238 ($736); в событии: 4 Jensen Huang affairs be reported by De No 158,951 по 0.173, 5 Jensen Huang affairs be reported by De Yes 4,170 по 0.225, 7 or more Jensen Huang affairs be report Yes 410 по 0.117\n— No: forty-two 2,541 шт по 0.246–0.322 ($700)\n\nОНЧЕЙН\n— 31.12 04:06 UTC диспут: предлагал Rex416 (0x9a3f…914a) (цена 0), оспорил 0xe3f7…3e69\n— спорщик 0xe3f7…3e69: обычный кошелёк, транзакций 2 — свежий\n\nОБСУЖДЕНИЕ\n— 01-01T04:13 sssssssdsss: \n— 01-01T03:57 Join-WhaleWatch-: Whale Alert - 0x360d3cbeE47573EB5700B550b5399cC230D8Ca64-1776701670290 holds 27616,89 USD of Yes on 4, up 5866,65 USD from 21750,24 USD.\n— 01-01T03:34 Emerald-: What was the point of doing a second clarification?\n— 01-01T03:22 sc0ttyb3ss3nt: scam website\n— 01-01T03:12 pup1: not using logic with this one\n\nПРЕЦЕДЕНТЫ\n— Will Tesla sell a Cybercab for 30k or less in 2026 · Will Tesla sell a Cybercab for 30k or less in → Yes (диспутов 2)\n— Will the 30-year Mortgage Rate hit __ in 2026? · Will the U.S. 30-year Fixed-Rate Mortgage hit → No (диспутов 4)\n— Will the 30-year Mortgage Rate hit __ in 2026? · Will the U.S. 30-year Fixed-Rate Mortgage hit → No (диспутов 4)\n\nПРОВЕРИТЬ РУКАМИ\n— Discord UMA: доводы сторон, если дело у голосования"
+  }
+ ]
 }

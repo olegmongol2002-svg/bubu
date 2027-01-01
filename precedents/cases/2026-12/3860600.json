@@ -873,7 +873,9 @@
    ]
   }
  ],
- "scanner_flags": [],
+ "scanner_flags": [
+  "DISPUTED"
+ ],
  "max_disputes": 8,
  "price_at_first_dispute": [
   0.1805,
@@ -884,5 +886,11 @@
   "by_date",
   "postponed"
  ],
- "count_v": 2
+ "count_v": 2,
+ "dossiers": [
+  {
+   "ts": 1798779574,
+   "text": "ДОСЬЕ\nWill Russia announce a new forced mobilization by December 31, 2026?\nWill Russia announce a new forced mobilization by...? · цена 0.0005\nhttps://polymarket.com/event/will-russia-announce-a-new-forced-mobilization-byptptpt\n\nПРАВИЛА\n— источник: However, a reserve-related measure, whether established through a new legal act or under an existing legal framework, will qualify if it is formally announced by the Russian State or established by a formal legal act and satisfies any of the following criteria\n\nСТАТУС UMA\n— сейчас disputed; предложений 8, диспутов 8 — дело у голосования UMA (DVM) или пойдёт туда; залог $500, награда $4\n\nСОБЫТИЕ\n— закрыт: Will Russia announce a new forced mobilization by September 30, 2026? → No\n— закрыт: Will Russia announce a new forced mobilization by October 31, 2026? → No\n\nДЕНЬГИ ЗА СУТКИ\n— сделок за 24ч: 16\n— No: insanegoose 1,887 шт по 0.997–0.998 ($1,883); в событии: Russia announce a new forced mobilizatio No 8,909 по 0.985\n— No: 0x792D15909BC4BeA6542F 380 шт по 0.999–0.999 ($380); в событии: Russia announce a new forced mobilizatio No 397 по 0.998\n\nОНЧЕЙН\n— диспутов через адаптер за 3 дн. не найдено (ранние могли быть раньше окна)\n\nОБСУЖДЕНИЕ\n— 12-22T08:29 Odzy: so sad I've skipped this pump\n— 12-21T19:57 Jopoliini: guys lets turn it yes for me and aenews dont we agree\n— 12-21T14:47 YourFoundMojo: surprise surprise surprise\n— 12-21T12:01 i-pushed-env-to-: this is not a new forced mobilization at all\n— 12-21T00:16 ewfjiosjfei: @Schwabdenis thanks a lot for saving this market!!!\n\nПРЕЦЕДЕНТЫ\n— Will Tesla sell a Cybercab for 30k or less in 2026 · Will Tesla sell a Cybercab for 30k or less in → Yes (диспутов 2)\n— Will the 30-year Mortgage Rate hit __ in 2026? · Will the U.S. 30-year Fixed-Rate Mortgage hit → No (диспутов 4)\n— Will the 30-year Mortgage Rate hit __ in 2026? · Will the U.S. 30-year Fixed-Rate Mortgage hit → No (диспутов 4)\n\nПРОВЕРИТЬ РУКАМИ\n— Discord UMA: доводы сторон, если дело у голосования"
+  }
+ ]
 }

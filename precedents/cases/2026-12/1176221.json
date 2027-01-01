@@ -35,10 +35,22 @@
     0.989
    ],
    "score": null
+  },
+  {
+   "ts": 1798781403,
+   "status": "proposed",
+   "disputes": 1,
+   "prices": [
+    0.0105,
+    0.9895
+   ],
+   "score": null
   }
  ],
  "comments": [],
- "scanner_flags": [],
+ "scanner_flags": [
+  "DISPUTED"
+ ],
  "max_disputes": 1,
  "price_at_first_dispute": [
   0.011,

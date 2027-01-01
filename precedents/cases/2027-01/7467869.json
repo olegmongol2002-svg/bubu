@@ -1,0 +1,61 @@
+{
+ "id": "7467869",
+ "condition_id": "0x9a1feb896723d8f4bba2a6a983f375bcc070cd5c6da73fac4f9e8e5ff0f9e155",
+ "question": "Netanyahu-Eisenkot rotation deal signed by December 31?",
+ "event": "Netanyahu-Eisenkot rotation deal signed by...?",
+ "slug": "netanyahu-eisenkot-rotation-deal-signed-by",
+ "url": "https://polymarket.com/event/netanyahu-eisenkot-rotation-deal-signed-by",
+ "category": "politics",
+ "event_tags": [
+  "world",
+  "israel",
+  "politics",
+  "elections",
+  "main-election",
+  "israel-election",
+  "global-elections"
+ ],
+ "market_type": "other",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "Parliamentary elections to elect the 26th Knesset took place on October 27, 2026.\n\nThis market will resolve to \"Yes\" if Likud and Yashar sign a coalition agreement that provides for a rotation of the office of Prime Minister between Benjamin Netanyahu and Gadi Eisenkot by the specified date, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nA rotation of the office of Prime Minister refers to an agreement under which the office of Prime Minister is scheduled to pass from one of these two individuals to the other during the government's term. The order of the rotation, the length of each term, and any conditions attached to the handover will not affect the resolution of this market.\n\nA qualifying agreement must be written and signed by representatives of both Likud and Yashar. Signed preliminary or framework coalition agreements will qualify if they provide for a rotation of the office of Prime Minister between Netanyahu and Eisenkot. Verbal agreements, unsigned agreements in principle, public offers, and statements of intent will not qualify.\n\nA qualifying agreement will count even if the resulting government is never formed or does not win a vote of confidence in the Knesset.\n\nThis market may remain open for up to 72 hours after the specified date, 11:59 PM ET to establish whether a qualifying agreement was signed by that time. An agreement signed within this market's timeframe but first reported during that 72-hour window will qualify.\n\nThis market will resolve based on a consensus of credible reporting. In case of ambiguity, this market will resolve based on official statements from Likud and Yashar.",
+ "resolution_source": "",
+ "event_start": null,
+ "event_end": "2027-01-01T04:59:00Z",
+ "first_seen": 1798781795,
+ "timeline": [
+  {
+   "ts": 1798781795,
+   "status": "disputed",
+   "disputes": 3,
+   "prices": [
+    0.0005,
+    0.9995
+   ],
+   "score": null
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "DISPUTED"
+ ],
+ "max_disputes": 3,
+ "price_at_first_dispute": [
+  0.0005,
+  0.9995
+ ],
+ "final": null,
+ "tags": [
+  "by_date"
+ ],
+ "count_v": 2,
+ "comments_tried": 1798781795,
+ "dossiers": [
+  {
+   "ts": 1798781801,
+   "text": "ДОСЬЕ\nNetanyahu-Eisenkot rotation deal signed by December 31?\nNetanyahu-Eisenkot rotation deal signed by...? · цена 0.0005\nhttps://polymarket.com/event/netanyahu-eisenkot-rotation-deal-signed-by\n\nСТАТУС UMA\n— сейчас disputed; предложений 3, диспутов 3 — дело у голосования UMA (DVM) или пойдёт туда; залог $500, награда $5\n\nСОБЫТИЕ\n— закрыт: Netanyahu-Eisenkot rotation deal signed by December 6? → No\n— закрыт: Netanyahu-Eisenkot rotation deal signed by December 15? → No\n\nДЕНЬГИ ЗА СУТКИ\n— сделок за 24ч: 1\n— No: mrworldwide 1,916 шт по 0.999–0.999 ($1,914); в событии: Netanyahu-Eisenkot rotation deal signed  No 3,743 по 0.998\n\nОНЧЕЙН\n— 01.01 05:34 UTC диспут: предлагал 0x0db5…c493 (цена 0), оспорил 0x0308…ae86\n— спорщик 0x0308…ae86: обычный кошелёк, транзакций 407; пополняли долларами всего: Arman2 (0x9453…1a48) $779, DawnofHouthis (0xd42c…3611) $750, 0xd15f…80e3 $500\n\nОБСУЖДЕНИЕ\n— комментариев нет (или отключены)\n\nПРЕЦЕДЕНТЫ\n— Will Tesla sell a Cybercab for 30k or less in 2026 · Will Tesla sell a Cybercab for 30k or less in → Yes (диспутов 2)\n— Will the 30-year Mortgage Rate hit __ in 2026? · Will the U.S. 30-year Fixed-Rate Mortgage hit → No (диспутов 4)\n— Will the 30-year Mortgage Rate hit __ in 2026? · Will the U.S. 30-year Fixed-Rate Mortgage hit → No (диспутов 4)\n\nПРОВЕРИТЬ РУКАМИ\n— Discord UMA: доводы сторон, если дело у голосования"
+  }
+ ]
+}
