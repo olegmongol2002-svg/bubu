@@ -1,0 +1,553 @@
+{
+ "id": "679055",
+ "condition_id": "0x53e78cfec087a9bc8d1336c16a2da9db577cacedb5569c36e776711b264351a6",
+ "question": "Will Karim Bouamrane win the 2027 French presidential election?",
+ "event": "French Presidential Election Winner",
+ "slug": "next-french-presidential-election",
+ "url": "https://polymarket.com/event/next-french-presidential-election",
+ "category": "politics",
+ "event_tags": [
+  "french-election",
+  "main-election",
+  "france",
+  "world",
+  "politics",
+  "global-elections",
+  "elections",
+  "french-elections"
+ ],
+ "market_type": "other",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "The next French presidential election is currently expected to be held around April 2027.  This market pertains to the outcome of the next French presidential election, regardless of whether it follows the scheduled end of the current term or is held earlier. \n\nThe President of France is elected via a two-round system; a candidate must secure over 50% of the vote to win outright in the first round. If no candidate achieves this, the top two contenders advance to a runoff.\n\nThis market will resolve according to the candidate who wins this election.\n\nThis market includes any potential second round. If, for any reason, the results of the election are not known by December 31, 2027, 11:59 PM ET, this market will resolve to \"Other\".\n\nThis market will resolve based on the result of the election as indicated by a consensus of credible reporting. If there is ambiguity, this market will resolve based solely on the official results as reported by the French Government, specifically the Ministry of the Interior (https://www.interieur.gouv.fr/).",
+ "resolution_source": "https://www.interieur.gouv.fr/",
+ "event_start": "2027-04-18T12:00:00Z",
+ "event_end": "2027-04-19T03:59:00Z",
+ "first_seen": 1798776485,
+ "timeline": [
+  {
+   "ts": 1798776485,
+   "status": "disputed",
+   "disputes": 7,
+   "prices": [
+    0.0015,
+    0.9985
+   ],
+   "score": null
+  }
+ ],
+ "comments": [
+  {
+   "ts": 1798776485,
+   "reason": "disputes=7",
+   "items": [
+    {
+     "at": "2027-01-01T02:50",
+     "name": "Join-WhaleWatch-3621",
+     "body": "Scrolling past this would be a mistake - neutralwave23 is sitting on 81993,16 USD of Yes on David Lisnard. Up 51833,50 USD so far."
+    },
+    {
+     "at": "2026-12-31T19:43",
+     "name": "Join-WhaleWatch-6254",
+     "body": "scottilicious holds 119060,50 USD of No on David Lisnard, up 19001,38 USD from 100059,12 USD. Someone knows something."
+    },
+    {
+     "at": "2026-12-31T19:33",
+     "name": "0x4A977d3209851F2378d04D949ff6",
+     "body": "Je vous avais dis pour Hollande quand il était à 3% vous êtes en traî de louper le train🤣"
+    },
+    {
+     "at": "2026-12-31T19:38",
+     "name": "Freemasonfrench",
+     "body": "Comment ça t’es sur melanchon et Hollande faut en choisir 1"
+    },
+    {
+     "at": "2026-12-31T19:45",
+     "name": "flamby-maxxer",
+     "body": "naturelle"
+    },
+    {
+     "at": "2026-12-31T19:02",
+     "name": "spiv",
+     "body": "Normies kept buying Lisnard instead of Hollande LMAOOOOO"
+    },
+    {
+     "at": "2026-12-31T19:04",
+     "name": "flamby-maxxer",
+     "body": "you are buying everything buddy"
+    },
+    {
+     "at": "2026-12-31T18:33",
+     "name": "FlambyMaxing",
+     "body": "5 scenarios that could turn Marine Le Pen’s election campaign into a nightmare for the RN.\n\n1. Appeal overturned: Le Pen becomes ineligible. Too late to replace her.\n2. Appeal rejected: Her conviction stands. Electronic monitoring could disrupt her campaign.\n3. She withdraws her appeal: Same legal nightmare, potentially even sooner.\n4. Constitutional Council intervenes: Another legal obstacle could prevent her candidacy.\n5. Bardella steps in: The RN is forced to change its candidate mid-race.\n\nA"
+    },
+    {
+     "at": "2026-12-31T18:38",
+     "name": "flamby-maxxer",
+     "body": "another fellow flamby maxxer"
+    },
+    {
+     "at": "2026-12-31T18:44",
+     "name": "Gluglumaxing",
+     "body": "Im here too I've turned my jacket I'm not a Gluksmaxxer anymore I've seen the truth"
+    },
+    {
+     "at": "2026-12-31T18:45",
+     "name": "Gluglumaxing",
+     "body": "When He will announce that he run and he will It will easyly goes at 11c"
+    },
+    {
+     "at": "2026-12-31T18:48",
+     "name": "FlambyMaxing",
+     "body": "Yes He will go above Jean Luc Melanchon because he has a better probability to win against Marine or Bardella at the second round, so De facto its make him a better candidate for a second round"
+    },
+    {
+     "at": "2026-12-31T18:54",
+     "name": "flamby-maxxer",
+     "body": "gluglu's charisma can't be fixed"
+    },
+    {
+     "at": "2026-12-31T19:05",
+     "name": "Gluglumaxing",
+     "body": "Thats what I realized, this candidate is Doomed because it's to late for him to learn how to have charisma, The media will push Hollande soon, because they understood that Lisnard can't beat Melanchon and again Melanchon Has no chance to win for LePen so the Media will say, \"If you vote for Melanchon its like voting for Marine Le Pen\" So the French people will look like for a center Candidat with a reasuring Face = Hollande"
+    },
+    {
+     "at": "2026-12-31T09:03",
+     "name": "rocketmarketsboy",
+     "body": "hopefully not another right piece of shit"
+    },
+    {
+     "at": "2026-12-31T07:07",
+     "name": "0x40799876Fb4b79f02e04Ca55Fbb8",
+     "body": "Not ready. Hollande is coming!!! Top 3 soon."
+    },
+    {
+     "at": "2026-12-30T23:57",
+     "name": "0x523931a2cba3947c605b4e031e1b",
+     "body": "⁦⁨⁦q󠄀͏⁩⁩⁠⁣⁨⁦u󠄁͏⁩⁩͏⁤⁨⁦е󠄂͏⁩⁩⁡​⁨⁦l󠄃͏⁩⁩⁢‌⁨⁦q󠄄͏⁩⁩⁣‍⁨⁦u󠄅͏⁩⁩⁤­⁨⁦'󠄀͏⁩⁩​⁠⁨⁦u󠄁͏⁩⁩‌͏⁨⁦n󠄂͏⁩⁩​ ⁠⁨⁦d󠄃͏⁩⁩­⁢⁨⁦'󠄄͏⁩⁩⁠⁣⁨⁦а󠄅͏⁩⁩͏⁤⁨⁦u󠄀͏⁩⁩⁡​⁨⁦t󠄁͏⁩⁩⁢‌⁨⁦r󠄂͏⁩⁩⁣‍⁨⁦е󠄃͏⁩⁩​ ⁠⁨⁦f󠄄͏⁩⁩​⁠⁨⁦а󠄅͏⁩⁩‌͏⁨⁦і󠄀͏⁩⁩‍⁡⁨⁦t󠄁͏⁩⁩​ ⁠⁨⁦t󠄂͏⁩⁩⁠⁣⁨⁦о󠄃͏⁩⁩͏⁤⁨⁦u󠄄͏⁩⁩⁡​⁨⁦r󠄅͏⁩⁩⁢‌⁨⁦n󠄀͏⁩⁩⁣‍⁨⁦е󠄁͏⁩⁩⁤­⁨⁦r󠄂͏⁩⁩​ ⁠⁨⁦Р󠄃͏⁩⁩‌͏⁨⁦о󠄄͏⁩⁩‍⁡⁨⁦l󠄅͏⁩⁩­⁢⁨⁦m󠄀͏⁩⁩⁠⁣⁨⁦е󠄁͏⁩⁩͏⁤⁨⁦х󠄂͏⁩⁩⁡​⁨⁦b󠄃͏⁩⁩⁢‌⁨⁦о󠄄͏⁩⁩⁣‍⁨⁦t󠄅͏⁩⁩​ ⁠⁨⁦ѕ󠄀͏⁩⁩​⁠⁨⁦u󠄁͏⁩⁩‌͏⁨⁦r󠄂͏⁩⁩​ ⁠⁨⁦с󠄃͏⁩⁩­⁢⁨⁦е󠄄͏⁩⁩⁠⁣⁨⁦ѕ󠄅͏⁩⁩​ ⁠⁨⁦m󠄀͏⁩⁩⁡​⁨⁦а󠄁͏⁩⁩⁢‌⁨⁦r󠄂͏⁩⁩⁣‍⁨⁦с󠄃͏⁩⁩⁤­⁨⁦h󠄄͏⁩⁩​⁠⁨⁦é󠄅͏⁩⁩‌͏⁨⁦ѕ󠄀͏⁩⁩​ ⁠⁨⁦?󠄁͏⁩⁩"
+    },
+    {
+     "at": "2026-12-30T20:44",
+     "name": "LFI2027",
+     "body": "Plus que 3 mois avant l'élection de Mélenchon et la purification des cryptobros\n\n-Fin de la flat tax, on part sur IR + couts sociaux (20 à 85% d'imposition)\n\n-Fin du PEA\n\n-Fin de l'assurance vie placée hors de France\n\n-Registre sur tous les possesseurs de crypto dans un fichier centralisé au Trésor avec prénom, nom et adresse\n\n-Ajout d'une taxe supplémentaire sur les crypto-actifs, objectif 1 milliards par an (il y a aujourd'hui 300 millions déclarés de plus values crypto par an)\n\n-Imposition de"
+    },
+    {
+     "at": "2026-12-31T00:12",
+     "name": "Poivre",
+     "body": "très bon ragebait"
+    },
+    {
+     "at": "2026-12-31T18:53",
+     "name": "Palace8709",
+     "body": "Les \"cryptobros\" te remercient pour ta donation de 3k+ inspiree de fanatisme aveugle."
+    },
+    {
+     "at": "2026-12-31T19:01",
+     "name": "flamby-maxxer",
+     "body": "c'est toi qui va te faire purifier"
+    },
+    {
+     "at": "2026-12-30T11:13",
+     "name": "0xtungtungsahur",
+     "body": "le fud massif sur marine le pen en mars propulsera jordan le sioniste au top des charts"
+    },
+    {
+     "at": "2026-12-29T22:32",
+     "name": "Venimous",
+     "body": "christin lagarde is the best issue🔥🔥🔥"
+    },
+    {
+     "at": "2026-12-29T23:49",
+     "name": "christine2027",
+     "body": "lol"
+    },
+    {
+     "at": "2026-12-30T02:03",
+     "name": "john-difool",
+     "body": "😂"
+    },
+    {
+     "at": "2026-12-31T19:41",
+     "name": "SardocheCassio",
+     "body": "issue/outcome 🙃"
+    },
+    {
+     "at": "2026-12-29T08:41",
+     "name": "3trade",
+     "body": "VENDEZ FRANCOIS HOLLANDE"
+    },
+    {
+     "at": "2026-12-29T09:31",
+     "name": "0x40799876Fb4b79f02e04Ca55Fbb8",
+     "body": "Jamais. Hollande est entre 20 et 30 dans un pois faudrait etre fou pour vendre maintenant."
+    },
+    {
+     "at": "2026-12-29T10:06",
+     "name": "3trade",
+     "body": "0 liquidité t'es actions ne valent rien"
+    },
+    {
+     "at": "2026-12-29T15:34",
+     "name": "0x5E55fB0aEb4f585249Af2E685fBE",
+     "body": "jamais, Hollande va pas dépasser jlm réveillez vous"
+    },
+    {
+     "at": "2026-12-29T06:57",
+     "name": "Delphes412",
+     "body": "Personne ne regarde les cotes du 1er tour c’est dingue. C est la que ça se joue maintenant, encore plus si Marine peut pas se présenter…"
+    },
+    {
+     "at": "2026-12-30T02:26",
+     "name": "christine2027",
+     "body": "oui mais y’a plus de chances que flamby y passe en accident scooter sur le perif et en rejoignant une soirée Chem***"
+    },
+    {
+     "at": "2026-12-29T04:00",
+     "name": "christine2027",
+     "body": "vendez francois groslande, ah non vous pouvez pas y’a 0 bids"
+    },
+    {
+     "at": "2026-12-28T22:51",
+     "name": "--SERAPHIM--",
+     "body": "Lisnard is a puppet of Macron to prevent Le Pen from winning in the second round. Melenchon voters will vote Lisnard if it is Lisnard vs Le Pen second round. Just like how Le Pen voters would vote for Lisnard in a Scenario where it is Lisnard vs Melenchon second round. Only way for a Melenchon vs Le Pen would be more fear of the present then the future."
+    },
+    {
+     "at": "2026-12-28T21:42",
+     "name": "3trade",
+     "body": "SELL FRANCOIS HOLLAND NO LIQUIDITY"
+    },
+    {
+     "at": "2026-12-28T21:59",
+     "name": "0x40799876Fb4b79f02e04Ca55Fbb8",
+     "body": "Lol holland is the future president. So much undervalued..."
+    },
+    {
+     "at": "2026-12-28T23:15",
+     "name": "3trade",
+     "body": "just take profit bro"
+    },
+    {
+     "at": "2026-12-28T20:33",
+     "name": "3trade",
+     "body": "+6% FRANCOIS HOLLANDE !!!!!"
+    },
+    {
+     "at": "2026-12-28T17:18",
+     "name": "christine2027",
+     "body": "les gars qui all in François hollande jpp faut aller voir un psy"
+    },
+    {
+     "at": "2026-12-28T17:25",
+     "name": "3trade",
+     "body": "-2k 😂😂😂"
+    },
+    {
+     "at": "2026-12-28T17:35",
+     "name": "flamby-maxxer",
+     "body": "faut vendre la mon petit loup"
+    },
+    {
+     "at": "2026-12-28T18:27",
+     "name": "0x4A977d3209851F2378d04D949ff6",
+     "body": "Va dans la rue demander qui est christine Lagarde sur 20 personnes, aucune ne saura répondre."
+    },
+    {
+     "at": "2026-12-28T18:28",
+     "name": "0x4A977d3209851F2378d04D949ff6",
+     "body": "Lisnard est une bulle qui divise la droite, dans 2-3 semaines il va flopper, et hollande va se présenter et prendra 30%, c’est écrit deja."
+    },
+    {
+     "at": "2026-12-28T19:37",
+     "name": "nicolasbourbaki",
+     "body": "Hahahaha"
+    },
+    {
+     "at": "2026-12-29T03:55",
+     "name": "christine2027",
+     "body": "hollande montera jamais vous allez vous faire short par les top holders qui vont vous fill pcq ce gros flan n’a pas la moindre chance ni en vrai ni sur polymarket"
+    },
+    {
+     "at": "2026-12-29T10:53",
+     "name": "0x40799876Fb4b79f02e04Ca55Fbb8",
+     "body": "Les gens disaient pareil pour Lisnard. HOLLANDE va faire sue monter en janvier. Il a meme pas encore annoncer sa candidature. Quand on sera a 20-25% on commencera a se demander s'il faut vendre. Pas avant."
+    },
+    {
+     "at": "2026-12-28T17:09",
+     "name": "flamby-maxxer",
+     "body": "flamby, au secours!"
+    },
+    {
+     "at": "2026-12-29T03:58",
+     "name": "christine2027",
+     "body": "t’as acheté tes shares y’a 12j a 6c alors quil etait a 3c quel neuille mdrrrrr"
+    },
+    {
+     "at": "2026-12-31T15:56",
+     "name": "flamby-maxxer",
+     "body": "et je vais quand meme finir en positif (contrairement a toi mdr)"
+    },
+    {
+     "at": "2026-12-28T16:26",
+     "name": "D.rnx",
+     "body": "Lisnard devant JLM ? C'est bien il y a beaucoup d'argent à se faire en se basant sur l'aveuglement des libertariens de poly mdr"
+    },
+    {
+     "at": "2026-12-30T21:30",
+     "name": "argall",
+     "body": "Mauvais calcul de ta part c'est tout. Lisnard a actuellement plus de chances de gagner l'élection puisque Mélenchon perd à coup sûr au second tour."
+    },
+    {
+     "at": "2026-12-31T00:56",
+     "name": "ErnestoLabatte",
+     "body": "bien au contraire, melenchon gagne a coup sur au second tour car on parlera des programmes. Le plus dur cest passer le premier avec tout ce brouhaha"
+    },
+    {
+     "at": "2026-12-31T15:25",
+     "name": "Melenchonwin",
+     "body": "aller  au second tour , faut passer le premier tour  :) et lisnard n a aucune si lepen n est pas hors course"
+    },
+    {
+     "at": "2026-12-28T15:25",
+     "name": "3trade",
+     "body": "THANKS FRANCOIS HOLLANDE 2K27"
+    },
+    {
+     "at": "2026-12-28T14:44",
+     "name": "SardocheCassio",
+     "body": "eh wsh les blancs en mode t'as vu ils croient que Lisnard ce vieux con de mrd va passer ? nan c'est trop ma vie je te jure sur le coran de la mecque qu'Allah les facilite"
+    },
+    {
+     "at": "2026-12-29T02:57",
+     "name": "T0Y",
+     "body": "Ton cerveau il est pas facilité lui par contre."
+    },
+    {
+     "at": "2026-12-28T13:44",
+     "name": "imanedepumpfun3",
+     "body": "wallah le goumin sah le kfc sur le coran"
+    },
+    {
+     "at": "2026-12-28T12:59",
+     "name": "Visionnarus",
+     "body": "Hollande a un créneau énorme. Il a déjà publié une video et relayé une autre sous entendant sa candidature. Et en coulisse il a rencontré des figures historiques historiques du centre-droit light (Bayrou-Bertrand) pour élargir jusqu'à. eux afin de rassurer les retraités indécis qui ne veulent pas des extrêmes mais son effrayés par le côté radical qu'on prête à Lisnard. Il va remplacer Glucksmann fin janvier."
+    },
+    {
+     "at": "2026-12-28T23:34",
+     "name": "askolein",
+     "body": "Les français ne voteront pas quelqu'un qu'ils ont déjà vu, c'est une certitude. Ni lui, ni Philippe.\n\nIl y a une raison si Lisnard explose en adhésion. c'est la seule alternative. 25% ou 40% ajd peu importe."
+    },
+    {
+     "at": "2026-12-27T20:34",
+     "name": "nicolasbourbaki",
+     "body": "Villepin gratos"
+    },
+    {
+     "at": "2026-12-28T17:08",
+     "name": "flamby-maxxer",
+     "body": "pourquoi tu multiplie pas ta position par 100 du coup?"
+    },
+    {
+     "at": "2026-12-27T17:23",
+     "name": "Cow-Says-Mooo-Gonna-Make-It",
+     "body": "Does anyone like French people anyway?"
+    },
+    {
+     "at": "2026-12-29T02:58",
+     "name": "T0Y",
+     "body": "We like your mom"
+    },
+    {
+     "at": "2026-12-29T11:04",
+     "name": "Cow-Says-Mooo-Gonna-Make-It",
+     "body": "She is French"
+    },
+    {
+     "at": "2026-12-29T16:54",
+     "name": "T0Y",
+     "body": "So, you've got your answer, we like french people ! (and particulary your mom)"
+    },
+    {
+     "at": "2026-12-29T17:06",
+     "name": "Cow-Says-Mooo-Gonna-Make-It",
+     "body": "I hate your mom. She gave me gonorrea"
+    },
+    {
+     "at": "2026-12-29T17:07",
+     "name": "Cow-Says-Mooo-Gonna-Make-It",
+     "body": "but let's be friends! you are giving away free money betting on lisnard, so you're ok I guess"
+    },
+    {
+     "at": "2026-12-27T10:34",
+     "name": "3trade",
+     "body": "+5% FRANÇOIS HOLLANDE"
+    },
+    {
+     "at": "2026-12-27T12:09",
+     "name": "nicolasbourbaki",
+     "body": "Rug pull organisé bien joué"
+    },
+    {
+     "at": "2026-12-27T17:43",
+     "name": "0x40799876Fb4b79f02e04Ca55Fbb8",
+     "body": "Top 3 soon."
+    },
+    {
+     "at": "2026-12-27T01:50",
+     "name": "0xF6596Ec458967a8460A25620B954",
+     "body": "it wont work definitely lol"
+    },
+    {
+     "at": "2026-12-26T22:15",
+     "name": "nicolasbourbaki",
+     "body": "Miam Villepin"
+    },
+    {
+     "at": "2026-12-27T17:38",
+     "name": "Sajed19",
+     "body": "C’est cadeau"
+    },
+    {
+     "at": "2026-12-26T17:02",
+     "name": "0x40799876Fb4b79f02e04Ca55Fbb8",
+     "body": "Hollande 2027."
+    },
+    {
+     "at": "2026-12-26T19:27",
+     "name": "john-difool",
+     "body": "Tu rêves."
+    },
+    {
+     "at": "2026-12-26T19:50",
+     "name": "nicolasbourbaki",
+     "body": "Et ensuite tu te réveilles de ce cauchemar, sain et sauf"
+    },
+    {
+     "at": "2026-12-26T15:58",
+     "name": "nicolasbourbaki",
+     "body": "Braderie de Noël sur Villepin profitez en bande de chanceux"
+    },
+    {
+     "at": "2026-12-26T16:45",
+     "name": "T0Y",
+     "body": "Personne n'en veut de ton vieillard..."
+    },
+    {
+     "at": "2026-12-26T16:59",
+     "name": "nicolasbourbaki",
+     "body": "Pardon je ne te savais représentant de la plèbe"
+    },
+    {
+     "at": "2026-12-26T19:28",
+     "name": "john-difool",
+     "body": "L'âgisme c'est comme le racisme. C'est caca."
+    },
+    {
+     "at": "2026-12-27T04:40",
+     "name": "T0Y",
+     "body": "Ce n'est pas de l'âgisme c'est du réalisme.  Villepin à fait son temps. Il a fait parti du gouvernement, il a été médiocre.  Passons à autre chose"
+    },
+    {
+     "at": "2026-12-26T13:00",
+     "name": "lelouch78",
+     "body": "As I said, in Flamby we trust"
+    },
+    {
+     "at": "2026-12-26T13:15",
+     "name": "nicolasbourbaki",
+     "body": "Oui Villepin est une bonne solution pour la France"
+    },
+    {
+     "at": "2026-12-26T10:50",
+     "name": "nicolasbourbaki",
+     "body": "Villepin est la seule solution"
+    },
+    {
+     "at": "2026-12-26T12:23",
+     "name": "john-difool",
+     "body": "Oui. C'est le seul à pouvoir battre Marine Le Pen au second tour."
+    },
+    {
+     "at": "2026-12-26T02:18",
+     "name": "0x4A977d3209851F2378d04D949ff6",
+     "body": "Hollande est a 5% alors qu’il a même pas encore annoncé sa candidature… attendez juste en janvier il va prendre 30% facile mdr"
+    },
+    {
+     "at": "2026-12-26T00:51",
+     "name": "christine2027",
+     "body": "c’est ta derniere chance de cash out avec du profit sur flamby"
+    },
+    {
+     "at": "2026-12-26T00:08",
+     "name": "3trade",
+     "body": "5% FRANCOIS HOLLANDE"
+    },
+    {
+     "at": "2026-12-26T00:12",
+     "name": "Zenef",
+     "body": "what a joke"
+    },
+    {
+     "at": "2026-12-25T17:52",
+     "name": "3trade",
+     "body": "PUT ON FRANÇOIS HOLLANDE"
+    },
+    {
+     "at": "2026-12-25T16:40",
+     "name": "imanedepumpfun2",
+     "body": "Sauf nicoco le sale jifu à gazer il doit être dans une doro party à tel aviv"
+    },
+    {
+     "at": "2026-12-26T10:51",
+     "name": "nicolasbourbaki",
+     "body": "Quand on tire la chasse ton odeur persiste"
+    },
+    {
+     "at": "2026-12-25T16:40",
+     "name": "imanedepumpfun2",
+     "body": "Wlh les blancs ils passent leurs noël sur polymarket"
+    },
+    {
+     "at": "2026-12-26T10:51",
+     "name": "nicolasbourbaki",
+     "body": "Si je tire la chasse tu laisses une grosse trace"
+    },
+    {
+     "at": "2026-12-26T16:48",
+     "name": "T0Y",
+     "body": "Tu parles de racisme, mais t'es la seule merde qui appelle les gens par leur couleur de peau."
+    },
+    {
+     "at": "2026-12-26T16:50",
+     "name": "T0Y",
+     "body": "Et tu parles de Noël, alors que t'es aussi la seule merde ici le 25 Décembre.  Putain qu'est ce que t'es nauséabonde. Un vrai déchet humain. La honte de Dieu"
+    },
+    {
+     "at": "2026-12-25T14:20",
+     "name": "BaBaWiZ",
+     "body": "Argent gratuit mélenchon ne sera même pas 4em au premier tour"
+    },
+    {
+     "at": "2026-12-25T21:46",
+     "name": "Melenchonwin",
+     "body": "Non il sera 2 ème."
+    },
+    {
+     "at": "2026-12-28T17:10",
+     "name": "flamby-maxxer",
+     "body": "d'accord melanchonwin"
+    }
+   ]
+  }
+ ],
+ "scanner_flags": [],
+ "max_disputes": 7,
+ "price_at_first_dispute": [
+  0.0015,
+  0.9985
+ ],
+ "final": null,
+ "tags": [],
+ "count_v": 2
+}

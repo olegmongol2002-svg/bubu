@@ -194,6 +194,96 @@
     0.9805
    ],
    "score": null
+  },
+  {
+   "ts": 1798775535,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.4465,
+    0.5535
+   ],
+   "score": null
+  },
+  {
+   "ts": 1798775725,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.0195,
+    0.9805
+   ],
+   "score": null
+  },
+  {
+   "ts": 1798776106,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.236,
+    0.764
+   ],
+   "score": null
+  },
+  {
+   "ts": 1798776295,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.0195,
+    0.9805
+   ],
+   "score": null
+  },
+  {
+   "ts": 1798776679,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.219,
+    0.781
+   ],
+   "score": null
+  },
+  {
+   "ts": 1798777070,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.0195,
+    0.9805
+   ],
+   "score": null
+  },
+  {
+   "ts": 1798777260,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.2275,
+    0.7725
+   ],
+   "score": null
+  },
+  {
+   "ts": 1798777640,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.0195,
+    0.9805
+   ],
+   "score": null
+  },
+  {
+   "ts": 1798777831,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.236,
+    0.764
+   ],
+   "score": null
   }
  ],
  "comments": [],
@@ -205,5 +295,5 @@
  "final": null,
  "tags": [],
  "count_v": 2,
- "comments_tried": 1798756072
+ "comments_tried": 1798777831
 }

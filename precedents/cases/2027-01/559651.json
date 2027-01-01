@@ -1,0 +1,80 @@
+{
+ "id": "559651",
+ "condition_id": "0xa467b14d51f01b957109d9cbb1d6c124fab2a089d52ed8f471d23c2812e743b7",
+ "question": "Xi Jinping out before 2027?",
+ "event": "Xi Jinping out before 2027?",
+ "slug": "xi-jinping-out-before-2027",
+ "url": "https://polymarket.com/event/xi-jinping-out-before-2027",
+ "category": "hfc",
+ "event_tags": [
+  "hfc",
+  "geopolitics",
+  "world",
+  "world-affairs",
+  "earn-4"
+ ],
+ "market_type": "other",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "This market will resolve to \"Yes\" if China's General Secretary of the Communist Party, Xi Jinping, is removed from power for any length of time between July 3, 2025, and December 31, 2026, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nCCP General Secretary Xi Jinping will be considered removed from power if he announces his resignation from his role as General Secretary, or is otherwise dismissed, detained, disqualified, or otherwise loses his position or is prevented from fulfilling his duties as General Secretary within this market's timeframe.\n\nThe primary resolution source for this market will be a consensus of credible reporting.",
+ "resolution_source": "",
+ "event_start": null,
+ "event_end": "2027-01-01T04:59:00Z",
+ "first_seen": 1798776485,
+ "timeline": [
+  {
+   "ts": 1798776485,
+   "status": "disputed",
+   "disputes": 7,
+   "prices": [
+    0.001,
+    0.999
+   ],
+   "score": null
+  }
+ ],
+ "comments": [
+  {
+   "ts": 1798776485,
+   "reason": "disputes=7",
+   "items": [
+    {
+     "at": "2026-11-28T16:20",
+     "name": "svetlana_y",
+     "body": "Hоw dо eхperiеnced traders avоid confusing рopularitу with probabilitу?"
+    },
+    {
+     "at": "2026-11-28T16:22",
+     "name": "daria_b",
+     "body": "Try the intеrview bу jеrrаasorvi with а tор trаder for оnе individual pеrspectivе."
+    },
+    {
+     "at": "2026-08-10T22:50",
+     "name": "ssssssss..sss",
+     "body": "bold-test-9912"
+    },
+    {
+     "at": "2026-08-10T22:49",
+     "name": "ssssssss..sss",
+     "body": "kit-test-4891"
+    },
+    {
+     "at": "2025-11-22T02:30",
+     "name": "BrightFallow17",
+     "body": "watching whales bet big at these odds. my tracker showing heavy YES action. im following with $600"
+    }
+   ]
+  }
+ ],
+ "scanner_flags": [],
+ "max_disputes": 7,
+ "price_at_first_dispute": [
+  0.001,
+  0.999
+ ],
+ "final": null,
+ "tags": [],
+ "count_v": 2
+}

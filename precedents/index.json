@@ -8997,5 +8997,99 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "559651": {
+  "path": "data/precedents/cases/2027-01/559651.json",
+  "q": "Xi Jinping out before 2027?",
+  "event": "Xi Jinping out before 2027?",
+  "slug": "xi-jinping-out-before-2027",
+  "category": "hfc",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798776485,
+  "disputes": 7,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.001,
+   0.999
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "616912": {
+  "path": "data/precedents/cases/2027-01/616912.json",
+  "q": "Will 10 Fed rate cuts happen in 2026?",
+  "event": "How many Fed rate cuts in 2026?",
+  "slug": "how-many-fed-rate-cuts-in-2026",
+  "category": "economy",
+  "mtype": "other",
+  "tags": [
+   "by_date"
+  ],
+  "first_seen": 1798776485,
+  "disputes": 7,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.0145,
+   0.9855
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "678408": {
+  "path": "data/precedents/cases/2027-01/678408.json",
+  "q": "Will Wuthering Heights be the top grossing movie of 2026?",
+  "event": "Highest grossing movie in 2026?",
+  "slug": "highest-grossing-movie-in-2026",
+  "category": "movies",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798776485,
+  "disputes": 7,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.001,
+   0.999
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "679055": {
+  "path": "data/precedents/cases/2027-01/679055.json",
+  "q": "Will Karim Bouamrane win the 2027 French presidential election?",
+  "event": "French Presidential Election Winner",
+  "slug": "next-french-presidential-election",
+  "category": "politics",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798776485,
+  "disputes": 7,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.0015,
+   0.9985
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }
