@@ -1,0 +1,48 @@
+{
+ "id": "8012893",
+ "condition_id": "0x0250a84410d28a75630c78ff34fef174cd008000000000000000000000000200",
+ "question": "Will MrBeast's next video get between 35 and 40 million views on day 1?",
+ "event": "# of views of next MrBeast video on day 1?",
+ "slug": "of-views-of-next-mrbeast-video-on-day-1-20261223",
+ "url": "https://polymarket.com/event/of-views-of-next-mrbeast-video-on-day-1-20261223",
+ "category": "views",
+ "event_tags": [
+  "views",
+  "pop-culture",
+  "mrbeast",
+  "youtube",
+  "recurring"
+ ],
+ "market_type": "other",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "This market will resolve according to the number of views the next YouTube video posted by MrBeast gets in the first 24 hours after being posted. This market may not resolve until the 24 hours are complete, regardless of whether a strike is reached earlier.\n\nIf MrBeast does not post a YouTube video by January 15, 2027, 11:59 PM ET, this market will resolve to the lowest range bracket.\n\nIf the reported value falls exactly between two brackets, then this market will resolve to the higher range bracket.\n\nIf the resolution source is not available at the end of the specified duration, this market will resolve according to most recent number of views available before the end of the specified duration.\n\nThe resolution source for this market is MrBeast's YouTube channel (https://www.youtube.com/@MrBeast), specifically the 'views' counter for the described video.\n\nNote: This market refers to MrBeast's next video to be posted. Shorts, previews, or other videos released other than the referenced video will not be considered.",
+ "resolution_source": "",
+ "event_start": null,
+ "event_end": "2027-01-01T04:59:00Z",
+ "first_seen": 1798801334,
+ "timeline": [
+  {
+   "ts": 1798801334,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.215,
+    0.785
+   ],
+   "score": null
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "CONTESTED"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": [],
+ "count_v": 2,
+ "comments_tried": 1798801334
+}

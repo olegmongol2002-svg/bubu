@@ -8659,8 +8659,8 @@
   "tags": [],
   "first_seen": 1798742206,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Yes",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -8759,8 +8759,8 @@
   "tags": [],
   "first_seen": 1798746072,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Yes",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -9356,6 +9356,263 @@
    0.0055,
    0.9945
   ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8154576": {
+  "path": "data/precedents/cases/2027-01/8154576.json",
+  "q": "OG Anunoby: Rebounds O/U 1.5",
+  "event": "Knicks vs. Suns",
+  "slug": "nba-nyk-phx-2026-12-31",
+  "category": "sports",
+  "mtype": "total",
+  "tags": [
+   "last_open_market"
+  ],
+  "first_seen": 1798799538,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8159453": {
+  "path": "data/precedents/cases/2027-01/8159453.json",
+  "q": "Zion Williamson: Points O/U 20.5",
+  "event": "Lakers vs. Pelicans",
+  "slug": "nba-lal-nop-2026-12-31",
+  "category": "sports",
+  "mtype": "total",
+  "tags": [
+   "last_open_market"
+  ],
+  "first_seen": 1798801135,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7514699": {
+  "path": "data/precedents/cases/2027-01/7514699.json",
+  "q": "Taylor Swift pregnant before 2028?",
+  "event": "Taylor Swift pregnant by...?",
+  "slug": "taylor-swift-pregnant-in-2025",
+  "category": "music",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798801334,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "5324615": {
+  "path": "data/precedents/cases/2027-01/5324615.json",
+  "q": "Friedrich Merz out as Chancellor of Germany before December 31, 2027?",
+  "event": "Friedrich Merz out as Chancellor of Germany by...?",
+  "slug": "friedrich-merz-out-as-chancellor-of-germany-before-2027",
+  "category": "politics",
+  "mtype": "other",
+  "tags": [
+   "appearance"
+  ],
+  "first_seen": 1798801334,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8088504": {
+  "path": "data/precedents/cases/2027-01/8088504.json",
+  "q": "Miguel Díaz-Canel out as leader of Cuba by March 31, 2027?",
+  "event": "Miguel Díaz-Canel out as leader of Cuba by...?",
+  "slug": "miguel-daz-canel-out-as-leader-of-cuba-by-june-30",
+  "category": "politics",
+  "mtype": "other",
+  "tags": [
+   "appearance",
+   "by_date"
+  ],
+  "first_seen": 1798801334,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "5458444": {
+  "path": "data/precedents/cases/2027-01/5458444.json",
+  "q": "Iran coup attempt by December 31, 2027?",
+  "event": "Iran coup attempt by...?",
+  "slug": "iran-coup-attempt-by-june-30",
+  "category": "geopolitics",
+  "mtype": "other",
+  "tags": [
+   "by_date"
+  ],
+  "first_seen": 1798801334,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "5605528": {
+  "path": "data/precedents/cases/2027-01/5605528.json",
+  "q": "Will Russia capture Orikhiv by June 30, 2027?",
+  "event": "Will Russia capture Orikhiv by...?",
+  "slug": "will-russia-capture-orikhiv-by",
+  "category": "geopolitics",
+  "mtype": "other",
+  "tags": [
+   "by_date"
+  ],
+  "first_seen": 1798801334,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8163667": {
+  "path": "data/precedents/cases/2027-01/8163667.json",
+  "q": "Will Apple purchase CXMT memory chips by June 30, 2027?",
+  "event": "Will Apple purchase CXMT memory chips by...?",
+  "slug": "will-apple-purchase-memory-cxmt-chips-in-2026-20260630171913147",
+  "category": "tech",
+  "mtype": "other",
+  "tags": [
+   "by_date"
+  ],
+  "first_seen": 1798801334,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "6082702": {
+  "path": "data/precedents/cases/2027-01/6082702.json",
+  "q": "Viktor Orbán arrested by June 30, 2027?",
+  "event": "Viktor Orbán arrested by December 31?",
+  "slug": "viktor-orban-arrested-by-december-31-20260708001041551",
+  "category": "politics",
+  "mtype": "other",
+  "tags": [
+   "by_date"
+  ],
+  "first_seen": 1798801334,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7029420": {
+  "path": "data/precedents/cases/2027-01/7029420.json",
+  "q": "Will the 7-day average ship traffic through the Suez Canal be 46+ on December 31?",
+  "event": "7-day average ship traffic through the Suez Canal on December 31?",
+  "slug": "7-day-average-ship-traffic-through-the-suez-canal-on-december-31",
+  "category": "economy",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798801334,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8162808": {
+  "path": "data/precedents/cases/2027-01/8162808.json",
+  "q": "Spread: Murray State Racers (-15.5)",
+  "event": "Drake Bulldogs vs. Murray State Racers",
+  "slug": "cbb-drake-murst-2027-01-01",
+  "category": "sports",
+  "mtype": "spread",
+  "tags": [],
+  "first_seen": 1798801334,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Murray State Racers",
+   "Drake Bulldogs"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8012893": {
+  "path": "data/precedents/cases/2027-01/8012893.json",
+  "q": "Will MrBeast's next video get between 35 and 40 million views on day 1?",
+  "event": "# of views of next MrBeast video on day 1?",
+  "slug": "of-views-of-next-mrbeast-video-on-day-1-20261223",
+  "category": "views",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798801334,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
    "No"

@@ -1,0 +1,51 @@
+{
+ "id": "8088504",
+ "condition_id": "0xf312fc6facce463df008fc4efc01c172785a6215793827771f6e745e431e95bf",
+ "question": "Miguel Díaz-Canel out as leader of Cuba by March 31, 2027?",
+ "event": "Miguel Díaz-Canel out as leader of Cuba by...?",
+ "slug": "miguel-daz-canel-out-as-leader-of-cuba-by-june-30",
+ "url": "https://polymarket.com/event/miguel-daz-canel-out-as-leader-of-cuba-by-june-30",
+ "category": "politics",
+ "event_tags": [
+  "cuba",
+  "politics",
+  "venezuela",
+  "geopolitics",
+  "trump"
+ ],
+ "market_type": "other",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "This market will resolve to “Yes” if Miguel Díaz-Canel ceases to be President of Cuba for any period of time between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to “No”.\n\nAn announcement of Miguel Díaz-Canel's resignation/removal before this market's end date will immediately resolve this market to \"Yes\", regardless of when the announced resignation/removal goes into effect.\n\nIf the specified individual is detained, effectively removed from the specified position, or otherwise permanently prevented from fulfilling the duties of the specified position within this market’s timeframe, it will qualify for a “Yes” resolution.\n\nThe resolution source for this market will be official information from Miguel Díaz-Canel and the government of Cuba; however, a consensus of credible reporting may also be used.",
+ "resolution_source": "",
+ "event_start": null,
+ "event_end": "2027-01-01T04:59:00Z",
+ "first_seen": 1798801334,
+ "timeline": [
+  {
+   "ts": 1798801334,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.225,
+    0.775
+   ],
+   "score": null
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "CONTESTED"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": [
+  "appearance",
+  "by_date"
+ ],
+ "count_v": 2,
+ "comments_tried": 1798801334
+}

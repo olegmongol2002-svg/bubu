@@ -1,0 +1,65 @@
+{
+ "id": "8159453",
+ "condition_id": "0x018c52341440241f9b03d070f0d4a99bb5000000000000000000000000000000",
+ "question": "Zion Williamson: Points O/U 20.5",
+ "event": "Lakers vs. Pelicans",
+ "slug": "nba-lal-nop-2026-12-31",
+ "url": "https://polymarket.com/event/nba-lal-nop-2026-12-31",
+ "category": "sports",
+ "event_tags": [
+  "sports",
+  "nba",
+  "games",
+  "basketball"
+ ],
+ "market_type": "total",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "This market refers to the NBA game between Lakers and Pelicans, originally scheduled for Thursday, December 31, 2026 at 8:00 PM ET (as of creation of the first market related to the event).\n\nThis market will resolve to \"Yes\" if Zion Williamson records more than 20.5 points in this game. This market will resolve to \"No\" if Zion Williamson records 20.5 points or fewer. Points are counted only if credited to Zion Williamson in the official NBA.com box score at the conclusion of the game, or in the official NBA.com box score at the time resolution is triggered under the accelerated resolution terms. If Zion Williamson's point total according to the official NBA.com box score is within 3 points of 20.5, points are instead counted only if credited in the official NBA game book available 15 minutes after the game concludes, or in the official NBA.com box score 15 minutes after the game concludes if no official game book is available at that time.\n\nOvertime is included if played.\n\nIf Zion Williamson does not take the court for any amount of playing time in this game, this market will resolve to the last fair market price.\n\nAccelerated resolution: This market may resolve to \"Yes\" before the game has concluded once Zion Williamson has recorded more than 23.5 points according to the official NBA.com box score. The count shown at the time resolution is triggered will be used; stat corrections made after resolution is triggered will not be accounted for. This market may only resolve to \"No\" once the game has concluded.\n\nIf the game is canceled, delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, or is abandoned and not resumed within 48 hours of the originally scheduled date and time, this market will resolve to the last fair market price, unless this market's outcome could already be unconditionally determined based on play already completed.\n\nIf the game begins but is not completed within 48 hours of the originally scheduled date and time and this market's outcome can be unconditionally determined based on play already completed, this market will resolve accordingly; otherwise this market will resolve to the last fair market price, even if an official result is declared. An outcome triggered under the accelerated resolution terms above counts as already determined at the time play ended.\n\nThe primary resolution source for this market will be official information from the NBA, including the official NBA.com box score and the official NBA game book, used as described above. A consensus of credible reporting may also be used.\n\nRecognizable abbreviations, alternate or erroneous spellings, sponsor names, regional identifiers, and minor formatting differences in a team's or player's name will not affect resolution, provided the intended team or player can be clearly and uniquely identified as a participant in the listed fixture or competition. If a listed name has no reasonable connection to any participant, or could reasonably refer to more than one participant such that the intended team or player cannot be determined, this market will resolve as it would if the listed fixture had been canceled entirely; a listed participant who cannot be identified does not count as inactive or absent.",
+ "resolution_source": "https://www.nba.com/",
+ "event_start": "2027-01-01T01:00:00Z",
+ "event_end": "2027-01-01T03:31:39.500788Z",
+ "first_seen": 1798801135,
+ "timeline": [
+  {
+   "ts": 1798801135,
+   "status": "resolved",
+   "disputes": 0,
+   "prices": [
+    0.67,
+    0.33
+   ],
+   "score": "116-111"
+  },
+  {
+   "ts": 1798801334,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.67,
+    0.33
+   ],
+   "score": "116-111"
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "LAST_OPEN"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": [
+  "last_open_market"
+ ],
+ "count_v": 2,
+ "comments_tried": 1798801135,
+ "dossiers": [
+  {
+   "ts": 1798801138,
+   "text": "ДОСЬЕ\nZion Williamson: Points O/U 20.5\nLakers vs. Pelicans · цена 0.67\nhttps://polymarket.com/event/nba-lal-nop-2026-12-31\n\nПРАВИЛА\n— источник: If Zion Williamson's point total according to the official NBA.com box score is within 3 points of 20.5, points are instead counted only if credited in the official NBA game book available 15 minutes after the game concludes, or in the official NBA.com box sco\n— момент: Points are counted only if credited to Zion Williamson in the official NBA.com box score at the conclusion of the game, or in the official NBA.com box score at the time resolution is triggered under the accelerated resolution terms.\n— 50-50 / цена: If Zion Williamson does not take the court for any amount of playing time in this game, this market will resolve to the last fair market pri / If the game begins but is not completed within 48 hours of the originally scheduled date and time and this market's o\n— ошибки: The count shown at the time resolution is triggered will be used; stat corrections made after resolution is triggered will not be accounted for.\n\nСТАТУС UMA\n— сейчас resolved; предложений 0, диспутов 0\n\nСОБЫТИЕ\n— закрыт: Lakers vs. Pelicans → Lakers\n— закрыт: Spread: Lakers (-11.5) → Pelicans\n— закрыт: Lakers vs. Pelicans: O/U 228.5 → Under\n— закрыт: Spread: Lakers (-12.5) → Pelicans\n— закрыт: Lakers vs. Pelicans: O/U 226.5 → Over\n— закрыт: Spread: Lakers (-10.5) → Pelicans\n— открыт: Walker Kessler: Points O/U 11.5 (0.66), статус -\n— открыт: Walker Kessler: Rebounds O/U 11.5 (0.54), статус -\n— открыт: Zion Williamson: Assists O/U 2.5 (0.505), статус -\n— открыт: Walker Kessler: Assists O/U 1.5 (0.685), статус -\n\nДЕНЬГИ ЗА СУТКИ\n— сделок за 24ч: 22\n— No: AmphibiousCaldwellPope 1,271 шт по 0.942–0.980 ($1,244); в событии: Zion Williamson: Rebounds O/U 1.5 No 61,604 по 0.835, Zion Williamson: Rebounds O/U 3.5 No 9,632 по 0.922, Walker Kessler: Assists O/U 1.5 No 10,000 по 0.665, Walker Kessler: Points O/U 11.5 No 2,963 по 0.671\n— No: betabot 630 шт по 0.903–0.960 ($576); в событии: Michael Porter Jr.: Points O/U 16.5 No 5,230 по 0.613, Zion Williamson: Rebounds O/U 1.5 Yes 2,475 по 0.665, Zion Williamson: Rebounds O/U 3.5 No 5,279 по 0.913, Zion Williamson: Rebounds O/U 4.5 No 2,589 по 0.950\n— No: dontjustdont 710 шт по 0.634–0.634 ($450)\n\nОБСУЖДЕНИЕ\n— комментариев нет (или отключены)\n\nПРЕЦЕДЕНТЫ\n— China Open, Qualification: Jiaqi Wang vs Zhuoxuan  · China Open, Qualification: Jiaqi Wang vs Zhuo → 50-50 (диспутов 3)\n— Spurs vs. Hornets · Grant Williams: Rebounds O/U 1.5 → 0.75/0.25 (без диспутов)\n— Rockets vs. Lakers · Amen Thompson: Points O/U 14.5 → No (диспутов 1)\n\nПРОВЕРИТЬ РУКАМИ\n— открыть источник и сверить значение: https://www.nba.com/\n— Discord UMA: доводы сторон, если дело у голосования"
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "id": "5324615",
+ "condition_id": "0x86e8c236e5c863140dfaf4c9b9e682fca3d6e627624df603b377d5ad9c57b991",
+ "question": "Friedrich Merz out as Chancellor of Germany before December 31, 2027?",
+ "event": "Friedrich Merz out as Chancellor of Germany by...?",
+ "slug": "friedrich-merz-out-as-chancellor-of-germany-before-2027",
+ "url": "https://polymarket.com/event/friedrich-merz-out-as-chancellor-of-germany-before-2027",
+ "category": "politics",
+ "event_tags": [
+  "politics",
+  "germany",
+  "world"
+ ],
+ "market_type": "other",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "This market will resolve to “Yes” if Friedrich Merz ceases to be the Chancellor of Germany for any period of time by the specified date, 11:59 PM ET. Otherwise, this market will resolve to “No”.\n\nAn announcement of Friedrich Merz's resignation/removal before this market's end date will immediately resolve this market to \"Yes\", regardless of when the announced resignation/removal goes into effect.\n\nThe resolution source for this market will be the government of Germany, however a consensus of credible reporting will also suffice.",
+ "resolution_source": "",
+ "event_start": null,
+ "event_end": "2027-01-01T04:59:00Z",
+ "first_seen": 1798801334,
+ "timeline": [
+  {
+   "ts": 1798801334,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.31,
+    0.69
+   ],
+   "score": null
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "CONTESTED"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": [
+  "appearance"
+ ],
+ "count_v": 2,
+ "comments_tried": 1798801334
+}

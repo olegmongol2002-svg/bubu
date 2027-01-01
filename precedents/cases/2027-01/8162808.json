@@ -1,0 +1,48 @@
+{
+ "id": "8162808",
+ "condition_id": "0x01005cd1e666bfedd7f0fefa9c24d48268000000000000000000000000000000",
+ "question": "Spread: Murray State Racers (-15.5)",
+ "event": "Drake Bulldogs vs. Murray State Racers",
+ "slug": "cbb-drake-murst-2027-01-01",
+ "url": "https://polymarket.com/event/cbb-drake-murst-2027-01-01",
+ "category": "sports",
+ "event_tags": [
+  "sports",
+  "basketball",
+  "ncaa",
+  "games",
+  "ncaa-basketball"
+ ],
+ "market_type": "spread",
+ "outcomes": [
+  "Murray State Racers",
+  "Drake Bulldogs"
+ ],
+ "rules": "This market refers to the men's college basketball game between Murray State Racers and Drake Bulldogs, originally scheduled for Friday, January 1, 2027 at 12:00 AM ET (as of creation of the first market related to the event).\n\nThis market will resolve to \"Murray State Racers\" if Murray State Racers wins the game by 16 or more points. Otherwise, this market will resolve to \"Drake Bulldogs\".\n\nOvertime is included if played.\n\nIf the game is canceled, delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, or is abandoned and not resumed within 48 hours of the originally scheduled date and time, this market will resolve to the last fair market price.\n\nIf the game begins but is not completed within 48 hours of the originally scheduled date and time, this market will resolve to the last fair market price, even if an official result is declared.\n\nThe primary resolution source for this market will be the official box score published by the NCAA or the participating schools after the game. A consensus of credible reporting may also be used.\n\nRecognizable abbreviations, alternate or erroneous spellings, sponsor names, regional identifiers, and minor formatting differences in a team's or player's name will not affect resolution, provided the intended team or player can be clearly and uniquely identified as a participant in the listed fixture or competition. If a listed name has no reasonable connection to any participant, or could reasonably refer to more than one participant such that the intended team or player cannot be determined, this market will resolve as it would if the listed fixture had been canceled entirely; a listed participant who cannot be identified does not count as inactive or absent.",
+ "resolution_source": "https://www.ncaa.com/",
+ "event_start": "2027-01-01T21:00:00Z",
+ "event_end": "2027-01-01T05:00:00Z",
+ "first_seen": 1798801334,
+ "timeline": [
+  {
+   "ts": 1798801334,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.53,
+    0.47
+   ],
+   "score": null
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "CONTESTED"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": [],
+ "count_v": 2,
+ "comments_tried": 1798801334
+}

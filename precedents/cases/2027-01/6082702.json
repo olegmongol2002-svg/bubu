@@ -1,0 +1,175 @@
+{
+ "id": "6082702",
+ "condition_id": "0x5fc5e419a6a0f8012d8b5b0400cf48ed15c035729a733e3362dd959ed03ceb1a",
+ "question": "Viktor Orbán arrested by June 30, 2027?",
+ "event": "Viktor Orbán arrested by December 31?",
+ "slug": "viktor-orban-arrested-by-december-31-20260708001041551",
+ "url": "https://polymarket.com/event/viktor-orban-arrested-by-december-31-20260708001041551",
+ "category": "politics",
+ "event_tags": [
+  "orban",
+  "hungary",
+  "politics",
+  "viktor-orban"
+ ],
+ "market_type": "other",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "This market will resolve to \"Yes\" if Viktor Orbán is arrested or detained by law enforcement by the specified date, 11:59 PM ET. Otherwise, this market will resolve to \"No\".\n\nTemporary holding at a detention facility while awaiting a judge’s decision on whether to grant a detention warrant qualifies, so long as they are held by law enforcement in an official capacity during that time.\n\nA qualifying arrest/detention includes:\n* Being taken into physical custody by law enforcement authorities (including federal, state, local, military, or international law enforcement)\n* Voluntarily surrendering to law enforcement authorities in response to an arrest warrant\n* Being formally booked or processed following detention\n* Being handcuffed by a state authority and taken to a police station\n* Surrendering at a police station or courthouse with their attorney\n* Being placed under house arrest or electronic monitoring\n\nThe following scenarios will NOT qualify as an arrest/detention\n* An arrest warrant being issued but not executed\n* Being questioned or interviewed without arrest\n* Being named in an indictment without arrest\n\nThe primary resolution source for this market will be official information from the arresting government and law enforcement; however, a consensus of credible reporting may also be used.",
+ "resolution_source": "",
+ "event_start": null,
+ "event_end": "2027-01-01T04:59:00Z",
+ "first_seen": 1798801334,
+ "timeline": [
+  {
+   "ts": 1798801334,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.29,
+    0.71
+   ],
+   "score": null
+  }
+ ],
+ "comments": [
+  {
+   "ts": 1798801334,
+   "reason": "disputes=0",
+   "items": [
+    {
+     "at": "2026-12-24T13:46",
+     "name": "enekestomi",
+     "body": "Boldog karácsonyt mindkét oldalnak, és köszi a játékot! 🎄"
+    },
+    {
+     "at": "2026-12-17T19:24",
+     "name": "0x6B11FB81561815995a6D8Ed3B90d",
+     "body": "hát ha ennek az volt az ára, hogy folyton Molnár Áront kellett hallgatni, akkor egye fene"
+    },
+    {
+     "at": "2026-11-12T04:44",
+     "name": "0x02BB83f2B5276C2B56b10460482D",
+     "body": "Buek elore is."
+    },
+    {
+     "at": "2026-11-10T12:20",
+     "name": "TiborEV",
+     "body": "a Jagello-pancel elajandekozasa sima liba. Orban a dutyiba!"
+    },
+    {
+     "at": "2026-11-09T10:10",
+     "name": "0x43ab1A5E85387dD7b61D3A28d679",
+     "body": "Sajtóinformációk szerint őrizetbe vették Orbán Viktor testvérét, Orbán Áront, embercsempészet gyanújával. Az NVVH és a Nemzeti Nyomozó Iroda folytatja a nyomozást."
+    },
+    {
+     "at": "2026-10-23T20:06",
+     "name": "enekestomi",
+     "body": "Nem nyomhatsz abszolút filmszínházat, ha az első negyedben elkapod a főgonoszt"
+    },
+    {
+     "at": "2026-11-12T22:12",
+     "name": "soderman",
+     "body": ""
+    },
+    {
+     "at": "2026-10-23T15:10",
+     "name": "letsprintmoney",
+     "body": "Az új dátum jó üzletnek tűnik"
+    },
+    {
+     "at": "2026-10-23T09:12",
+     "name": "fiffe",
+     "body": "Múltkor beszoptam a köztársasági elnök eltávolításat, 3 héttel az első határidő után persze ki lett nyomva, de nem hiszem hogy ilyen gyorsan beviszik a belest."
+    },
+    {
+     "at": "2026-10-21T13:13",
+     "name": "mantou11",
+     "body": "All I want for Christmas is for Vitya to go to jail!"
+    },
+    {
+     "at": "2026-10-21T14:59",
+     "name": "enekestomi",
+     "body": "Jó lesz az januárban is tesó"
+    },
+    {
+     "at": "2026-10-21T11:34",
+     "name": "BrianB",
+     "body": "One more."
+    },
+    {
+     "at": "2026-09-29T11:31",
+     "name": "BrianB",
+     "body": "Two of his ministers are already under arrest."
+    },
+    {
+     "at": "2026-09-28T13:35",
+     "name": "gles",
+     "body": "Telex: Aranykonvoj-ügy: újabb irat került elő, amely arra utal, hogy Orbán Viktor döntött az ukrán pénzszállítók elfogásáról"
+    },
+    {
+     "at": "2026-09-28T19:37",
+     "name": "enekestomi",
+     "body": "Vegyél még Yes-t, nagy kasza lesz!!"
+    },
+    {
+     "at": "2026-09-05T15:59",
+     "name": "Tzyy",
+     "body": "Ilyen tempóban ez esélytelen lesz, már ha egyátalán valaha börtönbe kerül.."
+    },
+    {
+     "at": "2026-09-01T22:08",
+     "name": "letsprintmoney",
+     "body": "need more deadlines"
+    },
+    {
+     "at": "2026-07-24T19:56",
+     "name": "rezsidemon",
+     "body": "- The prosecutor's office ordered the investigation of the govenment funded national consultations.\n- Government reported 4 suspicious cases to the prosecutor's office related to eximbank\n- Tax authority investigates \"gondosóra project\"\n- Police investigates \"kréta, neptun\"\n- Related to NKA, 7 people are arrested, the ex-minister said, he acted because of government decision.\n- aranykonvoj...\nThe list goes on. The only question is the time."
+    },
+    {
+     "at": "2026-07-25T10:42",
+     "name": "admz0r",
+     "body": "Sulyok eltavolitasa is majdnem 3 honapba telt, szinte biztos h ebben az evben nem viszik el. Meg sokan vannak elotte"
+    },
+    {
+     "at": "2026-07-22T21:50",
+     "name": "letsprintmoney",
+     "body": "Authorities seized Fidesz servers... Indul az út a börtönbe program"
+    },
+    {
+     "at": "2026-07-19T13:55",
+     "name": "0xb4a16ebfceAB92f1995c52a51402",
+     "body": "Rohadjon rá a lakat👌"
+    },
+    {
+     "at": "2026-07-17T17:12",
+     "name": "LeVIP",
+     "body": "szappant le ne ejtsd majd batya :D"
+    },
+    {
+     "at": "2026-07-15T07:40",
+     "name": "mantou11",
+     "body": "yes please, a börtön ablakába soha nem süt be a nap"
+    },
+    {
+     "at": "2026-07-14T13:01",
+     "name": "Gaddem",
+     "body": "You're too chicken for it, M.P."
+    }
+   ]
+  }
+ ],
+ "scanner_flags": [
+  "CONTESTED"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": [
+  "by_date"
+ ],
+ "count_v": 2
+}

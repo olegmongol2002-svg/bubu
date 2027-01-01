@@ -1,0 +1,179 @@
+{
+ "id": "5458444",
+ "condition_id": "0x1f4a556c0c21678921abffeab9dfc175d5326c3e6d5cb3f61bb9558684d6b14f",
+ "question": "Iran coup attempt by December 31, 2027?",
+ "event": "Iran coup attempt by...?",
+ "slug": "iran-coup-attempt-by-june-30",
+ "url": "https://polymarket.com/event/iran-coup-attempt-by-june-30",
+ "category": "geopolitics",
+ "event_tags": [
+  "geopolitics",
+  "iranian-leadership-regime",
+  "reza-pahlavi",
+  "iran",
+  "israel",
+  "world",
+  "trump",
+  "middle-east"
+ ],
+ "market_type": "other",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "This market will resolve to \"Yes\" if there is a widely reported coup attempt in Iran at any point between market creation and December 31, 2027, 11:59 PM ET. Otherwise, this market will resolve to \"No.\"\n\nA coup attempt is defined as a coordinated and deliberate effort by military, security forces, or other state actors (or factions thereof) to overthrow or unlawfully seize control of the Iranian government or its leadership. Revolutionary actions by non-state forces, isolated protests, or general unrest will not alone qualify.\n\nClaims by the Iranian government that a coup attempt was foiled—such as through arrests or disruption of a planned operation—will only count toward a \"Yes\" resolution if credible independent sources widely report and explicitly characterize the event as a coup attempt. Foiled plots or arrests that occur without any attempted execution of the coup will not qualify.\n\nThe resolution source will be a consensus of credible reporting.",
+ "resolution_source": "",
+ "event_start": null,
+ "event_end": "2027-01-01T04:59:00Z",
+ "first_seen": 1798801334,
+ "timeline": [
+  {
+   "ts": 1798801334,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.205,
+    0.795
+   ],
+   "score": null
+  }
+ ],
+ "comments": [
+  {
+   "ts": 1798801334,
+   "reason": "disputes=0",
+   "items": [
+    {
+     "at": "2026-06-05T07:12",
+     "name": "Tezcatlipoca",
+     "body": "MORE DATES"
+    },
+    {
+     "at": "2026-06-01T07:12",
+     "name": "NoSteinNoGate",
+     "body": "This already happened practically, so either this should resolve YES or it basically can not resolve YES"
+    },
+    {
+     "at": "2026-05-26T21:34",
+     "name": "dooby",
+     "body": "Those in position to orchestrate a coup are the very same folks in power."
+    },
+    {
+     "at": "2026-04-30T01:26",
+     "name": "0xg0r",
+     "body": "Coup attempted by irgc"
+    },
+    {
+     "at": "2026-04-30T04:08",
+     "name": "Bromley86",
+     "body": "Quick, buy more YES!"
+    },
+    {
+     "at": "2026-05-19T06:04",
+     "name": "dumdumdumdum",
+     "body": "yes, looks like they will coup themselves."
+    },
+    {
+     "at": "2026-04-23T08:10",
+     "name": "Tezcatlipoca",
+     "body": "More dates please"
+    },
+    {
+     "at": "2026-04-21T20:32",
+     "name": "GRIFONESPERANTO",
+     "body": "Coup happening right now"
+    },
+    {
+     "at": "2026-03-18T02:22",
+     "name": "RooksD000",
+     "body": "Hasn't this already been done by the IRGC versus the 'supreme leader'?"
+    },
+    {
+     "at": "2026-03-21T02:45",
+     "name": "RooksD000",
+     "body": "yes, Very. beyond belief. and it's contagious so you better keep your distance"
+    },
+    {
+     "at": "2026-03-10T23:54",
+     "name": "crypto-basenji",
+     "body": "More signals that the IRGC is cracking [link removed]"
+    },
+    {
+     "at": "2026-03-07T19:52",
+     "name": "crypto-basenji",
+     "body": "More friction signals. Tic Tac… [link removed]"
+    },
+    {
+     "at": "2026-03-01T08:55",
+     "name": "Liebme",
+     "body": "Get ready for Mossad agent qaani to launch α coup, succeed and then immediately surrender because he managed to pull off α Eli Cohen and trick the entire regime into thinking he’s actually apart of the irgc"
+    },
+    {
+     "at": "2026-02-28T17:04",
+     "name": "crypto-basenji",
+     "body": "Tic Tac..."
+    },
+    {
+     "at": "2026-02-23T15:25",
+     "name": "EyeOfSauron-230",
+     "body": "[link removed]"
+    },
+    {
+     "at": "2026-01-15T19:24",
+     "name": "khorzookhaan",
+     "body": "[link removed]"
+    },
+    {
+     "at": "2026-01-14T03:42",
+     "name": "IranNuclearProgram",
+     "body": "some mf just pumped this market"
+    },
+    {
+     "at": "2026-01-13T15:04",
+     "name": "0x57b61439187FF8E08812cA0f8a95",
+     "body": "The Shah will surely get this started."
+    },
+    {
+     "at": "2026-01-08T21:24",
+     "name": "NERA",
+     "body": "[link removed]"
+    },
+    {
+     "at": "2026-01-07T00:42",
+     "name": "rez111",
+     "body": "i am Iranian in Iran can me and my friends start a coup?😁"
+    },
+    {
+     "at": "2026-01-08T00:32",
+     "name": "nufonehudis67",
+     "body": "you need a go-fund me page and send the link to Trump"
+    },
+    {
+     "at": "2026-01-08T20:36",
+     "name": "SantaKlausSkeptic",
+     "body": "how do we crowd fund this"
+    },
+    {
+     "at": "2026-01-06T21:00",
+     "name": "johnkop4",
+     "body": "Coup by whom? What other factions exist in Iran that have power on elite circles and want the regime gone?"
+    },
+    {
+     "at": "2026-01-07T00:42",
+     "name": "rez111",
+     "body": "Hey i am Iranian in Iran can me and my friends start a coup?"
+    }
+   ]
+  }
+ ],
+ "scanner_flags": [
+  "CONTESTED"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": [
+  "by_date"
+ ],
+ "count_v": 2
+}

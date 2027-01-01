@@ -1,0 +1,65 @@
+{
+ "id": "8154576",
+ "condition_id": "0x0191f6a5d4b981211d78e8591e8e322710000000000000000000000000000000",
+ "question": "OG Anunoby: Rebounds O/U 1.5",
+ "event": "Knicks vs. Suns",
+ "slug": "nba-nyk-phx-2026-12-31",
+ "url": "https://polymarket.com/event/nba-nyk-phx-2026-12-31",
+ "category": "sports",
+ "event_tags": [
+  "sports",
+  "nba",
+  "games",
+  "basketball"
+ ],
+ "market_type": "total",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "This market refers to the NBA game between Knicks and Suns, originally scheduled for Thursday, December 31, 2026 at 9:00 PM ET (as of creation of the first market related to the event).\n\nThis market will resolve to \"Yes\" if OG Anunoby records more than 1.5 total rebounds in this game. This market will resolve to \"No\" if OG Anunoby records 1.5 total rebounds or fewer. Total rebounds are counted only if credited to OG Anunoby in the official NBA.com box score at the conclusion of the game, or in the official NBA.com box score at the time resolution is triggered under the accelerated resolution terms. If OG Anunoby's rebound total according to the official NBA.com box score is within 1 rebound of 1.5, total rebounds are instead counted only if credited in the official NBA game book available 30 minutes after the game concludes, or in the official NBA.com box score 30 minutes after the game concludes if no official game book is available at that time.\n\nOvertime is included if played.\n\nIf OG Anunoby does not take the court for any amount of playing time in this game, this market will resolve to the last fair market price.\n\nAccelerated resolution: This market may resolve to \"Yes\" before the game has concluded once OG Anunoby has recorded more than 3.5 total rebounds according to the official NBA.com box score. The count shown at the time resolution is triggered will be used; stat corrections made after resolution is triggered will not be accounted for. This market may only resolve to \"No\" once the game has concluded.\n\nIf the game is canceled, delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, or is abandoned and not resumed within 48 hours of the originally scheduled date and time, this market will resolve to the last fair market price, unless this market's outcome could already be unconditionally determined based on play already completed.\n\nIf the game begins but is not completed within 48 hours of the originally scheduled date and time and this market's outcome can be unconditionally determined based on play already completed, this market will resolve accordingly; otherwise this market will resolve to the last fair market price, even if an official result is declared. An outcome triggered under the accelerated resolution terms above counts as already determined at the time play ended.\n\nThe primary resolution source for this market will be official information from the NBA, including the official NBA.com box score and the official NBA game book, used as described above. A consensus of credible reporting may also be used.\n\nRecognizable abbreviations, alternate or erroneous spellings, sponsor names, regional identifiers, and minor formatting differences in a team's or player's name will not affect resolution, provided the intended team or player can be clearly and uniquely identified as a participant in the listed fixture or competition. If a listed name has no reasonable connection to any participant, or could reasonably refer to more than one participant such that the intended team or player cannot be determined, this market will resolve as it would if the listed fixture had been canceled entirely; a listed participant who cannot be identified does not count as inactive or absent.",
+ "resolution_source": "https://www.nba.com/",
+ "event_start": "2027-01-01T02:00:00Z",
+ "event_end": "2027-01-01T04:40:05.492317Z",
+ "first_seen": 1798799538,
+ "timeline": [
+  {
+   "ts": 1798799538,
+   "status": "resolved",
+   "disputes": 0,
+   "prices": [
+    0.58,
+    0.42
+   ],
+   "score": "102-121"
+  },
+  {
+   "ts": 1798800325,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.56,
+    0.44
+   ],
+   "score": "102-121"
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "LAST_OPEN"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": [
+  "last_open_market"
+ ],
+ "count_v": 2,
+ "comments_tried": 1798799538,
+ "dossiers": [
+  {
+   "ts": 1798799541,
+   "text": "ДОСЬЕ\nOG Anunoby: Rebounds O/U 1.5\nKnicks vs. Suns · цена 0.58\nhttps://polymarket.com/event/nba-nyk-phx-2026-12-31\n\nПРАВИЛА\n— источник: If OG Anunoby's rebound total according to the official NBA.com box score is within 1 rebound of 1.5, total rebounds are instead counted only if credited in the official NBA game book available 30 minutes after the game concludes, or in the official NBA.com bo\n— момент: Total rebounds are counted only if credited to OG Anunoby in the official NBA.com box score at the conclusion of the game, or in the official NBA.com box score at the time resolution is triggered under the accelerated resolution terms.\n— 50-50 / цена: If OG Anunoby does not take the court for any amount of playing time in this game, this market will resolve to the last fair market price. / If the game begins but is not completed within 48 hours of the originally scheduled date and time and this market's out\n— ошибки: The count shown at the time resolution is triggered will be used; stat corrections made after resolution is triggered will not be accounted for.\n\nСТАТУС UMA\n— сейчас resolved; предложений 0, диспутов 0\n\nСОБЫТИЕ\n— закрыт: Knicks vs. Suns → Suns\n— закрыт: Spread: Knicks (-2.5) → Suns\n— закрыт: Knicks vs. Suns: O/U 212.5 → Over\n— закрыт: Spread: Knicks (-3.5) → Suns\n— закрыт: Knicks vs. Suns: O/U 210.5 → Over\n— закрыт: Spread: Knicks (-1.5) → Suns\n— открыт: Karl-Anthony Towns: Points O/U 19.5 (0.9995), статус -\n— открыт: OG Anunoby: Points O/U 15.5 (0.51), статус -\n— открыт: OG Anunoby: Rebounds O/U 5.5 (0.535), статус -\n— открыт: OG Anunoby: Assists O/U 2.5 (0.54), статус -\n\nДЕНЬГИ ЗА СУТКИ\n— сделок за 24ч: 18\n— No: fyrsken 1,157 шт по 0.662–0.930 ($910); в событии: OG Anunoby: Rebounds O/U 1.5 No 1,157 по 0.786, Landry Shamet: Points O/U 9.5 No 532 по 0.940, Landry Shamet: Points O/U 4.5 No 532 по 0.940, OG Anunoby: Points O/U 9.5 No 532 по 0.940\n— No: burntpeanutfan 195 шт по 0.513–0.513 ($100); в событии: OG Anunoby: Rebounds O/U 1.5 No 195 по 0.513, Landry Shamet: Points O/U 14.5 No 109 по 0.920, OG Anunoby: 3-Pointers Made O/U 0.5 No 145 по 0.690, OG Anunoby: Assists O/U 1.5 No 61 по 0.660\n\nОБСУЖДЕНИЕ\n— комментариев нет (или отключены)\n\nПРЕЦЕДЕНТЫ\n— China Open, Qualification: Jiaqi Wang vs Zhuoxuan  · China Open, Qualification: Jiaqi Wang vs Zhuo → 50-50 (диспутов 3)\n— Spurs vs. Hornets · Grant Williams: Rebounds O/U 1.5 → 0.75/0.25 (без диспутов)\n— Rockets vs. Lakers · Amen Thompson: Points O/U 14.5 → No (диспутов 1)\n\nПРОВЕРИТЬ РУКАМИ\n— открыть источник и сверить значение: https://www.nba.com/\n— Discord UMA: доводы сторон, если дело у голосования"
+  }
+ ]
+}
