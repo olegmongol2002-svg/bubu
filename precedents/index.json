@@ -103,8 +103,8 @@
   ],
   "first_seen": 1797701491,
   "disputes": 1,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": [
    0.005,
    0.995
@@ -149,8 +149,8 @@
   "tags": [],
   "first_seen": 1797701491,
   "disputes": 2,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": [
    0.0365,
    0.9635
@@ -197,8 +197,8 @@
   ],
   "first_seen": 1797701491,
   "disputes": 14,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": [
    0.0135,
    0.9865
@@ -245,8 +245,8 @@
   "tags": [],
   "first_seen": 1797701491,
   "disputes": 1,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": [
    0.011,
    0.989
@@ -491,8 +491,8 @@
   ],
   "first_seen": 1797701491,
   "disputes": 2,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": [
    0.037,
    0.963
@@ -8404,8 +8404,8 @@
   ],
   "first_seen": 1798690075,
   "disputes": 2,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Yes",
   "price_at_first_dispute": [
    0.675,
    0.325
@@ -8536,8 +8536,8 @@
   "tags": [],
   "first_seen": 1798719137,
   "disputes": 1,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": [
    0.0005,
    0.9995
@@ -8579,8 +8579,8 @@
   "tags": [],
   "first_seen": 1798742206,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -8679,8 +8679,8 @@
   "tags": [],
   "first_seen": 1798742425,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -8719,8 +8719,8 @@
   "tags": [],
   "first_seen": 1798746072,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -8739,8 +8739,8 @@
   "tags": [],
   "first_seen": 1798746072,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Yes",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -8779,8 +8779,8 @@
   "tags": [],
   "first_seen": 1798746467,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -8799,8 +8799,8 @@
   "tags": [],
   "first_seen": 1798747422,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -8819,8 +8819,8 @@
   "tags": [],
   "first_seen": 1798747612,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -8839,8 +8839,8 @@
   "tags": [],
   "first_seen": 1798748199,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -8859,8 +8859,8 @@
   "tags": [],
   "first_seen": 1798749721,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -8879,8 +8879,8 @@
   "tags": [],
   "first_seen": 1798752227,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Yes",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -8921,8 +8921,8 @@
   "tags": [],
   "first_seen": 1798756072,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -9008,8 +9008,8 @@
   "tags": [],
   "first_seen": 1798776485,
   "disputes": 7,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": [
    0.001,
    0.999
@@ -9033,8 +9033,8 @@
   ],
   "first_seen": 1798776485,
   "disputes": 7,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": [
    0.0145,
    0.9855
@@ -9157,6 +9157,79 @@
   "price_at_first_dispute": [
    0.0005,
    0.9995
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "703257": {
+  "path": "data/precedents/cases/2027-01/703257.json",
+  "q": "Will the US confirm that aliens exist before 2027?",
+  "event": "Will the US confirm that aliens exist by...?",
+  "slug": "will-the-us-confirm-that-aliens-exist-before-2027",
+  "category": "politics",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798790631,
+  "disputes": 13,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.0015,
+   0.9985
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "6992295": {
+  "path": "data/precedents/cases/2027-01/6992295.json",
+  "q": "Next Russia-Ukraine senior diplomatic meeting by December 31, 2026?",
+  "event": "Next Russia-Ukraine senior diplomatic meeting by...?",
+  "slug": "next-russia-ukraine-senior-diplomatic-meeting-byptptpt",
+  "category": "politics",
+  "mtype": "other",
+  "tags": [
+   "by_date"
+  ],
+  "first_seen": 1798790631,
+  "disputes": 8,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.205,
+   0.795
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8102797": {
+  "path": "data/precedents/cases/2027-01/8102797.json",
+  "q": "Mitch Tinsley: Anytime Touchdown",
+  "event": "Ravens vs. Bengals - Player Props",
+  "slug": "nfl-bal-cin-2027-01-01-player-props",
+  "category": "sports",
+  "mtype": "other",
+  "tags": [
+   "last_open_market"
+  ],
+  "first_seen": 1798790962,
+  "disputes": 1,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.125,
+   0.875
   ],
   "outcomes": [
    "Yes",

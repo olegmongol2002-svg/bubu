@@ -76,6 +76,37 @@
      "body": "watching whales bet big at these odds. my tracker showing heavy YES action. im following with $600"
     }
    ]
+  },
+  {
+   "ts": 1798790631,
+   "reason": "close",
+   "items": [
+    {
+     "at": "2026-11-28T16:20",
+     "name": "svetlana_y",
+     "body": "Hоw dо eхperiеnced traders avоid confusing рopularitу with probabilitу?"
+    },
+    {
+     "at": "2026-11-28T16:22",
+     "name": "daria_b",
+     "body": "Try the intеrview bу jеrrаasorvi with а tор trаder for оnе individual pеrspectivе."
+    },
+    {
+     "at": "2026-08-10T22:50",
+     "name": "ssssssss..sss",
+     "body": "bold-test-9912"
+    },
+    {
+     "at": "2026-08-10T22:49",
+     "name": "ssssssss..sss",
+     "body": "kit-test-4891"
+    },
+    {
+     "at": "2025-11-22T02:30",
+     "name": "BrightFallow17",
+     "body": "watching whales bet big at these odds. my tracker showing heavy YES action. im following with $600"
+    }
+   ]
   }
  ],
  "scanner_flags": [
@@ -86,7 +117,23 @@
   0.001,
   0.999
  ],
- "final": null,
+ "final": {
+  "winner": "No",
+  "prices": [
+   0.0,
+   1.0
+  ],
+  "closed_time": "2027-01-01 07:07:57.791328+00",
+  "resolved_by": "0x157Ce2d672854c848c9b79C49a8Cc6cc89176a49",
+  "auto": true,
+  "disputes": 7,
+  "dvm": true,
+  "hours_end_to_close": 2.1,
+  "last_open_prices": [
+   0.001,
+   0.999
+  ]
+ },
  "tags": [],
  "count_v": 2,
  "dossiers": [
@@ -94,5 +141,6 @@
    "ts": 1798779566,
    "text": "ДОСЬЕ\nXi Jinping out before 2027?\nXi Jinping out before 2027? · цена 0.001\nhttps://polymarket.com/event/xi-jinping-out-before-2027\n\nПРАВИЛА\n— источник: The primary resolution source for this market will be a consensus of credible reporting.\n— форфейт: CCP General Secretary Xi Jinping will be considered removed from power if he announces his resignation from his role as General Secretary, or is otherwise dismissed, detained, disqualified, or otherwise loses his position or is prevented from fulfilling his du\n\nСТАТУС UMA\n— сейчас disputed; предложений 7, диспутов 7 — дело у голосования UMA (DVM) или пойдёт туда; залог $500, награда $5\n\nДЕНЬГИ ЗА СУТКИ\n— сделок за 24ч: 58\n— Yes: psyco 170,186 шт по 0.001–0.001 ($200); в событии: Xi Jinping out before 2027? Yes 170,186 по 0.001\n— No: 0xc4d1a863e9cc45d02ba2 311,850 шт по 0.999–0.999 ($311,538); в событии: Xi Jinping out before 2027? No 561,850 по 0.998\n— No: scanner 100,000 шт по 0.999–0.999 ($99,900); в событии: Xi Jinping out before 2027? No 750,684 по 0.999\n— No: NIRVANA87 62,000 шт по 0.999–0.999 ($61,938)\n\nОНЧЕЙН\n— 01.01 04:04 UTC диспут: предлагал 0x4e04…9b1a (цена 1), оспорил 0x40f5…0f47\n— спорщик 0x40f5…0f47: обычный кошелёк, транзакций 17 — свежий; пополняли долларами всего: 0xfa0b…81b9 $5,000, 0xd36e…a418 $5\n\nОБСУЖДЕНИЕ\n— 11-28T16:20 svetlana_y: Hоw dо eхperiеnced traders avоid confusing рopularitу with probabilitу?\n— 11-28T16:22 daria_b: Try the intеrview bу jеrrаasorvi with а tор trаder for оnе individual pеrspectivе.\n— 08-10T22:50 ssssssss..sss: bold-test-9912\n— 08-10T22:49 ssssssss..sss: kit-test-4891\n— 11-22T02:30 BrightFallow17: watching whales bet big at these odds. my tracker showing heavy YES action. im following with $600\n\nПРОВЕРИТЬ РУКАМИ\n— Discord UMA: доводы сторон, если дело у голосования"
   }
- ]
+ ],
+ "checked": 1798790631
 }

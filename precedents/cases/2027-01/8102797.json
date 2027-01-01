@@ -1,0 +1,88 @@
+{
+ "id": "8102797",
+ "condition_id": "0x01cfa216973e8b947f444bb162278159db000000000000000000000000000000",
+ "question": "Mitch Tinsley: Anytime Touchdown",
+ "event": "Ravens vs. Bengals - Player Props",
+ "slug": "nfl-bal-cin-2027-01-01-player-props",
+ "url": "https://polymarket.com/event/nfl-bal-cin-2027-01-01-player-props",
+ "category": "sports",
+ "event_tags": [
+  "sports",
+  "nfl",
+  "games"
+ ],
+ "market_type": "other",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "This market refers to the NFL game between Ravens and Bengals, originally scheduled for Thursday, December 31, 2026 at 8:15 PM ET (as of creation of the first market related to the event).\n\nThis market will resolve to \"Yes\" if Mitch Tinsley scores 1 or more touchdowns in this game. Otherwise, this market will resolve to \"No\". Passing touchdowns do not count. A touchdown counts for Mitch Tinsley if the official game book credits Mitch Tinsley with it, including rushing, receiving, kickoff or punt return, blocked punt or field goal return, missed field goal return, and fumble or interception return touchdowns. Touchdowns are counted only if credited to Mitch Tinsley in the official NFL game book published after the game, or in the NFL.com GameCenter play-by-play at the time resolution is triggered under the accelerated resolution terms.\n\nOvertime is included if played.\n\nIf Mitch Tinsley does not take at least one snap on offense, defense, or special teams in this game (a snap nullified by penalty counts), this market will resolve to the last fair market price.\n\nAccelerated resolution: This market may resolve to \"Yes\" before the game has concluded once Mitch Tinsley has been credited with 1 or more touchdowns in the NFL.com GameCenter play-by-play and the most recent of those touchdowns has stood past the next legal snap (the try). If that touchdown is the last play of a half, resolution may only be triggered once any replay review is complete and the half has ended. If it is the last play of the game, accelerated resolution does not apply. Stat corrections made after resolution is triggered will not be accounted for. This market may only resolve to \"No\" once the game has concluded.\n\nIf the game is canceled, delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, or is abandoned and not resumed within 48 hours of the originally scheduled date and time, this market will resolve to the last fair market price, unless this market's outcome could already be unconditionally determined based on play already completed.\n\nIf the game begins but is not completed within 48 hours of the originally scheduled date and time and this market's outcome can be unconditionally determined based on play already completed, this market will resolve accordingly; otherwise this market will resolve to the last fair market price, even if an official result is declared. An outcome triggered under the accelerated resolution terms above counts as already determined at the time play ended.\n\nThe primary resolution source for this market will be official information from the NFL, including NFL.com GameCenter during the game and the official NFL game book published on NFL.com after the game. Stat corrections issued after the game has concluded will not be accounted for. A consensus of credible reporting may also be used.\n\nRecognizable abbreviations, alternate or erroneous spellings, sponsor names, regional identifiers, and minor formatting differences in a team's or player's name will not affect resolution, provided the intended team or player can be clearly and uniquely identified as a participant in the listed fixture or competition. If a listed name has no reasonable connection to any participant, or could reasonably refer to more than one participant such that the intended team or player cannot be determined, this market will resolve as it would if the listed fixture had been canceled entirely; a listed participant who cannot be identified does not count as inactive or absent.",
+ "resolution_source": "https://www.nfl.com/scores",
+ "event_start": "2027-01-01T01:15:00Z",
+ "event_end": "2027-01-01T01:15:00Z",
+ "first_seen": 1798790962,
+ "timeline": [
+  {
+   "ts": 1798790962,
+   "status": "disputed",
+   "disputes": 1,
+   "prices": [
+    0.125,
+    0.875
+   ],
+   "score": null
+  },
+  {
+   "ts": 1798791162,
+   "status": "disputed",
+   "disputes": 1,
+   "prices": [
+    0.5035,
+    0.4965
+   ],
+   "score": null
+  }
+ ],
+ "comments": [
+  {
+   "ts": 1798790962,
+   "reason": "disputes=1",
+   "items": [
+    {
+     "at": "2027-01-01T06:57",
+     "name": "QuantEdge77",
+     "body": "Still haven't been paid -3.5 Bengals"
+    },
+    {
+     "at": "2027-01-01T04:23",
+     "name": "0xzaky",
+     "body": "transaction on bengal vs ravens not processing?"
+    }
+   ]
+  }
+ ],
+ "scanner_flags": [
+  "LAST_OPEN",
+  "DISPUTED"
+ ],
+ "max_disputes": 1,
+ "price_at_first_dispute": [
+  0.125,
+  0.875
+ ],
+ "final": null,
+ "tags": [
+  "last_open_market"
+ ],
+ "count_v": 2,
+ "dossiers": [
+  {
+   "ts": 1798790965,
+   "text": "ДОСЬЕ\nMitch Tinsley: Anytime Touchdown\nRavens vs. Bengals - Player Props · цена 0.125\nhttps://polymarket.com/event/nfl-bal-cin-2027-01-01-player-props\n\nПРАВИЛА\n— источник: The primary resolution source for this market will be official information from the NFL, including NFL.com GameCenter during the game and the official NFL game book published on NFL.com after the game.\n— момент: Touchdowns are counted only if credited to Mitch Tinsley in the official NFL game book published after the game, or in the NFL.com GameCenter play-by-play at the time resolution is triggered under the accelerated resolution terms.\n— 50-50 / цена: If Mitch Tinsley does not take at least one snap on offense, defense, or special teams in this game (a snap nullified by penalty counts), th / If the game begins but is not completed within 48 hours of the originally scheduled date and time and this market's o\n— ошибки: Stat corrections made after resolution is triggered will not be accounted for.\n\nСТАТУС UMA\n— сейчас disputed; предложений 1, диспутов 1\n\nСОБЫТИЕ\n— закрыт: Jacoby Brissett: Passing Yards O/U 124.5 → Over\n— закрыт: Jacoby Brissett: Passing Yards O/U 149.5 → Over\n— закрыт: Jacoby Brissett: Passing Yards O/U 174.5 → Over\n— закрыт: Jacoby Brissett: Passing Yards O/U 199.5 → Over\n— закрыт: Jacoby Brissett: Passing Yards O/U 224.5 → Over\n— закрыт: Jacoby Brissett: Passing Yards O/U 249.5 → Over\n— открыт: Jack Endries: Receiving Yards O/U 9.5 (0.0005), статус -\n— открыт: Jack Endries: Receptions O/U 0.5 (0.0005), статус -\n— открыт: Jack Endries: Receptions O/U 1.5 (0.0005), статус -\n— открыт: Jack Endries: Receptions O/U 2.5 (0.0005), статус -\n\nДЕНЬГИ ЗА СУТКИ\n— сделок за 24ч: 8\n— крупных покупок (от $50) нет\n\nОНЧЕЙН\n— 01.01 08:07 UTC 0xace0…903f предлагал «No», оспорил 0xde6e…33da\n— нового предложения пока нет\n— спорщик 0xde6e…33da: обычный кошелёк, транзакций 28; пополняли долларами всего: 0x9810…7630 $1,750, 0x4d83…acb9 $1,501, 0xcb39…8bc6 $1,001\n\nОБСУЖДЕНИЕ\n— 01-01T06:57 QuantEdge77: Still haven't been paid -3.5 Bengals\n— 01-01T04:23 0xzaky: transaction on bengal vs ravens not processing?\n\nПРЕЦЕДЕНТЫ\n— China Open, Qualification: Jiaqi Wang vs Zhuoxuan  · China Open, Qualification: Jiaqi Wang vs Zhuo → 50-50 (диспутов 3)\n— Manchester United FC vs. Sunderland AFC - Player P · Matheus Cunha: Anytime Goalscorer → 0.3/0.7 (без диспутов)\n— Crystal Palace FC vs. AFC Bournemouth - Player Pro · Marcus Tavernier: Anytime Goalscorer → 0.28/0.72 (без диспутов)\n\nПРОВЕРИТЬ РУКАМИ\n— открыть источник и сверить значение: https://www.nfl.com/scores\n— Discord UMA: доводы сторон, если дело у голосования"
+  },
+  {
+   "ts": 1798790967,
+   "text": "ДОСЬЕ\nMitch Tinsley: Anytime Touchdown\nRavens vs. Bengals - Player Props · цена 0.125\nhttps://polymarket.com/event/nfl-bal-cin-2027-01-01-player-props\n\nПРАВИЛА\n— источник: The primary resolution source for this market will be official information from the NFL, including NFL.com GameCenter during the game and the official NFL game book published on NFL.com after the game.\n— момент: Touchdowns are counted only if credited to Mitch Tinsley in the official NFL game book published after the game, or in the NFL.com GameCenter play-by-play at the time resolution is triggered under the accelerated resolution terms.\n— 50-50 / цена: If Mitch Tinsley does not take at least one snap on offense, defense, or special teams in this game (a snap nullified by penalty counts), th / If the game begins but is not completed within 48 hours of the originally scheduled date and time and this market's o\n— ошибки: Stat corrections made after resolution is triggered will not be accounted for.\n\nСТАТУС UMA\n— сейчас disputed; предложений 1, диспутов 1\n\nСОБЫТИЕ\n— закрыт: Jacoby Brissett: Passing Yards O/U 124.5 → Over\n— закрыт: Jacoby Brissett: Passing Yards O/U 149.5 → Over\n— закрыт: Jacoby Brissett: Passing Yards O/U 174.5 → Over\n— закрыт: Jacoby Brissett: Passing Yards O/U 199.5 → Over\n— закрыт: Jacoby Brissett: Passing Yards O/U 224.5 → Over\n— закрыт: Jacoby Brissett: Passing Yards O/U 249.5 → Over\n— открыт: Jack Endries: Receiving Yards O/U 9.5 (0.0005), статус -\n— открыт: Jack Endries: Receptions O/U 0.5 (0.0005), статус -\n— открыт: Jack Endries: Receptions O/U 1.5 (0.0005), статус -\n— открыт: Jack Endries: Receptions O/U 2.5 (0.0005), статус -\n\nДЕНЬГИ ЗА СУТКИ\n— сделок за 24ч: 8\n— крупных покупок (от $50) нет\n\nОНЧЕЙН\n— 01.01 08:07 UTC 0xace0…903f предлагал «No», оспорил 0xde6e…33da\n— нового предложения пока нет\n— спорщик 0xde6e…33da: обычный кошелёк, транзакций 28; пополняли долларами всего: 0x9810…7630 $1,750, 0x4d83…acb9 $1,501, 0xcb39…8bc6 $1,001\n\nОБСУЖДЕНИЕ\n— 01-01T06:57 QuantEdge77: Still haven't been paid -3.5 Bengals\n— 01-01T04:23 0xzaky: transaction on bengal vs ravens not processing?\n\nПРЕЦЕДЕНТЫ\n— China Open, Qualification: Jiaqi Wang vs Zhuoxuan  · China Open, Qualification: Jiaqi Wang vs Zhuo → 50-50 (диспутов 3)\n— Manchester United FC vs. Sunderland AFC - Player P · Matheus Cunha: Anytime Goalscorer → 0.3/0.7 (без диспутов)\n— Crystal Palace FC vs. AFC Bournemouth - Player Pro · Marcus Tavernier: Anytime Goalscorer → 0.28/0.72 (без диспутов)\n\nПРОВЕРИТЬ РУКАМИ\n— открыть источник и сверить значение: https://www.nfl.com/scores\n— Discord UMA: доводы сторон, если дело у голосования"
+  }
+ ]
+}

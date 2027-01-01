@@ -1829,5 +1829,22 @@
   },
   "result": null,
   "final": null
+ },
+ "0x870711799e409446148471f076ebec3bfc43484387b7ff0bd5f896e69d72640d:01cfa216": {
+  "ts": 1798790833,
+  "cid": "0x01cfa216973e8b947f444bb162278159db000000000000000000000000000000",
+  "slug": "nfl-bal-cin-2027-01-01-player-props",
+  "question": "Mitch Tinsley: Anytime Touchdown",
+  "by": "0xace04ac853c6e4c38e43d3185c6639ceb983903f",
+  "disputer": "0xde6e244d2ca4a6ea48a11f067aaa431b2bf633da",
+  "price": 0.0,
+  "proposed": "No",
+  "names": {
+   "0": "No",
+   "1": "Yes",
+   "0.5": "LFMP"
+  },
+  "result": null,
+  "final": null
  }
 }

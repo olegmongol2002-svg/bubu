@@ -74,7 +74,19 @@
    "score": "115-93"
   }
  ],
- "comments": [],
+ "comments": [
+  {
+   "ts": 1798790631,
+   "reason": "disputes=0",
+   "items": [
+    {
+     "at": "2027-01-01T07:16",
+     "name": "Join-WhaleWatch-1518",
+     "body": "nigiri99 is sitting on 1669,45 USD of Spurs on Spurs vs. Wizards. Up 28,95 USD so far. Watching this one closely."
+    }
+   ]
+  }
+ ],
  "scanner_flags": [
   "LAST_OPEN"
  ],

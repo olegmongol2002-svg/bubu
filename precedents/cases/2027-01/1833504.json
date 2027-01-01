@@ -42,10 +42,22 @@
     0.9995
    ],
    "score": null
+  },
+  {
+   "ts": 1798790962,
+   "status": "proposed",
+   "disputes": 8,
+   "prices": [
+    0.0005,
+    0.9995
+   ],
+   "score": null
   }
  ],
  "comments": [],
- "scanner_flags": [],
+ "scanner_flags": [
+  "DISPUTED"
+ ],
  "max_disputes": 8,
  "price_at_first_dispute": [
   0.0005,
@@ -56,5 +68,11 @@
   "by_date"
  ],
  "count_v": 2,
- "comments_tried": 1798782876
+ "comments_tried": 1798782876,
+ "dossiers": [
+  {
+   "ts": 1798790764,
+   "text": "ДОСЬЕ\nWill Taylor Swift release \"Taylor Swift (Taylor's Version)\" in 2026?\nWill Taylor Swift release \"Taylor Swift (Taylor's Version)\" in 2026? · цена 0.0005\nhttps://polymarket.com/event/will-taylor-swift-release-taylor-swift-taylors-version-in-2026\n\nПРАВИЛА\n— источник: The resolution source will be any official streaming or download site, e.g.\n\nСТАТУС UMA\n— сейчас disputed; предложений 8, диспутов 8 — дело у голосования UMA (DVM) или пойдёт туда; залог $500, награда $5\n\nДЕНЬГИ ЗА СУТКИ\n— сделок за 24ч: 1\n— крупных покупок (от $50) нет\n\nОНЧЕЙН\n— 01.01 05:45 UTC диспут: предлагал 0x0db5…c493 (цена 0), оспорил 0xa740…fe5f\n— спорщик 0xa740…fe5f: контракт, транзакций 1\n\nОБСУЖДЕНИЕ\n— комментариев нет (или отключены)\n\nПРЕЦЕДЕНТЫ\n— How many Jensen Huang affairs will be reported by  · Will 4 Jensen Huang affairs be reported by De → Yes (диспутов 2)\n— Will Tesla sell a Cybercab for 30k or less in 2026 · Will Tesla sell a Cybercab for 30k or less in → Yes (диспутов 2)\n— Will Hamas agree to disarm by...? · Will Hamas agree to disarm by December 31? → No (диспутов 2)\n\nПРОВЕРИТЬ РУКАМИ\n— Discord UMA: доводы сторон, если дело у голосования"
+  }
+ ]
 }
