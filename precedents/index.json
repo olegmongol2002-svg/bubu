@@ -10266,5 +10266,25 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "1115419": {
+  "path": "data/precedents/cases/2027-01/1115419.json",
+  "q": "Will a coin launched in 2026 end the year above $20B FDV?",
+  "event": "Will a coin launched in 2026 end the year above $20B FDV?",
+  "slug": "will-a-coin-launched-in-2026-end-the-year-above-20b-fdv-398",
+  "category": "crypto",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798841015,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }

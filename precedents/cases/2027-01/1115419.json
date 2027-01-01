@@ -1,0 +1,87 @@
+{
+ "id": "1115419",
+ "condition_id": "0x57a3afeee7934e904e1e431232a8be7ff979595cf38807657606d6362adb6e3c",
+ "question": "Will a coin launched in 2026 end the year above $20B FDV?",
+ "event": "Will a coin launched in 2026 end the year above $20B FDV?",
+ "slug": "will-a-coin-launched-in-2026-end-the-year-above-20b-fdv-398",
+ "url": "https://polymarket.com/event/will-a-coin-launched-in-2026-end-the-year-above-20b-fdv-398",
+ "category": "crypto",
+ "event_tags": [
+  "crypto-prices",
+  "price-milestone",
+  "crypto"
+ ],
+ "market_type": "other",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "This market will resolve to “Yes” if any token launched in 2026 ends the year with an FDV above $20B. Otherwise, it will resolve to “No.”\n\nA token must be actively and publicly transferable and tradable to be considered launched.\n\nThe FDV will be calculated by multiplying the total token supply by the token price. The token price used will be the “Close” price on CoinGecko for December 31, 2026, as shown in the token’s historical data (e.g., Hyperliquid: https://www.coingecko.com/en/coins/hyperliquid/historical_data).\n\nStablecoins, liquid staking tokens (LSTs), liquidity pool tokens, and synthetic representations of other assets will not qualify.",
+ "resolution_source": "https://www.coingecko.com/en/coins/hyperliquid/historical_data",
+ "event_start": null,
+ "event_end": "2027-01-01T05:00:00Z",
+ "first_seen": 1798841015,
+ "timeline": [
+  {
+   "ts": 1798841015,
+   "status": "proposed",
+   "disputes": 0,
+   "prices": [
+    0.104,
+    0.896
+   ],
+   "score": null
+  }
+ ],
+ "comments": [
+  {
+   "ts": 1798841015,
+   "reason": "disputes=0",
+   "items": [
+    {
+     "at": "2027-01-01T22:03",
+     "name": "Alphax",
+     "body": "be a man and dispute me scammer"
+    },
+    {
+     "at": "2027-01-01T20:50",
+     "name": "mtuoncfds",
+     "body": "There's one that meets the criteria FINDEXY."
+    },
+    {
+     "at": "2026-04-25T18:19",
+     "name": "Wordsmith",
+     "body": "poly obviously"
+    },
+    {
+     "at": "2026-01-22T15:30",
+     "name": "Arb4arb4",
+     "body": "$poly"
+    },
+    {
+     "at": "2026-01-14T06:06",
+     "name": "0x5a36880e0Eb04BDD81bf95611EB9",
+     "body": "POLY is"
+    },
+    {
+     "at": "2026-01-14T06:06",
+     "name": "0x5a36880e0Eb04BDD81bf95611EB9",
+     "body": "$POLY will be 50B"
+    },
+    {
+     "at": "2026-01-06T10:44",
+     "name": "Wojtek",
+     "body": "$POLY, of course :)"
+    }
+   ]
+  }
+ ],
+ "scanner_flags": [
+  "CONTESTED"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": [],
+ "count_v": 2
+}

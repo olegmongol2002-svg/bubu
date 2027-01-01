@@ -173,6 +173,36 @@
     0.835
    ],
    "score": "40-41"
+  },
+  {
+   "ts": 1798841234,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.2,
+    0.8
+   ],
+   "score": "40-43"
+  },
+  {
+   "ts": 1798841427,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.08,
+    0.92
+   ],
+   "score": "46-44"
+  },
+  {
+   "ts": 1798841620,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.08,
+    0.92
+   ],
+   "score": "49-48"
   }
  ],
  "comments": [],
