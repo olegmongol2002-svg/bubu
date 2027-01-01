@@ -61,12 +61,38 @@
     0.4955
    ],
    "score": null
+  },
+  {
+   "ts": 1798821347,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.06,
+    0.94
+   ],
+   "score": null
   }
  ],
  "comments": [
   {
    "ts": 1798790962,
    "reason": "disputes=1",
+   "items": [
+    {
+     "at": "2027-01-01T06:57",
+     "name": "QuantEdge77",
+     "body": "Still haven't been paid -3.5 Bengals"
+    },
+    {
+     "at": "2027-01-01T04:23",
+     "name": "0xzaky",
+     "body": "transaction on bengal vs ravens not processing?"
+    }
+   ]
+  },
+  {
+   "ts": 1798821347,
+   "reason": "close",
    "items": [
     {
      "at": "2027-01-01T06:57",
@@ -90,7 +116,23 @@
   0.125,
   0.875
  ],
- "final": null,
+ "final": {
+  "winner": "0.06/0.94",
+  "prices": [
+   0.06,
+   0.94
+  ],
+  "closed_time": "2027-01-01 14:46:33.719789+00",
+  "resolved_by": "0x0A0a0A0A8B00C51b7D810501b03F230028C04a87",
+  "auto": true,
+  "disputes": 1,
+  "dvm": false,
+  "hours_end_to_close": 13.5,
+  "last_open_prices": [
+   0.06,
+   0.94
+  ]
+ },
  "tags": [
   "last_open_market"
  ],

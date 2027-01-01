@@ -62,6 +62,26 @@
     0.445
    ],
    "score": "129-105"
+  },
+  {
+   "ts": 1798821347,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.6,
+    0.4
+   ],
+   "score": "129-105"
+  },
+  {
+   "ts": 1798822163,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.49,
+    0.51
+   ],
+   "score": "129-105"
   }
  ],
  "comments": [],
@@ -70,12 +90,28 @@
  ],
  "max_disputes": 0,
  "price_at_first_dispute": null,
- "final": null,
+ "final": {
+  "winner": "0.49/0.51",
+  "prices": [
+   0.49,
+   0.51
+  ],
+  "closed_time": "2027-01-01 16:47:28.308166+00",
+  "resolved_by": "0x0A0a0A0A8B00C51b7D810501b03F230028C04a87",
+  "auto": true,
+  "disputes": 0,
+  "dvm": false,
+  "hours_end_to_close": 15.4,
+  "last_open_prices": [
+   0.49,
+   0.51
+  ]
+ },
  "tags": [
   "last_open_market"
  ],
  "count_v": 2,
- "comments_tried": 1798793354,
+ "comments_tried": 1798822163,
  "dossiers": [
   {
    "ts": 1798771707,
