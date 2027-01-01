@@ -1,0 +1,66 @@
+{
+ "id": "8150144",
+ "condition_id": "0x0122a65551421be7f3068eae897e238cc7000000000000000000000000000000",
+ "question": "Donte DiVincenzo: Assists O/U 3.5",
+ "event": "Nuggets vs. Timberwolves",
+ "slug": "nba-den-min-2026-12-31",
+ "url": "https://polymarket.com/event/nba-den-min-2026-12-31",
+ "category": "sports",
+ "event_tags": [
+  "sports",
+  "nba",
+  "games",
+  "basketball"
+ ],
+ "market_type": "total",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "This market refers to the NBA game between Nuggets and Timberwolves, originally scheduled for Thursday, December 31, 2026 at 4:00 PM ET (as of creation of the first market related to the event).\n\nThis market will resolve to \"Yes\" if Donte DiVincenzo records more than 3.5 assists in this game. This market will resolve to \"No\" if Donte DiVincenzo records 3.5 assists or fewer. Assists are counted only if credited to Donte DiVincenzo in the official NBA.com box score at the conclusion of the game, or in the official NBA.com box score at the time resolution is triggered under the accelerated resolution terms. If Donte DiVincenzo's assist total according to the official NBA.com box score is within 1 assist of 3.5, assists are instead counted only if credited in the official NBA game book available 30 minutes after the game concludes, or in the official NBA.com box score 30 minutes after the game concludes if no official game book is available at that time.\n\nOvertime is included if played.\n\nIf Donte DiVincenzo does not take the court for any amount of playing time in this game, this market will resolve to the last fair market price.\n\nAccelerated resolution: This market may resolve to \"Yes\" before the game has concluded once Donte DiVincenzo has recorded more than 5.5 assists according to the official NBA.com box score. The count shown at the time resolution is triggered will be used; stat corrections made after resolution is triggered will not be accounted for. This market may only resolve to \"No\" once the game has concluded.\n\nIf the game is canceled, delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, or is abandoned and not resumed within 48 hours of the originally scheduled date and time, this market will resolve to the last fair market price, unless this market's outcome could already be unconditionally determined based on play already completed.\n\nIf the game begins but is not completed within 48 hours of the originally scheduled date and time and this market's outcome can be unconditionally determined based on play already completed, this market will resolve accordingly; otherwise this market will resolve to the last fair market price, even if an official result is declared. An outcome triggered under the accelerated resolution terms above counts as already determined at the time play ended.\n\nThe primary resolution source for this market will be official information from the NBA, including the official NBA.com box score and the official NBA game book, used as described above. A consensus of credible reporting may also be used.\n\nRecognizable abbreviations, alternate or erroneous spellings, sponsor names, regional identifiers, and minor formatting differences in a team's or player's name will not affect resolution, provided the intended team or player can be clearly and uniquely identified as a participant in the listed fixture or competition. If a listed name has no reasonable connection to any participant, or could reasonably refer to more than one participant such that the intended team or player cannot be determined, this market will resolve as it would if the listed fixture had been canceled entirely; a listed participant who cannot be identified does not count as inactive or absent.",
+ "resolution_source": "https://www.nba.com/",
+ "event_start": "2026-12-31T21:00:00Z",
+ "event_end": "2026-12-31T23:35:35.419593Z",
+ "first_seen": 1798762022,
+ "timeline": [
+  {
+   "ts": 1798762022,
+   "status": "disputed",
+   "disputes": 1,
+   "prices": [
+    0.68,
+    0.32
+   ],
+   "score": "123-114"
+  },
+  {
+   "ts": 1798762406,
+   "status": "disputed",
+   "disputes": 1,
+   "prices": [
+    0.505,
+    0.495
+   ],
+   "score": "123-114"
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "DISPUTED"
+ ],
+ "max_disputes": 1,
+ "price_at_first_dispute": [
+  0.68,
+  0.32
+ ],
+ "final": null,
+ "tags": [],
+ "count_v": 2,
+ "comments_tried": 1798762022,
+ "dossiers": [
+  {
+   "ts": 1798762025,
+   "text": "ДОСЬЕ\nDonte DiVincenzo: Assists O/U 3.5\nNuggets vs. Timberwolves · цена 0.68\nhttps://polymarket.com/event/nba-den-min-2026-12-31\n\nПРАВИЛА\n— источник: If Donte DiVincenzo's assist total according to the official NBA.com box score is within 1 assist of 3.5, assists are instead counted only if credited in the official NBA game book available 30 minutes after the game concludes, or in the official NBA.com box s\n— момент: Assists are counted only if credited to Donte DiVincenzo in the official NBA.com box score at the conclusion of the game, or in the official NBA.com box score at the time resolution is triggered under the accelerated resolution terms.\n— 50-50 / цена: If Donte DiVincenzo does not take the court for any amount of playing time in this game, this market will resolve to the last fair market pr / If the game begins but is not completed within 48 hours of the originally scheduled date and time and this market's o\n— ошибки: The count shown at the time resolution is triggered will be used; stat corrections made after resolution is triggered will not be accounted for.\n\nСТАТУС UMA\n— сейчас disputed; предложений 1, диспутов 1\n\nСОБЫТИЕ\n— закрыт: Nuggets vs. Timberwolves → Nuggets\n— закрыт: Spread: Nuggets (-1.5) → Nuggets\n— закрыт: Nuggets vs. Timberwolves: O/U 229.5 → Over\n— закрыт: Spread: Nuggets (-2.5) → Nuggets\n— закрыт: Nuggets vs. Timberwolves: O/U 227.5 → Over\n— закрыт: Rudy Gobert: Points O/U 12.5 → Yes\n— открыт: LaMelo Ball: Points O/U 21.5 (0.9995), статус -\n— открыт: Jaden McDaniels: Points O/U 18.5 (0.0005), статус -\n— открыт: Ayo Dosunmu: Points O/U 18.5 (0.0005), статус -\n— открыт: Ayo Dosunmu: Assists O/U 3.5 (0.1), статус -\n\nДЕНЬГИ ЗА СУТКИ\n— сделок за 24ч: 2\n— крупных покупок (от $50) нет\n\nОНЧЕЙН\n— 01.01 00:04 UTC 0xe142…7674 предлагал «Yes», оспорил Rex416 (0x9a3f…914a)\n— нового предложения пока нет\n— спорщик 0x9a3f…914a: контракт, транзакций 1\n\nОБСУЖДЕНИЕ\n— комментариев нет (или отключены)\n\nПРОВЕРИТЬ РУКАМИ\n— открыть источник и сверить значение: https://www.nba.com/\n— Discord UMA: доводы сторон, если дело у голосования"
+  }
+ ]
+}

@@ -8930,5 +8930,28 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "8150144": {
+  "path": "data/precedents/cases/2027-01/8150144.json",
+  "q": "Donte DiVincenzo: Assists O/U 3.5",
+  "event": "Nuggets vs. Timberwolves",
+  "slug": "nba-den-min-2026-12-31",
+  "category": "sports",
+  "mtype": "total",
+  "tags": [],
+  "first_seen": 1798762022,
+  "disputes": 1,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": [
+   0.68,
+   0.32
+  ],
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }
