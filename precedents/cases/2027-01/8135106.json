@@ -75,6 +75,66 @@
     0.885
    ],
    "score": null
+  },
+  {
+   "ts": 1798833580,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.355,
+    0.645
+   ],
+   "score": null
+  },
+  {
+   "ts": 1798833774,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.47,
+    0.53
+   ],
+   "score": null
+  },
+  {
+   "ts": 1798833967,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.1,
+    0.9
+   ],
+   "score": null
+  },
+  {
+   "ts": 1798835344,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.34,
+    0.66
+   ],
+   "score": null
+  },
+  {
+   "ts": 1798835538,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.475,
+    0.525
+   ],
+   "score": null
+  },
+  {
+   "ts": 1798835731,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.12,
+    0.88
+   ],
+   "score": null
   }
  ],
  "comments": [],

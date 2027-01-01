@@ -1772,13 +1772,8 @@
   "disputer": "0x904268d31eaeefeffe756966b1bd3bece507145b",
   "price": 0.0,
   "proposed": "76ers",
-  "names": {
-   "0": "76ers",
-   "1": "Suns",
-   "0.5": "50-50"
-  },
-  "result": null,
-  "final": null
+  "result": "early",
+  "final": "«ещё рано решать»"
  },
  "0x76037ab410aa01e39a2f7557dd08bca62dcf4e4d7dfe024fde6d3af5324a4505:0126ecdd": {
   "ts": 1798691997,
@@ -1789,13 +1784,8 @@
   "disputer": "0x904268d31eaeefeffe756966b1bd3bece507145b",
   "price": 0.0,
   "proposed": "76ers",
-  "names": {
-   "0": "76ers",
-   "1": "Suns",
-   "0.5": "50-50"
-  },
-  "result": null,
-  "final": null
+  "result": "early",
+  "final": "«ещё рано решать»"
  },
  "0xbd83f807b3f1442b2d75b457d6c6e0ea16588df31c039530f12c561d780ba816:02750264": {
   "ts": 1798707520,
@@ -1806,12 +1796,8 @@
   "disputer": "0x20b6b938c4f3ae2c5d66bd88d0e915977d14bd13",
   "price": 0.0,
   "proposed": "No",
-  "names": {
-   "0": "No",
-   "1": "Yes"
-  },
-  "result": null,
-  "final": null
+  "result": "upheld",
+  "final": "No"
  },
  "0x46cb2c301cc26f52d54b61c5b9afbb9d5f37fc18d074adcc1846a385219b0806:0122a655": {
   "ts": 1798761883,
@@ -1822,13 +1808,8 @@
   "disputer": "0x9a3fa403a6666eef75f92f181fcf13f9c051914a",
   "price": 1.0,
   "proposed": "Yes",
-  "names": {
-   "0": "No",
-   "1": "Yes",
-   "0.5": "LFMP"
-  },
-  "result": null,
-  "final": null
+  "result": "early",
+  "final": "«ещё рано решать»"
  },
  "0x870711799e409446148471f076ebec3bfc43484387b7ff0bd5f896e69d72640d:01cfa216": {
   "ts": 1798790833,
@@ -1839,12 +1820,7 @@
   "disputer": "0xde6e244d2ca4a6ea48a11f067aaa431b2bf633da",
   "price": 0.0,
   "proposed": "No",
-  "names": {
-   "0": "No",
-   "1": "Yes",
-   "0.5": "LFMP"
-  },
-  "result": null,
-  "final": null
+  "result": "changed",
+  "final": "последняя справедливая цена"
  }
 }
