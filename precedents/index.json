@@ -10525,5 +10525,27 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "6261548": {
+  "path": "data/precedents/cases/2027-01/6261548.json",
+  "q": "U.S. recognizes Russian sovereignty over Crimea by December 31, 2027?",
+  "event": "U.S. recognizes Russian sovereignty over Crimea by...?",
+  "slug": "us-recognizes-russian-sovereignty-over-crimea-before-2027",
+  "category": "russia",
+  "mtype": "other",
+  "tags": [
+   "by_date"
+  ],
+  "first_seen": 1798861419,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }

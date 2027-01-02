@@ -1,0 +1,50 @@
+{
+ "id": "6261548",
+ "condition_id": "0x7ee0c7392f8aaa324e59a4a4cc3894c07d8a589a27349bba1f6d9cd0f848ccb2",
+ "question": "U.S. recognizes Russian sovereignty over Crimea by December 31, 2027?",
+ "event": "U.S. recognizes Russian sovereignty over Crimea by...?",
+ "slug": "us-recognizes-russian-sovereignty-over-crimea-before-2027",
+ "url": "https://polymarket.com/event/us-recognizes-russian-sovereignty-over-crimea-before-2027",
+ "category": "russia",
+ "event_tags": [
+  "russia",
+  "crimea",
+  "world",
+  "trump",
+  "geopolitics"
+ ],
+ "market_type": "other",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "This market will resolve to \"Yes\" if the U.S. government formally recognizes Russian sovereignty over the majority of the Crimean peninsula by December 31, 2027, 11:59 PM ET. Otherwise, this market will resolve to “No”.\n\nDonald Trump's March 25, 2019, recognition of Israel's sovereignty over the Golan Heights is an example of a qualifying action. \n\nStatement of intents, or announcements of planned recognition will not qualify. \n\nThe resolution source for this market will be the U.S. Government, however a consensus of credible reporting may also be used. ",
+ "resolution_source": "",
+ "event_start": null,
+ "event_end": "2027-01-01T04:59:00Z",
+ "first_seen": 1798861419,
+ "timeline": [
+  {
+   "ts": 1798861419,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.125,
+    0.875
+   ],
+   "score": null
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "CONTESTED"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": [
+  "by_date"
+ ],
+ "count_v": 2,
+ "comments_tried": 1798861419
+}
