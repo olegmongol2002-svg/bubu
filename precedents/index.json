@@ -10454,8 +10454,8 @@
   ],
   "first_seen": 1798854262,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "0.89/0.11",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -10560,8 +10560,8 @@
   ],
   "first_seen": 1798864282,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "0.52/0.48",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -10622,8 +10622,8 @@
   "tags": [],
   "first_seen": 1798878313,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "0.15/0.85",
   "price_at_first_dispute": null,
   "outcomes": [
    "Aishi Das",
@@ -10733,6 +10733,26 @@
   "outcomes": [
    "Justina Mikulskyte",
    "Emiliana Arango"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7917489": {
+  "path": "data/precedents/cases/2027-01/7917489.json",
+  "q": "Southern Jaguars vs. Texas Southern Tigers",
+  "event": "Southern Jaguars vs. Texas Southern Tigers",
+  "slug": "cbb-south-txs-2027-01-02",
+  "category": "sports",
+  "mtype": "moneyline",
+  "tags": [],
+  "first_seen": 1798899466,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Southern Jaguars",
+   "Texas Southern Tigers"
   ],
   "uma_vote": null,
   "seed": false
