@@ -1,0 +1,54 @@
+{
+ "id": "8101379",
+ "condition_id": "0x015f070a956f4b338ab047843c38a0d091000000000000000000000000000000",
+ "question": "Iowa vs. Notre Dame: Total Defensive/Special Teams Touchdowns O/U 0.5",
+ "event": "Iowa vs. Notre Dame",
+ "slug": "cfb-iowa-nd-2027-01-01",
+ "url": "https://polymarket.com/event/cfb-iowa-nd-2027-01-01",
+ "category": "sports",
+ "event_tags": [
+  "sports",
+  "cfb",
+  "games"
+ ],
+ "market_type": "total",
+ "outcomes": [
+  "Over",
+  "Under"
+ ],
+ "rules": "This market refers to the college football game between Iowa and Notre Dame, originally scheduled for January 1, 2027, 12:00 PM ET (as of creation of the first market related to the event).\n\nThis market will resolve to \"Over\" if Iowa and Notre Dame combine for 1 or more defensive or special teams touchdowns in this game. If they combine for fewer than 1 defensive or special teams touchdowns, this market will resolve to \"Under\". A defensive or special teams touchdown is any touchdown scored on an interception return; a fumble return or recovery by the defending team; a kickoff or punt return; the return or end-zone recovery of a blocked punt or blocked field goal by the defending team; or the return of a missed field goal. A touchdown scored by the offense recovering its own fumble does not count.\n\nOvertime is included if played.\n\nIf the game is canceled, delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, or is abandoned and not resumed within 48 hours of the originally scheduled date and time, this market will resolve to the last fair market price, unless this market's outcome could already be unconditionally determined based on play already completed.\n\nIf the game begins but is not completed within 48 hours of the originally scheduled date and time and this market's outcome can be unconditionally determined based on play already completed, this market will resolve accordingly; otherwise this market will resolve to the last fair market price, even if an official result is declared.\n\nThe primary resolution source for this market will be the official result and box score published by the College Football Playoff (collegefootballplayoff.com). Score or stat corrections made after the CFP's official result is issued will not be accounted for. A consensus of credible reporting may also be used.\n\nRecognizable abbreviations, alternate or erroneous spellings, sponsor names, regional identifiers, and minor formatting differences in a team's or player's name will not affect resolution, provided the intended team or player can be clearly and uniquely identified as a participant in the listed fixture or competition. If a listed name has no reasonable connection to any participant, or could reasonably refer to more than one participant such that the intended team or player cannot be determined, this market will resolve as it would if the listed fixture had been canceled entirely; a listed participant who cannot be identified does not count as inactive or absent.",
+ "resolution_source": "http://collegefootballplayoff.com",
+ "event_start": "2027-01-01T17:00:00Z",
+ "event_end": "2027-01-01T20:41:44.62154Z",
+ "first_seen": 1798857137,
+ "timeline": [
+  {
+   "ts": 1798857137,
+   "status": "proposed",
+   "disputes": 0,
+   "prices": [
+    0.9,
+    0.1
+   ],
+   "score": "21-34"
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "LAST_OPEN"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": [
+  "last_open_market"
+ ],
+ "count_v": 2,
+ "comments_tried": 1798857137,
+ "dossiers": [
+  {
+   "ts": 1798857141,
+   "text": "ДОСЬЕ\nIowa vs. Notre Dame: Total Defensive/Special Teams Touchdowns O/U 0.5\nIowa vs. Notre Dame · цена 0.9\nhttps://polymarket.com/event/cfb-iowa-nd-2027-01-01\n\nПРАВИЛА\n— источник: The primary resolution source for this market will be the official result and box score published by the College Football Playoff (collegefootballplayoff.com).\n— момент: If the game is canceled, delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, or is abandoned and not resumed within 48 hours of the originally scheduled date and time, this ma\n— 50-50 / цена: If the game begins but is not completed within 48 hours of the originally scheduled date and time and this market's outcome can be unconditi\n— ошибки: Score or stat corrections made after the CFP's official result is issued will not be accounted for.\n\nСТАТУС UMA\n— сейчас proposed; предложений 1, диспутов 0\n\nСОБЫТИЕ\n— закрыт: Iowa vs. Notre Dame → Notre Dame\n— закрыт: Iowa vs. Notre Dame: 1H Moneyline → Notre Dame\n— закрыт: Iowa vs. Notre Dame: 2H Moneyline → Notre Dame\n— закрыт: Iowa vs. Notre Dame: 1Q Moneyline → Notre Dame\n— закрыт: Iowa vs. Notre Dame: 2Q Moneyline → Iowa\n— закрыт: Iowa vs. Notre Dame: 4Q Moneyline → Notre Dame\n— открыт: Iowa vs. Notre Dame: 3Q Moneyline (0.5), статус -\n— открыт: Iowa Total Touchdowns: O/U 1.5 (0.9995), статус -\n— открыт: Notre Dame Total Touchdowns: O/U 3.5 (0.9995), статус -\n\nДЕНЬГИ ЗА СУТКИ\n— сделок за 24ч: 5\n— Over: PLB 1,000 шт по 0.290–0.290 ($290); в событии: Iowa vs. Notre Dame: Total Defensive/Spe Over 2,724 по 0.290\n— Under: RollAwayTheDew 1,712 шт по 0.710–0.710 ($1,216); в событии: Iowa vs. Notre Dame: Total Defensive/Spe Under 1,712 по 0.710\n\nОБСУЖДЕНИЕ\n— комментариев нет (или отключены)\n\nПРЕЦЕДЕНТЫ\n— China Open, Qualification: Jiaqi Wang vs Zhuoxuan  · China Open, Qualification: Jiaqi Wang vs Zhuo → 50-50 (диспутов 3)\n— Lakers vs. Pelicans · Zion Williamson: Points O/U 20.5 → 0.49/0.51 (без диспутов)\n— Knicks vs. Suns · OG Anunoby: Rebounds O/U 1.5 → 0.92/0.08 (без диспутов)\n\nПРОВЕРИТЬ РУКАМИ\n— открыть источник и сверить значение: http://collegefootballplayoff.com\n— Discord UMA: доводы сторон, если дело у голосования"
+  }
+ ]
+}

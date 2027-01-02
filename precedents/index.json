@@ -10503,5 +10503,27 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "8101379": {
+  "path": "data/precedents/cases/2027-01/8101379.json",
+  "q": "Iowa vs. Notre Dame: Total Defensive/Special Teams Touchdowns O/U 0.5",
+  "event": "Iowa vs. Notre Dame",
+  "slug": "cfb-iowa-nd-2027-01-01",
+  "category": "sports",
+  "mtype": "total",
+  "tags": [
+   "last_open_market"
+  ],
+  "first_seen": 1798857137,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Over",
+   "Under"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }
