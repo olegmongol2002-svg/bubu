@@ -722,6 +722,21 @@ def dull_goal_prop(e, m, state):
     return yes > ref - FAIR_GAP and no > 1 - ref - FAIR_GAP
 
 
+def still_playing(e, now):
+    """Матч прервали (доиграют позже) или он ещё идёт, хотя сеты и тоталы уже закрыты (Mikulskyte–Arango, 02.01.2027).
+
+    Флаг live иногда остаётся после конца матча, поэтому через LIVE_HOURS после старта ему не верим."""
+    start = parse_time(e.get("startTime"))
+    if e.get("ended") or e.get("finishedTimestamp") or not start:
+        return False
+    if (e.get("period") or "").upper() in ("SUS", "INT"):
+        return now - start < dt.timedelta(days=14)  # не доиграли за две недели — рынок уже можно решать
+    return bool(e.get("live")) and now - start < dt.timedelta(hours=LIVE_HOURS)
+
+
+LIVE_HOURS = 8
+
+
 def last_open(e, now, min_hours=1.0, min_vol=500, share=0.7, state=None):
     """Матч кончился, почти все его рынки закрыты, а 1-3 висят с живой ценой.
 
@@ -729,7 +744,8 @@ def last_open(e, now, min_hours=1.0, min_vol=500, share=0.7, state=None):
     KaBuM, EXODIA, LDP, Mena, potn9ki). Возвращает (рынки, часов с закрытия соседей, итоги соседей)."""
     start = parse_time(e.get("startTime"))
     ms = e.get("markets") or []
-    if not start or start > now or len(ms) < 2 or e.get("negRisk") or "-winner-" in (e.get("slug") or ""):
+    if not start or start > now or len(ms) < 2 or e.get("negRisk") or "-winner-" in (e.get("slug") or "") \
+            or still_playing(e, now):
         return None  # negRisk и «победитель турнира» — не матч, там исходы закрываются по одному
     done = sorted(((parse_time(m.get("closedTime")), m) for m in ms if m.get("closed") and m.get("closedTime")),
                   key=lambda x: x[0])
@@ -778,6 +794,29 @@ def last_open_msg(e, m, hang, hours, top):
             + (f"; счёт {e.get('score')}" if e.get("score") else "")
             + (f"; ещё висят: {len(hang) - 1}" if len(hang) > 1 else "")
             + (f". Соседи: {sib}" if sib else "") + (f" (50-50: {halves} из {len(top)})" if halves else ""))
+
+
+def live_dispute(m, p0):
+    """Спорт — любой спор. Остальное (политика, погода, «до 31 декабря») — только пока исход не ясен по цене:
+    в ночь на 01.01.2027 пришло 14 споров разом, и почти все стоили меньше 5¢."""
+    return bool(m.get("gameStartTime")) or 0.05 <= p0 <= 0.95
+
+
+def early_disputes(known, get_=None):
+    """Споры на рынках без матча, у которых дедлайн ещё впереди: обычная выборка берёт только то, что кончилось.
+
+    Четвёртый роман Дженсена Хуанга оспорили 31.12 утром по 0.68, а сигнал пришёл после дедлайна по 0.997.
+    Возвращает события с одним спорным рынком в каждом."""
+    get_ = get_ or get
+    out = []
+    for m in get_("/markets", {"closed": "false", "limit": 500, "uma_resolution_status": "disputed"}) or []:
+        p0 = market_state(m)[0]
+        if str(m.get("id")) in known or m.get("gameStartTime") or p0 is None or not live_dispute(m, p0) \
+                or m.get("acceptingOrders") is False or not m.get("events"):
+            continue
+        full = get_("/events", {"slug": m["events"][0].get("slug")}) or m["events"]  # в рынке событие без тегов
+        out.append(dict(full[0], markets=[m]))
+    return out
 
 
 def analyze_event(e, a, now, state=None):
@@ -857,9 +896,10 @@ def analyze_event(e, a, now, state=None):
                             edge=round(1 - lo, 3), ask=lo, profit=round(profit, 2), pick=exp,
                             suspect_correction=correction))
         if disputes >= 1 and status != "resolved":
-            out.append(finding("DISPUTED", e, m,
-                               f"{disputes} диспут(ов), статус {status}, цена {outcomes[0]} {p0:.3f}"
-                               + (f"; по счёту {exp_name}" if exp_name else "")))
+            if live_dispute(m, p0):
+                out.append(finding("DISPUTED", e, m,
+                                   f"{disputes} диспут(ов), статус {status}, цена {outcomes[0]} {p0:.3f}"
+                                   + (f"; по счёту {exp_name}" if exp_name else "")))
         elif (hours_since is not None and hours_since >= a.stale_hours and 0.1 <= p0 <= 0.9
               and abs(p0 - 0.5) > 0.02  # ровно ~0.50 = обычно ждёт 50-50 (перенос/отмена)
               and liq >= a.min_liq and (fnum(m.get("spread")) or 1) <= 0.1 and exp is None
@@ -1462,6 +1502,8 @@ def scan(a, state=None):
             for part in ex.map(lambda j: fetch_events(j[0], j[1], j[2], tag_id=j[3], by=j[4]), jobs):
                 events += part
         events = list({str(e.get("id")): e for e in events}.values())
+        known = {str(m.get("id")) for e in events for m in e.get("markets") or []}
+        events += guard("ранние споры", early_disputes, known, default=[])
     if state is not None:
         mark_ended(events, state, now)
     chain = state if state is not None else {}  # разовый запуск: диспуты за неделю, без сохранения
