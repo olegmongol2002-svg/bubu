@@ -1822,5 +1822,22 @@
   "proposed": "No",
   "result": "changed",
   "final": "последняя справедливая цена"
+ },
+ "0x075c07b8e535930ff66592d3e5d45fad23620485347a508d09f6461e5d7fb166:01bf130c": {
+  "ts": 1798881044,
+  "cid": "0x01bf130cba4fc0bebac6ece00af8c9d0cf000000000000000000000000000000",
+  "slug": "cs2-5s-the9-2027-01-02",
+  "question": "Counter-Strike: 5star vs The Huns Esports - Map 1 Winner",
+  "by": "0x81f4ec36b0e272a3e452736f9d454d0e5de4ca74",
+  "disputer": "0x8e0e95504db4f909324b30ce2b1001120d9153db",
+  "price": 1.0,
+  "proposed": "5star",
+  "names": {
+   "0": "The Huns Esports",
+   "1": "5star",
+   "0.5": "LFMP"
+  },
+  "result": null,
+  "final": null
  }
 }

@@ -1,0 +1,156 @@
+{
+ "id": "8148117",
+ "condition_id": "0x01bf130cba4fc0bebac6ece00af8c9d0cf000000000000000000000000000000",
+ "question": "Counter-Strike: 5star vs The Huns Esports - Map 1 Winner",
+ "event": "Counter-Strike: 5star vs The Huns Esports (BO3) - Asian Champions League Challenger Playoffs",
+ "slug": "cs2-5s-the9-2027-01-02",
+ "url": "https://polymarket.com/event/cs2-5s-the9-2027-01-02",
+ "category": "esports",
+ "event_tags": [
+  "esports",
+  "counter-strike-2",
+  "games",
+  "sports"
+ ],
+ "market_type": "map_winner",
+ "outcomes": [
+  "5star",
+  "The Huns Esports"
+ ],
+ "rules": "This market refers to the Counter-Strike Quarterfinal 2 match between 5star and The Huns Esports in the Asian Champions League Challenger Playoffs, originally scheduled for January 2, 2027 at 2:00 AM ET.\n\nThis market will resolve to \"5star\" if 5star win Map 1 against The Huns Esports.\n\nThis market will resolve to \"The Huns Esports\" if The Huns Esports win Map 1 against 5star.\n\nIf Map 1 is not played, including because the match is canceled or forfeited before it begins (including by disqualification) or is decided before Map 1, this market will resolve to the last fair market price.\n\nIf the match is postponed, it must be rescheduled to a start time on or before January 16, 2027 at 2:00 AM ET (two weeks after the originally scheduled start of January 2, 2027 at 2:00 AM ET). If, by that deadline, the most recently announced rescheduled start time is on or before the deadline, this market resolves based on the result of the match as played. Otherwise, this market resolves to the last fair market price, regardless of whether the match is subsequently played.\n\nIf Map 1 is delayed, suspended or otherwise rescheduled after it begins and is not resumed and completed on or before that deadline, this market will resolve to the last fair market price.\n\nMap 1 is considered to have begun once live play begins in Map 1. A round forced live because a team did not ready up within the allotted time counts as live play.\n\nIf Map 1 begins but is not completed, and one team wins Map 1 due to the opponent’s forfeiture, disqualification, or walkover, this market will resolve to the team who wins Map 1, unless the forfeiture or disqualification is because of an integrity violation or an ineligible player or roster, in which case this market will resolve to the last fair market price. A forfeiture or disqualification after Map 1 is completed does not change this market.\n\nThe primary resolution source for this market will be official information from https://hltv.org. If https://hltv.org has not published final results, this market will resolve based on a consensus of credible sources, including video evidence.\n\nHowever, if, within two hours after the conclusion of the match and before this market is resolved, the tournament administrator announces a result, disqualification, void, award, or other ruling that contradicts https://hltv.org, the tournament administrator’s ruling will take precedence, and this market will resolve according to these rules based on that ruling.\n\nServer or match platforms do not qualify as tournament administrators.\n\nAny result, disqualification, void, or other ruling announced by the tournament administrator more than two hours after the conclusion of the match, or after this market is resolved, will not be considered.\n\nIn cases where a team’s listed name includes minor discrepancies from the resolution source, this market will resolve based on the underlying real-world match rather than exact name matching. Recognizable abbreviations, alternate or erroneous spellings, sponsor tags, affiliate or academy designations, regional identifiers, and minor formatting differences will be treated as referring to the same team, provided the intended team can be clearly and uniquely identified within the relevant competition. If a listed team name has no reasonable connection to any participating team, or if it matches or could reasonably refer to another team in the same competition such that the intended team cannot be unambiguously determined, this market will resolve to the last fair market price.",
+ "resolution_source": "https://hltv.org",
+ "event_start": "2027-01-02T08:00:00Z",
+ "event_end": "2027-01-02T14:00:00Z",
+ "first_seen": 1798881070,
+ "timeline": [
+  {
+   "ts": 1798881070,
+   "status": "disputed",
+   "disputes": 1,
+   "prices": [
+    0.9995,
+    0.0005
+   ],
+   "score": "13-8,9-13,missing|1-1|Bo3"
+  },
+  {
+   "ts": 1798881284,
+   "status": "proposed",
+   "disputes": 1,
+   "prices": [
+    0.9995,
+    0.0005
+   ],
+   "score": "13-8,9-13,0-0|1-1|Bo3"
+  },
+  {
+   "ts": 1798881499,
+   "status": "proposed",
+   "disputes": 1,
+   "prices": [
+    0.9995,
+    0.0005
+   ],
+   "score": "13-8,9-13,2-0|1-1|Bo3"
+  },
+  {
+   "ts": 1798881696,
+   "status": "proposed",
+   "disputes": 1,
+   "prices": [
+    0.9995,
+    0.0005
+   ],
+   "score": "13-8,9-13,2-2|1-1|Bo3"
+  },
+  {
+   "ts": 1798881893,
+   "status": "proposed",
+   "disputes": 1,
+   "prices": [
+    0.9995,
+    0.0005
+   ],
+   "score": "13-8,9-13,2-4|1-1|Bo3"
+  },
+  {
+   "ts": 1798882088,
+   "status": "proposed",
+   "disputes": 1,
+   "prices": [
+    0.9995,
+    0.0005
+   ],
+   "score": "13-8,9-13,4-4|1-1|Bo3"
+  },
+  {
+   "ts": 1798882283,
+   "status": "proposed",
+   "disputes": 1,
+   "prices": [
+    0.9995,
+    0.0005
+   ],
+   "score": "13-8,9-13,6-4|1-1|Bo3"
+  },
+  {
+   "ts": 1798882478,
+   "status": "proposed",
+   "disputes": 1,
+   "prices": [
+    0.9995,
+    0.0005
+   ],
+   "score": "13-8,9-13,8-4|1-1|Bo3"
+  },
+  {
+   "ts": 1798882672,
+   "status": "proposed",
+   "disputes": 1,
+   "prices": [
+    0.9995,
+    0.0005
+   ],
+   "score": "13-8,9-13,10-4|1-1|Bo3"
+  },
+  {
+   "ts": 1798882867,
+   "status": "proposed",
+   "disputes": 1,
+   "prices": [
+    0.9995,
+    0.0005
+   ],
+   "score": "13-8,9-13,10-6|1-1|Bo3"
+  },
+  {
+   "ts": 1798883062,
+   "status": "proposed",
+   "disputes": 1,
+   "prices": [
+    0.9995,
+    0.0005
+   ],
+   "score": "13-8,9-13,11-7|1-1|Bo3"
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "DISPUTED"
+ ],
+ "max_disputes": 1,
+ "price_at_first_dispute": [
+  0.9995,
+  0.0005
+ ],
+ "final": null,
+ "tags": [],
+ "count_v": 2,
+ "comments_tried": 1798881070,
+ "dossiers": [
+  {
+   "ts": 1798881089,
+   "text": "ДОСЬЕ\nCounter-Strike: 5star vs The Huns Esports - Map 1 Winner\nCounter-Strike: 5star vs The Huns Esports (BO3) - Asian Champions League Challenger Playoffs · цена 0.9995\nhttps://polymarket.com/event/cs2-5s-the9-2027-01-02\n\nПРАВИЛА\n— источник: The primary resolution source for this market will be official information from https://hltv.org.\n— момент: However, if, within two hours after the conclusion of the match and before this market is resolved, the tournament administrator announces a result, disqualification, void, award, or other ruling that contradicts https://hltv.org, the tournament administrator’\n— 50-50 / цена: If Map 1 begins but is not completed, and one team wins Map 1 due to the opponent’s forfeiture, disqualification, or walkover, this market w / If Map 1 is delayed, suspended or otherwise rescheduled after it begins and is not resumed and completed on or before\n— форфейт: If Map 1 begins but is not completed, and one team wins Map 1 due to the opponent’s forfeiture, disqualification, or walkover, this market will resolve to the team who wins Map 1, unless the forfeiture or disqualification is because of an integrity violation o\n\nСТАТУС UMA\n— сейчас disputed; предложений 1, диспутов 1\n\nКАРТЫ (PANDASCORE)\n— карта 1 5star, 33 мин; карта 2 The Huns Esports, 36 мин\n\nСОБЫТИЕ\n— открыт: Counter-Strike: 5star vs The Huns Esports - Map 2 Winner (0.0005), статус -\n— открыт: Counter-Strike: 5star vs The Huns Esports (BO3) - Asian Champions Leag (0.625), статус -\n— открыт: Games Total: O/U 2.5 (0.9995), статус -\n\nДЕНЬГИ ЗА СУТКИ\n— сделок за 24ч: 400\n— 5star: owlgorithm-beta 1,000 шт по 0.999–0.999 ($999); в событии: Counter-Strike: 5star vs The Huns Esport 5star 1,000 по 0.999, Games Total: O/U 2.5 Over 155 по 0.999\n— 5star: 0xb5527654d309c6617add 1,319 шт по 0.714–0.752 ($966)\n— 5star: Candy6667 1,231 шт по 0.650–0.710 ($855)\n— The Huns Esports: leo30000 4,043 шт по 0.134–0.328 ($1,043); в событии: Counter-Strike: 5star vs The Huns Esport The Huns Esports 656 по 0.608, Counter-Strike: 5star vs The Huns Esport 5star 298 по 0.780, Counter-Strike: 5star vs The Huns Esport 5star 357 по 0.701, Counter-Strike: 5star vs The Huns Esport The Huns Esports 4,142 по 0.256\n— The Huns Esports: flimsygoat7861 911 шт по 0.465–0.465 ($424)\n— The Huns Esports: frillyotter6494 1,097 шт по 0.310–0.330 ($353)\n\nОНЧЕЙН\n— 02.01 09:10 UTC 0x81f4…ca74 предлагал «5star», оспорил 0x8e0e…53db\n— нового предложения пока нет\n— спорщик 0x8e0e…53db: обычный кошелёк, транзакций 109707; пополняли долларами всего: 0xee7a…4055 $1,085,311, 0xe780…e245 $197,436, 0x1111…2a65 $167,677\n\nОБСУЖДЕНИЕ\n— комментариев нет (или отключены)\n\nПРОВЕРИТЬ РУКАМИ\n— открыть источник и сверить значение: https://hltv.org\n— Liquipedia/HLTV: была ли карта сыграна, примечания о форфейте/техничке\n— Discord UMA: доводы сторон, если дело у голосования"
+  }
+ ]
+}
