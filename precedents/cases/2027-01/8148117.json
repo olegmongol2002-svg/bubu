@@ -172,6 +172,16 @@
     0.0005
    ],
    "score": "13-8,9-13,13-12|1-1|Bo3"
+  },
+  {
+   "ts": 1798888660,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    1.0,
+    0.0
+   ],
+   "score": "13-8,9-13,16-12|2-1|Bo3"
   }
  ],
  "comments": [],
@@ -183,10 +193,26 @@
   0.9995,
   0.0005
  ],
- "final": null,
+ "final": {
+  "winner": "5star",
+  "prices": [
+   1.0,
+   0.0
+  ],
+  "closed_time": "2027-01-02 10:17:50.629702+00",
+  "resolved_by": "0x0A0a0A0A8B00C51b7D810501b03F230028C04a87",
+  "auto": true,
+  "disputes": 1,
+  "dvm": false,
+  "hours_end_to_close": -3.7,
+  "last_open_prices": [
+   1.0,
+   0.0
+  ]
+ },
  "tags": [],
  "count_v": 2,
- "comments_tried": 1798881070,
+ "comments_tried": 1798888660,
  "dossiers": [
   {
    "ts": 1798881089,

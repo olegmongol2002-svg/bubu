@@ -84,7 +84,19 @@
    "score": "129-105"
   }
  ],
- "comments": [],
+ "comments": [
+  {
+   "ts": 1798888660,
+   "reason": "disputes=0",
+   "items": [
+    {
+     "at": "2027-01-02T10:54",
+     "name": "Join-WhaleWatch-4626",
+     "body": "VeryLucky888 spent 1153,11 USD on Cavaliers on Cavaliers vs. Hornets. Now up 10,12 USD."
+    }
+   ]
+  }
+ ],
  "scanner_flags": [
   "LAST_OPEN"
  ],

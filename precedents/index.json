@@ -9872,8 +9872,8 @@
   "tags": [],
   "first_seen": 1798827266,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "No",
   "price_at_first_dispute": null,
   "outcomes": [
    "Yes",
@@ -10642,8 +10642,8 @@
   "tags": [],
   "first_seen": 1798881070,
   "disputes": 1,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "5star",
   "price_at_first_dispute": [
    0.9995,
    0.0005
@@ -10651,6 +10651,88 @@
   "outcomes": [
    "5star",
    "The Huns Esports"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7917207": {
+  "path": "data/precedents/cases/2027-01/7917207.json",
+  "q": "Hawaii Rainbow Warriors vs. San Jose State Spartans",
+  "event": "Hawaii Rainbow Warriors vs. San Jose State Spartans",
+  "slug": "cbb-hawaii-sjst-2027-01-02",
+  "category": "sports",
+  "mtype": "moneyline",
+  "tags": [],
+  "first_seen": 1798888660,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Hawaii Rainbow Warriors",
+   "San Jose State Spartans"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "7917410": {
+  "path": "data/precedents/cases/2027-01/7917410.json",
+  "q": "Grambling State Tigers vs. Prairie View A&M Panthers",
+  "event": "Grambling State Tigers vs. Prairie View A&M Panthers",
+  "slug": "cbb-grmbst-pvam-2027-01-02",
+  "category": "sports",
+  "mtype": "moneyline",
+  "tags": [],
+  "first_seen": 1798888660,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Grambling State Tigers",
+   "Prairie View A&M Panthers"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8190022": {
+  "path": "data/precedents/cases/2027-01/8190022.json",
+  "q": "Southern Jaguars vs. Texas Southern Tigers: O/U 158.5",
+  "event": "Southern Jaguars vs. Texas Southern Tigers",
+  "slug": "cbb-south-txs-2027-01-02",
+  "category": "sports",
+  "mtype": "total",
+  "tags": [],
+  "first_seen": 1798888660,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Over",
+   "Under"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8179629": {
+  "path": "data/precedents/cases/2027-01/8179629.json",
+  "q": "ASB Classic, Qualification: Justina Mikulskyte vs Emiliana Arango",
+  "event": "ASB Classic, Qualification: Justina Mikulskyte vs Emiliana Arango",
+  "slug": "wta-mikulsk-arango-2027-01-01",
+  "category": "sports",
+  "mtype": "moneyline",
+  "tags": [
+   "last_open_market"
+  ],
+  "first_seen": 1798888660,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Justina Mikulskyte",
+   "Emiliana Arango"
   ],
   "uma_vote": null,
   "seed": false

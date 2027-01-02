@@ -1,0 +1,48 @@
+{
+ "id": "8190022",
+ "condition_id": "0x0109805d09efbefa025fd91af5023b2066000000000000000000000000000000",
+ "question": "Southern Jaguars vs. Texas Southern Tigers: O/U 158.5",
+ "event": "Southern Jaguars vs. Texas Southern Tigers",
+ "slug": "cbb-south-txs-2027-01-02",
+ "url": "https://polymarket.com/event/cbb-south-txs-2027-01-02",
+ "category": "sports",
+ "event_tags": [
+  "sports",
+  "basketball",
+  "ncaa",
+  "games",
+  "ncaa-basketball"
+ ],
+ "market_type": "total",
+ "outcomes": [
+  "Over",
+  "Under"
+ ],
+ "rules": "This market refers to the men's college basketball game between Southern Jaguars and Texas Southern Tigers, originally scheduled for Saturday, January 2, 2027 at 12:00 AM ET (as of creation of the first market related to the event).\n\nThis market will resolve to \"Over\" if Southern Jaguars and Texas Southern Tigers combine to score 159 or more points in this game. If the combined total is fewer than 159 points, this market will resolve to \"Under\".\n\nOvertime is included if played.\n\nAccelerated resolution: This market may resolve to \"Over\" before the game has concluded once Southern Jaguars and Texas Southern Tigers have combined to score 159 or more points according to the official live statistics of the NCAA or the participating schools, and the score that brings the combined total to 159 has stood until the ball is next put in play. If that score comes at the end of a period, resolution may only be triggered once the period has ended and any instant replay review is complete. The score shown at the time resolution is triggered will be used; scores revised after resolution is triggered will not be accounted for. This market may only resolve to \"Under\" once the game has concluded.\n\nIf the game is canceled, delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, or is abandoned and not resumed within 48 hours of the originally scheduled date and time, this market will resolve to the last fair market price, unless this market's outcome could already be unconditionally determined based on play already completed.\n\nIf the game begins but is not completed within 48 hours of the originally scheduled date and time and this market's outcome can be unconditionally determined based on play already completed, this market will resolve accordingly; otherwise this market will resolve to the last fair market price, even if an official result is declared. An outcome triggered under the accelerated resolution terms above counts as already determined at the time play ended.\n\nThe primary resolution source for this market will be the official box score published by the NCAA or the participating schools after the game. A consensus of credible reporting may also be used.\n\nRecognizable abbreviations, alternate or erroneous spellings, sponsor names, regional identifiers, and minor formatting differences in a team's or player's name will not affect resolution, provided the intended team or player can be clearly and uniquely identified as a participant in the listed fixture or competition. If a listed name has no reasonable connection to any participant, or could reasonably refer to more than one participant such that the intended team or player cannot be determined, this market will resolve as it would if the listed fixture had been canceled entirely; a listed participant who cannot be identified does not count as inactive or absent.",
+ "resolution_source": "https://www.ncaa.com/",
+ "event_start": "2027-01-02T22:00:00Z",
+ "event_end": "2027-01-02T05:00:00Z",
+ "first_seen": 1798888660,
+ "timeline": [
+  {
+   "ts": 1798888660,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.53,
+    0.47
+   ],
+   "score": null
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "CONTESTED"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": [],
+ "count_v": 2,
+ "comments_tried": 1798888660
+}

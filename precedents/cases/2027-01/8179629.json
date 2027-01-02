@@ -1,0 +1,54 @@
+{
+ "id": "8179629",
+ "condition_id": "0x013834cc07702ae6be5fab775b09d545ba000000000000000000000000000000",
+ "question": "ASB Classic, Qualification: Justina Mikulskyte vs Emiliana Arango",
+ "event": "ASB Classic, Qualification: Justina Mikulskyte vs Emiliana Arango",
+ "slug": "wta-mikulsk-arango-2027-01-01",
+ "url": "https://polymarket.com/event/wta-mikulsk-arango-2027-01-01",
+ "category": "sports",
+ "event_tags": [
+  "tennis",
+  "sports",
+  "games"
+ ],
+ "market_type": "moneyline",
+ "outcomes": [
+  "Justina Mikulskyte",
+  "Emiliana Arango"
+ ],
+ "rules": "This market refers to the tennis match between Justina Mikulskyte and Emiliana Arango in the ASB Classic, Qualification, originally scheduled for January 1, 2027 at 9:30PM ET.\n\nThis market will resolve to \"Justina Mikulskyte\" if Justina Mikulskyte is the official winner of the match against Emiliana Arango.\n\nThis market will resolve to \"Emiliana Arango\" if Emiliana Arango is the official winner of the match against Justina Mikulskyte.\n\nIf the match does not begin due to a walkover, withdrawal, or cancellation, this market will resolve to the last fair market price.\n\nIf a player retires or is disqualified during the match, this market will resolve to the official winner of the match.\n\nIf the match is delayed, postponed, suspended or otherwise rescheduled to a date and time not within two weeks of the originally scheduled date and time, this market will resolve to the last fair market price.\n\nThe primary resolution source for this market will be official information from the WTA Tour. A consensus of credible reporting may also be used.\n\nRecognizable abbreviations, alternate or erroneous spellings, sponsor names, regional identifiers, and minor formatting differences in a team's or player's name will not affect resolution, provided the intended team or player can be clearly and uniquely identified as a participant in the listed fixture or competition. If a listed name has no reasonable connection to any participant, or could reasonably refer to more than one participant such that the intended team or player cannot be determined, this market will resolve as it would if the listed fixture had been canceled entirely; a listed participant who cannot be identified does not count as inactive or absent.",
+ "resolution_source": "https://www.wtatennis.com/scores",
+ "event_start": "2027-01-02T03:55:00Z",
+ "event_end": "2027-01-09T02:30:00Z",
+ "first_seen": 1798888660,
+ "timeline": [
+  {
+   "ts": 1798888660,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.2,
+    0.8
+   ],
+   "score": "4-6, 6-4, 5-5"
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "LAST_OPEN"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": [
+  "last_open_market"
+ ],
+ "count_v": 2,
+ "comments_tried": 1798888660,
+ "dossiers": [
+  {
+   "ts": 1798888684,
+   "text": "ДОСЬЕ\nASB Classic, Qualification: Justina Mikulskyte vs Emiliana Arango\nASB Classic, Qualification: Justina Mikulskyte vs Emiliana Arango · цена 0.2\nhttps://polymarket.com/event/wta-mikulsk-arango-2027-01-01\n\nПРАВИЛА\n— источник: The primary resolution source for this market will be official information from the WTA Tour.\n— 50-50 / цена: If the match does not begin due to a walkover, withdrawal, or cancellation, this market will resolve to the last fair market price. / If the match is delayed, postponed, suspended or otherwise rescheduled to a date and time not within two weeks of the original\n— форфейт: If a player retires or is disqualified during the match, this market will resolve to the official winner of the match.\n\nСТАТУС UMA\n— сейчас -; предложений 0, диспутов 0\n\nСОБЫТИЕ\n— закрыт: Set 1 Winner: Justina Mikulskyte vs Emiliana Arango → Emiliana Arango\n— закрыт: Set 2 Winner: Justina Mikulskyte vs Emiliana Arango → Justina Mikulskyte\n— закрыт: Justina Mikulskyte vs. Emiliana Arango: Total Sets O/U 2.5 → Over 2.5\n— закрыт: Mikulskyte vs. Arango: Match O/U 21.5 → Over\n— закрыт: Mikulskyte vs. Arango: Match O/U 22.5 → Over\n— закрыт: Mikulskyte vs. Arango: Match O/U 23.5 → Over\n— открыт: Game Spread: Emiliana Arango (-5.5) vs Justina Mikulskyte (+5.5) (0.038), статус -\n\nДЕНЬГИ ЗА СУТКИ\n— сделок за 24ч: 400\n— Justina Mikulskyte: Flaznorp 2,967 шт по 0.174–0.600 ($701); в событии: ASB Classic, Qualification: Justina Miku Justina Mikulskyte 6,548 по 0.372\n— Justina Mikulskyte: flabbycobra0506 3,964 шт по 0.172–0.189 ($700)\n— Justina Mikulskyte: B... 661 шт по 0.170–0.170 ($113)\n— Emiliana Arango: goofyjay6017 33,800 шт по 0.402–0.550 ($16,041); в событии: ASB Classic, Qualification: Justina Miku Emiliana Arango 28,800 по 0.474\n— Emiliana Arango: HVAB 6,300 шт по 0.777–0.777 ($4,892); в событии: ASB Classic, Qualification: Justina Miku Emiliana Arango 5,708 по 0.776\n— Emiliana Arango: Onedayonedollar 1,936 шт по 0.822–0.822 ($1,593)\n\nОБСУЖДЕНИЕ\n— комментариев нет (или отключены)\n\nПРЕЦЕДЕНТЫ\n— China Open, Qualification: Jiaqi Wang vs Zhuoxuan  · China Open, Qualification: Jiaqi Wang vs Zhuo → 50-50 (диспутов 3)\n— Counter-Strike: EXODIA vs Yawara Esports (BO3) - E · Counter-Strike: EXODIA vs Yawara Esports (BO3 → 50-50 (диспутов 2)\n— Nonthaburi 4: Jie Cui vs Kasidit Samrej · Game Spread: Jie Cui (-1.5) vs Kasidit Samrej → Kasidit Samrej (без диспутов)\n\nПРОВЕРИТЬ РУКАМИ\n— открыть источник и сверить значение: https://www.wtatennis.com/scores\n— Discord UMA: доводы сторон, если дело у голосования"
+  }
+ ]
+}

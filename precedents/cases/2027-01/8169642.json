@@ -62,6 +62,16 @@
     0.395
    ],
    "score": "95-130"
+  },
+  {
+   "ts": 1798888660,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.695,
+    0.305
+   ],
+   "score": "95-130"
   }
  ],
  "comments": [],
@@ -75,7 +85,7 @@
   "last_open_market"
  ],
  "count_v": 2,
- "comments_tried": 1798864282,
+ "comments_tried": 1798888660,
  "dossiers": [
   {
    "ts": 1798864286,

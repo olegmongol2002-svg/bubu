@@ -1,0 +1,48 @@
+{
+ "id": "7917410",
+ "condition_id": "0x01683d6cddef3619e91e513dcd5e1f36b9000000000000000000000000000000",
+ "question": "Grambling State Tigers vs. Prairie View A&M Panthers",
+ "event": "Grambling State Tigers vs. Prairie View A&M Panthers",
+ "slug": "cbb-grmbst-pvam-2027-01-02",
+ "url": "https://polymarket.com/event/cbb-grmbst-pvam-2027-01-02",
+ "category": "sports",
+ "event_tags": [
+  "sports",
+  "basketball",
+  "ncaa",
+  "games",
+  "ncaa-basketball"
+ ],
+ "market_type": "moneyline",
+ "outcomes": [
+  "Grambling State Tigers",
+  "Prairie View A&M Panthers"
+ ],
+ "rules": "This market refers to the men's college basketball game between Grambling State Tigers and Prairie View A&M Panthers, originally scheduled for Saturday, January 2, 2027 at 12:00 AM ET (as of creation of the first market related to the event).\n\nThis market will resolve to \"Grambling State Tigers\" if Grambling State Tigers wins the game.\n\nThis market will resolve to \"Prairie View A&M Panthers\" if Prairie View A&M Panthers wins the game.\n\nOvertime is included if played.\n\nIf the game ends in a tie and is officially recorded as a tie with no further play, this market will resolve 50-50.\n\nIf the game is canceled, delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, or is abandoned and not resumed within 48 hours of the originally scheduled date and time, this market will resolve to the last fair market price, unless an official result has been declared.\n\nIf the game begins but is not completed within 48 hours of the originally scheduled date and time and an official result is declared, this market will resolve to the official winner of the game; otherwise this market will resolve to the last fair market price.\n\nThe primary resolution source for this market will be the first official box score published by the NCAA or the participating schools after the game. Stat corrections made after that box score is published will not be accounted for. A consensus of credible reporting may also be used.\n\nRecognizable abbreviations, alternate or erroneous spellings, sponsor names, regional identifiers, and minor formatting differences in a team's or player's name will not affect resolution, provided the intended team or player can be clearly and uniquely identified as a participant in the listed fixture or competition. If a listed name has no reasonable connection to any participant, or could reasonably refer to more than one participant such that the intended team or player cannot be determined, this market will resolve as it would if the listed fixture had been canceled entirely; a listed participant who cannot be identified does not count as inactive or absent.",
+ "resolution_source": "https://www.ncaa.com/",
+ "event_start": "2027-01-02T22:30:00Z",
+ "event_end": "2027-01-02T05:00:00Z",
+ "first_seen": 1798888660,
+ "timeline": [
+  {
+   "ts": 1798888660,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.605,
+    0.395
+   ],
+   "score": null
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "CONTESTED"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": [],
+ "count_v": 2,
+ "comments_tried": 1798888660
+}
