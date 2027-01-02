@@ -10516,8 +10516,8 @@
   ],
   "first_seen": 1798857137,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Over",
   "price_at_first_dispute": null,
   "outcomes": [
    "Over",
@@ -10537,6 +10537,28 @@
    "by_date"
   ],
   "first_seen": 1798861419,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8169642": {
+  "path": "data/precedents/cases/2027-01/8169642.json",
+  "q": "Darius Garland: Assists O/U 5.5",
+  "event": "Clippers vs. Raptors",
+  "slug": "nba-lac-tor-2027-01-01",
+  "category": "sports",
+  "mtype": "total",
+  "tags": [
+   "last_open_market"
+  ],
+  "first_seen": 1798864282,
   "disputes": 0,
   "closed": false,
   "winner": null,

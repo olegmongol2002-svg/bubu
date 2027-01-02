@@ -1,0 +1,55 @@
+{
+ "id": "8169642",
+ "condition_id": "0x012f66c1ce8719c1a31210fe7f6d97fbab000000000000000000000000000000",
+ "question": "Darius Garland: Assists O/U 5.5",
+ "event": "Clippers vs. Raptors",
+ "slug": "nba-lac-tor-2027-01-01",
+ "url": "https://polymarket.com/event/nba-lac-tor-2027-01-01",
+ "category": "sports",
+ "event_tags": [
+  "sports",
+  "nba",
+  "games",
+  "basketball"
+ ],
+ "market_type": "total",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "This market refers to the NBA game between Clippers and Raptors, originally scheduled for Friday, January 1, 2027 at 7:30 PM ET (as of creation of the first market related to the event).\n\nThis market will resolve to \"Yes\" if Darius Garland records more than 5.5 assists in this game. This market will resolve to \"No\" if Darius Garland records 5.5 assists or fewer. Assists are counted only if credited to Darius Garland in the official NBA.com box score at the conclusion of the game, or in the official NBA.com box score at the time resolution is triggered under the accelerated resolution terms. If Darius Garland's assist total according to the official NBA.com box score is within 1 assist of 5.5, assists are instead counted only if credited in the official NBA game book available 30 minutes after the game concludes, or in the official NBA.com box score 30 minutes after the game concludes if no official game book is available at that time.\n\nOvertime is included if played.\n\nIf Darius Garland does not take the court for any amount of playing time in this game, this market will resolve to the last fair market price.\n\nAccelerated resolution: This market may resolve to \"Yes\" before the game has concluded once Darius Garland has recorded more than 7.5 assists according to the official NBA.com box score. The count shown at the time resolution is triggered will be used; stat corrections made after resolution is triggered will not be accounted for. This market may only resolve to \"No\" once the game has concluded.\n\nIf the game is canceled, delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, or is abandoned and not resumed within 48 hours of the originally scheduled date and time, this market will resolve to the last fair market price, unless this market's outcome could already be unconditionally determined based on play already completed.\n\nIf the game begins but is not completed within 48 hours of the originally scheduled date and time and this market's outcome can be unconditionally determined based on play already completed, this market will resolve accordingly; otherwise this market will resolve to the last fair market price, even if an official result is declared. An outcome triggered under the accelerated resolution terms above counts as already determined at the time play ended.\n\nThe primary resolution source for this market will be official information from the NBA, including the official NBA.com box score and the official NBA game book, used as described above. A consensus of credible reporting may also be used.\n\nRecognizable abbreviations, alternate or erroneous spellings, sponsor names, regional identifiers, and minor formatting differences in a team's or player's name will not affect resolution, provided the intended team or player can be clearly and uniquely identified as a participant in the listed fixture or competition. If a listed name has no reasonable connection to any participant, or could reasonably refer to more than one participant such that the intended team or player cannot be determined, this market will resolve as it would if the listed fixture had been canceled entirely; a listed participant who cannot be identified does not count as inactive or absent.",
+ "resolution_source": "https://www.nba.com/",
+ "event_start": "2027-01-02T00:30:00Z",
+ "event_end": "2027-01-02T03:00:59.035373Z",
+ "first_seen": 1798864282,
+ "timeline": [
+  {
+   "ts": 1798864282,
+   "status": "proposed",
+   "disputes": 0,
+   "prices": [
+    0.715,
+    0.285
+   ],
+   "score": "95-130"
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "LAST_OPEN"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": [
+  "last_open_market"
+ ],
+ "count_v": 2,
+ "comments_tried": 1798864282,
+ "dossiers": [
+  {
+   "ts": 1798864286,
+   "text": "ДОСЬЕ\nDarius Garland: Assists O/U 5.5\nClippers vs. Raptors · цена 0.715\nhttps://polymarket.com/event/nba-lac-tor-2027-01-01\n\nПРАВИЛА\n— источник: If Darius Garland's assist total according to the official NBA.com box score is within 1 assist of 5.5, assists are instead counted only if credited in the official NBA game book available 30 minutes after the game concludes, or in the official NBA.com box sco\n— момент: Assists are counted only if credited to Darius Garland in the official NBA.com box score at the conclusion of the game, or in the official NBA.com box score at the time resolution is triggered under the accelerated resolution terms.\n— 50-50 / цена: If Darius Garland does not take the court for any amount of playing time in this game, this market will resolve to the last fair market pric / If the game begins but is not completed within 48 hours of the originally scheduled date and time and this market's o\n— ошибки: The count shown at the time resolution is triggered will be used; stat corrections made after resolution is triggered will not be accounted for.\n\nСТАТУС UMA\n— сейчас proposed; предложений 1, диспутов 0\n\nСОБЫТИЕ\n— закрыт: Clippers vs. Raptors → Raptors\n— закрыт: Spread: Raptors (-8.5) → Raptors\n— закрыт: Clippers vs. Raptors: O/U 216.5 → Over\n— закрыт: Spread: Raptors (-7.5) → Raptors\n— закрыт: Clippers vs. Raptors: O/U 214.5 → Over\n— закрыт: Spread: Raptors (-9.5) → Raptors\n— открыт: Darius Garland: Points O/U 9.5 (0.86), статус -\n— открыт: Darius Garland: Points O/U 14.5 (0.715), статус -\n— открыт: Darius Garland: Points O/U 19.5 (0.52), статус -\n— открыт: Darius Garland: Points O/U 24.5 (0.48), статус -\n\nДЕНЬГИ ЗА СУТКИ\n— сделок за 24ч: 20\n— Yes: RollAwayTheDew 332 шт по 0.470–0.490 ($158); в событии: Darius Garland: Assists O/U 5.5 Yes 332 по 0.476, Jakob Poeltl: Rebounds O/U 7.5 Yes 368 по 0.523, Darius Garland: Assists O/U 3.5 Yes 100 по 0.825, Darius Garland: Points O/U 9.5 Yes 61 по 0.790\n— Yes: swamphole 233 шт по 0.481–0.481 ($112); в событии: Darius Garland: Assists O/U 5.5 Yes 233 по 0.481, Jakob Poeltl: Assists O/U 1.5 No 31 по 0.420, Darius Garland: Rebounds O/U 3.5 Yes 5 по 0.230, Darius Garland: 3-Pointers Made O/U 3.5 Yes 5 по 0.190\n— No: chasetheunder 3,836 шт по 0.499–0.520 ($1,949); в событии: Darius Garland: Assists O/U 5.5 No 4,294 по 0.510, Darius Garland: Points O/U 9.5 No 3,512 по 0.211, Darius Garland: Points O/U 16.5 No 690 по 0.580, Darius Garland: Assists O/U 1.5 No 3,207 по 0.087\n— No: cashGod.mp3 182 шт по 0.500–0.520 ($93); в событии: Darius Garland: Assists O/U 5.5 No 405 по 0.515, Darius Garland: Points O/U 16.5 No 130 по 0.560\n\nОБСУЖДЕНИЕ\n— комментариев нет (или отключены)\n\nПРЕЦЕДЕНТЫ\n— China Open, Qualification: Jiaqi Wang vs Zhuoxuan  · China Open, Qualification: Jiaqi Wang vs Zhuo → 50-50 (диспутов 3)\n— Lakers vs. Pelicans · Zion Williamson: Points O/U 20.5 → 0.49/0.51 (без диспутов)\n— Knicks vs. Suns · OG Anunoby: Rebounds O/U 1.5 → 0.92/0.08 (без диспутов)\n\nПРОВЕРИТЬ РУКАМИ\n— открыть источник и сверить значение: https://www.nba.com/\n— Discord UMA: доводы сторон, если дело у голосования"
+  }
+ ]
+}
