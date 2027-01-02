@@ -32,6 +32,26 @@
     0.285
    ],
    "score": "95-130"
+  },
+  {
+   "ts": 1798877725,
+   "status": "proposed",
+   "disputes": 0,
+   "prices": [
+    0.58,
+    0.42
+   ],
+   "score": "95-130"
+  },
+  {
+   "ts": 1798878706,
+   "status": "proposed",
+   "disputes": 0,
+   "prices": [
+    0.725,
+    0.275
+   ],
+   "score": "95-130"
   }
  ],
  "comments": [],
