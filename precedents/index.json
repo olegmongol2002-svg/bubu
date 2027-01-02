@@ -10756,5 +10756,25 @@
   ],
   "uma_vote": null,
   "seed": false
+ },
+ "8037389": {
+  "path": "data/precedents/cases/2027-01/8037389.json",
+  "q": "Will Crawley Town FC win on 2027-01-01?",
+  "event": "Swindon Town FC vs. Crawley Town FC",
+  "slug": "el2-swi-cra-2027-01-01",
+  "category": "sports",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798901247,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
  }
 }
