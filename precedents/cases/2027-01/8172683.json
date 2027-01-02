@@ -44,7 +44,19 @@
    "score": "2-2"
   }
  ],
- "comments": [],
+ "comments": [
+  {
+   "ts": 1798895909,
+   "reason": "disputes=0",
+   "items": [
+    {
+     "at": "2027-01-02T11:34",
+     "name": "Join-WhaleWatch-938",
+     "body": "LightParadox put in 111,83 USD on Yes and is up 13,55 USD on Al Riyadh Saudi Club. Respect the conviction either way."
+    }
+   ]
+  }
+ ],
  "scanner_flags": [
   "LAST_OPEN",
   "CONTESTED"
