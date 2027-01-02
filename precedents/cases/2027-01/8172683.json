@@ -1,0 +1,56 @@
+{
+ "id": "8172683",
+ "condition_id": "0x01399900d49bfffc06bd60e7f3402ec3c3000000000000000000000000000000",
+ "question": "Saleh Waheeb: 1+ goals + assists",
+ "event": "NEOM SC vs. Al Ahli Saudi Club - Player Props",
+ "slug": "spl-neo-ahl-2027-01-01-player-props",
+ "url": "https://polymarket.com/event/spl-neo-ahl-2027-01-01-player-props",
+ "category": "sports",
+ "event_tags": [
+  "sports",
+  "games",
+  "soccer",
+  "saudi-professional-league"
+ ],
+ "market_type": "other",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "In the upcoming Saudi Professional League match between NEOM SC and Al Ahli Saudi Club, originally scheduled for Friday, January 1, 2027 at 9:00 AM ET (as of creation of the first market related to the event): This market will resolve to \"Yes\" if Saleh Waheeb records more than 0.5 goals + assists. This market will resolve to \"No\" if Saleh Waheeb records 0.5 goals + assists or fewer. Goals + assists are counted only if credited to Saleh Waheeb in the official match statistics. Extra time is included if played. Penalty shootouts are not included if played. Own goals do not count. If Saleh Waheeb does not start the match, this market will resolve to the last fair market price. If this market's outcome was unconditionally determined under its rules by the listed resolution sources before play stopped, that outcome will stand. Otherwise, the following no-result provisions apply. If the match is canceled, delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, or is abandoned and not resumed within 48 hours of the originally scheduled date and time, this market will resolve to the last fair market price. Recognizable abbreviations, alternate or erroneous spellings, sponsor names, regional identifiers, and minor formatting differences in a team's or player's name will not affect resolution, provided the intended team or player can be clearly and uniquely identified as a participant in the listed fixture or competition. If a listed name has no reasonable connection to any participant, or could reasonably refer to more than one participant such that the intended team or player cannot be determined, this market will resolve as it would if the listed fixture had been canceled entirely; a listed participant who cannot be identified does not count as inactive or absent. The primary resolution source for this market will be official match information from Saudi Professional League (https://www.slstat.com/). If the governing body or event organizers have not published final statistics within two hours of the event's conclusion, data from Flashscore may be used; if Flashscore data is unavailable, data from Sofascore may be used; if neither is available, a consensus of credible reporting may be used. Revisions to official final scores or statistics made after market resolution will not be accounted for in determining the outcome. If no acceptable data is available within 24 hours of the event's conclusion, this market will resolve to the last fair market price.",
+ "resolution_source": "https://www.slstat.com/",
+ "event_start": "2027-01-01T14:00:00Z",
+ "event_end": "2027-01-01T15:56:18.995253Z",
+ "first_seen": 1798851213,
+ "timeline": [
+  {
+   "ts": 1798851213,
+   "status": "proposed",
+   "disputes": 0,
+   "prices": [
+    0.095,
+    0.905
+   ],
+   "score": "2-2"
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "LAST_OPEN"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": [
+  "last_open_market",
+  "player_prop"
+ ],
+ "count_v": 2,
+ "comments_tried": 1798851213,
+ "dossiers": [
+  {
+   "ts": 1798851218,
+   "text": "ДОСЬЕ\nSaleh Waheeb: 1+ goals + assists\nNEOM SC vs. Al Ahli Saudi Club - Player Props · цена 0.095\nhttps://polymarket.com/event/spl-neo-ahl-2027-01-01-player-props\n\nПРАВИЛА\n— источник: If this market's outcome was unconditionally determined under its rules by the listed resolution sources before play stopped, that outcome will stand.\n— момент: If the match is canceled, delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, or is abandoned and not resumed within 48 hours of the originally scheduled date and time, this m\n— 50-50 / цена: If Saleh Waheeb does not start the match, this market will resolve to the last fair market price. / If no acceptable data is available within 24 hours of the event's conclusion, this market will resolve to the last fair market price.\n— ошибки: Revisions to official final scores or statistics made after market resolution will not be accounted for in determining the outcome.\n\nСТАТУС UMA\n— сейчас proposed; предложений 1, диспутов 0\n\nСОБЫТИЕ\n— закрыт: Khalil Al Absi: 1+ goals + assists → No\n— закрыт: Khalil Al Absi: 2+ goals + assists → No\n— закрыт: Khalil Al Absi: 3+ goals + assists → No\n— закрыт: Nathan Zézé: 1+ goals + assists → Yes\n— закрыт: Nathan Zézé: 2+ goals + assists → No\n— закрыт: Nathan Zézé: 3+ goals + assists → No\n— открыт: Abdulmalik Al Oyayri: 1+ goals + assists (0.1), статус -\n— открыт: Merih Demiral: 1+ goals + assists (0.505), статус -\n— открыт: Merih Demiral: 2+ goals + assists (0.5), статус -\n— открыт: Merih Demiral: 3+ goals + assists (0.5), статус -\n\nДЕНЬГИ ЗА СУТКИ\n— сделок за 24ч: 14\n— No: pelik 9,911 шт по 0.990–0.990 ($9,812); в событии: Saleh Waheeb: 1+ goals + assists No 10,001 по 0.990\n— No: gletcher 108 шт по 0.980–0.987 ($106); в событии: Saleh Waheeb: 1+ goals + assists No 108 по 0.984\n\nОБСУЖДЕНИЕ\n— комментариев нет (или отключены)\n\nПРЕЦЕДЕНТЫ\n— Clippers vs. Mavericks · Daniel Gafford: Rebounds O/U 9.5 → No (диспутов 7)\n— Celtics vs. Mavericks · Derrick White: Rebounds O/U 1.5 → Yes (диспутов 8)\n— China Open, Qualification: Jiaqi Wang vs Zhuoxuan  · China Open, Qualification: Jiaqi Wang vs Zhuo → 50-50 (диспутов 3)\n\nПРОВЕРИТЬ РУКАМИ\n— открыть источник и сверить значение: https://www.slstat.com/\n— Discord UMA: доводы сторон, если дело у голосования"
+  }
+ ]
+}

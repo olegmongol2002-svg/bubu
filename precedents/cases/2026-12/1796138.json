@@ -59,6 +59,17 @@
      "body": "hellо guys​​"
     }
    ]
+  },
+  {
+   "ts": 1798848734,
+   "reason": "close",
+   "items": [
+    {
+     "at": "2026-11-27T11:01",
+     "name": "kenjimikh",
+     "body": "hellо guys​​"
+    }
+   ]
   }
  ],
  "scanner_flags": [
@@ -69,7 +80,23 @@
   0.0065,
   0.9935
  ],
- "final": null,
+ "final": {
+  "winner": "No",
+  "prices": [
+   0.0,
+   1.0
+  ],
+  "closed_time": "2027-01-01 23:09:16+00",
+  "resolved_by": "0x65070BE91477460D8A7AeEb94ef92fe056C2f2A7",
+  "auto": true,
+  "disputes": 1,
+  "dvm": false,
+  "hours_end_to_close": 18.2,
+  "last_open_prices": [
+   0.0005,
+   0.9995
+  ]
+ },
  "tags": [
   "by_date"
  ],
@@ -80,5 +107,5 @@
    "text": "ДОСЬЕ\n Iran agrees to end enrichment of uranium by December 31?\n Iran agrees to end enrichment of uranium by December 31? · цена 0.0005\nhttps://polymarket.com/event/iran-agrees-to-end-enrichment-of-uranium-by-december-31\n\nПРАВИЛА\n— источник: The primary resolution source for this market will be a consensus of credible reporting.\n\nСТАТУС UMA\n— сейчас disputed; предложений 1, диспутов 1; залог $500, награда $5\n\nДЕНЬГИ ЗА СУТКИ\n— сделок за 24ч: 9\n— крупных покупок (от $50) нет\n\nОНЧЕЙН\n— диспутов через адаптер за 3 дн. не найдено (ранние могли быть раньше окна)\n\nОБСУЖДЕНИЕ\n— 11-27T11:01 kenjimikh: hellо guys​​\n\nПРЕЦЕДЕНТЫ\n— Will Tesla sell a Cybercab for 30k or less in 2026 · Will Tesla sell a Cybercab for 30k or less in → Yes (диспутов 2)\n— Will the 30-year Mortgage Rate hit __ in 2026? · Will the U.S. 30-year Fixed-Rate Mortgage hit → No (диспутов 4)\n— Will the 30-year Mortgage Rate hit __ in 2026? · Will the U.S. 30-year Fixed-Rate Mortgage hit → No (диспутов 4)\n\nПРОВЕРИТЬ РУКАМИ\n— Discord UMA: доводы сторон, если дело у голосования"
   }
  ],
- "checked": 1798845076
+ "checked": 1798848734
 }
