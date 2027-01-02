@@ -1,0 +1,55 @@
+{
+ "id": "8168414",
+ "condition_id": "0x01ceecd6fe412c5589d0d2a60716c82c32000000000000000000000000000000",
+ "question": "Stephon Castle: Points O/U 9.5",
+ "event": "Spurs vs. Wizards",
+ "slug": "nba-sas-was-2027-01-01",
+ "url": "https://polymarket.com/event/nba-sas-was-2027-01-01",
+ "category": "sports",
+ "event_tags": [
+  "sports",
+  "nba",
+  "games",
+  "basketball"
+ ],
+ "market_type": "total",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "This market refers to the NBA game between Spurs and Wizards, originally scheduled for Friday, January 1, 2027 at 5:00 PM ET (as of creation of the first market related to the event).\n\nThis market will resolve to \"Yes\" if Stephon Castle records more than 9.5 points in this game. This market will resolve to \"No\" if Stephon Castle records 9.5 points or fewer. Points are counted only if credited to Stephon Castle in the official NBA.com box score at the conclusion of the game, or in the official NBA.com box score at the time resolution is triggered under the accelerated resolution terms. If Stephon Castle's point total according to the official NBA.com box score is within 3 points of 9.5, points are instead counted only if credited in the official NBA game book available 15 minutes after the game concludes, or in the official NBA.com box score 15 minutes after the game concludes if no official game book is available at that time.\n\nOvertime is included if played.\n\nIf Stephon Castle does not take the court for any amount of playing time in this game, this market will resolve to the last fair market price.\n\nAccelerated resolution: This market may resolve to \"Yes\" before the game has concluded once Stephon Castle has recorded more than 12.5 points according to the official NBA.com box score. The count shown at the time resolution is triggered will be used; stat corrections made after resolution is triggered will not be accounted for. This market may only resolve to \"No\" once the game has concluded.\n\nIf the game is canceled, delayed, postponed, suspended or otherwise rescheduled to a date and time not within 48 hours of the originally scheduled date and time, or is abandoned and not resumed within 48 hours of the originally scheduled date and time, this market will resolve to the last fair market price, unless this market's outcome could already be unconditionally determined based on play already completed.\n\nIf the game begins but is not completed within 48 hours of the originally scheduled date and time and this market's outcome can be unconditionally determined based on play already completed, this market will resolve accordingly; otherwise this market will resolve to the last fair market price, even if an official result is declared. An outcome triggered under the accelerated resolution terms above counts as already determined at the time play ended.\n\nThe primary resolution source for this market will be official information from the NBA, including the official NBA.com box score and the official NBA game book, used as described above. A consensus of credible reporting may also be used.\n\nRecognizable abbreviations, alternate or erroneous spellings, sponsor names, regional identifiers, and minor formatting differences in a team's or player's name will not affect resolution, provided the intended team or player can be clearly and uniquely identified as a participant in the listed fixture or competition. If a listed name has no reasonable connection to any participant, or could reasonably refer to more than one participant such that the intended team or player cannot be determined, this market will resolve as it would if the listed fixture had been canceled entirely; a listed participant who cannot be identified does not count as inactive or absent.",
+ "resolution_source": "https://www.nba.com/",
+ "event_start": "2027-01-01T22:00:00Z",
+ "event_end": "2027-01-02T00:21:33.866198Z",
+ "first_seen": 1798854262,
+ "timeline": [
+  {
+   "ts": 1798854262,
+   "status": "proposed",
+   "disputes": 0,
+   "prices": [
+    0.895,
+    0.105
+   ],
+   "score": "120-101"
+  }
+ ],
+ "comments": [],
+ "scanner_flags": [
+  "LAST_OPEN"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": [
+  "last_open_market"
+ ],
+ "count_v": 2,
+ "comments_tried": 1798854262,
+ "dossiers": [
+  {
+   "ts": 1798854295,
+   "text": "ДОСЬЕ\nStephon Castle: Points O/U 9.5\nSpurs vs. Wizards · цена 0.895\nhttps://polymarket.com/event/nba-sas-was-2027-01-01\n\nПРАВИЛА\n— источник: If Stephon Castle's point total according to the official NBA.com box score is within 3 points of 9.5, points are instead counted only if credited in the official NBA game book available 15 minutes after the game concludes, or in the official NBA.com box score\n— момент: Points are counted only if credited to Stephon Castle in the official NBA.com box score at the conclusion of the game, or in the official NBA.com box score at the time resolution is triggered under the accelerated resolution terms.\n— 50-50 / цена: If Stephon Castle does not take the court for any amount of playing time in this game, this market will resolve to the last fair market pric / If the game begins but is not completed within 48 hours of the originally scheduled date and time and this market's o\n— ошибки: The count shown at the time resolution is triggered will be used; stat corrections made after resolution is triggered will not be accounted for.\n\nСТАТУС UMA\n— сейчас proposed; предложений 1, диспутов 0\n\nСОБЫТИЕ\n— закрыт: Spurs vs. Wizards → Spurs\n— закрыт: Spread: Spurs (-12.5) → Spurs\n— закрыт: Spurs vs. Wizards: O/U 217.5 → Over\n— закрыт: Spread: Spurs (-13.5) → Spurs\n— закрыт: Spurs vs. Wizards: O/U 215.5 → Over\n— закрыт: Spread: Spurs (-11.5) → Spurs\n— открыт: Dylan Harper: Points O/U 19.5 (0.9995), статус -\n— открыт: Stephon Castle: Points O/U 16.5 (0.76), статус -\n— открыт: Stephon Castle: Rebounds O/U 4.5 (0.745), статус -\n— открыт: Devin Vassell: Points O/U 19.5 (0.1), статус -\n\nДЕНЬГИ ЗА СУТКИ\n— сделок за 24ч: 30\n— No: Zdalfen 3,489 шт по 0.181–0.207 ($701); в событии: Stephon Castle: Rebounds O/U 1.5 No 233 по 0.161\n— No: Wowok 462 шт по 0.190–0.190 ($88); в событии: Stephon Castle: Points O/U 9.5 No 462 по 0.190\n— No: estebangg 309 шт по 0.210–0.210 ($65)\n\nОБСУЖДЕНИЕ\n— комментариев нет (или отключены)\n\nПРЕЦЕДЕНТЫ\n— China Open, Qualification: Jiaqi Wang vs Zhuoxuan  · China Open, Qualification: Jiaqi Wang vs Zhuo → 50-50 (диспутов 3)\n— Lakers vs. Pelicans · Zion Williamson: Points O/U 20.5 → 0.49/0.51 (без диспутов)\n— Knicks vs. Suns · OG Anunoby: Rebounds O/U 1.5 → 0.92/0.08 (без диспутов)\n\nПРОВЕРИТЬ РУКАМИ\n— открыть источник и сверить значение: https://www.nba.com/\n— Discord UMA: доводы сторон, если дело у голосования"
+  }
+ ]
+}

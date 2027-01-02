@@ -251,8 +251,24 @@
  ],
  "max_disputes": 0,
  "price_at_first_dispute": null,
- "final": null,
+ "final": {
+  "winner": "Murray State Racers",
+  "prices": [
+   0.0,
+   1.0
+  ],
+  "closed_time": "2027-01-02 01:02:34.26441+00",
+  "resolved_by": "0x0A0a0A0A8B00C51b7D810501b03F230028C04a87",
+  "auto": true,
+  "disputes": 0,
+  "dvm": false,
+  "hours_end_to_close": 20.0,
+  "last_open_prices": [
+   0.0005,
+   0.9995
+  ]
+ },
  "tags": [],
  "count_v": 2,
- "comments_tried": 1798837692
+ "comments_tried": 1798851826
 }

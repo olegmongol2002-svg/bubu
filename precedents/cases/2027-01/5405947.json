@@ -1,0 +1,60 @@
+{
+ "id": "5405947",
+ "condition_id": "0x60f76e2a690c5f0c1ef73a5201afcadfbd9244207c82ccd4bc1039ffbe310af9",
+ "question": "Zack Polanski out as Green Party Leader by March 31?",
+ "event": "Zack Polanski out as Green Party Leader by...?",
+ "slug": "zack-polanski-out-as-green-party-leader",
+ "url": "https://polymarket.com/event/zack-polanski-out-as-green-party-leader",
+ "category": "politics",
+ "event_tags": [
+  "uk",
+  "resign",
+  "politics"
+ ],
+ "market_type": "other",
+ "outcomes": [
+  "Yes",
+  "No"
+ ],
+ "rules": "This market will resolve to “Yes” if Zack Polanski ceases to be Leader of the Green Party of England and Wales for any period of time between market creation and the specified date, 11:59 PM ET. Otherwise, this market will resolve to “No”.\n\nAn announcement of Zack Polanski's resignation/removal by this market's end date will immediately resolve this market to \"Yes\", regardless of when the announced resignation/removal goes into effect.\n\nThe resolution source for this market will be official information from Zack Polanski and the Green Party of England and Wales; however, a consensus of credible reporting may also be used.",
+ "resolution_source": "",
+ "event_start": null,
+ "event_end": "2026-12-31T23:59:00Z",
+ "first_seen": 1798852228,
+ "timeline": [
+  {
+   "ts": 1798852228,
+   "status": null,
+   "disputes": 0,
+   "prices": [
+    0.14,
+    0.86
+   ],
+   "score": null
+  }
+ ],
+ "comments": [
+  {
+   "ts": 1798852228,
+   "reason": "disputes=0",
+   "items": [
+    {
+     "at": "2026-09-22T20:36",
+     "name": "PerfectTaste",
+     "body": "add 2027"
+    }
+   ]
+  }
+ ],
+ "scanner_flags": [
+  "CONTESTED"
+ ],
+ "max_disputes": 0,
+ "price_at_first_dispute": null,
+ "final": null,
+ "tags": [
+  "appearance",
+  "by_date"
+ ],
+ "count_v": 2
+}

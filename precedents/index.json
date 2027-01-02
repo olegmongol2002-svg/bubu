@@ -9590,8 +9590,8 @@
   "tags": [],
   "first_seen": 1798801334,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Murray State Racers",
   "price_at_first_dispute": null,
   "outcomes": [
    "Murray State Racers",
@@ -9652,8 +9652,8 @@
   "tags": [],
   "first_seen": 1798824908,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Murray State Racers",
   "price_at_first_dispute": null,
   "outcomes": [
    "Murray State Racers",
@@ -10195,8 +10195,8 @@
   "tags": [],
   "first_seen": 1798837692,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Murray State Racers",
   "price_at_first_dispute": null,
   "outcomes": [
    "Drake Bulldogs",
@@ -10322,8 +10322,8 @@
   "tags": [],
   "first_seen": 1798844276,
   "disputes": 0,
-  "closed": false,
-  "winner": null,
+  "closed": true,
+  "winner": "Under",
   "price_at_first_dispute": null,
   "outcomes": [
    "Over",
@@ -10408,6 +10408,91 @@
    "player_prop"
   ],
   "first_seen": 1798851213,
+  "disputes": 0,
+  "closed": true,
+  "winner": "No",
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "5405947": {
+  "path": "data/precedents/cases/2027-01/5405947.json",
+  "q": "Zack Polanski out as Green Party Leader by March 31?",
+  "event": "Zack Polanski out as Green Party Leader by...?",
+  "slug": "zack-polanski-out-as-green-party-leader",
+  "category": "politics",
+  "mtype": "other",
+  "tags": [
+   "appearance",
+   "by_date"
+  ],
+  "first_seen": 1798852228,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8168414": {
+  "path": "data/precedents/cases/2027-01/8168414.json",
+  "q": "Stephon Castle: Points O/U 9.5",
+  "event": "Spurs vs. Wizards",
+  "slug": "nba-sas-was-2027-01-01",
+  "category": "sports",
+  "mtype": "total",
+  "tags": [
+   "last_open_market"
+  ],
+  "first_seen": 1798854262,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8037387": {
+  "path": "data/precedents/cases/2027-01/8037387.json",
+  "q": "Will Swindon Town FC win on 2027-01-01?",
+  "event": "Swindon Town FC vs. Crawley Town FC",
+  "slug": "el2-swi-cra-2027-01-01",
+  "category": "sports",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798854262,
+  "disputes": 0,
+  "closed": false,
+  "winner": null,
+  "price_at_first_dispute": null,
+  "outcomes": [
+   "Yes",
+   "No"
+  ],
+  "uma_vote": null,
+  "seed": false
+ },
+ "8012896": {
+  "path": "data/precedents/cases/2027-01/8012896.json",
+  "q": "Will MrBeast's next video get between 50 and 55 million views on day 1?",
+  "event": "# of views of next MrBeast video on day 1?",
+  "slug": "of-views-of-next-mrbeast-video-on-day-1-20261223",
+  "category": "views",
+  "mtype": "other",
+  "tags": [],
+  "first_seen": 1798855297,
   "disputes": 0,
   "closed": false,
   "winner": null,
